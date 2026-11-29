@@ -5,6 +5,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 ## Index
 
 - 2026-11-29: Parent card trial slice 1 on Development only (`APPROVAL-0289`): parent switch, paid-access check, truthful parent link states. Not in Production.
+- 2026-11-29: Marketing prompts A1, A3, A4, A5 sent to Lovable (`APPROVAL-0288`), unpublished; record in the prompts doc.
 - 2026-11-29: David approved sending the ready marketing prompts (`APPROVAL-0288`) and building the parent design in Development only (`APPROVAL-0289`).
 - 2026-11-29: `DECISION-0138` (parent-first purchase) recorded; parent purchase design and unsent marketing prompts written; app subject-link fix open as `ap-prep-blueprint` PR 66.
 - 2026-11-29: Mobile-first effort redirected to parents buying for students; read-only audit in `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`; student-first findings parked.
