@@ -4,6 +4,8 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0289 (2026-11-29): build the parent purchase design in Development only (code, unmerged PRs, Development Supabase, Stripe test mode); nothing in Production
+- APPROVAL-0288 (2026-11-29): send the ready marketing trust-fix prompts to the Lovable marketing project, unpublished
 - APPROVAL-0274 (2026-11-13): Calculus AB lost second-derivative primes restored in Production (5 topics) — APPROVAL-0274_CALC_AB_LOST_PRIMES_REPAIR_PRODUCTION_2026_11_13.md
 - APPROVAL-0273 (2026-11-13): structured explainer text for Biology 6-8, Chemistry 6-9, Calculus AB/BC, Physics 1, Precalculus applied to Production (317 rows) — APPROVAL-0273_STRUCTURED_EXPLAINERS_REMAINING_SUBJECTS_PRODUCTION_2026_11_13.md
 - [APPROVAL-0272 — quick_take "In 30 seconds" text for AP Chemistry, Biology and Statistics units 1-5 applied to Production (granted 2026-11-13)](APPROVAL-0272_QUICK_TAKE_CHEM_BIO_STATS_UNITS_1_5_PRODUCTION_2026_11_13.md)
@@ -236,6 +238,22 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0289 — Build the parent purchase design in Development only
+
+- **Date:** 2026-11-29.
+- **Approved by:** David Bloom (Product Owner). First relayed by the coordinating session `local_e6774631-f618-499d-ae63-54d40612fbad`; then confirmed by David directly in the recording session on 2026-11-29: "Confirm both", answering "Do you confirm both the Lovable send and the Development build…?" Relayed wording: "build the parent purchase design".
+- **Covers:** code and unmerged pull requests; Development Supabase work (`wmgjsdkphcyhngaffbqf`) needed to build and test `docs/product/PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md`, including its payment (Stripe **test mode only**), sign-in and email parts. This lifts "design first" (`DECISION-0138` item 4) for Development only. Verify Development against `main` before authoring migrations or deploying; confirm the project ref before any write.
+- **Does not cover:** anything in Production (migrations, edge deploys, secrets, card admission); live-mode Stripe; real emails to anyone but a test address David names; any change to `parent_gift` behaviour; merging code pull requests; publishing. New legal or consent text stays as marked placeholders, and anything using placeholders must be unable to reach real users. If an app repository or Lovable sync would carry `main` into a build that uses Production services, say so and keep changes on unmerged branches.
+
+## APPROVAL-0288 — Send the ready marketing trust-fix prompts to Lovable
+
+- **Date:** 2026-11-29.
+- **Approved by:** David Bloom (Product Owner). First relayed by the coordinating session `local_e6774631-f618-499d-ae63-54d40612fbad`; then confirmed by David directly in the recording session on 2026-11-29: "Confirm both", answering "Do you confirm both the Lovable send and the Development build…?" Relayed wording: "send the marketing prompts to Lovable".
+- **Covers:** sending, one at a time, the prompts in `docs/marketing/PARENT_FIRST_LOVABLE_PROMPTS_DRAFT_2026_11_29.md` that are ready (A1 guide links, A3 exam dates, A4 refund and support links, A5 phone headers) to marketing project `61dd6602-6991-4561-b418-e988bb7c8a0b`, then reviewing them.
+- **Held, not covered:** A2 (needs David's confirmation that the four Physics courses are to be shown as available); B1 to B3 (unapproved copy; target page does not exist).
+- **Does not cover:** publishing; submitting forms, creating links or paying while reviewing. A later publish of the project would carry these changes live.
+
 
 
 ## APPROVAL-0207 — Paywall sample access Phase 3: steps A, A.1 and B executed 2026-11-09
