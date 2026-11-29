@@ -374,7 +374,7 @@ Most recent entries (full reverse-chronological list follows below):
 
 ## 2026-11-29 — Parent-first execution: decisions, design, drafts (no approval; nothing published)
 
-Relayed by the coordinating session: David's ten parent-flow decisions, recorded as `DECISION-0138` with conflicts flagged. Design for review: `docs/product/PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md`. Marketing prompts prepared, not sent: `docs/marketing/PARENT_FIRST_LOVABLE_PROMPTS_DRAFT_2026_11_29.md`. App PR 66 (subject links) open, not merged or published. No payment, sign-in or email code; no Production write; Production reads were aggregate or catalog only.
+Relayed by the coordinating session: David's fifteen parent-flow decisions, recorded as `DECISION-0138` with superseded provisions named and annotated. Design for review: `docs/product/PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md`. Marketing prompts prepared, not sent: `docs/marketing/PARENT_FIRST_LOVABLE_PROMPTS_DRAFT_2026_11_29.md`. App PR 66 (subject links) open, not merged or published. No payment, sign-in or email code; no Production write; Production reads were aggregate or catalog only.
 
 ## 2026-11-29 — Parent-first phone audit (read-only; no approval needed)
 

@@ -2,7 +2,7 @@
 
 - **Status:** DESIGN FOR REVIEW. Nothing here is built, approved or deployed.
 - **Date:** 2026-11-29. **Owner:** David Bloom. **Tier:** Hard-Gate (payment, sign-in, email, privacy).
-- **Decisions it implements:** `DECISION-0138` (items 1 to 10). **Plan it builds on:** `../marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft).
+- **Decisions it implements:** `DECISION-0138` (items 1 to 15). **Plan it builds on:** `../marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft).
 - **Evidence:** source read at this repo's `main`; card-trial facts from a delegated read-only code review, with the load-bearing points spot-checked. Production flag and flow state is as last recorded, not re-exercised.
 
 ## 1. What is being designed
@@ -96,7 +96,19 @@ Both parent routes now take the card trial (`DECISION-0138` 5 and 9) and student
 
 **When the parent learns of a used trial.** The answer differs by student email, so any quote leaks "this email used a trial". Recommendation: reveal only at step 3, after both emails, with per-IP and per-email limits and a bot check; word it as above and say nothing about whether an account, subject or date exists. Alternative: verify the parent's email by code before quoting (more friction, much less enumeration). **For David.**
 
-A student **in an active no-card trial** has consumed it, so path B applies and the parent pays today while free days remain. That follows decision 8 literally; **confirm**.
+A student **in an active no-card trial** has consumed it, so path B or E applies and the parent **pays today** (decisions 8 and 14). The review screen must say so before payment. Use one wording for "used" and "using" (placeholder: `[TRIAL USED OR IN USE: charged today. NOT APPROVED]`) so the screen does not tell the typer which it is or how many days remain.
+
+**What happens to the remaining free days** (read from `trial_v2_state` and `trial_grading_gate`; not run):
+
+| Case | Effect |
+| --- | --- |
+| Parent buys the trial subject | Paid access starts at once with no end date. The trial reads "superseded" and its daily grading cap no longer applies. The unused days are absorbed: **no extension, credit or proration**. |
+| Parent buys other subjects only | Those start at once. The trial subject keeps its remaining days until the original end, with the cap. |
+| Bundle including the trial subject | As the two rows above, per subject. |
+| Purchase fully refunded before the original trial end | The separate trial grant is untouched, so trial access should resume until its original end (**inferred; test it**). |
+| Refund window | Starts at today's charge (Terms 12.1), overlapping the free days. |
+
+Showing this needs the quote to treat an active trial like a used one (it already does). Saying anything more specific to the parent would reveal account details and is not proposed.
 
 ### 5.1b Student asks a parent (paths D and E)
 
@@ -120,7 +132,7 @@ Much of this exists from the card trial: the drawer already gets a parent quote 
 | `/checkout` header and `/checkout/cancel` (parent's cancel return) | "Try for free for 7-days. No credit card needed." | A card is required on D. Path D's cancel return also lands on the student's drawer. |
 | Waiting screen after any parent payment | "Access Unlocked" on payment | Must wait for the grant. |
 
-**Cancel on D.** Parent: token link in email, no account. The **student** can also cancel from their account today (`cancel-trial` accepts the signed-in owner). Keep or remove that for parent-paid orders: **for David.** Failed charge and refund as 5.5.
+**Cancel on D (and A).** Decided (11): **either** can cancel before day 7. The parent uses the emailed link, no account. The student cancels from their account (`cancel-trial` accepts the signed-in owner; also `DECISION-0126` item 10). Either way access ends at once and no charge is made. Failed charge and refund as 5.5.
 
 ### 5.2 No-card invitation (path C)
 
@@ -152,11 +164,12 @@ All values from the server; never from the URL. Used by paths A, B, D and E; on 
 
 ### 5.4 Trial used between review and activation
 
-Today the order is refused silently. Design: **do not charge automatically** (the parent agreed to $0 today). Mark `activation_refused`, show the "Refused" state, email the parent a link to confirm paying today. Decision 8's "charged immediately" is met on the review screen in the normal case; **confirm this handling for the race.**
+Today the order is refused silently. **Decided (13): no automatic charge; the parent confirms today's price.** Design: mark `activation_refused`, show the "Refused" state ("not charged"), email the parent a link to a fresh review showing today's price and why, and charge only after they confirm. The saved card from the refused setup is detached (existing), so they enter payment again.
 
 ### 5.5 Cancel, failed charge, refund
 
-- **Cancel** before day 7: token link, no account; access ends at once; no charge. A late successful charge is auto-refunded (existing).
+- **Cancel** before day 7: parent by token link with no account, or the student from their account; access ends at once; no charge. A late successful charge is auto-refunded (existing).
+- **Telling the parent when the student cancels (11):** the card trial already queues a `canceled` notice to the payer and the student, once the outcome is "no charge" or "refunded" and only if the trial had started. Still to do: wording that says **who** cancelled (no such field was found in the notice builder), a notice for the "pending" outcome that never settles (G9), and proof of delivery.
 - **Failed day-7 charge:** existing rules: access held 24 hours, one retry near the end for a retryable decline, payer notice with a recovery link good for 30 days, then access ends. Student is told. Payer notices cannot currently cancel from the recovery link; add a cancel option.
 - **Refund:** by support (Terms 12.1; for card trials the 7 days start at the first charge, 12.3). Full refund ends access.
 
@@ -167,7 +180,7 @@ Today the order is refused silently. Design: **do not charge automatically** (th
 3. Existing-access check before quote and inside activation and conversion. Response to the parent is neutral ("We can't complete this order for that email; contact support"), which still leaks a little; accept or route all such cases to support.
 4. Duplicate order guard for pay-now (same student and subject).
 5. `create-parent-order` (quote, start, invite, resend); `get-checkout-status` and `resolve-parent-link` read order status.
-6. `parent_gift`: remove or refuse it before any of this ships (it is public today, treats the student as Stripe payer, and has no limit).
+6. `parent_gift`: **disabling it is decided (15) but not approved to execute.** It is public today, treats the student as Stripe payer and has no limit. Do it only under a separate approval, before any of this ships.
 
 ## 7. Recording both acceptances
 
@@ -222,16 +235,15 @@ Development, test-mode Stripe, parent and student on separate phones: paths A to
 
 ## 11. Needs David
 
-1. Confirm each conflict in `DECISION-0138` (0135 item 1 and D4; 0136; 0126 items 1, 11, 17, 24; item 22 for parent-started orders only). Recommendation: supersede for parent purchases only.
-2. When a parent-started order reveals a used trial: at review with limits (recommended), or after verifying the parent email.
-3. Active no-card trial: charge today (literal reading) or something else.
-4. Race at activation: ask the parent to confirm today's price (recommended).
-5. May a student cancel a parent-paid trial from their account?
-6. Confirm step for invited students.
-7. Parent status page or emails (recommended: emails first).
-8. Approve the wording in 7b once drafted; must existing students accept it?
-9. The access-term statement: "Full year" versus no end date.
-10. Disable `parent_gift` now, ahead of the build (recommended)?
+Decided since first draft: conflicts (12), race (13), active trial (14), cancel rights (11), `parent_gift` as a record (15).
+
+1. Approval to actually disable `parent_gift`.
+2. Check the list of superseded provisions in `DECISION-0138`.
+3. When a parent-started order reveals a used or active trial: at review with limits (recommended), or after verifying the parent email.
+4. Confirm step for invited students.
+5. Parent status page or emails (recommended: emails first).
+6. Approve the wording in 7b once drafted; must existing students accept it?
+7. The access-term statement: "Full year" versus no end date.
 
 ## 12. Build order after approval
 
