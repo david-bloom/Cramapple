@@ -6,6 +6,7 @@ This log records product, architecture, operating, security, design, and workflo
 
 Most recent entries (full chronological list follows below):
 
+- DECISION-0138 — Parent-First Purchase: Parent CTA Primary; First Release Is Parent Card-Now Charge-Day-7 Plus a No-Card Trial Invitation; Used Trial Is Charged Immediately; Student Direct Stays Pay-Now; Design Before Build
 - DECISION-0137 — More Help Is Cut From the Question Page; the Plain "Your answer is saved." Line Is Removed; the Report Trigger Shrinks to a Flag Icon
 - DECISION-0136 — The No-Card 7-Day Trial Is the New-Student Path; the 72-Hour Sample Is on Hold Indefinitely (Amends D12 of DECISION-0135 and Supersedes Its D3 Retire-After-Launch Plan)
 - DECISION-0135 — Free Trial Without a Card Is the Active Trial: 7 Days of Full Access for One Chosen Subject, Email Code on Landing, Card Trial Preserved but Inactive (Partly Supersedes DECISION-0126 Items 1 and 12; Plan Decisions D1-D8 Approved at Their Recommendations)
@@ -63,6 +64,41 @@ Most recent entries (full chronological list follows below):
 
 <!-- INDEX_END -->
 
+## DECISION-0138 — Parent-First Purchase: Parent CTA Primary; First Release Is Parent Card-Now Charge-Day-7 Plus a No-Card Trial Invitation; Used Trial Is Charged Immediately; Student Direct Stays Pay-Now; Design Before Build
+
+- **Date:** 2026-11-29
+- **Decided by:** David Bloom (Product Owner), asked directly in the coordinating session `local_e6774631-f618-499d-ae63-54d40612fbad` and **relayed to the recording session by that session**. The recording session did not hear them from David; the wording below is the relay's, not a quotation.
+- **Context:** `docs/marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft; still not approved as a whole) and `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`.
+- **Decision:**
+  1. The primary homepage action is **"Choose subjects for my student"**. The student free trial stays visible but secondary.
+  2. The first parent release is a parent purchase **plus** a free-trial invitation the parent can send the student. The student verifies their own email. No trial is created for an unverified email, no trial is consumed by sending an invitation, and the parent is not promised access to learning data. The invitation adds privacy/consent and email review.
+  3. Price, bundle rules and access term stay as they are today; they are quoted from source, not rewritten. (Superseded by item 5 only as to **checkout timing on the parent path**.)
+  4. **Design first.** No payment, sign-in or email code until David reviews the design. Production stays off.
+  5. A parent purchase is **card now, charge on day 7**: the parent gives a card, the student gets 7 days free, and the parent is charged on day 7 unless cancelled. The parent gets a success page confirming the purchase with the 7-day free trial.
+  6. **Parent and student both accept** the privacy, age and consent wording in the product: the parent at purchase or invitation, the student at first sign-in. David must approve the text before publication (item 10).
+  7. A **student buying directly still pays now**. Item 5 applies to parent purchases only. The student no-card trial is unchanged.
+  8. If the student **already used the free trial, the parent is charged immediately**. No new 7 days. This is disclosed before payment.
+  9. The student-initiated **"Ask a parent to pay" link gets the same card-now, charge-day-7 trial** as a parent-started purchase. So both parent routes take the card trial; student direct stays pay-now; a used trial is still charged immediately.
+  10. **David personally approves the privacy, age and consent wording** before launch. No wording is approved yet.
+  11. **Both the student and the parent can cancel** a parent-paid card trial. The parent cancels by an emailed link, with no account. The parent is emailed if the student cancels.
+  12. The new decisions **replace conflicting earlier decisions for parent purchases only**. The superseded provisions are named below.
+  13. If the trial gets used while a parent is checking out, **the parent confirms today's price**. No automatic charge.
+  14. A student **in an active free trial is charged today** when a parent buys. This is disclosed before payment.
+  15. **Disabling the unused `parent_gift` purchase path is decided, as a record only.** David has **not** approved making the change: no code, secret or live payment behaviour may be changed on this item without a further approval.
+- **Open (not decided):** parent status page versus emails.
+- **Superseded, for parent purchases only (item 12).** Everything listed stays in force for student direct purchases and the student no-card trial. David accepted the rule; the list below was derived by the recording session and should be checked.
+  - `DECISION-0135` item 1: the card trial being "preserved but inactive" no longer holds for parent purchases.
+  - `DECISION-0135` plan decision D4: "checkout is pay-now at the current price, per subject, while the card trial is inactive" no longer holds for a parent purchase by a student who has not used a trial.
+  - `DECISION-0135`, the clause partly superseding `DECISION-0126` item 1 ("every purchase gets a trial"): lifted for parent purchases, except where a trial has already been used (items 8 and 14 here).
+  - `DECISION-0136`, the no-card trial being "the new-student path": a parent purchase is a second path with a card trial. The invitation still uses the no-card trial.
+  - `DECISION-0126` item 11, only the part requiring every parent trial checkout to store the Terms acknowledgment with the order: for **parent-started** orders the student accepts at first sign-in. The emails to both parent and student stand.
+  - `DECISION-0126` item 17, only "on parent-pay each records their own" **at checkout**, for **parent-started** orders: the student records theirs at first sign-in. "The student always acknowledges" stands.
+  - `DECISION-0126` item 22 (the student fixes the promo code into the parent link), for **parent-started** orders only, where there is no student link. It stands for "Ask a parent to pay".
+  - `DECISION-0126` item 24 (student and parent trials launch together): parent card trials may launch without a student card trial.
+  - Unchanged and consistent: `DECISION-0126` item 6 (one trial per student email), item 10 (a student can cancel a trial their parent started, and the parent is told), item 13 (the student is told), and `DECISION-0090` item 5 (parent screens show a first name only).
+- **Authority:** documentation and design only. No `APPROVAL` is recorded; nothing here authorises code in payment, sign-in or email paths, card-trial admission, any Production change or any publish.
+- **Rollback:** a later DECISION.
+
 ## DECISION-0137 — More Help Is Cut From the Question Page; the Plain "Your answer is saved." Line Is Removed; the Report Trigger Shrinks to a Flag Icon
 
 - **Date:** 2026-11-15
@@ -82,6 +118,8 @@ Most recent entries (full chronological list follows below):
 
 ## DECISION-0136 — The No-Card 7-Day Trial Is the New-Student Path; the 72-Hour Sample Is on Hold Indefinitely (Amends D12 of DECISION-0135 and Supersedes Its D3 Retire-After-Launch Plan)
 
+> **Annotation 2026-11-29:** partly superseded for parent purchases only by `DECISION-0138` item 12; the named provisions are listed there. Otherwise unchanged.
+
 - **Date:** 2026-11-10
 - **Decided by:** David Bloom (Product Owner). Recorded from his words as quoted by the coordinating Paywall production-deployment session (`local_5fe88b44-2793-4dae-9494-4d7237cb2e58`): "we are going with the no card 7-day trial. the 72-hour sample is indefinitely on hold." He also confirmed there are no existing sample claimants. (Relayed, not typed in the session that wrote this entry; David can correct it.)
 - **Context:** `DECISION-0135` D12 said a used sample must not block a trial and the reverse; the live `claim_sample_try` refuses former trial students (spec `FREE_TRIAL_NO_CARD_BACKEND_DESIGN_SPEC_2026_11_09.md` §14 conflict 4). D3 planned to leave the sample dark and retire it after the trial ships.
@@ -94,6 +132,8 @@ Most recent entries (full chronological list follows below):
 - **Rollback:** a later DECISION reviving the sample; set `sample_access_enabled=true` again (and the edge secret if it was changed).
 
 ## DECISION-0135 — Free Trial Without a Card Is the Active Trial: 7 Days of Full Access for One Chosen Subject, Email Code on Landing, Card Trial Preserved but Inactive (Partly Supersedes DECISION-0126 Items 1 and 12; Plan Decisions D1-D8 Approved at Their Recommendations)
+
+> **Annotation 2026-11-29:** partly superseded for parent purchases only by `DECISION-0138` item 12; the named provisions are listed there. Otherwise unchanged.
 
 - **Date:** 2026-11-09
 - **Decided by:** David Bloom (Product Owner), in chat, in the paywall app/docs session. His words: "the current experience is the free trial without card. We should preserve the free trial with card for possible future use but it is not active."; "7 days full access but for a specific subject the student selects."; account timing "Email code on landing"; and, to the question "Answer D1-D8, or approve the plan's recommendations?": "Approve recommendations".
@@ -212,6 +252,8 @@ Most recent entries (full chronological list follows below):
 - **Consistent with:** `CRAMAPPLE_SESSION_START.md` ("Never infer live state from chat memory"; verify the relevant environment).
 
 ## DECISION-0126 — Seven-Day Free Trial With a Saved Card for Every Checkout, Parent-Pay Included; Price Locked at Signup, Cancel Ends Access Now, One-Day Grace, One Trial Per Student Email, Terms Acknowledgment, Cardless Trial Retired
+
+> **Annotation 2026-11-29:** partly superseded for parent purchases only by `DECISION-0138` item 12; the named provisions are listed there. Otherwise unchanged.
 
 - **Date:** 2026-10-18
 - **Decided by:** David Bloom (Product Owner), in session, answering the eight questions in `docs/product/SEVEN_DAY_CARD_TRIAL_PLAN_2026_10_18.md` §7. His answers are quoted after each item.
