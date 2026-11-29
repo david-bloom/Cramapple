@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-29: Parent card trial slice 1 on Development only (`APPROVAL-0289`): parent switch, paid-access check, truthful parent link states. Not in Production.
 - 2026-11-29: `DECISION-0138` (parent-first purchase) recorded; parent purchase design and unsent marketing prompts written; app subject-link fix open as `ap-prep-blueprint` PR 66.
 - 2026-11-29: Mobile-first effort redirected to parents buying for students; read-only audit in `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`; student-first findings parked.
 - 2026-11-29: Mobile-first findings restructured into a plan (journey map, device checklist, measurement spec); app PR 65 merged but unpublished; two subject-link defects recorded, not fixed.
@@ -371,6 +372,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-11-29 — Parent card trial, build slice 1 (Development only, `APPROVAL-0289`)
+
+Development `wmgjsdkphcyhngaffbqf`: migration `20261129204724_parent_trial_paid_access_check` applied (rollback-only test first); secret `PARENT_CARD_TRIAL_ENABLED=true`; `create-parent-payment-link` and `resolve-parent-link` deployed from this branch (Development was behind `main` on those files, so main changes went with them). `TRIAL_ADMISSION_ENABLED` untouched. Smoke: link states and a `trial_quote` returned as expected; Development Stripe sessions are test mode. Not done: acceptance records, review page, success page, `create-parent-order`, invitation, emails. The marketing link page does not yet understand the new states (`processing`, `refused`, `canceled`, `ended`) and would show them as expired, so this must not reach Production before that change.
 
 ## 2026-11-29 — Parent-first execution: decisions, design, drafts (no approval; nothing published)
 

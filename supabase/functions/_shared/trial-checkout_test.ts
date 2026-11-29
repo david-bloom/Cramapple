@@ -6,7 +6,7 @@ type Any = any;
 
 // A small in-memory stand-in for the Supabase query builder calls the trial
 // service makes.
-function fakeService(opts: { consumed?: string[]; priorPaid?: boolean } = {}) {
+function fakeService(opts: { consumed?: string[]; priorPaid?: boolean; paidAccess?: string[] } = {}) {
   const orders: Any[] = [];
   const subjects = [
     { id: "sub-bio", subject_key: "biology" },
@@ -60,8 +60,12 @@ function fakeService(opts: { consumed?: string[]; priorPaid?: boolean } = {}) {
     orders,
     schema: () => ({
       from: query,
-      rpc: (_fn: string, args: Any) =>
-        Promise.resolve({ data: (opts.consumed ?? []).includes(args.p_email), error: null }),
+      rpc: (fn: string, args: Any) =>
+        Promise.resolve({
+          data: (fn === "trial_email_has_paid_access" ? opts.paidAccess ?? [] : opts.consumed ?? [])
+            .includes(args.p_email),
+          error: null,
+        }),
     }),
   };
 }
@@ -342,4 +346,21 @@ Deno.test("trial start stores the Reddit click id on the order, and nothing when
   const q2 = await buildTrialQuote(deps(other, stripe), base);
   await startTrialSetup(deps(other, stripe), startOf(q2));
   assertEquals(other.orders[0].reddit_click_id, null);
+});
+
+Deno.test("a parent is never quoted or charged for access the student already holds", async () => {
+  const parent = { ...base, purchaseType: "parent_share" as const };
+  const held = () => fakeService({ paidAccess: ["kid@example.com"] });
+  await assertRejects(() => buildTrialQuote(deps(held(), fakeStripe()), parent), TrialError, "order_unavailable");
+  // A used trial does not hide it: the check runs before the billing mode is chosen.
+  const both = fakeService({ paidAccess: ["kid@example.com"], consumed: ["kid@example.com"] });
+  await assertRejects(() => buildTrialQuote(deps(both, fakeStripe()), parent), TrialError, "order_unavailable");
+  assertEquals((await buildTrialQuote(deps(fakeService(), fakeStripe()), parent)).billing_mode, "trial");
+});
+
+Deno.test("the access check leaves student direct and switched-off parent links unchanged", async () => {
+  const held = () => fakeService({ paidAccess: ["kid@example.com"] });
+  assertEquals((await buildTrialQuote(deps(held(), fakeStripe()), base)).billing_mode, "trial");
+  const parent = { ...base, purchaseType: "parent_share" as const };
+  assertEquals((await buildTrialQuote(deps(held(), fakeStripe(), false), parent)).pay_now_reason, "admission_off");
 });
