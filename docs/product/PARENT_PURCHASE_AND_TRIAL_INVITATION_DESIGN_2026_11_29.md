@@ -2,7 +2,7 @@
 
 - **Status:** DESIGN FOR REVIEW. Nothing here is built, approved or deployed.
 - **Date:** 2026-11-29. **Owner:** David Bloom. **Tier:** Hard-Gate (payment, sign-in, email, privacy).
-- **Decisions it implements:** `DECISION-0138`. **Plan it builds on:** `../marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft).
+- **Decisions it implements:** `DECISION-0138` (items 1 to 10). **Plan it builds on:** `../marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft).
 - **Evidence:** source read at this repo's `main`; card-trial facts from a delegated read-only code review, with the load-bearing points spot-checked. Production flag and flow state is as last recorded, not re-exercised.
 
 ## 1. What is being designed
@@ -14,7 +14,10 @@
 | C. Parent sends no-card invitation | None | None | Existing no-card trial, after the student verifies | New (2) |
 | Student direct purchase | Student | Today | None | **Unchanged** (7) |
 | Student self-start no-card trial | None | None | Existing | **Unchanged** (7) |
-| Student "Ask a parent to pay" | Parent | Today (as now) | None | **Open**: stays as now until David decides |
+| D. Student "Ask a parent to pay", student never used a trial | Parent, from the link | Day 7 unless cancelled | 7 days from activation | New (`DECISION-0138` 9) |
+| E. Student "Ask a parent to pay", student used a trial | Parent, from the link | **Today** | None | New wording on existing pay-now (8) |
+
+Paths A and D share one set of rules, as do B and E. Only the starting screen differs.
 
 ## 2. Server-quoted offer (unchanged, `DECISION-0138` 3)
 
@@ -63,18 +66,18 @@ Copy that disagrees (for David; not changed here):
 
 ## 4. Admission: parent only
 
-`TRIAL_ADMISSION_ENABLED` is read in exactly two places, `create-checkout-session` (student direct) and `create-parent-payment-link` (`parent_share`). It is **false** in Production (`APPROVAL-0213`). Turning it on would:
+`TRIAL_ADMISSION_ENABLED` is read in exactly two places, `create-checkout-session` (student direct) and `create-parent-payment-link` (`parent_share`). It is **false** in Production (`APPROVAL-0213`). Turning it on alone would:
 
 - put student direct onto a card trial (409 `trial_required` on pay-now), breaking decision 7;
-- change today's student "Ask a parent to pay" drawer, which is undecided.
+- change the student "Ask a parent to pay" drawer (now wanted).
 
-So **leave it false and do not reuse it.** Design:
+Both parent routes now take the card trial (`DECISION-0138` 5 and 9) and student direct does not (7). So **leave `TRIAL_ADMISSION_ENABLED` false** and split by purchase type:
 
-1. A new function `create-parent-order` for parent-initiated purchases and invitations, so live student flows are not edited. It shares `_shared/trial-checkout.ts`.
-2. Its own switch, `PARENT_INITIATED_TRIAL_ENABLED` (default off), passed as `admissionEnabled`.
-3. A new column `trial_orders.initiated_by` (`student` or `parent`). Keep `purchase_type = 'parent_share'`, so payer-not-learner rules, short links and emails apply without adding a third type in many places.
-4. If David later gives "Ask a parent" the card trial, that is a second switch, not this one.
-5. Webhook, worker, cancel and status ignore admission, so no change there.
+1. One new switch, `PARENT_CARD_TRIAL_ENABLED` (default off), passed as `admissionEnabled` by **both** parent functions: `create-parent-payment-link` (student asks; change the one line that reads the old variable) and the new `create-parent-order` (parent starts, and invitations).
+2. `create-checkout-session` keeps reading the old variable, which stays false. Student direct is untouched.
+3. A new column `trial_orders.initiated_by` (`student` or `parent`) for wording and acceptance rules. Keep `purchase_type = 'parent_share'`, so payer-not-learner rules, short links and emails apply without a third type.
+4. Webhook, worker, cancel and status ignore admission, so no change there.
+5. One switch means both routes turn on together; add a second only if David wants to stage them.
 
 **Marketing:** `VITE_TRIAL_CHECKOUT_ENABLED` is `"true"` in the marketing repo and gates trial wording on `/checkout`, `/ap-stem-prep` and `/checkout/cancel` from the server quote. Parent pages need their own flag and must not rely on it.
 
@@ -95,6 +98,30 @@ So **leave it false and do not reuse it.** Design:
 
 A student **in an active no-card trial** has consumed it, so path B applies and the parent pays today while free days remain. That follows decision 8 literally; **confirm**.
 
+### 5.1b Student asks a parent (paths D and E)
+
+Much of this exists from the card trial: the drawer already gets a parent quote from `create-parent-payment-link`, shows "Free for 7 days. Then $X…", takes a required Terms tick, fixes any promo code into the link, emails or copies a link, and waits for the result. With the switch on:
+
+1. **Student** picks subjects, enters their email, opens the drawer. The quote decides D or E. In E the student sees why there is no trial.
+2. **Link.** The email and the copy button must both give `cramapple.com/p/<code>`. Today the email carries the raw Stripe URL (`PARENT_EMAIL_USE_SHORT_LINKS=false`).
+3. **Parent review page (new).** `/p/<code>` today redirects straight to Stripe. It must instead show the same review as 5.1 step 3 (amount and date, or today's charge and why; refund; who gets access), collect the parent's email and acceptance, then continue to Stripe. **Without it, decision 8's disclosure and decision 6's parent acceptance cannot happen on path E**, which has no consent step at all.
+4. **Stripe**, then the success page (5.3) for the parent.
+5. **Student** waiting screen shows started / charged / refused / expired, then code sign-in and the first-sign-in acceptance.
+6. **Link states:** open (review), started, paid, refused (new; today reads "trial started"), canceled (new), expired ("ask your student for a new link"), not found. Links and quotes last 24 hours.
+
+**Expect path E often.** A student whose no-card trial has ended is sent from the app to checkout, and has by then used the trial, so the parent is charged at once. The card trial on path D reaches only students who ask before ever starting a trial.
+
+**Existing copy that becomes wrong:**
+
+| Where | Says | Problem |
+| --- | --- | --- |
+| Drawer Terms tick (student) | "…the charge of $X on <date> unless **I** cancel." | The parent pays and cancels. |
+| Parent success page | "Cancel from the account or the emailed cancel link" | The parent has no account. |
+| `/checkout` header and `/checkout/cancel` (parent's cancel return) | "Try for free for 7-days. No credit card needed." | A card is required on D. Path D's cancel return also lands on the student's drawer. |
+| Waiting screen after any parent payment | "Access Unlocked" on payment | Must wait for the grant. |
+
+**Cancel on D.** Parent: token link in email, no account. The **student** can also cancel from their account today (`cancel-trial` accepts the signed-in owner). Keep or remove that for parent-paid orders: **for David.** Failed charge and refund as 5.5.
+
 ### 5.2 No-card invitation (path C)
 
 1. Parent picks one subject, enters both emails, accepts the parent text.
@@ -108,7 +135,7 @@ The app's `/start` subject link starts the one-subject trial **without a confirm
 
 ### 5.3 Success page states
 
-All values from the server; never from the URL.
+All values from the server; never from the URL. Used by paths A, B, D and E; on D and E the parent reaches it from the link.
 
 | State | Heading and content |
 | --- | --- |
@@ -161,6 +188,22 @@ New append-only `app.legal_acceptances`:
 - Wording is **not drafted here**. Approver open.
 - Consequence: access can be granted before the student accepts; study is blocked until they do. This differs from `DECISION-0126` items 11 and 17.
 
+## 7b. Wording David must approve before launch
+
+`DECISION-0138` item 10: David personally approves privacy, age and consent wording. **None is approved. Nothing is drafted here.** Placeholders are not text to ship.
+
+| # | Wording | Where it appears | Paths | Today | Placeholder |
+| --- | --- | --- | --- | --- | --- |
+| W1a | Parent terms, privacy, age and consent at purchase | Parent review step on marketing (`/parents` flow, new) | A, B | Nothing | `[PARENT PURCHASE ACCEPTANCE: NOT DRAFTED, NOT APPROVED]` |
+| W1b | The same, for a parent arriving by link | `/p/<code>` review page (new) | D, E | Stripe Terms tick on D only; nothing on E | `[PARENT LINK ACCEPTANCE: NOT DRAFTED, NOT APPROVED]` |
+| W2 | Parent consent to invite the student | Invitation screen, before "Send" | C | Nothing | `[PARENT INVITE ACCEPTANCE: NOT DRAFTED, NOT APPROVED]` |
+| W3 | Student terms, privacy, age and consent | Blocking screen at first sign-in (app) | A to E | `/start` shows "By continuing, you agree…" links | `[STUDENT FIRST SIGN-IN ACCEPTANCE: NOT DRAFTED, NOT APPROVED]` |
+| W4a | Card mandate | Review page, beside the confirm button | A, D | Nothing on a Cramapple page for the parent | `[CARD MANDATE, REVIEW PAGE: NOT APPROVED]` |
+| W4b | Card mandate on Stripe | Stripe setup page (`parentMandateText`, `trial-mandate-v4`) and its Terms tick | A, D | Exists, used since the 10-21 card trial; it has no charge date and says cancel from the confirmation email | Re-approve; any change bumps the version |
+| W5 | Student's consent when creating a parent link | Checkout drawer tick | D | "…unless I cancel" (wrong payer) | `[STUDENT LINK ACKNOWLEDGMENT: NOT APPROVED]` |
+
+Also for approval, though not consent text: the used-trial disclosure (review page and drawer, B and E); success page cancel and refund lines; parent and student emails (request, invitation, started, reminder, charged, failed, canceled, refunded); the short data-use explanation beside invitation and payment; and the public Privacy page, still marked draft.
+
 ## 8. Email
 
 Needed: parent confirmation (A and B), reminder before day 7, charged, failed, grace ended, canceled, refunded; student access notice (new **and existing** accounts), invitation, reminder. Today: card-trial notices are on; `LOOPS_PAYER_EMAILS_ENABLED`, `LOOPS_PAYMENT_EMAILS_ENABLED` and `PARENT_EMAIL_LIFECYCLE_ENABLED` are **false**; `deliver-transactional-email` runs payment, lifecycle and trial in one block, so an early failure delays trial notices (inferred). Template IDs and real-inbox delivery must be verified. Status page versus emails is **open**; the recommendation is emails plus the success page for the first release.
@@ -175,21 +218,21 @@ Needed: parent confirmation (A and B), reminder before day 7, charged, failed, g
 
 ## 10. Test plan (before any Production step)
 
-Development, test-mode Stripe, parent and student on separate phones: paths A, B, C; used trial; active no-card trial; paid student; race at activation; duplicate order; same email for both; cancel at each moment; failed charge and recovery; refund; delayed webhook; email delivery to the right person; acceptance rows; 320, 375, 768; screen reader. Independent QA, then a separate Production approval.
+Development, test-mode Stripe, parent and student on separate phones: paths A to E, including the parent link review page; used trial; active no-card trial; paid student; race at activation; duplicate order; same email for both; cancel at each moment; failed charge and recovery; refund; delayed webhook; email delivery to the right person; acceptance rows; 320, 375, 768; screen reader. Independent QA, then a separate Production approval.
 
 ## 11. Needs David
 
-1. Does "Ask a parent to pay" get the day-7 card trial?
-2. Confirm each conflict in `DECISION-0138` (0135 item 1 and D4; 0136; 0126 items 1, 11, 17, 22, 24). Recommendation: supersede for parent-initiated orders only.
-3. When to reveal a used trial: at review with limits (recommended), or after verifying the parent email.
-4. Active no-card trial: charge today (literal reading) or something else.
-5. Race at activation: ask the parent to confirm today's price (recommended).
+1. Confirm each conflict in `DECISION-0138` (0135 item 1 and D4; 0136; 0126 items 1, 11, 17, 24; item 22 for parent-started orders only). Recommendation: supersede for parent purchases only.
+2. When a parent-started order reveals a used trial: at review with limits (recommended), or after verifying the parent email.
+3. Active no-card trial: charge today (literal reading) or something else.
+4. Race at activation: ask the parent to confirm today's price (recommended).
+5. May a student cancel a parent-paid trial from their account?
 6. Confirm step for invited students.
 7. Parent status page or emails (recommended: emails first).
-8. Who approves the wording; must existing students accept it?
+8. Approve the wording in 7b once drafted; must existing students accept it?
 9. The access-term statement: "Full year" versus no end date.
 10. Disable `parent_gift` now, ahead of the build (recommended)?
 
 ## 12. Build order after approval
 
-1. `parent_gift` closed; email delivery proven. 2. Acceptance table and student gate. 3. `create-parent-order` with path B. 4. Path A and success page. 5. Invitation. 6. Marketing parent pages, switch on in Development, QA.
+1. `parent_gift` closed; email delivery proven; approved wording. 2. Acceptance table and student gate. 3. `/p/<code>` review page and short links; path E. 4. Switch, success page and path D. 5. `create-parent-order`, paths B and A. 6. Invitation. 7. Marketing parent pages; switch on in Development; QA.

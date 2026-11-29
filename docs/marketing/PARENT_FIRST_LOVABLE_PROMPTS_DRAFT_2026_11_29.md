@@ -106,6 +106,7 @@ Offer line choices (the draft plan's line, "Start with one subject free for seve
 - ⚠ A: "Buy for your student: 7 days free, then one charge unless you cancel. Or send them a free trial, no card."
 - ⚠ B: "Send your student a free 7-day trial (no card), or buy now with the first 7 days free."
 - Both need the used-trial sentence at review: charged today.
+- The student's "Ask a parent to pay" drawer, `/p/<code>`, the success page and the "No credit card needed" lines also change (design 5.1b). No prompt is written for them: they wait for design review and David's wording approval.
 
 "Every missed point" needs a support check before use.
 
