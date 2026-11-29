@@ -1,7 +1,16 @@
-# Marketing prompts for Lovable: DRAFT, NOT SENT
+# Marketing prompts for Lovable: A1, A3, A4, A5 sent (unpublished); the rest held
 
 - **Project:** New Cramapple Marketing, `61dd6602-6991-4561-b418-e988bb7c8a0b` (source read at commit `7d008a5`).
-- **Status:** prepared 2026-11-29. None sent: a prompt spends credits and the preview may reach Production services, so David decides. Nothing here is applied or verified in a browser.
+- **Status:** prepared 2026-11-29. A1, A3, A4 and A5 were sent the same day under `APPROVAL-0288` and are **in the project, not published**. A2 and B1 to B3 are held. Any publish of the project carries all four changes live.
+
+| Prompt | Lovable commit | Credits | Lovable's own report |
+| --- | --- | --- | --- |
+| A1 guide links | `e661cb3` | 2.2 | 391 tests pass; also raised `@lovable.dev/vite-tanstack-config` 2.26.5 to 2.28.0, **not requested** |
+| A3 exam dates | `9ec36b1` | 1.9 | 391 tests pass; not opened in a browser; lists other 2026 sentences for review |
+| A4 refund and support links | `423e880` | 3.5 | 398 tests pass; measured in preview; the pricing FAQ now has a second route to the refund terms |
+| A5 phone headers | `bf9170d` | 2.2 | measured at 320, 375, 768; `/privacy` by eye; the add-on checkout header changed too |
+
+Review by this session: A1, A3 and parts of A4 read as diffs; **not** viewed in a browser (the preview needs a Lovable sign-in). Open items from the replies: contact page still promises a quick reply; Biology practice-question and scoring titles still say 2026.
 - **How to use:** send one at a time. Re-read the live source first. Review by commit SHA, check 320, 375 and 768, then David publishes. A publish ships everything in the project.
 - **Rules for every prompt:** do not change legal text, Privacy, Terms, prices, access term, refund wording, request bodies, Edge Function calls or analytics. Do not publish.
 
