@@ -3,6 +3,7 @@
 **Status:** Findings and plan. First written 2026-11-23, restructured 2026-11-29 after an outside review (Codex, relayed by the coordinating session). **Owner:** David Bloom.
 **Outcome this effort is judged on:** a new student on a phone gets from a marketing link to a first question, answers it, understands the feedback, and can come back.
 **App PR 65** (`david-bloom/ap-prep-blueprint`) is **slice 1** of that effort, not the plan. It merged 2026-11-23 (`a4403bb`) and was **not published** when checked on 2026-11-29: the live `/start?subject=…` still shows the old generic heading and a half-width button (`06_live_start_2026_11_29_375.jpg`).
+**Parked 2026-11-29:** the effort's target is now parents buying for their students; see [`PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`](PARENT_FIRST_PHONE_AUDIT_2026_11_29.md). Findings here still stand.
 **No decision or approval is recorded by this document.** No app code was changed in the 2026-11-29 revision.
 
 ## 1. Corrections to the 2026-11-23 version

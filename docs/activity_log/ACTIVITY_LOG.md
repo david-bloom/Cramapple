@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-29: Mobile-first effort redirected to parents buying for students; read-only audit in `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`; student-first findings parked.
 - 2026-11-29: Mobile-first findings restructured into a plan (journey map, device checklist, measurement spec); app PR 65 merged but unpublished; two subject-link defects recorded, not fixed.
 - 2026-11-26: TASK-0079 opened; `evaluate-attempt` refactor slices S0–S4 in source (golden tests in CI; `index.ts` 2,907 → 1,362 lines), nothing deployed. Record: `docs/tasks/TASK-0079-EVALUATE-ATTEMPT-REFACTOR.md`.
 - 2026-11-23: Mobile-first funnel audit at 375px; findings in `docs/qa/MOBILE_FIRST_FUNNEL_FINDINGS_2026_11_23.md`; app PR 65 (`/start` polish) open, not published.
@@ -369,6 +370,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-11-29 — Parent-first phone audit (read-only; no approval needed)
+
+Direction from David, relayed by the coordinating session. `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md` rechecks the draft parent plan's trust problems (most still live, including Biology checkout links on 25 non-Biology guide pages), maps the parent-to-student phone journey, and records server gaps in the unused `parent_gift` purchase type. No email, payment, link, code, configuration, publish or Production change. The draft parent plan stays unapproved. PR #681 (student-first revision) was merged on green CI and parked.
 
 ## 2026-11-29 — Mobile-first findings revised into a plan (documentation only; no approval needed)
 
