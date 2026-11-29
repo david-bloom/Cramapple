@@ -7,6 +7,7 @@ import {
 } from "https://deno.land/std@0.224.0/assert/mod.ts";
 import {
   classifyParentSession,
+  needsTrialOrderStatus,
   generateShortCode,
   normalizeShortCode,
   SHORT_CODE_ALPHABET,
@@ -89,11 +90,30 @@ Deno.test("a student session never resolves through a short link", () => {
 Deno.test("a completed card-trial setup reports trial_started, never paid (TASK-0077)", () => {
   const trialMeta = { purchase_type: "parent_share", kind: "trial_setup" };
   assertEquals(
-    classifyParentSession({ status: "complete", payment_status: "no_payment_required", metadata: trialMeta }),
+    classifyParentSession({ status: "complete", payment_status: "no_payment_required", metadata: trialMeta }, "trialing"),
     { state: "trial_started" },
   );
   assertEquals(
     classifyParentSession({ status: "open", payment_status: "no_payment_required", url: "https://checkout.example/s", metadata: trialMeta }),
     { state: "open", url: "https://checkout.example/s" },
   );
+});
+
+Deno.test("a completed setup reports what happened to the order, never a false start", () => {
+  const session = { status: "complete", payment_status: "no_payment_required", metadata: { purchase_type: "parent_share", kind: "trial_setup" } };
+  const cases: Array<[string | null, string]> = [
+    [null, "processing"], ["pending_setup", "processing"], ["something_new", "processing"],
+    ["activation_refused", "refused"], ["canceled", "canceled"], ["refunded", "canceled"],
+    ["setup_expired", "expired"], ["recovery_only", "ended"], ["recovery_expired", "ended"], ["disputed", "ended"],
+    ["trialing", "trial_started"], ["charging", "trial_started"], ["payment_failed", "trial_started"],
+    ["requires_action", "trial_started"], ["delayed_notice", "trial_started"], ["reconciling", "trial_started"],
+    ["converted", "trial_started"],
+  ];
+  for (const [status, state] of cases) assertEquals(classifyParentSession(session, status).state, state, String(status));
+});
+
+Deno.test("only a completed card-trial setup needs the order status", () => {
+  assertEquals(needsTrialOrderStatus({ status: "complete", metadata: { kind: "trial_setup" } }), true);
+  assertEquals(needsTrialOrderStatus({ status: "open", metadata: { kind: "trial_setup" } }), false);
+  assertEquals(needsTrialOrderStatus({ status: "complete", metadata: {} }), false);
 });

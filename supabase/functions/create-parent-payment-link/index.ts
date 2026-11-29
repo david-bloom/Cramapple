@@ -93,7 +93,9 @@ Deno.serve(async (req) => {
     stripe,
     service: trialService,
     now: () => new Date(),
-    admissionEnabled: Deno.env.get("TRIAL_ADMISSION_ENABLED") === "true",
+    // Parent purchases have their own switch (DECISION-0138 items 5, 7, 9):
+    // student direct checkout keeps TRIAL_ADMISSION_ENABLED, which stays off.
+    admissionEnabled: Deno.env.get("PARENT_CARD_TRIAL_ENABLED") === "true",
     termsVersion: Deno.env.get("TRIAL_TERMS_VERSION") ?? "",
   };
   const quoteInput = {

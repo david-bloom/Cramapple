@@ -13,6 +13,7 @@ import {
 import { stripe } from "../_shared/stripe.ts";
 import {
   classifyParentSession,
+  needsTrialOrderStatus,
   normalizeShortCode,
 } from "../_shared/parent-short-link.ts";
 
@@ -61,12 +62,26 @@ Deno.serve(async (req) => {
     const session = await stripe.checkout.sessions.retrieve(
       row.checkout_session_id,
     );
-    const result = classifyParentSession({
+    const facts = {
       status: session.status,
       payment_status: session.payment_status,
       url: session.url,
       metadata: session.metadata,
-    });
+    };
+    let orderStatus: string | null = null;
+    if (needsTrialOrderStatus(facts)) {
+      const { data: order, error: orderError } = await service.schema("app")
+        .from("trial_orders")
+        .select("status")
+        .eq("checkout_session_id", row.checkout_session_id)
+        .maybeSingle();
+      if (orderError) {
+        console.error("resolve-parent-link order_lookup_failed", orderError);
+        return respond({ error: "lookup_failed" }, { status: 500 });
+      }
+      orderStatus = order?.status ?? null;
+    }
+    const result = classifyParentSession(facts, orderStatus);
     return respond(
       result.state === "open"
         ? { status: "open", url: result.url }

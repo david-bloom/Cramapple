@@ -161,6 +161,18 @@ export async function trialAlreadyUsed(service: Any, email: string) {
   return data === true;
 }
 
+// A parent must never be quoted, trialled or charged for access the student
+// already holds. The error is deliberately neutral: the typer learns nothing
+// about the account beyond "this order can't be completed".
+async function assertNoPaidAccess(service: Any, email: string, subjectKeys: string[]) {
+  const { data, error } = await service.schema("app").rpc("trial_email_has_paid_access", {
+    p_email: normalizeEmail(email),
+    p_subject_keys: subjectKeys,
+  });
+  if (error) throw error;
+  if (data !== false) throw new TrialError("order_unavailable", 409);
+}
+
 async function hasPriorPayment(service: Any, email: string) {
   const { count, error } = await service.schema("app").from("stripe_checkout_sessions")
     .select("id", { count: "exact", head: true })
@@ -171,6 +183,11 @@ async function hasPriorPayment(service: Any, email: string) {
 }
 
 export async function buildTrialQuote(deps: TrialDeps, input: QuoteInput): Promise<TrialQuote> {
+  // Parent purchases only, and only while parent card trials are on: student
+  // direct checkout and today's pay-now parent link behave as before.
+  if (input.purchaseType === "parent_share" && deps.admissionEnabled) {
+    await assertNoPaidAccess(deps.service, input.studentEmail, input.subjectKeys);
+  }
   const price = await loadPriceFacts(deps.stripe, input.priceId);
   let discount = 0;
   let promo: { promotionCodeId: string; couponId: string; code: string } | null = null;
