@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-29: Mobile-first findings restructured into a plan (journey map, device checklist, measurement spec); app PR 65 merged but unpublished; two subject-link defects recorded, not fixed.
 - 2026-11-26: TASK-0079 opened; `evaluate-attempt` refactor slices S0–S4 in source (golden tests in CI; `index.ts` 2,907 → 1,362 lines), nothing deployed. Record: `docs/tasks/TASK-0079-EVALUATE-ATTEMPT-REFACTOR.md`.
 - 2026-11-23: Mobile-first funnel audit at 375px; findings in `docs/qa/MOBILE_FIRST_FUNNEL_FINDINGS_2026_11_23.md`; app PR 65 (`/start` polish) open, not published.
 - 2026-11-13: Calculus AB 5.6-5.9, 5.11 second-derivative primes restored in Production (APPROVAL-0274).
@@ -368,6 +369,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-11-29 — Mobile-first findings revised into a plan (documentation only; no approval needed)
+
+`docs/qa/MOBILE_FIRST_FUNNEL_FINDINGS_2026_11_23.md` rebuilt around "from a phone, reach and finish a useful first question". Verified: live `/start` does not yet show app PR 65; the unpublished heading title-cases unknown `?subject=` values; marketing `?subject=ap-biology` does not match the Production key `biology` in the app (read-only query). PR 65 also restored a `/start` line removed on 2026-11-10; owner question Q1. No app code changed, nothing published, no DECISION or APPROVAL.
 
 ## 2026-11-26 — TASK-0079 opened: behaviour-preserving split of evaluate-attempt (S0–S4)
 
