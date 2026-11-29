@@ -235,15 +235,14 @@ Development, test-mode Stripe, parent and student on separate phones: paths A to
 
 ## 11. Needs David
 
-Decided since first draft: conflicts (12), race (13), active trial (14), cancel rights (11), `parent_gift` as a record (15).
+Decided since first draft: conflicts (12), race (13), active trial (14), cancel rights (11), `parent_gift` as a record (15). `DECISION-0138` wording confirmed 2026-11-29 (wording only; this design is not approved for building).
 
 1. Approval to actually disable `parent_gift`.
-2. Check the list of superseded provisions in `DECISION-0138`.
-3. When a parent-started order reveals a used or active trial: at review with limits (recommended), or after verifying the parent email.
-4. Confirm step for invited students.
-5. Parent status page or emails (recommended: emails first).
-6. Approve the wording in 7b once drafted; must existing students accept it?
-7. The access-term statement: "Full year" versus no end date.
+2. When a parent-started order reveals a used or active trial: at review with limits (recommended), or after verifying the parent email.
+3. Confirm step for invited students.
+4. Parent status page or emails (recommended: emails first).
+5. Approve the wording in 7b once drafted; must existing students accept it?
+6. The access-term statement: "Full year" versus no end date.
 
 ## 12. Build order after approval
 

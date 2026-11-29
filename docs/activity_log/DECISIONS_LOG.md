@@ -86,7 +86,8 @@ Most recent entries (full chronological list follows below):
   14. A student **in an active free trial is charged today** when a parent buys. This is disclosed before payment.
   15. **Disabling the unused `parent_gift` purchase path is decided, as a record only.** David has **not** approved making the change: no code, secret or live payment behaviour may be changed on this item without a further approval.
 - **Open (not decided):** parent status page versus emails.
-- **Superseded, for parent purchases only (item 12).** Everything listed stays in force for student direct purchases and the student no-card trial. David accepted the rule; the list below was derived by the recording session and should be checked.
+- **Confirmation:** on 2026-11-29 David confirmed, relayed by the coordinating session, that this entry's wording and the superseded-provisions list below read right. That confirms the wording only. It does not approve the design for building, any code, the `parent_gift` change, consent wording text, sending marketing prompts, publishing or any Production change.
+- **Superseded, for parent purchases only (item 12).** Everything listed stays in force for student direct purchases and the student no-card trial. David accepted the rule; the list below was derived by the recording session and confirmed by David (above).
   - `DECISION-0135` item 1: the card trial being "preserved but inactive" no longer holds for parent purchases.
   - `DECISION-0135` plan decision D4: "checkout is pay-now at the current price, per subject, while the card trial is inactive" no longer holds for a parent purchase by a student who has not used a trial.
   - `DECISION-0135`, the clause partly superseding `DECISION-0126` item 1 ("every purchase gets a trial"): lifted for parent purchases, except where a trial has already been used (items 8 and 14 here).
