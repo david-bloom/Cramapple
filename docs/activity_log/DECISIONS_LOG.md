@@ -6,6 +6,7 @@ This log records product, architecture, operating, security, design, and workflo
 
 Most recent entries (full chronological list follows below):
 
+- DECISION-0138 — Parent-First Purchase: Parent CTA Primary; First Release Is Parent Card-Now Charge-Day-7 Plus a No-Card Trial Invitation; Used Trial Is Charged Immediately; Student Direct Stays Pay-Now; Design Before Build
 - DECISION-0137 — More Help Is Cut From the Question Page; the Plain "Your answer is saved." Line Is Removed; the Report Trigger Shrinks to a Flag Icon
 - DECISION-0136 — The No-Card 7-Day Trial Is the New-Student Path; the 72-Hour Sample Is on Hold Indefinitely (Amends D12 of DECISION-0135 and Supersedes Its D3 Retire-After-Launch Plan)
 - DECISION-0135 — Free Trial Without a Card Is the Active Trial: 7 Days of Full Access for One Chosen Subject, Email Code on Landing, Card Trial Preserved but Inactive (Partly Supersedes DECISION-0126 Items 1 and 12; Plan Decisions D1-D8 Approved at Their Recommendations)
@@ -62,6 +63,25 @@ Most recent entries (full chronological list follows below):
 (Note: the same collision recurred 2026-09-26. The `claude/launch-planning-cram-4oyh2g` branch independently claimed DECISION-0068 through 0072 for five launch-planning decisions, not knowing `main` had already recorded its own DECISION-0068 (BYOQ parallel tables, TASK-0039 Phase 1) by the time this branch merged. Per the rule above, this branch — the later-merging side — renumbered its five decisions to DECISION-0069 through 0073 at merge time; main's DECISION-0068 is untouched. If you are reading an older copy of any of the five renumbered decisions (in a plan doc, a chat log, or a stale local checkout) under its original 0068-0072 number, this is why the number no longer matches — the content is unchanged, only the ID moved.)
 
 <!-- INDEX_END -->
+
+## DECISION-0138 — Parent-First Purchase: Parent CTA Primary; First Release Is Parent Card-Now Charge-Day-7 Plus a No-Card Trial Invitation; Used Trial Is Charged Immediately; Student Direct Stays Pay-Now; Design Before Build
+
+- **Date:** 2026-11-29
+- **Decided by:** David Bloom (Product Owner), asked directly in the coordinating session `local_e6774631-f618-499d-ae63-54d40612fbad` and **relayed to the recording session by that session**. The recording session did not hear them from David; the wording below is the relay's, not a quotation.
+- **Context:** `docs/marketing/PARENT_FIRST_BRAND_AND_PURCHASE_PLAN_2026_11_11.md` (draft; still not approved as a whole) and `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`.
+- **Decision:**
+  1. The primary homepage action is **"Choose subjects for my student"**. The student free trial stays visible but secondary.
+  2. The first parent release is a parent purchase **plus** a free-trial invitation the parent can send the student. The student verifies their own email. No trial is created for an unverified email, no trial is consumed by sending an invitation, and the parent is not promised access to learning data. The invitation adds privacy/consent and email review.
+  3. Price, bundle rules and access term stay as they are today; they are quoted from source, not rewritten. (Superseded by item 5 only as to **checkout timing on the parent path**.)
+  4. **Design first.** No payment, sign-in or email code until David reviews the design. Production stays off.
+  5. A parent purchase is **card now, charge on day 7**: the parent gives a card, the student gets 7 days free, and the parent is charged on day 7 unless cancelled. The parent gets a success page confirming the purchase with the 7-day free trial.
+  6. **Parent and student both accept** the privacy, age and consent wording in the product: the parent at purchase or invitation, the student at first sign-in. David or counsel must still approve the text before publication.
+  7. A **student buying directly still pays now**. Item 5 applies to parent purchases only. The student no-card trial is unchanged.
+  8. If the student **already used the free trial, the parent is charged immediately**. No new 7 days. This is disclosed before payment.
+- **Open (not decided):** whether the student-initiated "Ask a parent to pay" link gets the day-7 card trial; parent status page versus emails; who approves the privacy, age and consent text.
+- **Conflicts with earlier decisions, flagged and not resolved by this entry:** `DECISION-0135` item 1 (card trial "preserved but inactive") and plan decision D4 (checkout pay-now while it is inactive) are amended for parent purchases; `DECISION-0136` (no-card trial is the new-student path) gains a second trial path for parent purchases; `DECISION-0126` items 1 (every purchase gets a trial), 11 and 17 (student acknowledgment stored with the order at checkout), 22 (the student fixes the promo into the parent link) and 24 (student and parent trials launch together) conflict with items 5 to 8 or with a parent-initiated flow. Each needs David's confirmation when the design is reviewed (design section 11).
+- **Authority:** documentation and design only. No `APPROVAL` is recorded; nothing here authorises code in payment, sign-in or email paths, card-trial admission, any Production change or any publish.
+- **Rollback:** a later DECISION.
 
 ## DECISION-0137 — More Help Is Cut From the Question Page; the Plain "Your answer is saved." Line Is Removed; the Report Trigger Shrinks to a Flag Icon
 

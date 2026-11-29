@@ -12,6 +12,8 @@
 3. Most of the 2026-11-11 trust problems are still live.
 4. By configuration, Cramapple sends a parent **no receipt or payment confirmation** after paying, and an existing student gets **no notice** that access was bought.
 
+**Update, later 2026-11-29:** David answered most of section 9 (`DECISION-0138`); the design is in `../product/PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md`. Also found: `/ap-statistics` gives the 2027 exam as **Friday, May 14**; College Board lists **Tuesday, May 11**. Biology and Chemistry study pages still show May 4, 2026. App subject-link defects have a fix in `ap-prep-blueprint` PR 66 (not merged).
+
 ## 2. Recheck of the 2026-11-11 trust problems
 
 Live checks signed out, 2026-11-29. Widths 320, 375 and 768 were measured on 15 pages (home, prep pages, guide pages, four checkout links, terms, privacy, contact); text and link findings are width-independent.

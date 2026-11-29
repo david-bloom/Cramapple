@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-29: `DECISION-0138` (parent-first purchase) recorded; parent purchase design and unsent marketing prompts written; app subject-link fix open as `ap-prep-blueprint` PR 66.
 - 2026-11-29: Mobile-first effort redirected to parents buying for students; read-only audit in `docs/qa/PARENT_FIRST_PHONE_AUDIT_2026_11_29.md`; student-first findings parked.
 - 2026-11-29: Mobile-first findings restructured into a plan (journey map, device checklist, measurement spec); app PR 65 merged but unpublished; two subject-link defects recorded, not fixed.
 - 2026-11-26: TASK-0079 opened; `evaluate-attempt` refactor slices S0–S4 in source (golden tests in CI; `index.ts` 2,907 → 1,362 lines), nothing deployed. Record: `docs/tasks/TASK-0079-EVALUATE-ATTEMPT-REFACTOR.md`.
@@ -370,6 +371,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-11-29 — Parent-first execution: decisions, design, drafts (no approval; nothing published)
+
+Relayed by the coordinating session: David's eight parent-flow decisions, recorded as `DECISION-0138` with conflicts flagged. Design for review: `docs/product/PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md`. Marketing prompts prepared, not sent: `docs/marketing/PARENT_FIRST_LOVABLE_PROMPTS_DRAFT_2026_11_29.md`. App PR 66 (subject links) open, not merged or published. No payment, sign-in or email code; no Production write; Production reads were aggregate or catalog only.
 
 ## 2026-11-29 — Parent-first phone audit (read-only; no approval needed)
 
