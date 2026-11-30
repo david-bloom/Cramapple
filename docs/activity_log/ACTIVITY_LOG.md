@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-30: Outdated marketing claims cleanup published (`APPROVAL-0291`); 14 pages checked live in 320px frames.
 - 2026-11-30: Corrected parent-voiced homepage published to cramapple.com (`APPROVAL-0290`, `DECISION-0139`); checked live in 320/375 frames; review in `docs/marketing/MOBILE_FIRST_HOMEPAGE_GAP_REVIEW_2026_11_30.md`.
 - 2026-11-29: Parent card trial slice 1 on Development only (`APPROVAL-0289`): parent switch, paid-access check, truthful parent link states. Not in Production.
 - 2026-11-29: Marketing prompts A1, A3, A4, A5 sent to Lovable (`APPROVAL-0288`), unpublished; record in the prompts doc.
