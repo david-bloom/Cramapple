@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0290 (2026-11-30): publish the corrected parent-voiced homepage and related marketing changes to cramapple.com
 - APPROVAL-0289 (2026-11-29): build the parent purchase design in Development only (code, unmerged PRs, Development Supabase, Stripe test mode); nothing in Production
 - APPROVAL-0288 (2026-11-29): send the ready marketing trust-fix prompts to the Lovable marketing project, unpublished
 - APPROVAL-0274 (2026-11-13): Calculus AB lost second-derivative primes restored in Production (5 topics) — APPROVAL-0274_CALC_AB_LOST_PRIMES_REPAIR_PRODUCTION_2026_11_13.md
@@ -238,6 +239,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0290 — Publish the corrected parent-voiced homepage
+
+- **Date:** 2026-11-30.
+- **Approved by:** David Bloom (Product Owner), directly in the coordinating session: "Publish it", answering "Should I publish this version now, or not yet?" after "Carry it over" for the same-day headline and subhead.
+- **Covers:** accepting Lovable draft "Homepage copy refresh (Nov 29)" into project `61dd6602-6991-4561-b418-e988bb7c8a0b` at `7b3c1e0` (based on `f3a10d0`) and publishing the project.
+- **What went live:** parent-voiced homepage and founder section; new How it works page; hand-drawn photo grading claims removed from the home, prep, How it works and Physics 1 and 2 pages; softened cheat sheet claim; phone header, tap target and photo changes; four AP Physics courses shown as available.
+- **Does not cover:** any app, Supabase, Stripe or email change.
 
 ## APPROVAL-0289 — Build the parent purchase design in Development only
 
