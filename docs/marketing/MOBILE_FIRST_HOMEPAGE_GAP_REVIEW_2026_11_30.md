@@ -100,6 +100,12 @@ David answered "Yes, now" to publishing an honest homepage ahead of the parent r
 - Lovable credits for this release's corrections: 10.8.
 - Not checked: physical phone, any email or payment.
 
+## 5c. Claims cleanup published (2026-11-30)
+
+- Published under `APPROVAL-0291` (`fe1b270`, 5.1 Lovable credits). The "Still claiming drawn-work grading" and `/ap-physics` items in 5a are closed.
+- Live check of 14 pages in 320px frames: no drawn-work grading or "less effort" wording found; "Diagram-first thinking" stays as exam study advice. Unused components that still carry old claims were left in the source.
+- Found, not fixed: sideways scroll at 320 on `/rubric` (2px) and `/compare/albert` (50px), both present before this change; `/compare/albert` shows no main heading; `/rubric` still says question photo upload is "coming soon" and "One payment. The whole year", with no access term confirmed.
+
 ## 6. Decisions for David
 
 1. Release 1 now with the temporary student-first button order, or wait for the parent route? **Recommended: Release 1 now.**

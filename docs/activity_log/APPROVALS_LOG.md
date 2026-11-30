@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0291 (2026-11-30): publish the outdated-claims cleanup to cramapple.com
 - APPROVAL-0290 (2026-11-30): publish the corrected parent-voiced homepage and related marketing changes to cramapple.com
 - APPROVAL-0289 (2026-11-29): build the parent purchase design in Development only (code, unmerged PRs, Development Supabase, Stripe test mode); nothing in Production
 - APPROVAL-0288 (2026-11-29): send the ready marketing trust-fix prompts to the Lovable marketing project, unpublished
@@ -239,6 +240,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0291 — Publish the outdated-claims cleanup
+
+- **Date:** 2026-11-30.
+- **Approved by:** David Bloom (Product Owner), directly in the coordinating session: "Publish it", answering "Should I accept and publish this cleanup now, or not yet?" after "Yes, fix them".
+- **Covers:** accepting Lovable draft "Remove outdated claims (Nov 30)" into project `61dd6602-6991-4561-b418-e988bb7c8a0b` at `fe1b270` (based on `7b3c1e0`) and publishing the project.
+- **What went live:** drawn or photographed work and diagram grading claims removed; tagline "less effort" changed to "less stress"; Physics wording ("free-response practice", "Exam prep", "covers all four"); AP Biology sample reduced to three examples; four study-page links removed.
+- **Does not cover:** any app, Supabase, Stripe or email change.
 
 ## APPROVAL-0290 — Publish the corrected parent-voiced homepage
 
