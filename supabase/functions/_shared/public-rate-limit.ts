@@ -66,6 +66,19 @@ export const PUBLIC_ENDPOINT_LIMITS = {
     perIpPerHour: 60,
     globalPerHour: 3000,
   },
+  // Parent pays by default (DECISION-0140): requests, loads, quotes and
+  // checkouts per caller IP; quotes also per student email and parent email
+  // (the "used trial" answer must not be harvestable).
+  parentOrder: {
+    endpoint: "parent-order",
+    perIpPerHour: 60,
+    globalPerHour: 2000,
+  },
+  parentOrderQuoteByEmail: {
+    endpoint: "parent-order-quote-email",
+    perIpPerHour: 10,
+    globalPerHour: 2000,
+  },
   getCheckoutStatus: {
     endpoint: "get-checkout-status",
     perIpPerHour: 240,
@@ -149,4 +162,42 @@ export function rateLimitedBody(retryAfterSeconds: number) {
       headers: { "Retry-After": String(retryAfterSeconds) },
     },
   };
+}
+
+/**
+ * The same counter keyed on something other than the caller's IP (a student
+ * or parent email, hashed here), for limits that must hold across IPs
+ * (DECISION-0140 item 3). Fails open like the IP limit.
+ */
+export async function checkKeyedRateLimit(
+  limit: PublicEndpointLimit,
+  key: string,
+  deps: { rpc: RateLimitRpc; hmacKey: string },
+): Promise<RateLimitResult> {
+  try {
+    const keyHmac = await hmacSha256Hex(deps.hmacKey, `public-rl-key:${limit.endpoint}:${key}`);
+    const { data, error } = await deps.rpc("record_public_endpoint_hit", {
+      p_endpoint: limit.endpoint,
+      p_key_hmac: keyHmac,
+      p_per_key_limit: limit.perIpPerHour,
+      p_global_limit: limit.globalPerHour,
+      p_window_seconds: RATE_LIMIT_WINDOW_SECONDS,
+    });
+    if (error || !data || typeof data !== "object") {
+      console.error(`${limit.endpoint} keyed_rate_limit_check_failed`, error);
+      return { allowed: true };
+    }
+    const result = data as { allowed?: unknown; retry_after_seconds?: unknown };
+    if (result.allowed === false) {
+      const retry = Number(result.retry_after_seconds);
+      return {
+        allowed: false,
+        retryAfterSeconds: Number.isFinite(retry) && retry > 0 ? Math.ceil(retry) : 60,
+      };
+    }
+    return { allowed: true };
+  } catch (error) {
+    console.error(`${limit.endpoint} keyed_rate_limit_check_failed`, error);
+    return { allowed: true };
+  }
 }

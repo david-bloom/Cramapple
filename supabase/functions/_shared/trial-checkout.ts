@@ -259,7 +259,14 @@ export async function buildTrialQuote(deps: TrialDeps, input: QuoteInput): Promi
 
 export type StartInput = QuoteInput & {
   quoteVersion: string;
-  studentAck: { version: string; source: string };
+  // Null only for a parent-started order (DECISION-0138 superseded list:
+  // the student accepts at first sign-in instead).
+  studentAck: { version: string; source: string } | null;
+  // Parent pays by default (DECISION-0140): which side started the order,
+  // the parent order it belongs to, and the parent's own email to prefill.
+  initiatedBy?: "student" | "parent";
+  parentOrderId?: string | null;
+  payerEmail?: string | null;
   studentName: string | null;
   consentIp: string | null;
   consentUserAgent: string | null;
@@ -313,7 +320,16 @@ export async function startTrialSetup(deps: TrialDeps, input: StartInput): Promi
   if (input.quoteVersion !== quote.quote_version) {
     throw new TrialError("quote_changed", 409);
   }
-  if (input.studentAck.version !== deps.termsVersion) {
+  const initiatedBy = input.initiatedBy ?? "student";
+  if (initiatedBy === "parent") {
+    if (input.purchaseType !== "parent_share" || !input.parentOrderId) {
+      throw new TrialError("invalid_parent_order", 400);
+    }
+  } else if (input.parentOrderId) {
+    // A student-asked parent order: the student's link acknowledgment was
+    // checked and recorded when the request was made.
+    if (!input.studentAck) throw new TrialError("terms_acknowledgment_required", 400);
+  } else if (!input.studentAck || input.studentAck.version !== deps.termsVersion) {
     throw new TrialError("terms_version_mismatch", 409);
   }
 
@@ -340,9 +356,11 @@ export async function startTrialSetup(deps: TrialDeps, input: StartInput): Promi
     promo_code: quote.promo_code,
     promo_use_state: quote.promotion_code_id ? "reserved" : null,
     payer_is_learner: input.purchaseType === "student_direct",
-    student_ack_version: input.studentAck.version,
-    student_ack_at: nowIso,
-    student_ack_source: input.studentAck.source,
+    student_ack_version: input.studentAck?.version ?? null,
+    student_ack_at: input.studentAck ? nowIso : null,
+    student_ack_source: input.studentAck?.source ?? null,
+    initiated_by: initiatedBy,
+    parent_order_id: input.parentOrderId ?? null,
     mandate_text_version: MANDATE_TEXT_VERSION,
     consent_ip: input.consentIp,
     consent_user_agent: input.consentUserAgent?.slice(0, 500) ?? null,
@@ -355,11 +373,27 @@ export async function startTrialSetup(deps: TrialDeps, input: StartInput): Promi
   // (one pending order per email; plan §6.3 step 6).
   const app = deps.service.schema("app");
   const { data: existing, error: existingError } = await app.from("trial_orders")
-    .select("id, checkout_session_id")
+    .select("id, checkout_session_id, parent_order_id, quote_expires_at")
     .eq("student_email_norm", emailNorm)
     .eq("status", "pending_setup")
     .maybeSingle();
   if (existingError) throw existingError;
+  // A parent order never takes over another purchase's live checkout for the
+  // same student (11-29 design G6): only its own, or one whose quote lapsed.
+  if (
+    existing && input.parentOrderId &&
+    existing.parent_order_id !== input.parentOrderId &&
+    new Date(existing.quote_expires_at).getTime() > deps.now().getTime()
+  ) {
+    throw new TrialError("trial_pending_elsewhere", 409);
+  }
+  if (existing && existing.parent_order_id && existing.parent_order_id !== (input.parentOrderId ?? null)) {
+    // The lapsed order's parent order lets go of it before this one links it.
+    const { error: releaseError } = await deps.service.schema("app").from("parent_orders")
+      .update({ trial_order_id: null, stage: "withdrawn", updated_at: nowIso })
+      .eq("id", existing.parent_order_id).eq("trial_order_id", existing.id);
+    if (releaseError) throw releaseError;
+  }
 
   let orderId: string;
   if (existing) {
@@ -396,6 +430,7 @@ export async function startTrialSetup(deps: TrialDeps, input: StartInput): Promi
     subject_ids: input.subjectKeys.join(","),
     student_email: emailNorm,
     ...(input.studentName ? { student_name: input.studentName } : {}),
+    ...(input.parentOrderId ? { parent_order_id: input.parentOrderId } : {}),
   };
 
   // The session ends with the quote, so it can never be completed on terms
@@ -434,6 +469,7 @@ export async function startTrialSetup(deps: TrialDeps, input: StartInput): Promi
       ui_mode: "hosted_page",
       currency: "usd",
       customer_creation: "always",
+      ...(input.payerEmail ? { customer_email: input.payerEmail } : {}),
       allowed_payment_method_types: ["card"],
       // The mandate says "this card": no Link, which can save a bank-funded method.
       wallet_options: { link: { display: "never" } },
