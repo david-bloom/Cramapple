@@ -171,3 +171,27 @@ Outcomes: 1 yes; 2 replaced by "the checkout assumes the parent is buying; stude
 7. **Test email address** for Development sends.
 
 Wireframes for 1 to 3 (placeholders marked): Claude Artifact "Parent Pays Checkout", https://claude.ai/artifact/A5h4TeiWxGtLYULVfgAEuv (private to David).
+
+## 10. Build status (Development only, 2026-11-30)
+
+**Backend (branch `claude/parent-pays-default-build-2026-11-30`):**
+
+- Migration `20261130172859_parent_orders_and_acceptances` applied to Development only (rollback-only test passed first: constraints, append-only acceptances, backfill). Rollback: `supabase/migrations/down/parent_orders_and_acceptances_down.sql`.
+- `parent-order` deployed to Development with `--no-verify-jwt`; `stripe-webhook`, `create-checkout-session` and `create-parent-payment-link` redeployed from this branch (shared trial setup changed).
+- Development secrets added: `PARENT_ORDERS_ENABLED=true`, `PARENT_ACCEPTANCE_VERSION=placeholder-parent-acceptance-v0`, `STUDENT_LINK_ACK_VERSION=placeholder-student-link-v0`, `PARENT_ORDER_RETURN_ORIGINS` (Lovable draft preview first). None exists in Production. The function also refuses to run with placeholder versions on a live Stripe key.
+- Tests: 858 Deno tests pass in the CI command (new: 7 parent-order helper tests, 4 trial setup tests).
+
+**Walked on Development with Stripe test mode (`example.com` addresses, reach nobody):**
+
+| Path | Result |
+| --- | --- |
+| P2 student request → parent quote (trial) → checkout restarted once → Stripe setup with test card | Order `trial_started`; trial order `trialing`, `initiated_by=student`, payer is the parent's email (prefilled and locked on Stripe), `payer_is_learner=false`; student created unconfirmed and not invited; one trial grant; no Stripe customer stored against the student; 3 acceptance rows (student link + 2 parent attempts). |
+| P1 parent starts, student email had used a trial → $69.99 charged today → Stripe payment with test card | Order `paid`; two paid grants to the student; student unconfirmed and not invited (`DECISION-0140` item 4); no customer row for the student. |
+| Refusals | Parent email = student email → `parent_email_same_as_student`; student already holds paid access → neutral `order_unavailable`; completed link reused → `order_already_completed`; stale acceptance version → `acceptance_version_mismatch`. |
+| Unchanged | Old `create-parent-payment-link` quote still answers. |
+
+**Found, not changed:**
+
+- Development has `TRIAL_ADMISSION_ENABLED=true` (Production false), so student pay-now on Development answers `trial_required`; the "student pays" path cannot be walked on Development without flipping that shared switch.
+- Hosted pay-now page offers Cash App, Affirm, Klarna and Link (as the old parent pay-now link does). Delayed methods would leave an order in `processing`; consider `payment_method_types: ["card"]`.
+- Not built yet: emails (parent request, parent confirmation, student access notice); `student_notice_status` stays `pending`; activation-time paid-access check; first-sign-in acceptance gate; invitation (path C); 11-29 gaps G8 and G9.

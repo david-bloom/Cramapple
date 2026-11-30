@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
 - 2026-11-30: Parent-pays-default design agreed for the Development build (`DECISION-0140`): checkout assumes the parent is buying, one parent review page for parent-started and student-asked purchases, student pay-now secondary. Design: `docs/product/PARENT_PAYS_DEFAULT_PURCHASE_DESIGN_2026_11_30.md`. Nothing built or deployed yet.
 - 2026-11-30: Outdated marketing claims cleanup published (`APPROVAL-0291`); 14 pages checked live in 320px frames.
 - 2026-11-30: Corrected parent-voiced homepage published to cramapple.com (`APPROVAL-0290`, `DECISION-0139`); checked live in 320/375 frames; review in `docs/marketing/MOBILE_FIRST_HOMEPAGE_GAP_REVIEW_2026_11_30.md`.
