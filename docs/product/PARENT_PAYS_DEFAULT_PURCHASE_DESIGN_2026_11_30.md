@@ -65,7 +65,23 @@ Order of the page, top to bottom (phone first):
 
 ## 3. Frontend today (read 2026-11-30)
 
-_Filled from the live source read; see section 3 notes below._
+Read-only through the Lovable tools, current `main` of each project; the published builds were not confirmed to match.
+
+**Every purchase screen is on marketing (`61dd6602`).** The app (`56cae479`) has none: its `/checkout/*` and `/ask-parent` routes redirect to `cramapple.com`, and every buy button in the app goes to marketing `/checkout`.
+
+| Where | Today | Change for this design |
+| --- | --- | --- |
+| Marketing `/checkout` (`src/routes/checkout.index.tsx`) | Student page: subjects, student email, embedded Stripe pay-now. "Ask a parent to pay" is a secondary button that opens `ParentDrawer`. `?ask=parent` opens the drawer. | Lead with "Send this to my parent"; "I'll pay myself" secondary (decision 9.2). |
+| `ParentDrawer` (same file, about lines 922 to 1310) | Calls `create-parent-payment-link` (pay-now, or `trial_quote`/`trial_start`), shows a short or Stripe link, "Send Parent Email" via `send-parent-payment-email`, polls `get-checkout-status` by Stripe session id; says "Access Unlocked" on payment. | Calls `parent-order` `request`; polls `status` by order; waits for the grant. |
+| Marketing `/p/$code` (`src/routes/p.$code.tsx`) | `resolve-parent-link`: `open` redirects straight to Stripe; `paid`; `trial_started`; everything else reads "expired". | Becomes the parent review page (load, quote, accept, checkout). |
+| Marketing `/checkout/success`, `/checkout/return` (`PaymentResult.tsx`) | Polls `get-checkout-status` by session id; parent sees "Payment complete!" or "Free trial started". | Parent success reads `parent-order` `status`. |
+| Marketing `/` (`ParentHomepage.tsx`) | "Start free trial" (to app `/start`) primary; "Student? Ask a parent to pay" links to `/ask-parent`. No parent purchase page. | `/parents/checkout` added; homepage order changes only when `DECISION-0139` ends. |
+| App `/home` trial bar (`src/lib/trial/cardless.ts` about 125 to 171) | "Keep your access" / "Get access" go to hard-coded `https://cramapple.com/checkout?subject=`, even in Development mode. | Same target; the checkout itself leads with the parent. Fix the hard-coded host so Development testing stays on Development. |
+| App `/start` | No-card trial sign-up (`start_subject_trial`). | Unchanged. |
+
+**Testing against Development.** Both projects point at Production by default (`pcntajvbdfqhbeewmdry`, live Stripe key). Both have `src/lib/backend-mode.ts`: `?backend=dev` switches to Development (`wmgjsdkphcyhngaffbqf`) and the test Stripe key, but only on localhost or Lovable preview hosts, never on `cramapple.com`. So the frontend slice can be built and walked in a Lovable preview against Development without any Production service; the open question is only that a Lovable `main` publish would ship it, so the work stays on an unmerged Lovable draft (`APPROVAL-0289`).
+
+**Found in passing, not changed:** marketing `.env` sets `VITE_TRIAL_CHECKOUT_ENABLED="true"` while a code comment assumes it is unset on the live site. Harmless while the server returns `admission_off` (the server decides billing mode), but the client copy gated on it should be checked before any switch changes.
 
 ## 4. Server design
 
@@ -120,7 +136,9 @@ Webhook changes: when a session carries `parent_order_id`, move the order to `tr
 
 Marketing `61dd6602`: `/parents/checkout` (P1, review, invitation option), `/p/:code` (load → same review page), parent success page, homepage "Choose subjects for my student" (only when `DECISION-0139` ends, separate approval). Must point at Development for testing (section 3).
 
-App `56cae479`: checkout choice screen with "Send this to my parent" first; waiting screen reads `parent-order` `status`; trial-ended/upgrade buttons open it; first-sign-in acceptance gate for parent-path students.
+The student's choice screen and waiting screen are also on marketing `/checkout` (section 3), not the app.
+
+App `56cae479`: trial-bar links keep the backend mode (Development stays on Development); first-sign-in acceptance gate for parent-path students.
 
 ## 6. Emails
 
@@ -148,3 +166,5 @@ No Production migration, deploy, secret or switch; no live Stripe; no change to 
 5. **Order of build:** purchase paths first, invitation (path C) last (recommended), or invitation in the first slice.
 6. **Pay-now parent purchases create the student unconfirmed with no Supabase invite email,** and we send our own access notice (recommended), or keep today's invite email.
 7. **Test email address** for Development sends.
+
+Wireframes for 1 to 3 (placeholders marked): Claude Artifact "Parent Pays Checkout", https://claude.ai/artifact/A5h4TeiWxGtLYULVfgAEuv (private to David).
