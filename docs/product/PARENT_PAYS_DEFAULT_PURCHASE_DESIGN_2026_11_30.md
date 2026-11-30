@@ -1,6 +1,6 @@
 # Parent pays by default, student can pay: purchase workflow design
 
-- **Status:** DESIGN FOR REVIEW. Decisions in section 9 are open until David answers them. Nothing here is built or deployed.
+- **Status:** DESIGN AGREED for the Development build (`DECISION-0140`, 2026-11-30). Wording, Production and the items in section 9's "still open" list are not decided. Nothing here is deployed.
 - **Date:** 2026-11-30. **Owner:** David Bloom. **Tier:** Hard-Gate (payment, sign-in, email, privacy).
 - **Builds on:** `PARENT_PURCHASE_AND_TRIAL_INVITATION_DESIGN_2026_11_29.md` (the "11-29 design"; its gap list G1 to G10, success states and wording table W1 to W5 still apply and are not repeated here). Decisions: `DECISION-0138`, `DECISION-0139`. Build authority: `APPROVAL-0289` (Development and Stripe test mode only).
 - **Evidence:** backend source at `main` `8259f6cd`; Development (`wmgjsdkphcyhngaffbqf`) read 2026-11-30: latest migration `20261129204724` (matches `main`), no `legal_acceptances` or `parent_invitations` tables, `trial_orders.student_ack_*` still `NOT NULL`. Frontend facts in section 3 come from a read of the live Lovable sources on 2026-11-30.
@@ -10,7 +10,7 @@
 The 11-29 design treats the parent routes as additions beside the student's checkout. David's direction on 2026-11-30 is **parent pays is the default; the student paying is an option beside it.** That changes three things:
 
 1. **One parent checkout, two ways in.** A parent who starts on marketing and a parent who opens a student's `/p/<code>` link land on the **same parent review page**. The student's link no longer carries a pre-made Stripe session; it carries a *request* (subjects, student email, first name, any promo code). The Stripe session is made only after the parent has typed their own email and accepted. This closes G1 (parent email collected and must differ), makes path E's disclosure and parent acceptance possible, fixes W5's wrong payer ("unless I cancel"), and lets a link outlive the 24-hour Stripe session.
-2. **The student's checkout leads with "Send this to my parent".** "I'll pay myself" stays, one tap away, unchanged (pay now, `DECISION-0138` item 7).
+2. **The checkout assumes the parent is buying** (`DECISION-0140` item 2). Marketing `/checkout` becomes the parent's purchase page; "I'm the student: I'll pay" (pay now, unchanged, `DECISION-0138` item 7) and "I'm the student: send this to my parent" are secondary choices on it.
 3. **A parent order record for every parent purchase**, trial or pay-now. Today a pay-now parent purchase (paths B and E) leaves no order row at all, only a Stripe session; the success page, the student's waiting screen and the parent's emails have nothing to read.
 
 Everything else in the 11-29 design stands: card now and charge on day 7 when the student has not used a trial; charged today when they have (or are in one); either can cancel; acceptance by both; wording unapproved; `parent_gift` untouched.
@@ -19,10 +19,10 @@ Everything else in the 11-29 design stands: card now and charge on day 7 when th
 
 | | Starts at | Who pays | Card trial? | Entitlement goes to |
 | --- | --- | --- | --- | --- |
-| **P1. Parent starts** (default on marketing) | `cramapple.com/parents/checkout` | Parent | Yes, unless the student email has used or is using a trial; then charged today | Student account found or created by student email |
-| **P2. Student asks, parent pays** (default in the app/checkout) | Student: "Send this to my parent" → link `cramapple.com/p/<code>` → same parent review page as P1, prefilled | Parent | Same rule as P1 | Same |
-| **S. Student pays** (option) | Student: "I'll pay myself" | Student | No (pay now, unchanged) | Student |
-| C. Parent invites to the free trial | `cramapple.com/parents/checkout`, "Start with the free trial instead" | Nobody | No-card trial after the student verifies | Student (trial grant) |
+| **P1. Parent buys** (the default) | `cramapple.com/checkout` (parent-voiced) | Parent | Yes, unless the student email has used or is using a trial; then charged today | Student account found or created by student email |
+| **P2. Student asks, parent pays** (secondary) | Student: "I'm the student, send this to my parent" → link `cramapple.com/p/<code>` → same parent review page as P1, prefilled | Parent | Same rule as P1 | Same |
+| **S. Student pays** (secondary) | Student: "I'm the student: I'll pay" | Student | No (pay now, unchanged) | Student |
+| C. Parent invites to the free trial | `cramapple.com/checkout`, "Start with the free trial instead" | Nobody | No-card trial after the student verifies | Student (trial grant) |
 
 P1 and P2 are the 11-29 paths A/B and D/E; they now share every screen after the first.
 
@@ -41,13 +41,13 @@ Order of the page, top to bottom (phone first):
 6. Stripe hosted page: **setup** mode for a trial (existing parent setup session, card only, parent email prefilled) or **payment** mode for today. Parent's card is never saved against the student.
 7. Success page on marketing: the states table of the 11-29 design 5.3, read from the parent order, never the URL.
 
-### 2.2 Student checkout (app and `/checkout`)
+### 2.2 The checkout page (marketing `/checkout`, every buy button lands here)
 
-1. Student picks subjects and enters their email (as today).
-2. Two choices, parent first:
-   - **"Send this to my parent"** (primary). Student optionally types the parent's email (we send the link) or copies the link. The student's acknowledgment `[STUDENT LINK ACKNOWLEDGMENT: NOT APPROVED]` is recorded with the request. The student sees the waiting screen (sent / parent started trial / paid / link expired) driven by the order status, never "Access unlocked" before the grant.
-   - **"I'll pay myself"** (secondary): today's pay-now Stripe Elements checkout, unchanged.
-3. Trial-ended and upgrade screens in the app open this same checkout with "Send this to my parent" first.
+1. Written to the parent: "Choose subjects for your student", then the student's email and first name, then the review page of 2.1 in place. This is P1.
+2. Below the main flow, two secondary choices for a student who landed here:
+   - **"I'm the student: send this to my parent."** Student keeps the subjects, enters their own email, optionally the parent's email (we send the link) or copies the link. Their acknowledgment `[STUDENT LINK ACKNOWLEDGMENT: NOT APPROVED]` is recorded with the request. Waiting screen (sent / trial started / paid / link expired) reads the order status, never "Access unlocked" before the grant. This is P2.
+   - **"I'm the student: I'll pay."** Today's pay-now embedded Stripe checkout, unchanged. This is S.
+3. App trial-ended and upgrade buttons keep landing here (`?subject=`). Whether a signed-in student arriving from the app should see the student choices first is a frontend detail to settle in the Lovable prompt; the page's default stays the parent.
 
 ### 2.3 Entitlement ownership (unchanged principle, now uniform)
 
@@ -71,11 +71,11 @@ Read-only through the Lovable tools, current `main` of each project; the publish
 
 | Where | Today | Change for this design |
 | --- | --- | --- |
-| Marketing `/checkout` (`src/routes/checkout.index.tsx`) | Student page: subjects, student email, embedded Stripe pay-now. "Ask a parent to pay" is a secondary button that opens `ParentDrawer`. `?ask=parent` opens the drawer. | Lead with "Send this to my parent"; "I'll pay myself" secondary (decision 9.2). |
+| Marketing `/checkout` (`src/routes/checkout.index.tsx`) | Student page: subjects, student email, embedded Stripe pay-now. "Ask a parent to pay" is a secondary button that opens `ParentDrawer`. `?ask=parent` opens the drawer. | Parent-voiced purchase page; the two student choices secondary (`DECISION-0140` item 2). |
 | `ParentDrawer` (same file, about lines 922 to 1310) | Calls `create-parent-payment-link` (pay-now, or `trial_quote`/`trial_start`), shows a short or Stripe link, "Send Parent Email" via `send-parent-payment-email`, polls `get-checkout-status` by Stripe session id; says "Access Unlocked" on payment. | Calls `parent-order` `request`; polls `status` by order; waits for the grant. |
 | Marketing `/p/$code` (`src/routes/p.$code.tsx`) | `resolve-parent-link`: `open` redirects straight to Stripe; `paid`; `trial_started`; everything else reads "expired". | Becomes the parent review page (load, quote, accept, checkout). |
 | Marketing `/checkout/success`, `/checkout/return` (`PaymentResult.tsx`) | Polls `get-checkout-status` by session id; parent sees "Payment complete!" or "Free trial started". | Parent success reads `parent-order` `status`. |
-| Marketing `/` (`ParentHomepage.tsx`) | "Start free trial" (to app `/start`) primary; "Student? Ask a parent to pay" links to `/ask-parent`. No parent purchase page. | `/parents/checkout` added; homepage order changes only when `DECISION-0139` ends. |
+| Marketing `/` (`ParentHomepage.tsx`) | "Start free trial" (to app `/start`) primary; "Student? Ask a parent to pay" links to `/ask-parent`. No parent purchase page. | `/checkout` becomes parent-first; homepage order changes only when `DECISION-0139` ends. |
 | App `/home` trial bar (`src/lib/trial/cardless.ts` about 125 to 171) | "Keep your access" / "Get access" go to hard-coded `https://cramapple.com/checkout?subject=`, even in Development mode. | Same target; the checkout itself leads with the parent. Fix the hard-coded host so Development testing stays on Development. |
 | App `/start` | No-card trial sign-up (`start_subject_trial`). | Unchanged. |
 
@@ -134,7 +134,7 @@ Webhook changes: when a session carries `parent_order_id`, move the order to `tr
 
 ## 5. Frontend work (after the source read; Lovable prompts drafted only after replaying the backend)
 
-Marketing `61dd6602`: `/parents/checkout` (P1, review, invitation option), `/p/:code` (load → same review page), parent success page, homepage "Choose subjects for my student" (only when `DECISION-0139` ends, separate approval). Must point at Development for testing (section 3).
+Marketing `61dd6602`: `/checkout` rewritten parent-first with the review page and the two student choices; `/p/:code` (load → same review page); parent success page; invitation option; homepage "Choose subjects for my student" (only when `DECISION-0139` ends, separate approval). Tested only on a Lovable preview with `?backend=dev` (section 3).
 
 The student's choice screen and waiting screen are also on marketing `/checkout` (section 3), not the app.
 
@@ -157,7 +157,10 @@ Development sends only to a test address David names (`APPROVAL-0289`). Needed: 
 
 No Production migration, deploy, secret or switch; no live Stripe; no change to `parent_gift`; no approved wording; no publish; no change to the student no-card trial or the student pay-now checkout.
 
-## 9. Decisions for David
+## 9. Decisions (answered 2026-11-30, `DECISION-0140`)
+
+Outcomes: 1 yes; 2 replaced by "the checkout assumes the parent is buying; student paying or asking a parent are secondary" (student pay stays pay-now); 3 at review with limits; 4 not chosen (24 hours stays); 5 not chosen (invitation stays in the first release); 6 yes; 7 still open. The questions as asked:
+
 
 1. **Single parent review page for both ways in** (student links become requests, Stripe session made after the parent accepts). Recommended: yes.
 2. **Student checkout leads with "Send this to my parent"; "I'll pay myself" stays pay-now.** Recommended: yes.
