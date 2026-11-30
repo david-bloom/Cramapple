@@ -101,6 +101,9 @@ Never: shadow it, outline it, stack it over two lines, letter-space it beyond `-
 
 ### About an actual logo
 
+> **CORRECTION (2026-11-30): "wordmark only, permanently" is SUPERSEDED by the logo decision in Cramapple Master.**
+> Cramapple now has a symbol (the apple with four seeds) and a four-colour Bungee wordmark; the logo is exempt from the square-corner rule. The 2026-11-08 decision text below is kept as the record. Tokens: `--wordmark-c/r/a/m/apple`, `--logo-*` (added in this folder 2026-11-30). Full spec: Cramapple Master README, "The mark". **A DECISION record for this reversal is still to be written and approved**; the SVG assets (`symbol.svg`, `symbol-on-brand.svg`, `avatar.svg`, `favicon.svg`) are not yet in the repo.
+
 **Decided 2026-11-08 (David): wordmark only, permanently.** The options below are closed; the first is the answer.
 
 There isn't one, and I won't invent it — a drawn apple, a monogram or anything else I produced would be a guess that consumers of this system would then treat as the brand. A type-set wordmark is a legitimate permanent answer (it is what ships today and it works at every size), so the decision is genuinely open:
