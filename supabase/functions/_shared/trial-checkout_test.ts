@@ -364,3 +364,75 @@ Deno.test("the access check leaves student direct and switched-off parent links 
   const parent = { ...base, purchaseType: "parent_share" as const };
   assertEquals((await buildTrialQuote(deps(held(), fakeStripe(), false), parent)).pay_now_reason, "admission_off");
 });
+
+// Parent pays by default (DECISION-0140).
+const parentStart = (q: Any, over: Any = {}) => ({
+  ...base,
+  purchaseType: "parent_share" as const,
+  quoteVersion: q.quote_version,
+  studentAck: null,
+  initiatedBy: "parent" as const,
+  parentOrderId: "po-1",
+  payerEmail: "mom@example.com",
+  studentName: "Sam",
+  consentIp: null,
+  consentUserAgent: null,
+  urls: { successUrl: "https://m/ok", cancelUrl: "https://m/cancel" },
+  ...over,
+});
+
+Deno.test("a parent-started order needs no student acknowledgment and prefills the parent's email", async () => {
+  const service = fakeService();
+  const stripe = fakeStripe();
+  const q = await buildTrialQuote(deps(service, stripe), { ...base, purchaseType: "parent_share" });
+  await startTrialSetup(deps(service, stripe), parentStart(q));
+  const order = service.orders[0];
+  assertEquals([order.initiated_by, order.parent_order_id, order.student_ack_version, order.student_ack_at], ["parent", "po-1", null, null]);
+  const session = stripe.calls.find((c: Any) => c[0] === "session")[1];
+  assertEquals([session.customer_email, session.metadata.parent_order_id], ["mom@example.com", "po-1"]);
+});
+
+Deno.test("a parent-started order must belong to a parent order on a parent purchase", async () => {
+  const service = fakeService();
+  const stripe = fakeStripe();
+  const q = await buildTrialQuote(deps(service, stripe), { ...base, purchaseType: "parent_share" });
+  await assertRejects(() => startTrialSetup(deps(service, stripe), parentStart(q, { parentOrderId: null })), TrialError, "invalid_parent_order");
+  await assertRejects(
+    () => startTrialSetup(deps(service, stripe), parentStart(q, { purchaseType: "student_direct" })),
+    TrialError,
+    "invalid_parent_order",
+  );
+});
+
+Deno.test("a student-asked parent order carries the student's link acknowledgment, not the Terms version", async () => {
+  const service = fakeService();
+  const stripe = fakeStripe();
+  const q = await buildTrialQuote(deps(service, stripe), { ...base, purchaseType: "parent_share" });
+  await startTrialSetup(deps(service, stripe), parentStart(q, {
+    initiatedBy: "student",
+    studentAck: { version: "placeholder-link-v0", source: "student_link" },
+  }));
+  assertEquals([service.orders[0].initiated_by, service.orders[0].student_ack_version], ["student", "placeholder-link-v0"]);
+  await assertRejects(
+    () => startTrialSetup(deps(fakeService(), fakeStripe()), parentStart(q, { initiatedBy: "student", studentAck: null })),
+    TrialError,
+    "terms_acknowledgment_required",
+  );
+});
+
+Deno.test("a parent order never takes over another purchase's live checkout for the same student", async () => {
+  const service = fakeService();
+  const stripe = fakeStripe();
+  const q = await buildTrialQuote(deps(service, stripe), { ...base, purchaseType: "parent_share" });
+  await startTrialSetup(deps(service, stripe), parentStart(q, { parentOrderId: "po-A" }));
+  service.orders[0].quote_expires_at = "2026-10-19T16:00:00Z"; // still live at the fake now
+  await assertRejects(
+    () => startTrialSetup(deps(service, stripe), parentStart(q, { parentOrderId: "po-B" })),
+    TrialError,
+    "trial_pending_elsewhere",
+  );
+  // Once that quote has lapsed, the new parent order may take the row over.
+  service.orders[0].quote_expires_at = "2026-10-18T15:00:00Z";
+  await startTrialSetup(deps(service, stripe), parentStart(q, { parentOrderId: "po-B" }));
+  assertEquals(service.orders[0].parent_order_id, "po-B");
+});

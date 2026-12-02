@@ -277,6 +277,22 @@ async function resolveCheckoutStudentUserId(
     throw new Error("checkout_session_missing_student_email");
   }
 
+  // Parent pays by default (DECISION-0140 item 4): a parent order's student is
+  // created unconfirmed with no Supabase invite email, as for card trials; the
+  // student signs in with an email code and Cramapple sends its own notice.
+  if (metadata.parent_order_id) {
+    const learner = await resolveTrialLearner({
+      findByEmail: (e) => findAuthUserByEmail(service, e),
+      createUser: (attrs) => service.auth.admin.createUser(attrs),
+    }, studentEmail, metadata.student_name ?? null);
+    if ("refused" in learner) {
+      // Payment was taken: never drop it silently. Stripe retries; an operator
+      // refunds from the logged error if the address is truly unusable.
+      throw new Error(`parent_order_learner_refused:${learner.refused}`);
+    }
+    return learner.userId;
+  }
+
   const existing = await findAuthUserByEmail(service, studentEmail);
   if (existing) return existing.id;
 
