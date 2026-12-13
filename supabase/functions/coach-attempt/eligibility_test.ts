@@ -1,5 +1,18 @@
 import { assertEquals } from "jsr:@std/assert@1";
-import { coachingEligibility, type CoachingPreflight } from "./eligibility.ts";
+import {
+  coachingEligibility,
+  type CoachingPreflight,
+  parseActiveSlices,
+} from "./eligibility.ts";
+
+Deno.test("slice flag defaults off and rejects unknown or malformed subjects", () => {
+  assertEquals([...parseActiveSlices(null)], []);
+  assertEquals([
+    ...parseActiveSlices(
+      "biology:mcq,ap-statistics:frq,ap-physics-2:mcq,biology,biology:frq:extra",
+    ),
+  ], ["biology:mcq", "ap-statistics:frq"]);
+});
 
 const why = (input: CoachingPreflight) => {
   const result = coachingEligibility(input);
@@ -10,6 +23,7 @@ function mcq(): CoachingPreflight {
   return {
     subjectKey: "ap-statistics",
     itemType: "mcq",
+    stem: "Which sample size belongs in the standard error?",
     graderStatus: "graded",
     pointsEarned: 0,
     pointsAvailable: 1,
@@ -18,6 +32,7 @@ function mcq(): CoachingPreflight {
     responseText: "B",
     unresolvedItemReport: false,
     criterionResults: [],
+    rubricCriteria: [],
     choices: [
       {
         choice_key: "A",
@@ -66,6 +81,18 @@ function frq(): CoachingPreflight {
           "The response does not connect the change to activity.",
         minimum_fix:
           "Connect the altered active site to a lower reaction rate.",
+      },
+    ],
+    rubricCriteria: [
+      {
+        criterion_key: "a",
+        learner_facing_text: "Identify the structural effect.",
+        evidence_requirements: null,
+      },
+      {
+        criterion_key: "b",
+        learner_facing_text: "Connect the structural change to activity.",
+        evidence_requirements: "Explain how the active site changes.",
       },
     ],
   };

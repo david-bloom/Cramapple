@@ -11,6 +11,16 @@ export const COACHING_SUBJECT_KEYS = new Set([
   "ap-physics-1",
 ]);
 
+export function parseActiveSlices(raw: string | null | undefined): Set<string> {
+  return new Set(
+    (raw ?? "").split(",").map((value) => value.trim()).filter((value) => {
+      const [subject, kind, extra] = value.split(":");
+      return !extra && COACHING_SUBJECT_KEYS.has(subject) &&
+        ["mcq", "frq"].includes(kind);
+    }),
+  );
+}
+
 export type CoachingChoice = {
   choice_key: string;
   choice_text: string;
@@ -27,9 +37,16 @@ export type CoachingCriterion = {
   minimum_fix: string | null;
 };
 
+export type CoachingRubricCriterion = {
+  criterion_key: string;
+  learner_facing_text: string | null;
+  evidence_requirements: string | null;
+};
+
 export type CoachingPreflight = {
   subjectKey: string;
   itemType: string;
+  stem: string;
   graderStatus: string;
   pointsEarned: number | null;
   pointsAvailable: number | null;
@@ -37,6 +54,7 @@ export type CoachingPreflight = {
   attemptPossible: number | null;
   responseText: string | null;
   criterionResults: CoachingCriterion[];
+  rubricCriteria: CoachingRubricCriterion[];
   choices: CoachingChoice[];
   unresolvedItemReport: boolean;
 };
@@ -145,6 +163,10 @@ export function coachingEligibility(
     }
     const candidate = input.criterionResults.find((criterion) =>
       ["partially_earned", "not_yet_earned"].includes(criterion.status) &&
+      input.rubricCriteria.some((rubric) =>
+        rubric.criterion_key === criterion.criterion_key &&
+        nonempty(rubric.learner_facing_text)
+      ) &&
       nonempty(criterion.evidence_quote) &&
       nonempty(criterion.decision_explanation) &&
       nonempty(criterion.minimum_fix)
