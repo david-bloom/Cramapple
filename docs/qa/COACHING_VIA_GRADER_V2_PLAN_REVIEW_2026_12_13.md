@@ -1,12 +1,12 @@
 # Review: Coaching via the Grader Engines, v2 Plan (2026-11-14)
 
-STATUS: HISTORICAL (review of the pre-revision plan; read-only, no approvals requested or consumed)
+STATUS: CURRENT, RECONCILED (review of the pre-revision plan, reconciled with Codex's response and DECISION-0141 on 2026-12-13; read-only, no approvals requested or consumed)
 DATE: 2026-12-13
 REVIEWER: Claude (Opus 5.5), side session for David Bloom
 PLAN UNDER REVIEW: `docs/product/COACHING_VIA_GRADER_V2_PLAN_2026_11_14.md` on `main` at `59ee5620`
 GOAL USED AS THE YARDSTICK (David): a reliable way to help students maximize their AP exam score.
 
-> **Disposition, 2026-12-13:** The plan has since been revised at the same path. This review remains the evidence and challenge record for the earlier draft; use the revised plan for the current proposal. Its findings and original recommendations are preserved below.
+> **Disposition, 2026-12-13:** The plan has since been revised at the same path (PR #700) and its scope set by DECISION-0141 (PR #701). The findings in §2 describe the earlier draft and are preserved as evidence. The verdict (§1) and options P1, P2 and P7 (§3) now read as one reconciled view; the reasons for each change are in §6, "Addendum: reconciliation with Codex's response".
 
 **Method.** I started from `AGENTS.md` and `docs/INDEX.md` (row "Coaching via the grader engines"), then read the plan, its
 session close (`docs/handoffs/SESSION_CLOSE_2026_11_15_COACHING_VIA_GRADER_V2.md`), its parent plans (now in the repo), the
@@ -22,7 +22,7 @@ I checked the live app's source through the Lovable connector (project `56cae479
 
 ## 1. Summary verdict
 
-**The core design is sound, but the plan cannot reach its goal as written. Revise it before any approvals.**
+**The core design is sound. The revised plan fixes the draft's MCQ premise, but it still cannot show a score effect, and that should be said plainly. Ship v0 behind a flag on a safety gate only; make no score claim.**
 
 The strong parts should be kept. Coaching renders the grader's sanitized verdict and never grades again. Every failure falls back to
 today's response. Post-checks and counts are computed in code, not by the model. The reason codes would expose billing failures
@@ -44,11 +44,14 @@ Three problems keep the plan from reaching "maximize the student's AP score reli
 Smaller items: some code anchors are out of date, one section reference is wrong, the plan's own status lines are out of date, and two items
 conflict with ratified decisions (DECISION-0137 on More help; the standing no-human-grading rule). Details are in the table below.
 
-**Recommended path (details in §3):** (a) redesign MCQ coaching for the app as it is: final answer, key shown. Make the "next move" a
-**transfer item** on the same topic, not a retry. (b) Adopt one **learning-outcome metric**, next-item correctness on the same topic and FRQ
-revise gain, measured against a randomized composed-text holdout. Name a pilot cohort big enough to read it. (c) Build history on
-**attempt-derived topic counts only** and drop cell tier and `due_reason` from v0. (d) Ship the reason codes, the billing alert and the
-rationale leak audit **now and separately**, because they help today's feedback whether or not coaching ships.
+**Recommended path, reconciled (details in §3 and §6):** (a) coach MCQs for the app as it is: final answer, key shown. Coaching explains
+the reasoning, and may name the answer only to do that (DECISION-0141). It points to a **next item on the same topic** only when the serving
+selector has actually returned one. (b) Treat next-item correctness and FRQ revise gain as **transfer measures, not the AP score**, and not as a
+release gate yet. Gate v0 on safety. Before launch, write down the cohort and sample target; the outcome decision waits until the cohort
+reaches it, which at today's volume is years away. Under DECISION-0141 (no control group) only descriptive results are possible.
+(c) Build history on **attempt-derived topic counts only**. (d) Keep zero-point FRQs suppressed for the pilot, and measure what that excludes.
+(e) Ship the reason codes, the billing alert and the audit of answer-revealing rationales **now and separately**, because they help today's
+feedback whether or not coaching ships.
 
 ---
 
@@ -93,13 +96,22 @@ mid-November (since then: 4 gradings, 1 uncertain on integrity, 2026-11-22).
 
 ### P1. Redesign MCQ coaching for the app as it exists (F1, F12)
 
+*Reconciled (§6.1): option A stands, and the answer-naming question is now decided separately. DECISION-0141 lets coaching name the
+correct answer only when that helps explain the reasoning; the rule's job is to stop coaching from merely repeating the key, not to hide it.
+The "next item" pointer is allowed only after the serving selector returns an item (§6.5).*
+
 | Option | What | Trade-offs |
 |---|---|---|
-| **A (recommended)** | Keep a final answer with the key shown. Coaching explains **why the chosen distractor tempts and fails, and what the correct reasoning step is**. It ends with a pointer to a **next item on the same topic** (served by code), not a retry question. Drop the MCQ answer-leak gate and the retry loop for MCQs. Keep the leak check for FRQ subparts and for any surface that is shown before submission. | It fits the live UI and DECISION-0117 (the answer is already in client memory). It removes the main cause of check failures, 14 of 20 flagged. Using the correct choice's rationale needs a new owner ruling, because it reverses the 2026-11-14 decision. |
+| **A (recommended)** | Keep a final answer with the key shown. Coaching explains **why the chosen distractor tempts and fails, and what the correct reasoning step is**. It ends with a pointer to a **next item on the same topic** (served by code), not a retry question. Drop the MCQ answer-leak gate and the retry loop for MCQs. Keep the leak check for FRQ subparts and for any surface that is shown before submission. | It fits the live UI and DECISION-0117 (the answer is already in client memory). It removes the main cause of check failures, 14 of 20 flagged. Using the correct choice's rationale needed a new owner ruling, because it reversed the 2026-11-14 decision; DECISION-0141 gives it. |
 | B | Add an MCQ retry to `/question` (hide the key until a second try), and keep the plan's current design. | The current design and metric become valid. But it is a product change to a page reviewed many times, it touches the grading chain ("final" is a grading-chain rule), and it slows practice. |
 | C | Coach MCQs only through the existing composed text (no model), and spend the effort on FRQs. | Cheapest and safest. It gives up an estimated MCQ gain of unknown size. MCQs make up most of the volume (4,287 of 5,039 items). |
 
 ### P2. Put a score outcome in the gate (F3, F9, F11)
+
+*Reconciled (§6.2, §6.4): the outcome is **not** a release gate yet. v0 ships behind a flag on a safety gate. The metric below measures
+transfer, not the AP score. The randomized holdout in option A needs about 390 misses per arm (more with clustering by student), which is
+years of Production volume, and DECISION-0141 chose no control group. Write the cohort and sample target down before launch; until a
+comparison is approved, report descriptive results only.*
 
 | Option | What | Trade-offs |
 |---|---|---|
@@ -148,8 +160,13 @@ that field against key leaks). Before choosing it, check that the live page does
 ### P7. Widen the grader-accuracy baseline (F4)
 
 Step 0's "Biology grader accuracy baseline" should cover **every subject without a verification profile**, or the first slice should be limited to
-Statistics. Statistics has a profile and is the only subject with any cell state. Recommendation: make the first slice **Statistics only**, and add
+Statistics. Statistics has a profile and is the only subject with any cell state. Original recommendation: make the first slice **Statistics only**, and add
 Biology after its baseline is measured.
+
+*Reconciled (§6): DECISION-0141 sets the scope at seven subjects, each subject and item type activating only after its own gate. That meets
+this finding's intent if every slice without a verification profile (Biology, Calculus BC, Precalculus, Physics 1) gets its own grader baseline
+first. Practical limit found on 2026-12-13: Development has only two MCQs, across all seven subjects, that can be both attempted and coached
+(one Calculus AB, one Chemistry). Per-slice replays need Production content loaded into Development first.*
 
 ---
 
@@ -178,3 +195,58 @@ Biology after its baseline is measured.
   the column list of `app.grading_results`. Development was not queried; the plan's Development figures are not re-checked here.
 - Not checked: whether the live page renders `uncertainty_reason`; the plan's Development counts (44 memory snapshots, 14 cell-state rows, 54 of 64
   billing failures); the model-judged leak and coverage numbers (the handoff says they were not checked by a human).
+
+---
+
+## 6. Addendum: reconciliation with Codex's response (2026-12-13)
+
+David asked for these cautions to be added after Codex's response and the revised plan (PR #700), and after his scope ruling,
+DECISION-0141 (recorded in PR #701). Where a point amends an option above, the option now carries a short note pointing here.
+
+### 6.1 Final-answer MCQ coaching (amends P1)
+
+Coaching on an MCQ works with the answer the student submitted; there is no retry. Whether coaching may name the correct answer is a
+separate decision, and DECISION-0141 has made it: it may, when that helps explain the reasoning. Once the page shows the key, hiding it in
+coaching protects nothing. What the old "never name the answer" rule can still do is make coaching explain *why* the chosen answer fails
+and what reasoning to use next, instead of repeating the key. Keep that as the post-check's purpose and as what the human sample reads for.
+
+### 6.2 The outcome test is not a release gate yet (amends P2)
+
+Set a cohort and a sample target in writing before launch. Rough size: detecting next-item correctness going from 50% to 60%, two-sided
+alpha 0.05 and 80% power, needs about **390 misses in each arm** (387 by the normal approximation). Clustering by student pushes that higher,
+because one student's misses are not independent. Production saw about 44 attempts a month in November, and only part of those are misses,
+so the target is years away. v0 therefore ships behind a flag on a **safety gate**, and the outcome decision is made only once the cohort
+reaches the target. DECISION-0141 chose no randomized control group, so until a comparison is approved the pilot can report descriptive
+results only; it cannot attribute a change to coaching.
+
+### 6.3 Zero-point FRQ suppression (amends F5 and P4)
+
+Keep it for the pilot. A zero is where a grader misread is most likely and where coaching has least to build on. Measure how many FRQs it
+excludes, split into **blank or off-topic** answers and **real attempts that scored zero**. Only the second group is a missed chance to coach,
+and only that number should drive any later change to the ruling.
+
+### 6.4 Proxy caution
+
+Next-item correctness on the same topic measures **transfer**, not the AP score. FRQ revise gain measures recovery on the same question.
+The plan should say so plainly and make no claim of score impact on the strength of either.
+
+### 6.5 Next-item availability caution
+
+Coaching may promise a next item only after the **serving selector has returned one**. It must not rely on a guess at the selector's
+rules. Topic coverage is uneven: on 2026-10-16, 51 of 237 topics had no More help items. Without this check, students hit a "try another"
+that never shows up.
+
+### 6.6 Reliability fixes stay a separate task (confirms P5)
+
+The reason codes, the billing alert and the audit of rationales that give away the answer help today's feedback even if coaching waits.
+They should not ride on the coaching go/no-go.
+
+### 6.7 What the 2026-12-13 implementation already reflects
+
+For traceability, the backend in PR #701, with the QA fixes in PR #702 (both drafts, Development only, Production unchanged):
+- **Zero-point FRQs:** suppressed in the endpoint's eligibility check (`frq_zero_suppressed`). It does not yet record blank or off-topic
+  versus real zero-point attempts separately (§6.3); that split is still to build.
+- **Answer naming:** the prompt allows naming the correct answer to explain the reasoning; the post-check rejects text that calls the chosen
+  answer correct or the key wrong.
+- **Next item:** the endpoint does not promise a next item at all yet, so §6.5 is not yet exercised.
+- **No score claim:** TASK-0080 states that a causal score claim cannot be made without a comparison group.

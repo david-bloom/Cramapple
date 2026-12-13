@@ -2,6 +2,7 @@ import { requireAuthedUser } from "../_shared/auth.ts";
 import { sha256Text } from "../_shared/encoding.ts";
 import { jsonResponse, readJsonBody } from "../_shared/http.ts";
 import { createServiceClient } from "../_shared/supabase.ts";
+import { summarizeSelectedChoice } from "../evaluate-attempt/mcq-feedback.ts";
 import {
   type CoachingCriterion,
   coachingEligibility,
@@ -9,7 +10,12 @@ import {
   type CoachingRubricCriterion,
   parseActiveSlices,
 } from "./eligibility.ts";
-import { COACHING_PROMPT_VERSION, generateCoaching } from "./model.ts";
+import {
+  COACHING_PROMPT_VERSION,
+  generateCoaching,
+  modelBudgetMs,
+  SERVER_DEADLINE_MS,
+} from "./model.ts";
 
 // The endpoint can deploy dark. Each subject/item-type slice activates only
 // after its own safety gate; absent or malformed secret values enable nothing.
@@ -39,7 +45,7 @@ async function loadContext(attemptId: string, userId: string) {
 
   const { data: response, error: responseError } = await service.schema("app")
     .from("response_versions")
-    .select("id,response_text,is_submitted")
+    .select("id,response_text,response_parts,is_submitted")
     .eq("attempt_id", attemptId).eq("is_submitted", true)
     .order("version_number", { ascending: false }).limit(1).maybeSingle();
   if (responseError || !response) return null;
@@ -79,19 +85,14 @@ async function loadContext(attemptId: string, userId: string) {
     .eq("id", pack.subject_id).maybeSingle();
   if (subjectError || !subject) return null;
 
-  const { data: entitlements, error: entitlementError } = await service
-    .schema("app").from("subject_entitlements")
-    .select("subject_id,all_subjects,starts_at,ends_at")
-    .eq("user_id", userId).eq("status", "active");
-  if (entitlementError || !Array.isArray(entitlements)) return null;
-  const now = Date.now();
-  if (
-    !entitlements.some((grant) =>
-      (grant.all_subjects === true || grant.subject_id === pack.subject_id) &&
-      Date.parse(grant.starts_at) <= now &&
-      (grant.ends_at === null || Date.parse(grant.ends_at) > now)
-    )
-  ) return null;
+  // Use the canonical study-access rule (entitlements, staff roles, sample
+  // access, subject-key normalization) rather than a copy that can drift.
+  const { data: hasAccess, error: accessError } = await service.schema("app")
+    .rpc("has_study_subject_access", {
+      _user_id: userId,
+      _subject_key: subject.subject_key,
+    });
+  if (accessError || hasAccess !== true) return null;
 
   const [
     { data: choices, error: choicesError },
@@ -109,7 +110,8 @@ async function loadContext(attemptId: string, userId: string) {
         .eq("content_item_version_id", version.id)
       : Promise.resolve({ data: [], error: null }),
     service.schema("app").from("question_issue_reports")
-      .select("id").eq("content_item_version_id", version.id).limit(1),
+      .select("id").eq("content_item_version_id", version.id)
+      .is("resolved_at", null).limit(1),
   ]);
   if (choicesError || rubricError || reportsError) return null;
 
@@ -123,6 +125,12 @@ async function loadContext(attemptId: string, userId: string) {
     attemptPoints: attempt.score_points,
     attemptPossible: attempt.score_possible,
     responseText: response.response_text,
+    selectedChoice: (response.response_parts &&
+        typeof response.response_parts === "object"
+      ? summarizeSelectedChoice(
+        response.response_parts as Record<string, unknown>,
+      )
+      : null) ?? response.response_text?.trim() ?? null,
     criterionResults: Array.isArray(grade.criterion_results)
       ? grade.criterion_results as CoachingCriterion[]
       : [],
@@ -174,6 +182,18 @@ async function handle(req: Request): Promise<Response> {
     return respond(req, none);
   }
 
+  // Decide before reserving: a skipped call leaves no reservation, so a later
+  // load of the same graded answer can still be coached.
+  const timeoutMs = modelBudgetMs(Date.now() - requestStartedAt);
+  if (timeoutMs === null) {
+    console.info("coach-attempt:fallback", {
+      reason: "deadline_budget_exhausted",
+      subject: preflight.subjectKey,
+      item_type: preflight.itemType,
+    });
+    return respond(req, none);
+  }
+
   // The unique reservation fences duplicate browser loads before a provider
   // request starts. A duplicate in pending/failed state silently falls back.
   const { data: reservation, error: reserveError } = await service.schema("app")
@@ -219,10 +239,10 @@ async function handle(req: Request): Promise<Response> {
       idempotencyKey:
         `coaching:${attemptId}:${responseVersionId}:${COACHING_PROMPT_VERSION}`,
       userHash: await sha256Text(user.id),
+      timeoutMs,
     });
-    // Leave time for the database write and response transit before the
-    // browser's 4-second deadline; late text silently remains coaching-off.
-    if (Date.now() - requestStartedAt > 3500) {
+    // Late text silently remains coaching-off (see SERVER_DEADLINE_MS).
+    if (Date.now() - requestStartedAt > SERVER_DEADLINE_MS) {
       throw new Error("coaching_deadline_exceeded");
     }
     const inputPriceRaw = Deno.env.get("OPENAI_INPUT_PRICE_PER_1M");

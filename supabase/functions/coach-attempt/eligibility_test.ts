@@ -191,3 +191,32 @@ Deno.test("ungrounded student quote and unsupported subject fail closed", () => 
     "item_report_unresolved",
   );
 });
+
+Deno.test("MCQ selection resolves like the grader: response_parts key, then text", () => {
+  // The seeded Dev attempt 16fae122 had response_text null and the key only
+  // in response_parts; matching on response_text alone rejected every such miss.
+  assertEquals(
+    why({ ...mcq(), responseText: null, selectedChoice: "B" }),
+    "eligible",
+  );
+  assertEquals(
+    why({ ...mcq(), responseText: null, selectedChoice: "b" }),
+    "eligible",
+  );
+  assertEquals(
+    why({
+      ...mcq(),
+      responseText: null,
+      selectedChoice: "Use half the sample size",
+    }),
+    "eligible",
+  );
+  assertEquals(
+    why({ ...mcq(), responseText: null, selectedChoice: null }),
+    "mcq_key_or_choice_mismatch",
+  );
+  assertEquals(
+    why({ ...mcq(), responseText: "B", selectedChoice: "A" }),
+    "mcq_key_or_choice_mismatch",
+  );
+});
