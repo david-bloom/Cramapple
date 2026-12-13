@@ -1,10 +1,12 @@
 # Review: Coaching via the Grader Engines, v2 Plan (2026-11-14)
 
-STATUS: CURRENT (review; read-only, no approvals requested or consumed)
+STATUS: HISTORICAL (review of the pre-revision plan; read-only, no approvals requested or consumed)
 DATE: 2026-12-13
 REVIEWER: Claude (Opus 5.5), side session for David Bloom
 PLAN UNDER REVIEW: `docs/product/COACHING_VIA_GRADER_V2_PLAN_2026_11_14.md` on `main` at `59ee5620`
 GOAL USED AS THE YARDSTICK (David): a reliable way to help students maximize their AP exam score.
+
+> **Disposition, 2026-12-13:** The plan has since been revised at the same path. This review remains the evidence and challenge record for the earlier draft; use the revised plan for the current proposal. Its findings and original recommendations are preserved below.
 
 **Method.** I started from `AGENTS.md` and `docs/INDEX.md` (row "Coaching via the grader engines"), then read the plan, its
 session close (`docs/handoffs/SESSION_CLOSE_2026_11_15_COACHING_VIA_GRADER_V2.md`), its parent plans (now in the repo), the
