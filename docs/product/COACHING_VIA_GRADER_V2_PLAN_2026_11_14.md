@@ -1,6 +1,6 @@
 # Coaching via the Grader Engines: v2 Pilot Plan
 
-Status: Proposed implementation and release design; revised 2026-12-13 after the [21-finding review](../qa/COACHING_VIA_GRADER_V2_PLAN_REVIEW_2026_12_13.md) and owner scope ruling DECISION-0141. David requested execution and Production rollout; activation remains conditional on the safety and operational gates below.
+Status: Approved scope and rollout audience; implementation and release gates remain open. Revised 2026-12-13 after the [21-finding review](../qa/COACHING_VIA_GRADER_V2_PLAN_REVIEW_2026_12_13.md) and owner scope ruling DECISION-0141. David authorized execution and Production rollout to all eligible students in the seven subjects using the existing OpenAI provider, without a randomized control group. Activation remains conditional on the safety and operational gates below.
 
 ## 1. Purpose and boundaries
 
@@ -49,17 +49,17 @@ The tiers and reason codes are internal telemetry. They must not alter today's s
 
 ## 4. Outcomes and pilot design
 
-The near-term release gate is **safety and operational readiness**, not demonstrated score impact. The pilot is behind a flag, scoped to the seven named subjects and an activation audience to be fixed in the release record; the flag remains off for unready subjects and users outside that audience. Production volume as measured in the 2026-12-13 review (44 attempts from two users in November and none in December) cannot support an outcome claim. A helpfulness rating or David's text preference is a secondary signal, not a learning or score gate. Ratings are currently stored on device only; server capture needs its own reviewed design.
+The near-term release gate is **safety and operational readiness**, not demonstrated score impact. The pilot is behind a flag, scoped to the seven named subjects and all eligible students in a ready subject/item-type slice. The flag remains off for unready slices. Production volume as measured in the 2026-12-13 review (44 attempts from two users in November and none in December) cannot support an outcome claim. A helpfulness rating or David's text preference is a secondary signal, not a learning or score gate. Ratings are currently stored on device only; server capture needs its own reviewed design.
 
-Pre-register the outcome comparison **before pilot exposure**:
+Pre-register descriptive outcomes **before pilot exposure**. The owner chose no randomized control group, so the pilot cannot causally attribute score changes to coaching. A later comparison against today's response requires a separate owner decision and release design:
 
-- Assign students consistently to coaching or today's composed-response control, with the allocation recorded server-side. Keep assignment stable across attempts to reduce cross-arm contamination. Stratify reporting by subject and item type. The provisional sample target below is **pooled across the seven subjects**; do not claim a subject-specific effect without enough data for that subject. The release design must specify the randomization, data capture, privacy treatment, and activation audience.
-- Primary transfer outcome: for every eligible MCQ miss, score **1** if the student's first different, served and answered item on the same topic within seven days is correct, and **0** otherwise (including no available item or no return). Report selector availability, offer rate, navigation, and answer rate separately. Analyze assignment to coaching (intention to treat), and report the answered-item comparison as a conditional secondary view so attrition cannot masquerade as learning.
-- FRQ secondary outcome: points recovered on the first revised submission of the same FRQ, with revision uptake and assistance recorded. Compare arms; do not infer a benefit from revisers alone, because who revises may differ by arm.
+- Report descriptive outcomes by subject and item type for all eligible students in ready slices. Record whether coaching was offered, delivered, or fell back. Do not describe a before/after change as a treatment effect.
+- Primary transfer measure: for every eligible MCQ miss, record whether the student's first different, served and answered item on the same topic within seven days is correct; count unavailable items and non-return separately and in the full denominator. Report selector availability, offer rate, navigation, and answer rate. The answered-item view is conditional and cannot establish learning because students who answer may differ from those who do not.
+- FRQ secondary measure: points recovered on the first revised submission of the same FRQ, with revision uptake and assistance recorded. Do not infer a benefit from revisers alone, because students choose whether to revise.
 - These are **transfer and revision proxies**, not AP exam scores. Do not claim an AP score gain without later evidence linking them to exam performance.
-- Planning target for a 50% to 60% next-item correctness difference: **at least 385 independent analyzable misses per arm** is an optimistic floor (two-sided 5% test, about 80% power). Repeated misses per student increase the needed total. Use a provisional recruitment target of **at least 800 eligible misses per arm from at least 100 students per arm**, then adjust upward using the observed within-student correlation and attrition before looking at outcomes. If that target cannot be reached, report descriptive results and uncertainty; do not present a null difference as evidence of no effect. The target is for the eventual outcome decision, **not** a prerequisite for a safety-gated v0 pilot.
+- The former planning target of 385 independent analyzable misses per arm, or provisionally 800 eligible misses and 100 students per arm after clustering and attrition, applies only if a future randomized comparison is approved. It is not a gate or sample target for this all-eligible rollout.
 
-Prespecify the analysis window, exclusions, subject/topic balance, and how missing next items or non-returning students count. Do not quietly exclude zero-point FRQs or unavailable next items from the student-experience denominator. Compare outcomes only after the pre-registered target is met.
+Prespecify the descriptive analysis window, exclusions, subject/topic balance, and how missing next items or non-returning students count. Do not quietly exclude zero-point FRQs or unavailable next items from the student-experience denominator. Do not make a causal score-impact claim from this pilot.
 
 ## 5. Pre-launch safety gate
 
@@ -73,7 +73,7 @@ The safety report must show:
 4. Measured coaching latency, per-attempt cost, and coverage with reason codes, split by subject and item type. Set ceilings **before** running each release candidate; the former 3-second total and 4-second post-grade figures are inconsistent and are not both gates. Do not claim a 90% FRQ or 99% MCQ coverage threshold without evidence that the revised checks can meet it.
 5. A live signed-in Development pass through each subject and item-type slice, including selector availability for MCQs, assisted FRQ revision where available, flag-off fallback, and the complete grading response. Source inspection alone is insufficient.
 
-If any safety item fails, keep the flag off and today's response. A passing offline screen qualifies the design for a **limited-pilot approval request**; it does not itself authorize Production deployment or flag enablement. Once live, monitor fallbacks, grader failures, costs, latency, assistance recording, and the offered-next-item funnel. Define a rollback trigger and owner in the release task.
+If any safety item fails, keep the flag off and today's response. David has authorized the seven-subject Production rollout, subject to these slice-specific safety and operational gates; passing the offline screen alone is insufficient without the remaining live-flow checks. Once live, monitor fallbacks, grader failures, costs, latency, assistance recording, and the offered-next-item funnel. Define a rollback trigger and owner in the release task.
 
 ## 6. Reliability work independent of coaching
 
@@ -88,10 +88,10 @@ Do not choose the former `uncertainty_reason` prefix storage option until the li
 1. Apply DECISION-0141's answer-naming and seven-subject scope rules. Record the activation audience, provider/data path, operational thresholds, and remaining approvals in the release task.
 2. Run read-only content/selector coverage counts and the MCQ rationale audit by subject. Define the exact prompt, allowed sources, post-checks, and exemplars. Do not infer exemplar approval from a prototype packet.
 3. Build and test pure coaching checks and the tier resolver offline. Replay synthetic cases and real Development grader outputs; obtain the subject review and signed-in Development evidence in section 5.
-4. Write a separate release task covering the `coach-attempt` endpoint, flag, provider, data flow, assistance event, next-item action, measurement assignment, rating capture if used, cost ceilings, alerting, and rollback. Request the relevant owner approvals **after** that design is reviewable.
-5. Activate each of the seven approved subjects behind the flag only after its own item-type gates pass. Make the outcome decision only after the pre-registered pooled sample target is met. Adding subjects beyond the seven requires a new scope decision.
+4. Write a separate release task covering the `coach-attempt` endpoint, flag, OpenAI data flow, assistance event, next-item action, descriptive measurements, rating capture if used, cost ceilings, alerting, and rollback. The owner's rollout, audience, and provider authorization are already recorded; obtain only any genuinely missing operational choice or approval after the design is reviewable.
+5. Activate each of the seven approved subjects behind the flag only after its own item-type gates pass. Report descriptive outcomes without a causal score claim. Adding subjects beyond the seven requires a new scope decision.
 
-Open release choices: (a) activation audience and randomized assignment; (b) coaching provider and student-response data path; (c) actual latency/cost ceilings, rollback threshold, and operational owner; (d) assistance-event and server-side rating capture design; (e) approved exemplars and subject reviewers. Praise/encouragement remains prototype-only until its contradictory historical status is reconciled in a numbered decision.
+Resolved release choices: all eligible students in ready slices, no control group, and the existing OpenAI provider. Open release choices: (a) actual latency/cost ceilings, rollback threshold, and operational owner; (b) assistance-event and server-side rating capture design; (c) approved exemplars and subject reviewers. Praise/encouragement remains prototype-only until its contradictory historical status is reconciled in a numbered decision.
 
 This plan documents the proposed direction and the evidence needed for a pilot. It does **not** approve a Production flag change, new Edge Function, migration, student-data transfer, or release.
 
