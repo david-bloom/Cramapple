@@ -57,7 +57,8 @@ TEMPLATES: list[tuple[str, str, str, list[str], str, list[str]]] = [
       small(f"On the next page you'll see the price and whether a 7-day free trial applies, then decide whether to go ahead. "
             f"Nothing is charged unless you confirm. This link works until {v('expiresOn')}."),
       divider(),
-      why(f"Why you're getting this: {NAME} entered {v('parentEmail')} to ask you to cover Cramapple. "
+      why(f"Why you're getting this: {NAME} wants to use Cramapple to study for their AP class, and sent a request "
+          f"to purchase to {v('parentEmail')}. If this is a surprise, ask {NAME} to confirm the request. "
           "Not expecting it? Ignore this email. Nothing is charged unless you confirm.")],
      "LOOPS_PARENT_REVIEW_REQUEST_TRANSACTIONAL_ID",
      ["04-parent-payment-request.mjml", "20-parent-trial-request.mjml"]),
