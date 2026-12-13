@@ -159,7 +159,7 @@ No Production migration, deploy, secret or switch; no live Stripe; no change to 
 
 ## 9. Decisions (answered 2026-11-30, `DECISION-0140`)
 
-Outcomes: 1 yes; 2 replaced by "the checkout assumes the parent is buying; student paying or asking a parent are secondary" (student pay stays pay-now); 3 at review with limits; 4 not chosen (24 hours stays); 5 not chosen (invitation stays in the first release); 6 yes; 7 still open. The questions as asked:
+Outcomes: 1 yes; 2 replaced by "the checkout assumes the parent is buying; student paying or asking a parent are secondary" (student pay stays pay-now); 3 at review with limits; 4 not chosen (24 hours stays); 5 not chosen (invitation stays in the first release); 6 yes; 7 answered 2026-12-13 (see item 7). The questions as asked:
 
 
 1. **Single parent review page for both ways in** (student links become requests, Stripe session made after the parent accepts). Recommended: yes.
@@ -169,6 +169,7 @@ Outcomes: 1 yes; 2 replaced by "the checkout assumes the parent is buying; stude
 5. **Order of build:** purchase paths first, invitation (path C) last (recommended), or invitation in the first slice.
 6. **Pay-now parent purchases create the student unconfirmed with no Supabase invite email,** and we send our own access notice (recommended), or keep today's invite email.
 7. **Test email address** for Development sends.
+   - **Answered 2026-12-13** (relayed by the coordinating session): David, "use my email for dev test sends". Development and Stripe test-mode sends go only to David's own account address. Never Production. The address is kept out of the repo: it goes in a Development-only secret (`DEV_TEST_EMAIL_TO`, to be set when the email slice is built), and Development sends must refuse any other recipient.
 
 Wireframes for 1 to 3 (placeholders marked): Claude Artifact "Parent Pays Checkout", https://claude.ai/artifact/A5h4TeiWxGtLYULVfgAEuv (private to David).
 
