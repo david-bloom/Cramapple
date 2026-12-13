@@ -53,6 +53,12 @@ export type CoachingPreflight = {
   attemptPoints: number | null;
   attemptPossible: number | null;
   responseText: string | null;
+  /**
+   * The MCQ selection exactly as the grader resolved it: response_parts'
+   * selected key first, then response_text (evaluate-attempt/index.ts). The
+   * live app writes response_text; older/API clients write response_parts.
+   */
+  selectedChoice?: string | null;
   criterionResults: CoachingCriterion[];
   rubricCriteria: CoachingRubricCriterion[];
   choices: CoachingChoice[];
@@ -104,8 +110,13 @@ export function coachingEligibility(
       return { eligible: false, reason: "mcq_not_missed" };
     }
     const correct = input.choices.filter((choice) => choice.is_correct);
+    // Match the grader: a key (case-insensitive) or the full choice text.
+    const selection = (input.selectedChoice ?? input.responseText)?.trim() ??
+      "";
     const chosen = input.choices.filter((choice) =>
-      choice.choice_key === input.responseText?.trim()
+      selection.length > 0 &&
+      (choice.choice_key.toUpperCase() === selection.toUpperCase() ||
+        choice.choice_text === selection)
     );
     if (
       correct.length !== 1 || chosen.length !== 1 || chosen[0].is_correct ||

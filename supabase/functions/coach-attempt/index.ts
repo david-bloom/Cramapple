@@ -2,6 +2,7 @@ import { requireAuthedUser } from "../_shared/auth.ts";
 import { sha256Text } from "../_shared/encoding.ts";
 import { jsonResponse, readJsonBody } from "../_shared/http.ts";
 import { createServiceClient } from "../_shared/supabase.ts";
+import { summarizeSelectedChoice } from "../evaluate-attempt/mcq-feedback.ts";
 import {
   type CoachingCriterion,
   coachingEligibility,
@@ -44,7 +45,7 @@ async function loadContext(attemptId: string, userId: string) {
 
   const { data: response, error: responseError } = await service.schema("app")
     .from("response_versions")
-    .select("id,response_text,is_submitted")
+    .select("id,response_text,response_parts,is_submitted")
     .eq("attempt_id", attemptId).eq("is_submitted", true)
     .order("version_number", { ascending: false }).limit(1).maybeSingle();
   if (responseError || !response) return null;
@@ -124,6 +125,12 @@ async function loadContext(attemptId: string, userId: string) {
     attemptPoints: attempt.score_points,
     attemptPossible: attempt.score_possible,
     responseText: response.response_text,
+    selectedChoice: (response.response_parts &&
+        typeof response.response_parts === "object"
+      ? summarizeSelectedChoice(
+        response.response_parts as Record<string, unknown>,
+      )
+      : null) ?? response.response_text?.trim() ?? null,
     criterionResults: Array.isArray(grade.criterion_results)
       ? grade.criterion_results as CoachingCriterion[]
       : [],
