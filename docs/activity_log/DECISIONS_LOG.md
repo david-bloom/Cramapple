@@ -75,8 +75,9 @@ Most recent entries (full chronological list follows below):
   2. **The checkout assumes the parent is buying.** David: "Assumption is that parent is buying. Student paying or asking parent to pay are secondary." The purchase page is written for the parent; "I'm the student and I'll pay" and "I'm the student, send this to my parent" are secondary choices. The student option stays pay-now (`DECISION-0138` item 7 unchanged; the student card-trial option was offered and not chosen).
   3. **Used or in-use trial is revealed at review**, after both emails, with per-IP and per-email limits and neutral wording (the 11-29 design's recommendation, open item 2 there).
   4. **Parent pay-now purchases create the student account unconfirmed with no Supabase invite email**, as the card trial does; Cramapple sends its own student access notice.
+  5. **Test email for Development sends** (added 2026-12-13, relayed to the recording session by the coordinating session `local_d770b371-27ca-49e1-bb22-872b6e936b48`). David: "use my email for dev test sends". Development and Stripe test-mode emails go only to David's own account address, never Production. The address is not written in the repo; it lives in the Development-only secret `DEV_TEST_EMAIL_TO`, and Development sends refuse any other recipient.
 - **Offered and not chosen:** a 14-day student link (the request lifetime stays 24 hours, as links are today) and building the no-card invitation last (it stays in the first release per `DECISION-0138` item 2).
-- **Still open:** test email address for Development sends; consent and notice wording (`DECISION-0138` item 10); access-term statement; whether existing students must accept the new wording; `parent_gift` disable approval; when `DECISION-0139` ends.
+- **Still open:** consent and notice wording (`DECISION-0138` item 10); access-term statement; whether existing students must accept the new wording; `parent_gift` disable approval; when `DECISION-0139` ends.
 - **Authority:** design choice for the Development build under `APPROVAL-0289`. No Production change, publish or wording approval.
 - **Rollback:** a later DECISION.
 
