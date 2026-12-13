@@ -137,6 +137,81 @@
     "transactionalId": "cmuwrv0td06ic0jzlawvqx6q5"
   },
   {
+    "file": "21-parent-review-request.mjml",
+    "subject": "Your student asked you to cover AP exam prep",
+    "variables": [
+      "expiresOn",
+      "mailingAddress",
+      "parentEmail",
+      "reviewUrl",
+      "studentName",
+      "subjects"
+    ],
+    "status": "draft",
+    "transactionalId": null,
+    "secret": "LOOPS_PARENT_REVIEW_REQUEST_TRANSACTIONAL_ID",
+    "replaces": [
+      "04-parent-payment-request.mjml",
+      "20-parent-trial-request.mjml"
+    ],
+    "wording": "not approved"
+  },
+  {
+    "file": "22-parent-trial-started.mjml",
+    "subject": "Your student's 7-day free trial has started",
+    "variables": [
+      "amount",
+      "cancelUrl",
+      "cardLast4",
+      "chargeDate",
+      "mailingAddress",
+      "studentFirstName",
+      "subjects",
+      "termsUrl"
+    ],
+    "status": "draft",
+    "transactionalId": null,
+    "secret": "LOOPS_PARENT_TRIAL_STARTED_TRANSACTIONAL_ID",
+    "replaces": [
+      "11-trial-started-payer.mjml"
+    ],
+    "wording": "not approved"
+  },
+  {
+    "file": "23-parent-paid-confirmation.mjml",
+    "subject": "You paid for your student's AP exam prep",
+    "variables": [
+      "amount",
+      "mailingAddress",
+      "receiptUrl",
+      "studentName",
+      "subjects"
+    ],
+    "status": "draft",
+    "transactionalId": null,
+    "secret": "LOOPS_PARENT_PAID_CONFIRMATION_TRANSACTIONAL_ID",
+    "replaces": [
+      "06-payment-receipt.mjml"
+    ],
+    "wording": "not approved"
+  },
+  {
+    "file": "24-student-access-ready.mjml",
+    "subject": "Your AP exam prep is ready",
+    "variables": [
+      "appUrl",
+      "mailingAddress",
+      "subjects"
+    ],
+    "status": "draft",
+    "transactionalId": null,
+    "secret": "LOOPS_STUDENT_ACCESS_READY_TRANSACTIONAL_ID",
+    "replaces": [
+      "05-parent-paid-access-unlocked.mjml"
+    ],
+    "wording": "not approved"
+  },
+  {
     "file": "11-trial-started-payer.mjml",
     "subject": "Your 7-day free trial has started",
     "variables": [

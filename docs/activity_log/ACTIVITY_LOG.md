@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 - 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
 - 2026-11-30: Parent-pays-default design agreed for the Development build (`DECISION-0140`): checkout assumes the parent is buying, one parent review page for parent-started and student-asked purchases, student pay-now secondary. Design: `docs/product/PARENT_PAYS_DEFAULT_PURCHASE_DESIGN_2026_11_30.md`. Nothing built or deployed yet.
 - 2026-11-30: Outdated marketing claims cleanup published (`APPROVAL-0291`); 14 pages checked live in 320px frames.
@@ -378,6 +379,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-13 — Parent-pays email rework drafted (documentation only; no approval needed)
+
+David asked for revised versions of the templates the parent order flow (`DECISION-0140`) makes wrong, plus instructions for carrying out the rework. `build_parent_pays_templates.py` writes `loops/21-parent-review-request`, `22-parent-trial-started`, `23-parent-paid-confirmation` and `24-student-access-ready`. They revise 04 and 20, 11-trial-started-payer, 06 and 05, and are kept as new templates so the published originals Production sends are untouched. All four pass `mjml@4.17.1 --validate strict` and were rendered once with sample values. Wording is not approved; the refund and access-term lines are placeholders. Not imported into Loops; no secret, code, send or Production change. Steps for approval, import, Development secrets, backend wiring, test sends and the Production gate: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 
 ## 2026-11-29 — Parent card trial, build slice 1 (Development only, `APPROVAL-0289`)
 
