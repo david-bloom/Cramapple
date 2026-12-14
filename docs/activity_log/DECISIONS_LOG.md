@@ -6,6 +6,7 @@ This log records product, architecture, operating, security, design, and workflo
 
 Most recent entries (full chronological list follows below):
 
+- DECISION-0141 — Post-Submission MCQ Coaching May Name the Correct Answer When Explaining Reasoning; the Coaching Pilot Covers Seven Subjects With Subject-Specific Readiness Gates
 - DECISION-0140 — Parent Pays by Default: Checkout Assumes the Parent Is Buying; Student Pay-Now and "Ask My Parent" Are Secondary; One Parent Review Page for Both Ways In; Used Trial Revealed at Review With Limits; No Supabase Invite Email on Parent Pay-Now
 - DECISION-0139 — Temporary Exception to DECISION-0138 Item 1: the Parent-Voiced Homepage Keeps "Start free trial" Primary Until the Parent Purchase Route Exists
 - DECISION-0138 — Parent-First Purchase: Parent CTA Primary; First Release Is Parent Card-Now Charge-Day-7 Plus a No-Card Trial Invitation; Used Trial Is Charged Immediately; Student Direct Stays Pay-Now; Design Before Build
@@ -65,6 +66,16 @@ Most recent entries (full chronological list follows below):
 (Note: the same collision recurred 2026-09-26. The `claude/launch-planning-cram-4oyh2g` branch independently claimed DECISION-0068 through 0072 for five launch-planning decisions, not knowing `main` had already recorded its own DECISION-0068 (BYOQ parallel tables, TASK-0039 Phase 1) by the time this branch merged. Per the rule above, this branch — the later-merging side — renumbered its five decisions to DECISION-0069 through 0073 at merge time; main's DECISION-0068 is untouched. If you are reading an older copy of any of the five renumbered decisions (in a plan doc, a chat log, or a stale local checkout) under its original 0068-0072 number, this is why the number no longer matches — the content is unchanged, only the ID moved.)
 
 <!-- INDEX_END -->
+
+## DECISION-0141 — Post-Submission MCQ Coaching May Name the Correct Answer When Explaining Reasoning; the Coaching Pilot Covers Seven Subjects With Subject-Specific Readiness Gates
+
+- **Date:** 2026-12-13.
+- **Decided by:** David Bloom (Product Owner), in the coaching-plan session: "approve the rule. extend the pilot to stats, bio, chemistry, calculus ab, calc bc and precal, and physics 1". The rule approved is the immediately preceding proposal: after submission, coaching may name the correct answer when it helps explain the reasoning; it must explain why the student's choice failed and what reasoning to use next, and must not merely repeat the key.
+- **Decision:**
+  1. For a final, submitted MCQ, coaching **may name the correct answer when useful to explain the reasoning**. It must explain the chosen answer's error and the transferable reasoning move, rather than restating only the correct letter or choice. The grader's score and answer key remain authoritative; coaching cannot contradict them. This supersedes the unnumbered 2026-11-14 ruling in the coaching v2 plan that coaching never names the correct answer. There is still no retry of the submitted MCQ.
+  2. The pilot's approved **subject scope** is Statistics, Biology, Chemistry, Calculus AB, Calculus BC, Precalculus, and Physics 1. Subject scope does not imply simultaneous activation: each subject and item type must pass its grader-accuracy, content, coaching-safety, and live-flow checks before that slice is enabled. A subject without a deterministic verification profile requires an explicit baseline; an unready slice stays off while ready slices may proceed.
+- **Subsequent owner instructions in this session:** David authorized execution and Production rollout, chose all eligible students in the seven subjects with no randomized control group, and chose the existing OpenAI provider. These choices authorize implementation and rollout after each slice passes the plan's concrete safety and operational gates. With no control group, the pilot can report descriptive outcomes but cannot establish a causal score effect.
+- **Source:** `docs/product/COACHING_VIA_GRADER_V2_PLAN_2026_11_14.md`; the 2026-12-13 21-finding review in `docs/qa/COACHING_VIA_GRADER_V2_PLAN_REVIEW_2026_12_13.md`.
 
 ## DECISION-0140 — Parent Pays by Default: Checkout Assumes the Parent Is Buying; Student Pay-Now and "Ask My Parent" Are Secondary; One Parent Review Page for Both Ways In; Used Trial Revealed at Review With Limits; No Supabase Invite Email on Parent Pay-Now
 
