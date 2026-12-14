@@ -12,6 +12,11 @@ Applies to:
 Purpose: define how Cramapple creates, reviews, publishes, verifies, and
 retires topic-guide content before students can use it.
 
+Cheat Sheet writing rules: for the shape and content of explainer text shown on
+the Cheat Sheet, see `CHEAT_SHEET_GUIDELINES_2026_11_21.md` (draft, not yet a
+DECISION). It does not change this protocol's review, publication or rollback
+requirements.
+
 ## Definitions
 
 A **topic point brief** is the compact student-facing card payload for one
