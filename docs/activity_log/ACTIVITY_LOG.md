@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-14: Coaching switched on in Production for all subjects and question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). Three Physics subjects wait on code PR #705. Nothing shows to students until the Lovable app draft is published.
 - 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 - 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
@@ -380,6 +381,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-14 — Coaching switched on in Production (`APPROVAL-0293`)
+
+`COACHING_ACTIVE_SLICES` was set on Production `pcntajvbdfqhbeewmdry` to all 20 pairs of the ten subjects × `mcq`/`frq`. Deployed `coach-attempt` v1 accepts only the seven subjects in `COACHING_SUBJECT_KEYS`, so Physics 2, Physics C: E&M and Physics C: Mechanics stay at `none` until PR #705 merges and is deployed. MCQs whose every explanation is 60+ characters (a lower bound on what can be coached): Statistics 408/706, Calculus AB 641/736, Calculus BC 634/714, Chemistry 388/418, Precalculus 533/568, Physics 1 246/266, Biology 446/461. Zero-point FRQs stay suppressed. The 3 open question reports block coaching on their items. The live app does not call the endpoint until Lovable draft `drft_01m9rrrm9gecnt8gbkn57gbrcp` is accepted and published. Smoke test: see the `APPROVAL-0293` record follow-up.
 
 ## 2026-12-14 — Coaching backend moved to Production, switched off (`APPROVAL-0292`)
 
