@@ -9,9 +9,9 @@ Deno.test("slice flag defaults off and rejects unknown or malformed subjects", (
   assertEquals([...parseActiveSlices(null)], []);
   assertEquals([
     ...parseActiveSlices(
-      "biology:mcq,ap-statistics:frq,ap-physics-2:mcq,biology,biology:frq:extra",
+      "biology:mcq,ap-statistics:frq,ap-physics-2:mcq,ap-latin:mcq,biology,biology:frq:extra",
     ),
-  ], ["biology:mcq", "ap-statistics:frq"]);
+  ], ["biology:mcq", "ap-statistics:frq", "ap-physics-2:mcq"]);
 });
 
 const why = (input: CoachingPreflight) => {
@@ -183,7 +183,7 @@ Deno.test("ungrounded student quote and unsupported subject fail closed", () => 
   );
   assertEquals(why({ ...frq(), criterionResults }), "criterion_unreliable");
   assertEquals(
-    why({ ...mcq(), subjectKey: "ap-physics-2" }),
+    why({ ...mcq(), subjectKey: "ap-latin" }),
     "subject_out_of_scope",
   );
   assertEquals(
