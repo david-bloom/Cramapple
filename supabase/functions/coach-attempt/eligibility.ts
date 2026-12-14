@@ -1,6 +1,8 @@
 /** Pure, fail-closed preflight for the post-grade coaching pilot. */
 import { evidenceIsGrounded } from "../_shared/grading-feedback.ts";
 
+// Every AP subject the app serves (APPROVAL-0293 widened DECISION-0141's
+// seven-subject pilot to all subjects). An unknown subject still fails closed.
 export const COACHING_SUBJECT_KEYS = new Set([
   "ap-statistics",
   "biology",
@@ -9,6 +11,9 @@ export const COACHING_SUBJECT_KEYS = new Set([
   "ap-calculus-bc",
   "ap-precalculus",
   "ap-physics-1",
+  "ap-physics-2",
+  "ap-physics-c-em",
+  "ap-physics-c-mechanics",
 ]);
 
 export function parseActiveSlices(raw: string | null | undefined): Set<string> {
