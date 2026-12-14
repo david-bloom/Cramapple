@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 - 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
 - 2026-11-30: Parent-pays-default design agreed for the Development build (`DECISION-0140`): checkout assumes the parent is buying, one parent review page for parent-started and student-asked purchases, student pay-now secondary. Design: `docs/product/PARENT_PAYS_DEFAULT_PURCHASE_DESIGN_2026_11_30.md`. Nothing built or deployed yet.
