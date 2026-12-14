@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0292 (2026-12-14): move the coaching backend (`coach-attempt`, `coaching_deliveries`, question-report resolution columns) to Production, switched off
 - APPROVAL-0291 (2026-11-30): publish the outdated-claims cleanup to cramapple.com
 - APPROVAL-0290 (2026-11-30): publish the corrected parent-voiced homepage and related marketing changes to cramapple.com
 - APPROVAL-0289 (2026-11-29): build the parent purchase design in Development only (code, unmerged PRs, Development Supabase, Stripe test mode); nothing in Production
@@ -240,6 +241,13 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0292 — Move the coaching backend to Production, switched off
+
+- **Date:** 2026-12-14.
+- **Approved by:** David Bloom (Product Owner), directly in the recording session: "I approve moving this to production", after PRs #701 and #702 merged to `main` (`f994a278`) and the session reported that Production had nothing deployed yet.
+- **Covers:** applying `20261213224822_coaching_deliveries.sql` and `20261213233319_question_issue_report_resolution.sql` to Production `pcntajvbdfqhbeewmdry`, and deploying `coach-attempt` from `main` at `f994a278` (verify_jwt on).
+- **Left as is (read as outside this approval):** `COACHING_ACTIVE_SLICES` stays unset, so the endpoint returns `none` for every request and no student text reaches a model; the Lovable app draft `drft_01m9rrrm9gecnt8gbkn57gbrcp` is not accepted or published; TASK-0080 rollout is not started. Each of these needs its own go-ahead.
 
 ## APPROVAL-0291 — Publish the outdated-claims cleanup
 

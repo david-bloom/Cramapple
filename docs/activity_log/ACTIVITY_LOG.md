@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 - 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
 - 2026-11-30: Parent-pays-default design agreed for the Development build (`DECISION-0140`): checkout assumes the parent is buying, one parent review page for parent-started and student-asked purchases, student pay-now secondary. Design: `docs/product/PARENT_PAYS_DEFAULT_PURCHASE_DESIGN_2026_11_30.md`. Nothing built or deployed yet.
@@ -379,6 +380,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-14 — Coaching backend moved to Production, switched off (`APPROVAL-0292`)
+
+Production `pcntajvbdfqhbeewmdry`. Migrations applied through `apply_migration`; Production stamped them `20261214154104` (`coaching_deliveries`) and `20261214154107` (`question_issue_report_resolution`), not the file versions `20261213224822` and `20261213233319`, which Development's ledger matches, so the files were not renamed. `coach-attempt` deployed from `main` at `f994a278` as version 1, verify_jwt on. Checks: `app.coaching_deliveries` has RLS on, grants only `service_role` select/insert/update, 0 rows; the open-report index exists and the 3 existing reports count as open (they suppress coaching on their item versions until resolved); POST without a JWT returns 401, CORS preflight 200. `OPENAI_API_KEY` and `ALLOWED_ORIGINS` were already set; `COACHING_ACTIVE_SLICES` is unset, so the endpoint answers `none` and calls no model. Not done: switching any slice on, accepting or publishing the Lovable app draft, and seeing real model coaching text anywhere.
 
 ## 2026-12-13 — Parent-pays email rework drafted (documentation only; no approval needed)
 
