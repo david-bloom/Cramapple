@@ -9,6 +9,7 @@ Make Cheat Sheets shorter in shape and less repetitive, starting from a spot che
 - **Guidelines v3, DRAFT, not a DECISION:** `docs/product/CHEAT_SHEET_GUIDELINES_2026_11_21.md`. One job per card (not a repeat count); Know / Score / Link layers; steps, Weak and Full credit as one card; `quick_take` retired for redrafted topics. PR 704 added David's ruling that illustrative numbers may stay if labelled (2026-11-22), the defect patterns found, the independent final-text pass, and linked the doc from `TOPIC_BRIEFS_AND_LEARN_MORE_PRODUCTION_PROTOCOL.md`.
 - **Chemistry 1.5 redrafts and a Unit 1 roll-up mock:** `scripts/content-seed/cheat-sheet-redraft-chem-1-5-2026-11-21/` (PRs 673, 674, 675).
 - **All 91 published AP Chemistry topics drafted:** Unit 1 in `cheat-sheet-unit1-v3-2026-11-21/`, Units 2 to 9 in `cheat-sheet-chem-u*-v3-2026-11-21/`, tooling in `cheat-sheet-chem-v3-tools/` (PR 676).
+- **Recovered at close (PR 706):** commit `91d380d1`, which labels the illustrative and standard-data numbers in 5.3, 6.4, 6.6 to 6.9 and 9.11, was made after PR 676 had merged and so was missing from `main` until this close. Its recheck outputs (`*_label_clean_*`) show no defects.
 - **PR 672** (Dependabot, playwright): conflict resolved by merging `main` into its branch; merged.
 
 ## 3. Verified
@@ -28,7 +29,7 @@ Make Cheat Sheets shorter in shape and less repetitive, starting from a spot che
 No blocker. Risk: the drafts read as finished but rest on model checks only. One gpt pass missed real defects.
 
 ## 6. Files
-Listed in §2. This close adds this handoff, one activity-log index line and one `docs/INDEX.md` row.
+Listed in §2. This close adds this handoff, one activity-log index line, one `docs/INDEX.md` row and the recovered commit.
 
 ## 7. Commands and results
 Production reads only: `supabase db query --linked --workdir /Users/davidbloom` (ref confirmed with `--debug`), SELECT only. Last one counted published explainers: 70 unit/subject pairs, 603 topics, across 10 subjects. Checks ran through `check_unit.py` and `check_v3.py`; raw output is in each folder's `check_out/`.
