@@ -1,0 +1,545 @@
+{
+ "subject": "ap_precalculus",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.1",
+   "unit": 3,
+   "title": "Periodic Phenomena",
+   "core": "- A periodic phenomenon's period (time or angle per repeat) and its frequency (repeats per time or angle) are reciprocals of each other, not the same quantity.\n- Confusing which one a given number represents produces a value that is off by inversion, not just imprecise.",
+   "wsu": "- If a context states a wheel completes one rotation every 4 seconds, that 4 is the period; the frequency is 1/4 rotations per second.\n- These describe the same repeating motion but are different numbers measuring it from opposite directions.",
+   "hp": "1. Identify whether a given number is a period or a frequency based on its units (time-per-cycle versus cycles-per-time).\n2. Take the reciprocal explicitly when the question asks for the other one.",
+   "am": "Check the units of the given number to determine period or frequency, then take the reciprocal explicitly if the question requires converting to the other quantity.",
+   "cpl": "Using a given frequency value directly as if it were the period, or vice versa, without taking the reciprocal.",
+   "pb": "Before answering any period-or-frequency question, check the units of the given number first, and take the reciprocal explicitly if the question asks for the other quantity.",
+   "qt": "The answer move: Check the units of the given number to decide whether it is period or frequency. Take the reciprocal if the question needs the other quantity.\nHow points are lost: Using a given frequency as the period, or vice versa, without taking the reciprocal.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "754214ba23ba2a97f8ef41f5f343ec01"
+  },
+  {
+   "t": "3.2",
+   "unit": 3,
+   "title": "Sine, Cosine, and Tangent",
+   "core": "- Tangent is defined as sine divided by cosine, so its vertical asymptotes occur exactly where cosine equals zero.\n- This is a genuinely different set of features from sine or cosine's own graphs, not a variation on the same shape.",
+   "wsu": "- Cosine is the x-coordinate and sine is the y-coordinate of the same unit-circle point.\n- So tangent (their ratio) is undefined at every angle where that x-coordinate is zero, which happens at π/2 plus any multiple of π.",
+   "hp": "1. Read cosine and sine correctly as the x- and y-coordinates of the unit-circle point.\n2. Identify tangent's undefined points explicitly as the angles where cosine equals zero.",
+   "am": "Read cosine as the x-coordinate and sine as the y-coordinate at the given angle, then compute tangent as their ratio, checking explicitly whether cosine is zero at that angle first.",
+   "cpl": "Assuming tangent shares sine and cosine's period or has no vertical asymptotes.",
+   "pb": "Before analyzing tangent's behavior, identify where cosine equals zero explicitly, since that is exactly where tangent is undefined, regardless of sine's own behavior.",
+   "qt": "The answer move: Read cosine as the x-coordinate and sine as the y-coordinate at the angle, then compute tangent as their ratio, first checking whether cosine is zero.\nHow points are lost: Assuming tangent shares sine and cosine's period or has no vertical asymptotes.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "06592d59256f93d0f178b6707536c921"
+  },
+  {
+   "t": "3.3",
+   "unit": 3,
+   "title": "Sine and Cosine Function Values",
+   "core": "- Evaluating sine or cosine at a non-standard angle requires two separate steps: the reference angle gives the correct magnitude, and the quadrant gives the correct sign.\n- Getting the magnitude right while assigning the wrong sign produces a genuinely different, wrong number.",
+   "wsu": "- The reference angle is always the acute angle formed with the x-axis, and it only ever gives a magnitude.\n- The sign (positive or negative) is a completely separate determination based entirely on which quadrant the original angle lies in.",
+   "hp": "1. Identify the reference angle explicitly for the magnitude.\n2. Apply the quadrant's sign rule as a separate, explicit step, not merged into one guess.",
+   "am": "Identify the reference angle to get the magnitude, determine the quadrant of the original angle, then apply that quadrant's sign to the magnitude as a separate step.",
+   "cpl": "Getting the reference angle right but assigning the wrong sign for the quadrant.",
+   "pb": "After finding a reference angle's magnitude, always apply the quadrant's sign rule as a separate, explicit step before finalizing the value.",
+   "qt": "The answer move: Find the reference angle for the magnitude, determine the original angle's quadrant, then apply that quadrant's sign as a separate step.\nHow points are lost: Getting the reference angle right but assigning the wrong sign for the quadrant.\nRemember it: Cosine and sine go in alphabetical order, like x and y.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "3b70d784d6ea833bb876263a89c26420"
+  },
+  {
+   "t": "3.4",
+   "unit": 3,
+   "title": "Sine and Cosine Function Graphs",
+   "core": "- Amplitude is the distance from a sinusoidal graph's midline to its maximum or minimum.\n- It is a completely separate measurement from the vertical shift, which instead describes how far the midline itself sits from the x-axis.",
+   "wsu": "- A graph can have a large vertical shift and a small amplitude, or the reverse.\n- These two numbers vary independently: one measures the curve's swing size and the other measures where the center of that swing is located.",
+   "hp": "1. Identify the midline first.\n2. Measure amplitude explicitly as the distance from midline to maximum.\n3. Report vertical shift as a separate value describing the midline's position.",
+   "am": "Identify the midline's height first, then measure amplitude as the vertical distance from that midline to the maximum, keeping the two measurements explicitly separate.",
+   "cpl": "Calling the vertical shift the amplitude instead of measuring amplitude from midline to maximum.",
+   "pb": "Before reporting a sinusoidal graph's amplitude, identify the midline first, then measure amplitude as the distance from that midline to the maximum, keeping it separate from the vertical shift.",
+   "qt": "The answer move: Identify the midline's height first, then measure amplitude as the vertical distance from the midline to the maximum. Keep the two measurements separate.\nHow points are lost: Calling the vertical shift the amplitude instead of measuring amplitude from midline to maximum.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "c5164bc10e455285f9f8d0cc833f4b6e"
+  },
+  {
+   "t": "3.5",
+   "unit": 3,
+   "title": "Sinusoidal Functions",
+   "core": "- A sine model naturally starts at the midline moving upward, and a cosine model naturally starts at the maximum.\n- Check the data's actual starting value and direction against these two defining behaviors.\n- That picks the model that needs no extra phase shift to justify.",
+   "wsu": "- Either sine or cosine can technically model any given periodic data with the right phase shift added.\n- Starting from the function whose own natural starting behavior already matches the data avoids introducing an unnecessary phase-shift parameter.",
+   "hp": "1. Check the data's starting value and direction explicitly against sine's (midline, increasing) and cosine's (maximum) defining behavior.\n2. Then select the model.",
+   "am": "Check the data's value and direction at the starting point, then choose sine if it starts at the midline increasing, or cosine if it starts at the maximum, rather than defaulting to one by habit.",
+   "cpl": "Choosing a cosine model by habit when the starting value and direction fit sine more naturally.",
+   "pb": "Before choosing a sine or cosine model, check the data's actual starting value and direction, and select whichever function's own defining starting behavior already matches it.",
+   "qt": "The answer move: Check the data's value and direction at the start. Choose sine if it starts at the midline increasing, cosine if it starts at the maximum.\nHow points are lost: Choosing a cosine model by habit when the starting value and direction fit sine more naturally.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "40fcdee3e6f8d4912e3b3c85725d0fbe"
+  },
+  {
+   "t": "3.6",
+   "unit": 3,
+   "title": "Sinusoidal Function Transformations",
+   "core": "- In the form a*sin(b(θ+c))+d, the period is 2π divided by the absolute value of b, not b itself.\n- Reporting b directly as the period confuses the parameter that controls the period with the period's actual computed value.",
+   "wsu": "- A larger value of b compresses the graph horizontally, producing a shorter period, which is exactly what dividing 2π by a larger number produces.\n- b and the period are inversely related through this specific formula, not equal to each other.",
+   "hp": "1. Compute the period explicitly as 2π divided by the absolute value of b, as its own step.\n2. Do not report b directly as if it were the period.",
+   "am": "Identify b from the transformed sinusoidal form, then explicitly compute 2π divided by the absolute value of b to get the period.",
+   "cpl": "Using b as the period instead of converting period to 2pi divided by absolute b.",
+   "pb": "Whenever identifying a sinusoidal function's period from its transformed form, always compute 2π divided by the absolute value of b explicitly, rather than reporting b as the period.",
+   "qt": "The answer move: Identify b in the transformed sinusoidal form, then compute the period explicitly as 2π divided by the absolute value of b.\nHow points are lost: Using b as the period instead of converting to 2pi divided by absolute b.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "5fab3280d995241d5818a28bf2064f00"
+  },
+  {
+   "t": "3.7",
+   "unit": 3,
+   "title": "Sinusoidal Function Context and Data Modeling",
+   "core": "- Converting a stated frequency into the sinusoidal parameter b requires the formula b equals 2π times the frequency.\n- This is a real, documented, unusually low-scoring conversion step on an actual administered exam, not a step that can be skipped or guessed.",
+   "wsu": "- Frequency (cycles per unit time) and the parameter b (which controls period as 2π/b) are related but not identical.\n- Multiplying frequency by 2π is the specific, required conversion step connecting the two.",
+   "hp": "1. Multiply the stated frequency by 2π explicitly to obtain b, as its own step.\n2. Do not use the frequency value directly as b in the model.",
+   "am": "Identify the stated frequency explicitly, multiply it by 2π to obtain b as its own shown step, then use that computed b value in the sinusoidal model.",
+   "cpl": "Using a stated frequency value directly as b instead of multiplying by 2π to convert it.",
+   "pb": "Whenever a context states a frequency, explicitly multiply it by 2π to obtain b before building the sinusoidal model, rather than using the frequency value directly.",
+   "qt": "The answer move: Identify the stated frequency, multiply it by 2π to get b as its own shown step, then use that b in the sinusoidal model.\nHow points are lost: Using the stated frequency directly as b instead of multiplying by 2π.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8e2d6ae8063b5b0c4e82b848c3dd3b44"
+  },
+  {
+   "t": "3.8",
+   "unit": 3,
+   "title": "The Tangent Function",
+   "core": "- Tangent's base period is π, not 2π like sine and cosine.\n- So its transformed period formula is π divided by the absolute value of b.\n- Borrowing sine and cosine's 2π-based formula for tangent produces a period exactly twice the correct value.",
+   "wsu": "- Tangent repeats every π radians because tan(θ+π) = tan(θ).\n- Sine and cosine don't share this fact; they need a full 2π to repeat.\n- So tangent's period formula must use π as the base, not 2π.",
+   "hp": "1. Use π explicitly as tangent's base period.\n2. Compute the transformed period as π divided by the absolute value of b.\n3. Do not use the sine/cosine 2π-based formula.",
+   "am": "Identify b in the transformed tangent function, then compute the period as π divided by the absolute value of b, using π (not 2π) as the base period.",
+   "cpl": "Using 2pi as tangent's base period instead of pi.",
+   "pb": "Before computing tangent's period from a transformed form, use π (not 2π) as the base period, since tangent repeats twice as often as sine or cosine.",
+   "qt": "The answer move: Identify b in the transformed tangent function, then compute the period as π divided by the absolute value of b. Use π, not 2π, as the base period.\nHow points are lost: Using 2pi as tangent's base period instead of pi.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "d0942db5202d0e56907c0e1728e0cba2"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.1",
+   "q": "A signal repeats 5 times per second. A student is asked for the signal's period and answers '5 seconds.'",
+   "weak": "5 seconds is correct, since that's the number given in the problem.",
+   "strong": "1. The number 5 given here is the frequency (5 cycles per second), not the period.\n2. The period is the reciprocal of frequency, so the period is 1/5 = 0.2 seconds per cycle, not 5 seconds.\n3. Using the frequency value directly as if it were the period inverts the actual relationship."
+  },
+  {
+   "t": "3.2",
+   "q": "A student is asked where tan(θ) is undefined and answers 'at the same angles where sin(θ) is undefined,' assuming tangent behaves like sine.",
+   "weak": "This is correct, since tangent is a trig function just like sine.",
+   "strong": "1. Sine is never undefined; it's defined for every real angle.\n2. Tangent is undefined specifically where cosine equals zero, since tangent = sine/cosine, and division by zero is undefined.\n3. This happens at θ = π/2 + kπ for any integer k, a completely different set of angles from anything related to sine's own behavior."
+  },
+  {
+   "t": "3.3",
+   "q": "A student evaluates cos(2π/3) by finding the reference angle π/3 (giving magnitude 1/2) and reports cos(2π/3) = 1/2.",
+   "weak": "This is correct, since the reference angle was found correctly.",
+   "strong": "1. The reference angle and magnitude are correct, but the sign is missing.\n2. 2π/3 is in Quadrant II, where cosine is negative, so cos(2π/3) = -1/2, not 1/2.\n3. Finding the correct reference angle only gives the magnitude, and the quadrant's sign rule must be applied as its own separate step."
+  },
+  {
+   "t": "3.4",
+   "q": "For y = 3sin(θ) + 5, a student reports the amplitude as 5, since that's the number added to the sine term.",
+   "weak": "This is correct, since 5 is clearly part of the amplitude.",
+   "strong": "1. 5 is the vertical shift (the midline sits at y=5), not the amplitude.\n2. The amplitude is the coefficient in front of sine, 3, which measures the distance from the midline (y=5) up to the maximum (y=8) or down to the minimum (y=2).\n3. These are two separate numbers describing two separate graph features."
+  },
+  {
+   "t": "3.5",
+   "q": "Data starts at the midline value and is increasing at the starting point. A student models it with cosine, since 'cosine is usually the default choice.'",
+   "weak": "Cosine is a fine choice here, since either function can model periodic data with the right adjustments.",
+   "strong": "1. Sine fits this data directly without needing any phase shift.\n2. The data starts at the midline and is increasing, which is exactly sine's own defining starting behavior.\n3. Choosing cosine here would require adding a phase shift to match the same starting condition that sine already satisfies on its own, which is an unnecessary complication."
+  },
+  {
+   "t": "3.6",
+   "q": "For y = sin(4θ), a student reports the period as 4, since that's the value of b in the transformed form.",
+   "weak": "This is correct, since b directly gives the period.",
+   "strong": "1. b is not the period; the period is 2π divided by the absolute value of b.\n2. Here b=4, so the period is 2π/4 = π/2, not 4.\n3. A larger b value compresses the graph, producing a shorter period, which is why the period formula divides by b rather than reporting it directly."
+  },
+  {
+   "t": "3.7",
+   "q": "A signal has a frequency of 200 cycles per second. A student builds the model using b=200 directly.",
+   "weak": "This is correct, since 200 is the given frequency value.",
+   "strong": "1. b is not the frequency itself; the required conversion is b = 2π times the frequency.\n2. So b = 2π(200) = 400π, not 200.\n3. This specific conversion step was documented as one of the lowest-scoring points on a real administered exam, so it must be shown explicitly rather than assumed."
+  },
+  {
+   "t": "3.8",
+   "q": "For y = tan(2θ), a student computes the period using the sine/cosine formula, getting 2π/2 = π.",
+   "weak": "This is correct, since π is a reasonable-looking period value.",
+   "strong": "1. The formula used was wrong for tangent: its base period is π, not 2π, so the correct period formula is π divided by the absolute value of b.\n2. Here the correct period is π/2, not π.\n3. Using the sine/cosine 2π-based formula on tangent doubles the actual period."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Characteristics repeat in every period",
+   "body": "All characteristics found in one period of a periodic function (intervals of increase and decrease, concavities, rates of change) appear in every period.",
+   "items": [],
+   "codes": [
+    "3.1"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Period of a periodic function",
+   "body": "The period is the smallest positive value k such that f(x + k) = f(x) for all x in the domain, so any interval of width k completely determines the function's behavior.",
+   "items": [],
+   "codes": [
+    "3.1",
+    "3.5",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Periodic relationship",
+   "body": "A periodic relationship exists between two aspects of a context if, as the input values increase, the output values show a repeating pattern over successive equal-length intervals.",
+   "items": [],
+   "codes": [
+    "3.1"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Angle in standard position and terminal ray",
+   "body": "An angle is in standard position when its vertex is at the origin and one ray lies on the positive x-axis; the other ray is the terminal ray.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Direction of angle rotation and coterminal angles",
+   "body": "Positive angle measures rotate counterclockwise and negative measures rotate clockwise from the positive x-axis; angles in standard position with the same terminal ray differ by an integer number of revolutions.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Radian measure of an angle",
+   "body": "\\theta=\\frac{s}{r}",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Sine and cosine as ratios on a circle",
+   "body": "\\sin\\theta=\\frac{y}{r},\\qquad \\cos\\theta=\\frac{x}{r}",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Tangent as sine over cosine",
+   "body": "\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta},\\quad \\cos\\theta\\neq 0",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.8",
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Coordinates of a point on a circle of radius r",
+   "body": "P=(r\\cos\\theta,\\; r\\sin\\theta)",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Exact first-quadrant values of cosine and sine",
+   "body": "Exact values come from isosceles right and equilateral triangles for multiples of pi/4 and pi/6; use the quadrant to set the sign.",
+   "items": [
+    {
+     "label": "\\pi/6",
+     "meaning": "\\cos=\\sqrt{3}/2,\\ \\sin=1/2"
+    },
+    {
+     "label": "\\pi/4",
+     "meaning": "\\cos=\\sqrt{2}/2,\\ \\sin=\\sqrt{2}/2"
+    },
+    {
+     "label": "\\pi/3",
+     "meaning": "\\cos=1/2,\\ \\sin=\\sqrt{3}/2"
+    }
+   ],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Signs of cosine and sine by quadrant",
+   "body": "The signs of cosine (x-coordinate) and sine (y-coordinate) are determined by the quadrant of the terminal ray.",
+   "items": [
+    {
+     "label": "Quadrant I",
+     "meaning": "cos +, sin +"
+    },
+    {
+     "label": "Quadrant II",
+     "meaning": "cos -, sin +"
+    },
+    {
+     "label": "Quadrant III",
+     "meaning": "cos -, sin -"
+    },
+    {
+     "label": "Quadrant IV",
+     "meaning": "cos +, sin -"
+    }
+   ],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Sine and cosine function domain and range",
+   "body": "The sine and cosine functions have domain all real numbers, and their outputs oscillate between -1 and 1, taking every value in between, as they track the y- and x-coordinates of the point on the unit circle.",
+   "items": [],
+   "codes": [
+    "3.4",
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Amplitude of a sinusoidal function",
+   "body": "\\text{amplitude}=\\frac{\\text{maximum}-\\text{minimum}}{2}",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Concavity of sinusoidal graphs",
+   "body": "As input values increase, the graph of a sinusoidal function oscillates between concave down and concave up.",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Cosine as a phase shift of sine",
+   "body": "\\cos\\theta=\\sin\\left(\\theta+\\frac{\\pi}{2}\\right)",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.6"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Midline of a sinusoidal function",
+   "body": "y=\\frac{\\text{maximum}+\\text{minimum}}{2}",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Odd and even symmetry of sine and cosine",
+   "body": "\\sin(-\\theta)=-\\sin\\theta\\ \\ (\\text{odd, rotational symmetry about the origin}),\\qquad \\cos(-\\theta)=\\cos\\theta\\ \\ (\\text{even, reflective symmetry over the }y\\text{-axis})",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Period and frequency are reciprocals",
+   "body": "\\text{frequency}=\\frac{1}{\\text{period}},\\qquad \\text{period}=\\frac{1}{\\text{frequency}};\\quad \\text{for } \\sin\\theta \\text{ and } \\cos\\theta:\\ \\text{period}=2\\pi,\\ \\text{frequency}=\\frac{1}{2\\pi}",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Converting frequency to the parameter b",
+   "body": "|b|=2\\pi\\cdot\\text{frequency},\\qquad \\text{since } \\text{period}=\\frac{2\\pi}{|b|}\\ \\text{and}\\ \\text{frequency}=\\frac{1}{\\text{period}}",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "General sinusoidal function form",
+   "body": "f(\\theta)=a\\sin\\bigl(b(\\theta+c)\\bigr)+d\\quad\\text{or}\\quad g(\\theta)=a\\cos\\bigl(b(\\theta+c)\\bigr)+d,\\quad a\\neq0,\\ b\\neq0",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Reading a, b, c, d in a sinusoidal function",
+   "body": "Characteristics of y = a sin(b(θ + c)) + d (same for cosine), with the transformation each parameter causes.",
+   "items": [
+    {
+     "label": "Amplitude",
+     "meaning": "|a|; vertical dilation of the graph by a factor of |a|"
+    },
+    {
+     "label": "Period",
+     "meaning": "\\frac{1}{|b|}\\cdot 2\\pi=\\frac{2\\pi}{|b|}; horizontal dilation by a factor of 1/|b|"
+    },
+    {
+     "label": "Midline / vertical shift",
+     "meaning": "d units from y = 0, so the midline is y = d"
+    },
+    {
+     "label": "Phase shift",
+     "meaning": "-c units (horizontal translation)"
+    }
+   ],
+   "codes": [
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Building a sinusoidal model from data",
+   "body": "Key values of a sinusoidal model are estimated from period, extreme values, and a matching input-output pair, or found with technology.",
+   "items": [
+    {
+     "label": "Period and frequency",
+     "meaning": "Use the input-value interval between consecutive maxima or consecutive minima (3.7.A.1)."
+    },
+    {
+     "label": "Amplitude and vertical shift",
+     "meaning": "Use the maximum and minimum output values. The amplitude is half their difference and the midline is their average (3.7.A.2, 3.5.A.3, 3.5.A.4)."
+    },
+    {
+     "label": "Phase shift",
+     "meaning": "Compare an actual input-output pair with pairs produced by the model (3.7.A.3)."
+    },
+    {
+     "label": "Technology",
+     "meaning": "Estimate key values or use sinusoidal regression for a data set (3.7.A.4)."
+    }
+   ],
+   "codes": [
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Contextual domain for models and equations",
+   "body": "A sinusoidal model of data is often useful only over its contextual domain, and a domain restriction implied by the context limits the number of solutions to a trigonometric equation or inequality.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "General tangent function form and period",
+   "body": "f(\\theta)=a\\tan\\bigl(b(\\theta+c)\\bigr)+d,\\qquad \\text{period}=\\frac{1}{|b|}\\pi=\\frac{\\pi}{|b|}",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Key characteristics of the tangent function",
+   "body": "Characteristics of f(θ) = tan θ.",
+   "items": [
+    {
+     "label": "Meaning",
+     "meaning": "slope of the terminal ray of the angle in standard position"
+    },
+    {
+     "label": "Period",
+     "meaning": "\\pi (slope values repeat every half revolution)"
+    },
+    {
+     "label": "Vertical asymptotes",
+     "meaning": "\\theta=\\frac{\\pi}{2}+k\\pi,\\ k\\text{ an integer}, where cos θ = 0"
+    },
+    {
+     "label": "Behavior between consecutive asymptotes",
+     "meaning": "increasing, changing from concave down to concave up"
+    }
+   ],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Reflections in tangent transformations",
+   "body": "For g(θ) = a tan θ, a < 0 reflects the graph over the x-axis; for g(θ) = tan(bθ), b < 0 reflects the graph over the y-axis.",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": [
+  {
+   "hook": "Cosine and sine go in alphabetical order, like x and y",
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "hook": "All Students Take Calculus",
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  }
+ ]
+}
