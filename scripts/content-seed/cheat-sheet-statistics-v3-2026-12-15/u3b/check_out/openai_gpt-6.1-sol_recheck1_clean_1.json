@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "3.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 states the 10% check unconditionally. Limit it to sampling without replacement; it is unnecessary for randomized experiments.",
+          "evidence": "The source reference specifies the 10% condition 'when sampling without replacement; unnecessary for a randomized experiment.' Revise to: 'Check randomization and independence; when sampling without replacement, check n₁ ≤ 0.10N₁ and n₂ ≤ 0.10N₂; check large counts with p̂c.' The Full-credit answer's explicitly assumed independent random samples are otherwise appropriate."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.13 — WORKED point-attaining answer",
+          "issue": "Correct the source's pooled SE rounding; the draft correctly fixes it.",
+          "evidence": "Using p̂c = 45/110 gives SE ≈ 0.0941469, which rounds to 0.0941, not the source's 0.0942. Using the displayed rounded proportion 0.409 also gives SE ≈ 0.0941437, again rounding to 0.0941. The draft's z ≈ 2.12 and p-value ≈ 0.034 are correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

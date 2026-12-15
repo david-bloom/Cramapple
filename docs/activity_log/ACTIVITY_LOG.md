@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 55 published AP Statistics topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
 - 2026-12-14: Cheat Sheet v3 tools generalized to any subject; all 81 published AP Calculus AB topics drafted and two-family checked (drafts only, nothing written to Development or Production). Units 6-8 sources are placeholders. Summary: `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md`.
 - 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
@@ -384,6 +385,26 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Statistics drafted (drafts only; no approval needed)
+
+David asked for v3 drafts of every published AP Statistics topic, drafts only. This was a cloud session. Production was read only, with per-unit SELECTs on `pcntajvbdfqhbeewmdry` through the Supabase connector. The parent recomputed the md5s: all 55 explainers, 10 worked examples spot-checked, and the Units 1-3 Reference aggregates all match.
+
+`check_unit.py` now falls back to the `AI_GATEWAY_API_KEY` environment variable when `.env.local` is absent. The key is never written to disk. The `ap_statistics` subject note and the AGENT_BRIEF Statistics section record the 2026-27 CED removals and the scoring conventions.
+
+Seven subagents drafted the 55 topics. Both checker models caught all 28 plants; two Kimi planted calls had to be rerun on copies. A parent gpt-6.1-sol pass over the final text found 2 more defects (2.12, 5.2), and a Kimi rerun found 1 (4.8). All were fixed and rechecked clean by both models. Placeholders: 0. Words: 13,334 to 12,698 (−5%). Gateway spend was about $12.8 ($0.23 a topic, above the guide; Kimi was most of it).
+
+Source defects found:
+- 4.5 worked p-value 0.31 should be about 0.49.
+- 1.6 worked question's median description is wrong.
+- 3.6 `wsu` uses "< α" where the CED rule is "≤ α".
+- 3.15 applies large counts to means.
+- 3.13 SE has a rounding slip.
+- 2.11's conversion factor is wrong.
+- 1.11 and 1.12 look swapped.
+- Several exam or scoring claims appear in student-facing fields.
+
+Nothing was applied, rendered or human-read. Decisions for David are in the summary.
 
 ## 2026-12-15 — "Helpful?" ratings stored server-side (`APPROVAL-0294`)
 

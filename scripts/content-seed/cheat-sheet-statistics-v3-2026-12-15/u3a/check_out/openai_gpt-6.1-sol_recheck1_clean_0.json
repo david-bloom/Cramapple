@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Clarify why tests use p₀. This wording is inherited from the source, so it is a source correction rather than a draft defect.",
+          "evidence": "SOURCE 3.2 core_idea says later procedures substitute p̂ or p₀ 'only because the real p is unknown.' An interval uses p̂ to estimate the unknown p; a test uses p₀ because its null distribution is calculated assuming H₀ is true."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked conclusion does not actually identify the population, describe the parameter in context, or state the alternative claim. The parenthetical instruction to supply context is not a contextual conclusion.",
+          "evidence": "The worked unit gives only H₀: p = 0.5 and 'convincing evidence for Hₐ (stated in the question's context).' Neither the draft nor the supplied worked question specifies a population or Hₐ. The exam-wide convention requires conclusions about the parameter and population, phrased in terms of Hₐ. Add those details to the worked setup and explicitly state the corresponding conclusion."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Retain the draft's standard rejection rule, but reconcile the source's treatment of equality.",
+          "evidence": "The draft uses p-value ≤ α for rejection, which is a standard statistical convention. SOURCE 3.6 what_to_understand instead says reject only when the p-value is less than α and otherwise fail to reject. This source discrepancy is not a draft defect."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

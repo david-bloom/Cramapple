@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The statement makes n ≥ 30 an unconditional guarantee of approximate normality for the sampling distribution of x̄. This rule needs qualification because sufficiently extreme population skewness or outliers can require a larger sample.",
+          "evidence": "The draft says the shape condition becomes “a normal population or n ≥ 30.” As a standard-statistics qualification, write “a normal population, or a sufficiently large sample—generally n ≥ 30, with population skewness and outliers considered.” The supplied general CED convention also mentions a skewness-and-outlier check for means."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The decision column does not define “small” relative to the chosen significance level. A numerically small p-value does not automatically warrant rejecting H₀.",
+          "evidence": "The source what_to_understand field specifies rejection when the p-value is less than α. For example, p = 0.03 does not warrant rejection at α = 0.01. Label the rows “p-value < α” and “p-value ≥ α,” or explicitly define “small” relative to α."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

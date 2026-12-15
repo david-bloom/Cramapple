@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "3.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer stops after part (2), so it does not carry out step 3 and the parts do not correspond to all three steps.",
+          "evidence": "The calculations through χ² ≈ 1.19, df = 1, and p-value ≈ 0.28 are correct, but there is no part (3): the p-value is never compared with α, and no decision or contextual conclusion in terms of Hₐ is given. The worked setup also supplies neither α nor sufficient population/variable context for that conclusion. Add those details and a non-definitive part (3), or realign the steps with the narrower worked question."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; WORKED point-attaining answer",
+          "issue": "Both source fields incorrectly describe 10 as a large-counts threshold for proportion and mean procedures; the CED 3.14–3.15 parenthetical repeats this error.",
+          "evidence": "The 10-count checks apply to proportion procedures, using the procedure-appropriate p̂, p₀, or pooled p̂. Mean procedures use t and the stated shape/sample-size criteria, not a 10-count success/failure check. The draft's mechanism table and Link correctly avoid the source error and should not be penalized for correcting it."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

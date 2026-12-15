@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.14",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The procedure for carrying out the test omits the randomization and applicable 10% conditions. Passing the expected-counts check alone does not establish that chi-square inference is justified.",
+          "evidence": "Step 1 checks only expected counts before proceeding to calculation and inference. The reference conditions require random sampling or randomized assignment and, when sampling without replacement, the 10% condition. Add these checks, or explicitly state that they have already been verified."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion is a generic template rather than a conclusion in context, despite being labeled full credit.",
+          "evidence": "“An association, or a difference in distributions, in the population or populations” identifies neither the variables nor the actual population(s), and leaves the test's alternative unresolved. Supply a study context and conclude about its specific association or distributions and population(s). The numerical table alone does not supply that context."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.15 core_idea and WORKED point-attaining answer; CED excerpt 3.14–3.15",
+          "issue": "Correct the source statements that assign a large-counts threshold of 10 to mean procedures. The draft correctly avoids repeating this source error.",
+          "evidence": "The source refers to “large-counts conditions for proportion and mean procedures” and a “10-count threshold ... for proportions and means.” Mean procedures instead use the relevant normality/sample-size/skewness-and-outlier conditions, not success/failure counts of at least 10."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

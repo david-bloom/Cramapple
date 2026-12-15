@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.4 core_idea",
+          "issue": "The source's endpoint wording—probability 0 means an event \"never happens\" and probability 1 means it is \"certain\"—is too absolute if read as a general statistics rule. This is a source-field suggestion, not a defect in the draft, which does not repeat the claim.",
+          "evidence": "For a continuous random variable such as X ~ N(0, 1), P(X = 0) = 0 even though 0 is a possible value. Similarly, an event can have probability 1 without being logically certain. Restrict the statement to finite sample spaces or use the safe direction: impossible events have probability 0, and certain events have probability 1."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}
