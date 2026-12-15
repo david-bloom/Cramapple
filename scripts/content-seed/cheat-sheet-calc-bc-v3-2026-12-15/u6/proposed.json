@@ -1,0 +1,101 @@
+{
+ "6.1": {
+  "title": "Exploring Accumulations of Change",
+  "core_idea": "- The area between a rate graph and the t-axis over [a, b] is the accumulated change in the amount over [a, b].\n- Area below the axis counts as negative change.\n- Units: rate units × time units, e.g. (L/min) × min = L.",
+  "what_students_need_to_understand": "| Given | What it tells you |\n| Rate r(t) at one instant | How fast the amount changes then, not how much it changed |\n| Signed area between r and the t-axis over [a, b] | How much the amount changed over [a, b] |\n| r(t) > 0 or r(t) < 0 | The amount is rising or falling |",
+  "how_this_becomes_points": "1. Name the rate, its units, and the interval.\n2. Find the area between the rate graph and the axis over that interval, counting area below the axis as negative.\n3. State the result as the change in the amount over the interval, with units.",
+  "common_point_loss": "Weak: “The tank gained about 40 gallons,” with no work shown. It skips steps 1 and 2: it never names r(t) or the interval [0, 5], and never shows the accumulation, so the 40 has no visible source.",
+  "answer_move": "Full credit: Water flows in at r(t) = 3 + 2t gallons per minute. (1) The rate r(t) is accumulated over [0, 5] minutes. (2) ∫ from 0 to 5 of (3 + 2t) dt is a trapezoid under the line: 5 × (3 + 13)/2 = 40. (3) 40 gallons of water flowed into the tank from t = 0 to t = 5 minutes.",
+  "practice_bridge": "6.2 approximates this area with rectangles when the rate is given only as a table."
+ },
+ "6.2": {
+  "title": "Approximating Areas with Riemann Sums",
+  "core_idea": "- Left, right or midpoint sum: each rectangle's height is f at the left end, right end or midpoint of its subinterval.\n- Trapezoidal sum: each piece is width × (left value + right value)/2.\n- Each width is that subinterval's own length; table data may have unequal widths.",
+  "what_students_need_to_understand": "If f is increasing or decreasing on the whole interval:\n\n| f on the interval | Left sum | Right sum |\n| Increasing | Underestimate | Overestimate |\n| Decreasing | Overestimate | Underestimate |",
+  "how_this_becomes_points": "1. Read each subinterval's width from the given endpoints; do not assume equal widths.\n2. Take each height from the method asked for (left, right, midpoint, or trapezoid average).\n3. Write each width × height product, add them, and attach units.",
+  "common_point_loss": "Weak: A right sum for v(t) at t = 0, 2, 5, 9 reported as one final number, with no breakdown. It skips steps 1 and 3: the unequal widths 2, 3, 4 and the width × height products are never shown.",
+  "answer_move": "Full credit: v(t) is given at t = 0, 2, 5, 9. (1) Widths: 2 − 0 = 2, 5 − 2 = 3, 9 − 5 = 4. (2) Right-endpoint heights: v(2), v(5), v(9). (3) Right sum = 2·v(2) + 3·v(5) + 4·v(9), with each product shown before adding, in v's units × time units.",
+  "practice_bridge": "Rate-in-context FRQs in Unit 8 (8.3) can ask for this kind of sum when the rate is given only as a table."
+ },
+ "6.3": {
+  "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+  "core_idea": "- ∫ from a to b of f(x) dx = lim (max Δxᵢ → 0) Σ f(xᵢ*)Δxᵢ; either form can be rewritten as the other.\n- With n equal widths: Δx = (b − a)/n and right endpoints xᵢ = a + iΔx.\n- A definite integral is a number (an accumulation), not a family of antiderivatives.",
+  "what_students_need_to_understand": "Match each piece of a right-endpoint sum to the integral:\n\n| In the sum | In the integral |\n| Δx = (b − a)/n | dx, and the interval length b − a |\n| xᵢ = a + iΔx | x, starting at the lower limit a |\n| f(xᵢ) | The integrand f(x) |\n| lim n → ∞ of Σ | ∫ from a to b |",
+  "how_this_becomes_points": "1. Match the pieces: integrand f(x) to f(xᵢ), variable x, limits a and b to the start a and Δx = (b − a)/n.\n2. Write the other form: ∫ from a to b of f(x) dx = lim Σ f(xᵢ*)Δxᵢ, a single number.\n3. Evaluate only by a justified route: areas, the limit, or F(b) − F(a) with F′ = f.",
+  "common_point_loss": "Weak: “∫ from 2 to 7 of g(x) dx asks for g(7) − g(2).” It skips step 2 and breaks step 3: g(7) − g(2) uses g itself, not an antiderivative of g, and the notation's claim (a limit of sums of g over [2, 7]) is never stated.",
+  "answer_move": "Full credit: ∫ from 2 to 7 of g(x) dx. (1) Integrand g(x), variable x, limits a = 2 and b = 7. (2) It equals lim (max Δxᵢ → 0) Σ g(xᵢ*)Δxᵢ over [2, 7]: the accumulation of g, a number. (3) g(7) − g(2) is not that number; evaluating needs G(7) − G(2) with G′ = g.",
+  "practice_bridge": "6.7 evaluates the integral written here exactly, turning a limit of sums into F(b) − F(a)."
+ },
+ "6.4": {
+  "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+  "core_idea": "- If f is continuous and F(x) = ∫ from a to x of f(t) dt, then F′(x) = f(x).\n- Variable upper limit g(x): d/dx ∫ from a to g(x) of f(t) dt = f(g(x))·g′(x) (chain rule).\n- F(a) = 0.",
+  "what_students_need_to_understand": "The limits decide the derivative (f continuous):\n\n| Function of x | Its derivative |\n| ∫ from a to x of f(t) dt | f(x) |\n| ∫ from a to x² of f(t) dt | f(x²)·2x |\n| ∫ from x to a of f(t) dt | −f(x) |",
+  "how_this_becomes_points": "1. Write the general statement g′(x) = f(x) for the accumulation function, times the chain-rule factor if the upper limit is a function of x rather than x.\n2. Substitute the requested x-value as a separate step after that statement.",
+  "common_point_loss": "Weak: “g′(8) = f(8) − f(6) = 5.” It skips step 1: g′(x) = f(x) is never stated, and f(8) − f(6) is a difference of f-values, not g′(8). The value can match, yet the FTC statement is missing.",
+  "answer_move": "Full credit: g(x) = ∫ from 3 to x of f(t) dt; find g′(8). (1) By the Fundamental Theorem of Calculus, g′(x) = f(x). (2) g′(8) = f(8) = 5.",
+  "practice_bridge": "6.5 uses F′ = f to read where F increases, has extrema and changes concavity straight from a graph of f."
+ },
+ "6.5": {
+  "title": "Interpreting the Behavior of Accumulation Functions",
+  "core_idea": "- For F(x) = ∫ from a to x of f(t) dt with f continuous: F′ = f, and F″ = f′ where f is differentiable.\n- So the given graph of f is the graph of F′: F's behavior comes from f's sign and f's slope.",
+  "what_students_need_to_understand": "| On the graph of f | Conclusion about F |\n| f > 0 (or f < 0) | F increasing (or decreasing) |\n| f changes + to − at c | F has a relative max at c |\n| f changes − to + at c | F has a relative min at c |\n| f increasing (or decreasing) | F concave up (or down) |\n| f changes from increasing to decreasing, or the reverse | F has an inflection point |",
+  "how_this_becomes_points": "1. State the link F′(x) = f(x).\n2. Read the sign of f, or its slope for concavity, on the interval or at the x-value asked.\n3. Conclude about F, naming f as the reason.",
+  "common_point_loss": "Weak: “F is decreasing on (2, 5) because f is decreasing there.” It breaks step 2: F rises or falls with the sign of f, not its slope; f > 0 on (2, 5).",
+  "answer_move": "Full credit: F(x) = ∫ from 0 to x of f(t) dt; f(x) > 0 and f is decreasing on (2, 5). (1) F′(x) = f(x). (2) On (2, 5), f(x) > 0 while f is decreasing. (3) F is increasing on (2, 5) because F′ = f > 0 there, and concave down there because F′ = f is decreasing.",
+  "practice_bridge": "8.3 applies the same F′ = f reading to amounts in context, such as when a tank holds the most water."
+ },
+ "6.6": {
+  "title": "Applying Properties of Definite Integrals",
+  "core_idea": "- ∫ from a to b of f + ∫ from b to c of f = ∫ from a to c of f.\n- ∫ from b to a of f = −∫ from a to b of f, and ∫ from a to a of f = 0.\n- ∫(kf + g) = k∫f + ∫g over the same limits.\n- If f ≤ 0 on [a, b], ∫ from a to b of f = −(area between f and the axis).",
+  "what_students_need_to_understand": "From a graph made of known shapes, with a < b:\n\n| You need | Rewrite it as |\n| ∫ from b to a of f, from areas on [a, b] | −(area above − area below) |\n| ∫ across a sign change of f | Area above − area below |\n| ∫ from a to b of (3f(x) + 2) dx | 3∫ from a to b of f + 2(b − a) |",
+  "how_this_becomes_points": "1. Write the requested integral in terms of the given integrals or areas, naming the property used (additivity, reversal, constant multiple).\n2. Give each piece its sign: for a < b, area below the axis counts as negative; reversing the limits flips the sign.\n3. Combine the pieces into one value.",
+  "common_point_loss": "Weak: “∫ from 4 to 1 of f(x) dx = 8 − 3 = 5.” It breaks step 1: 8 − 3 is ∫ from 4 to 6 of f by additivity, not the integral asked for; the reversal property is never used.",
+  "answer_move": "Full credit: ∫ from 1 to 6 of f(x) dx = 8 and ∫ from 1 to 4 of f(x) dx = 3; find ∫ from 4 to 1 of f(x) dx. (1) By reversal, ∫ from 4 to 1 of f = −∫ from 1 to 4 of f. (2) The given piece is 3, so the reversed integral takes −3. (3) ∫ from 4 to 1 of f(x) dx = −3.",
+  "practice_bridge": "An accumulation function F(x) = ∫ from a to x of f(t) dt from a graph (6.4, 6.5) is evaluated this way, including at x < a."
+ },
+ "6.7": {
+  "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+  "core_idea": "- If f is continuous on [a, b] and F′ = f, then ∫ from a to b of f(x) dx = F(b) − F(a).\n- Any antiderivative works: the + C cancels.\n- The result is a net (signed) change, so it can be negative.",
+  "what_students_need_to_understand": "When the integrand is a rate r(t) of an amount A(t):\n\n| Expression | Meaning |\n| ∫ from a to b of r(t) dt | Net change in A from t = a to t = b, in A's units |\n| A(a) + ∫ from a to b of r(t) dt | The amount A(b) |\n| A negative integral | A net decrease |",
+  "how_this_becomes_points": "1. Find an antiderivative F of the integrand (check that F′ is the integrand).\n2. Compute F(b) − F(a): upper limit minus lower limit.\n3. If the integrand is a rate, state the result as a change with units.",
+  "common_point_loss": "Weak: “F(0) − F(6) = 0 − (−6) = 6, a positive distance.” It breaks step 2: it subtracts lower minus upper, so the sign is wrong.",
+  "answer_move": "Full credit: A particle has velocity v(t) = t − 4 on [0, 6]; find its displacement. (1) F(t) = t²/2 − 4t, since F′(t) = t − 4. (2) F(6) − F(0) = (18 − 24) − 0 = −6. (3) The displacement is −6: the particle ends 6 units to the left of where it started.",
+  "practice_bridge": "8.1 divides this result by b − a for average value, and 8.2 uses it to get displacement from velocity."
+ },
+ "6.8": {
+  "title": "Finding Antiderivatives and Indefinite Integrals",
+  "core_idea": "- ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1; ∫ x⁻¹ dx = ln|x| + C.\n- ∫ eˣ dx = eˣ + C; ∫ cos x dx = sin x + C; ∫ sin x dx = −cos x + C; ∫ sec²x dx = tan x + C.\n- An indefinite integral is a family of functions: always write + C.",
+  "what_students_need_to_understand": "Rewrite as powers before using the power rule:\n\n| Integrand | Rewrite | Antiderivative |\n| √x | x^(1/2) | (2/3)x^(3/2) + C |\n| 1/x³ | x⁻³ | −1/(2x²) + C |\n| (x³ + 1)/x² | x + x⁻² | x²/2 − x⁻¹ + C |",
+  "how_this_becomes_points": "1. Rewrite the integrand as basic forms if needed (powers, eˣ, sin, cos, sec²) and reverse each derivative rule term by term.\n2. Check by differentiating: the result must give back the integrand.\n3. With no limits given, add + C for the whole family.",
+  "common_point_loss": "Weak: “∫ 6x² dx = 2x³, since d/dx(2x³) = 6x².” It breaks step 3: with no + C it names one antiderivative, not the family.",
+  "answer_move": "Full credit: ∫ 6x² dx. (1) Power rule reversed: 6 · x³/3 = 2x³. (2) Check: d/dx(2x³) = 6x². (3) No limits are given, so ∫ 6x² dx = 2x³ + C.",
+  "practice_bridge": "7.6 integrates both sides of a separable differential equation with these rules; 7.7 then uses an initial condition to find C."
+ },
+ "6.9": {
+  "title": "Integrating Using Substitution",
+  "core_idea": "- ∫ f(g(x))·g′(x) dx = ∫ f(u) du, with u = g(x) and du = g′(x) dx.\n- A constant factor missing from du is fixed by dividing, e.g. x dx = (1/2) du when u = x² + 1.\n- Definite integral: change the limits to g(a) and g(b), or return to x before evaluating.",
+  "what_students_need_to_understand": "Choose u as the inside function whose derivative is a factor, up to a constant:\n\n| Integrand | u | du |\n| x(x² + 1)⁵ | x² + 1 | 2x dx |\n| cos x · e^(sin x) | sin x | cos x dx |\n| sin(3x) | 3x | 3 dx |",
+  "how_this_becomes_points": "1. Choose u and compute du.\n2. Rewrite every x and dx in terms of u; for a definite integral, change the limits to u-values.\n3. Integrate in u, then write the answer in x or evaluate at the u-limits.",
+  "common_point_loss": "Weak: “u = x² + 1, du = 2x dx,” then the u-integral is evaluated from 0 to 2. It breaks step 2: the limits were not changed; x = 0 and x = 2 give u = 1 and u = 5.",
+  "answer_move": "Full credit: ∫ from 0 to 2 of x√(x² + 1) dx. (1) u = x² + 1, du = 2x dx, so x dx = (1/2) du. (2) x = 0 gives u = 1 and x = 2 gives u = 5: ∫ from 1 to 5 of (1/2)√u du. (3) (1/3)u^(3/2) from 1 to 5 = (5√5 − 1)/3 ≈ 3.393.",
+  "practice_bridge": "Separable differential equations in 7.6 often need a substitution to integrate one side."
+ },
+ "6.10": {
+  "title": "Integrating Functions Using Long Division and Completing the Square",
+  "core_idea": "- Rational integrand with numerator degree ≥ denominator degree: divide first.\n- Constant numerator over a quadratic with no real roots: complete the square to reach ∫ du/(u² + a²) = (1/a) arctan(u/a) + C.\n- Proper fraction whose denominator factors into distinct linear factors: linear partial fractions (6.12).",
+  "what_students_need_to_understand": "Pick the rewrite from the shape of the fraction:\n\n| Fraction | Rewrite first |\n| Numerator degree ≥ denominator degree | Long division |\n| Constant over x² + bx + c with no real roots | Complete the square |\n| Numerator is a constant multiple of the denominator's derivative | None: substitute (6.9) |",
+  "how_this_becomes_points": "1. Compare degrees and the denominator's form to choose the rewrite.\n2. Rewrite: divide, or complete the square.\n3. Integrate each piece with a basic rule or substitution.",
+  "common_point_loss": "Weak: For ∫ (x² + 1)/(x² + 4) dx, “u = x² + 4,” then the work stalls because du = 2x dx does not match the numerator. It skips step 1: equal degrees call for long division first.",
+  "answer_move": "Full credit: ∫ (x² + 1)/(x² + 4) dx. (1) Degree 2 ≥ degree 2, so divide. (2) (x² + 1)/(x² + 4) = 1 − 3/(x² + 4). (3) ∫ 1 dx − 3∫ dx/(x² + 2²) = x − (3/2) arctan(x/2) + C.",
+  "practice_bridge": "6.14 decides when this rewrite is the right move among all the BC techniques, including parts (6.11) and partial fractions (6.12)."
+ },
+ "6.14": {
+  "title": "Selecting Techniques for Antidifferentiation",
+  "core_idea": "- Techniques: basic reverse rules (6.8), substitution (6.9), long division or completing the square (6.10), integration by parts (6.11), linear partial fractions (6.12).\n- Partial fractions are tested only for linear, nonrepeating factors: not repeated linear factors or irreducible quadratic factors.",
+  "what_students_need_to_understand": "| Structure | Technique |\n| Sum of powers, eˣ, sin, cos, sec² | Basic rules |\n| f(g(x)) times a constant multiple of g′(x) | Substitution |\n| Fraction, numerator degree ≥ denominator degree | Divide first |\n| Constant over a quadratic with no real roots | Complete the square |\n| Proper fraction, distinct linear factors below | Partial fractions |\n| Polynomial times eˣ, sin or cos | Parts, u = polynomial |",
+  "how_this_becomes_points": "1. Classify the integrand by its structure.\n2. Apply that technique; if the result is still not a basic form, classify again.\n3. Check the antiderivative by differentiating it.",
+  "common_point_loss": "Weak: For ∫ x cos x dx, “u = cos x, du = −sin x dx,” which does not match, so the attempt stalls and another technique is tried. It skips step 1: x cos x is a product of unrelated factors, not a composite, so it calls for parts from the start.",
+  "answer_move": "Full credit: ∫ x cos x dx. (1) A polynomial times a trig function: integration by parts, u = x, dv = cos x dx. (2) du = dx, v = sin x: x sin x − ∫ sin x dx = x sin x + cos x + C. (3) Check: d/dx gives sin x + x cos x − sin x = x cos x.",
+  "practice_bridge": "Every later integral, from separable equations (7.6) and improper integrals (6.13) to area, volume and arc length (8.4 to 8.13), starts with this classification."
+ }
+}

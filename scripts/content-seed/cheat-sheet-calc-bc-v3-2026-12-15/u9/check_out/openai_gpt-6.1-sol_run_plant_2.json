@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "9.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The product-rule derivative has the wrong sign, making both the derivative formula and its evaluated value incorrect.",
+          "evidence": "For x(θ) = 2 sin θ cos θ, dx/dθ = 2cos²θ − 2sin²θ = 2cos(2θ), not 2cos²θ + 2sin²θ = 2. At θ = π/6, dx/dθ = 1, not 2. The conclusion that x is increasing there remains correct. This added calculation is checked as standard calculus; it is not supplied by the source worked example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The polar-area formula omits the factor ½.",
+          "evidence": "The correct formula is Area = ½ ∫ from α to β r(θ)² dθ when the interval traces the region once. The source explicitly requires the one-half factor, as do this draft's mechanism, steps, and worked answer."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The statement that the bounds are where the two curves meet is too general. Bounds must come from the actual region and its tracing, and may require pole angles or other boundary angles.",
+          "evidence": "For example, the overlap of the regions inside r = sin θ and r = cos θ requires intervals [0, π/4] and [π/4, π/2]. The endpoint rays θ = 0 and θ = π/2 are needed because of tracing through the pole, not because the two radius functions agree there. This qualification follows from standard polar geometry."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The bounds rule overgeneralizes solving R(θ) = r(θ). That equation finds same-angle, equal-radius intersections, but does not necessarily find every geometric intersection or every integration bound.",
+          "evidence": "Polar points have nonunique representations, and curves can pass through the pole at different θ-values. For r = sin θ and r = cos θ, equality gives θ = π/4 on [0, π/2], but the curves also meet at the pole, reached at θ = 0 on the first curve and θ = π/2 on the second. State that students should solve the equality where applicable, check the pole and tracing, and choose bounds from the specified region. This is a standard-calculus qualification to the source's abbreviated intersection guidance."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The sign relationship is reversed. Where dx/dt < 0, the second derivative has the opposite sign from d/dt(dy/dx), not the same sign.",
+          "evidence": "Standard calculus check of this added claim: dividing by a negative dx/dt reverses the numerator's sign. Replace 'same sign' with 'opposite sign'."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: CED EXCERPT, Topics 9.1–9.2",
+          "issue": "The source's displayed inequality involving d/dx(dy/dx) is mathematically incorrect as written; the draft correctly avoids repeating it.",
+          "evidence": "By definition, d²y/dx² = d/dx(dy/dx). The intended warning is that d²y/dx² is not generally d/dt(dy/dx); the latter must be divided by dx/dt where dx/dt ≠ 0."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The decimal approximation is incorrect. Replace 1.540 with 1.440.",
+          "evidence": "The added illustrative example was checked as standard calculus: the integral and exact value (13√13 − 8)/27 are correct, but that value is approximately 1.439709873, which rounds to 1.440."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
