@@ -54,3 +54,7 @@ TOTAL words 1209 -> 1422 (+18%), WARN 7, PROBLEMS 0. Per topic: 5.1 212 -> 268; 
 
 ## Gateway cost
 About $1.12 across run and recheck1 to recheck4.
+
+## Parent pass (parent1, gpt-6.1-sol over all topics) and fix
+- 5.4 defect: "d = distance between the axes" did not say the reference axis passes through the center of mass. Now: "Among parallel axes, I is smallest through the center of mass; parallel axis: I′ = I_cm + Md², d = distance from the center-of-mass axis." (348 characters.)
+- parentfix1 "5.4": clean on gpt-6.1-sol and kimi-k3.1-pro.

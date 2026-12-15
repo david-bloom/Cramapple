@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; SCORE steps; SCORE full credit",
+          "issue": "Specify once that I is the rotational inertia about the center-of-mass axis. The kinetic-energy formula is correct with that interpretation; explicitly identifying the axis would help prevent students from inserting the inertia about the contact point and double-counting translational energy.",
+          "evidence": "The draft uses K_total = ½mv_cm² + ½Iω² without defining the axis for I. The CED specifies rotational kinetic energy about the center of mass plus translational kinetic energy of the center of mass. This is a standard-physics notation clarification, not an incorrect formula."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.5 — answer_move",
+          "issue": "Correct the source's restriction of the total kinetic-energy formula to rolling without slipping. Only the constraint v_cm = rω requires that condition; the translational-plus-rotational energy decomposition also applies to a slipping rigid body. The draft correctly avoids reproducing this source error.",
+          "evidence": "The source says to use “v_cm = r omega and K = 1/2 mv_cm^2 + 1/2 I omega^2 only when that condition applies.” Standard rigid-body mechanics, also reflected in CED 6.1, permits the energy decomposition during slipping when I is taken about the center of mass."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

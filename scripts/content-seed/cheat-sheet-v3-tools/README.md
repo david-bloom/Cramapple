@@ -28,7 +28,7 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | `ap_biology` | 60 | 1-8 | Not started |
 | `ap_precalculus` | 58 | 1-4 | Not started |
 | `ap_statistics` | 55 | 1-5 | Drafted and checked (2026-12-15), not applied |
-| `ap_physics_1` | 43 | 1-8 | Not started |
+| `ap_physics_1` | 43 | 1-8 | Drafted and checked (2026-12-15), not applied |
 | `ap_physics_2` | 46 | 9-15 | Not started (no `quick_take` in Production; v3 retires it anyway) |
 | `ap_physics_c_mechanics` | 41 | 1-7 | Not started (no `quick_take`) |
 | `ap_physics_c_em` | 17 | 8, 9, 10, 12 | Not started (no `quick_take`; Units 11 and 13 have no published topics) |

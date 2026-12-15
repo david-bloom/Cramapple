@@ -180,7 +180,7 @@ Weak: “The student is right: if kinetic energy is lost, momentum must be lost 
 **Score: Full credit**
 
 ```
-Full credit: (1) The track is nearly frictionless, so external impulse is negligible: total momentum of the two-cart system is conserved, and it gives the shared final velocity. (2) The carts stick, so the collision is perfectly inelastic: some KE is transformed into other forms, and total KE decreases. (3) So KE conservation cannot be used here, and the KE loss does not mean momentum was lost.
+Full credit: (1) On the nearly frictionless track, treat the net external impulse during the collision as negligible: total momentum of the two-cart system is conserved, and it gives the shared final velocity. (2) The carts stick, so the collision is perfectly inelastic: some KE is transformed into other forms, and total KE decreases. (3) So KE conservation cannot be used here, and the KE loss does not mean momentum was lost.
 ```
 
 **Link**

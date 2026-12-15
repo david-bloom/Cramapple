@@ -155,7 +155,7 @@ Full credit: (1) Axis at the hinge; the force acts at distance r, and its line o
 
 ```
 - Point mass: I = mr²; several masses: I = Σmᵢrᵢ², each r from the axis.
-- In a given plane, I is smallest when the axis passes through the center of mass; parallel axis: I′ = I_cm + Md², d = distance between the axes.
+- Among parallel axes, I is smallest through the center of mass; parallel axis: I′ = I_cm + Md², d = distance from the center-of-mass axis.
 - Not tested: calculating I for more than five objects or outside a 2-D arrangement; extended-object I values are provided on the exam.
 ```
 

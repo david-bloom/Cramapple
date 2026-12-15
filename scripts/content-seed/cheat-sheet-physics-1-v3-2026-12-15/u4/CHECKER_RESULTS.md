@@ -53,3 +53,7 @@ None. Subscripts were written in words (final/initial momentum, cart A/cart B) t
 
 ## Gateway cost
 About $0.61 across 12 calls: run $0.37, recheck1 $0.18, recheck2 $0.06.
+
+## Parent pass (parent1, gpt-6.1-sol over all topics) and fix
+- 4.4 defect: Full credit said a nearly frictionless track makes external impulse negligible, as a consequence. Now: "On the nearly frictionless track, treat the net external impulse during the collision as negligible".
+- parentfix1 "4.4": clean on gpt-6.1-sol and kimi-k3.1-pro.
