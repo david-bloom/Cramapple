@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "3.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that a larger χ² gives a smaller p-value needs the condition that degrees of freedom are held fixed.",
+          "evidence": "Chi-square p-values depend on both the statistic and df. The stated relationship is correct within a fixed chi-square distribution, not necessarily across distributions with different df. This qualification is standard statistics."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer completes steps 1 and 2 but never demonstrates step 3, despite being presented as the full-credit rendering of those steps.",
+          "evidence": "Step 3 requires comparing the p-value with α and concluding in context in terms of Hₐ. The answer stops at p-value ≈ 0.28. The supplied worked question provides neither α nor population context, so either extend the question and answer or narrow the advertised steps to the task actually demonstrated. The expected counts, χ² ≈ 1.19, df = 1, and p-value ≈ 0.28 are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Specify which counts the proportion procedures check, rather than leaving 'each count' undefined.",
+          "evidence": "Intervals use counts calculated with the relevant sample p-hat; one-proportion tests use p₀; two-proportion tests use the pooled p-hat. Naming these would prevent students from interpreting the table as an instruction to check observed counts for every proportion procedure."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; WORKED point-attaining answer; CED excerpt",
+          "issue": "The supplied sources incorrectly associate mean procedures with a large-counts threshold of 10. The draft appropriately avoids repeating that error.",
+          "evidence": "The source core_idea and worked answer refer to a 10-count threshold for 'proportion and mean procedures'; the chi-square CED excerpt similarly says 'proportions/means.' Mean procedures instead use a normality/sample-size and skewness/outlier assessment, not a requirement of 10 successes and failures."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

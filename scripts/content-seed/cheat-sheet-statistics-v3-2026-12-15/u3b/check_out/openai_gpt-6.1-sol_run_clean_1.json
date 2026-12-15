@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "3.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The pooled standard error is incorrectly rounded: it should be approximately 0.0941, not 0.0942. The reported z statistic, p-value and decision remain correct at their displayed precision.",
+          "evidence": "Using the exact pooled proportion, SE = √[(45/110)(65/110)(1/60 + 1/50)] ≈ 0.0941469. Using the displayed 0.409 and 0.591 also rounds to 0.0941."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The procedure checks large counts but omits randomization, independence and the applicable 10% conditions before drawing an inferential conclusion. State these checks, or explicitly limit the worked example by assuming those conditions have already been verified.",
+          "evidence": "SOURCE 3.12 reference entries and the CED's general condition-checking convention require independent random samples or a randomized experiment, plus the 10% checks when sampling without replacement. The numerical example supplies no information establishing those conditions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.13 — WORKED point-attaining answer",
+          "issue": "Correct the source's pooled-SE rounding as well; the draft inherited this numerical error.",
+          "evidence": "The source reports SE ≈ 0.0942, whereas its displayed expression evaluates to approximately 0.0941437, which rounds to 0.0941."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.14",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

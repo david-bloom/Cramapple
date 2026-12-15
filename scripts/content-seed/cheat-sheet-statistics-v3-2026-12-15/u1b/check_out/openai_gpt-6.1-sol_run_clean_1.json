@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 makes equal-length labels an unconditional requirement. Equal-length labels are useful when reading fixed-width groups of random digits, but are unnecessary when a random-number generator directly selects integers. Require unique labels; specify equal length only for the random-digit implementation.",
+          "evidence": "This is a standard-statistics implementation distinction. The source's steps require a number range, repeat handling, and number-to-individual mapping, not universally equal-length labels. Labels 1 through 30 with uniformly generated integers from 1 through 30 produce the same valid sample as labels 01 through 30."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Random assignment balances extraneous variables” sounds guaranteed. Random assignment tends to balance extraneous variables; appreciable chance imbalances can remain, especially with small groups. Add “tends to” or “approximately.”",
+          "evidence": "The source's reference entry 'Purpose of random assignment' describes groups as similar as possible and distributions as approximately the same. The draft loses that qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link assigns two-sample procedures to completely randomized designs without limiting the statement to two treatment groups. Completely randomized designs can have more than two groups, which a single two-sample procedure does not analyze collectively.",
+          "evidence": "This is a standard-statistics condition on the added link. The source's definition of a completely randomized design does not restrict the number of treatments. Revise to 'two-sample procedures for completely randomized designs with two independent treatment groups; paired procedures on differences for matched pairs.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
