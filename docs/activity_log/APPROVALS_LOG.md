@@ -4,6 +4,8 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0293 (2026-12-14): turn post-grade coaching on in Production for all students, questions and subjects; supersedes DECISION-0141's seven-subject slice scope
+- APPROVAL-0292 (2026-12-14): move the coaching backend (`coach-attempt`, `coaching_deliveries`, question-report resolution columns) to Production, switched off
 - APPROVAL-0291 (2026-11-30): publish the outdated-claims cleanup to cramapple.com
 - APPROVAL-0290 (2026-11-30): publish the corrected parent-voiced homepage and related marketing changes to cramapple.com
 - APPROVAL-0289 (2026-11-29): build the parent purchase design in Development only (code, unmerged PRs, Development Supabase, Stripe test mode); nothing in Production
@@ -240,6 +242,22 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0293 — Turn coaching on in Production for all students, questions and subjects
+
+- **Date:** 2026-12-14.
+- **Approved by:** David Bloom (Product Owner). First relayed by the coordinating session `local_a7820a1b-e807-43d1-b6dd-fa0c86e26bd0` ("turn on coaching for all questions and subjects"), then given directly in the recording session: "turn it on for all students, questions and subjects".
+- **Ruling:** this supersedes the seven-subject slice scope in `DECISION-0141` and the per-slice safety-gate sequence in the coaching plan. All ten served AP subjects, MCQ and FRQ, for every student with access. There is no control group, as `DECISION-0141` already ruled.
+- **Covers:** setting Production secret `COACHING_ACTIVE_SLICES` to all 20 `subject:type` pairs (done 2026-12-14); code PR #705 adding `ap-physics-2`, `ap-physics-c-em` and `ap-physics-c-mechanics` to `COACHING_SUBJECT_KEYS`, plus redeploying `coach-attempt` after it merges; one smoke test in Production with a test or admin account.
+- **Guards kept on purpose (not lifted by this approval):** MCQ explanations under 60 characters; zero-point and full-score FRQs; FRQ criteria that do not match the student's answer; open question reports; access checks; and the 3.3-second deadline. Attempts these guards catch get no coaching.
+- **Does not cover:** accepting or publishing the Lovable app draft `drft_01m9rrrm9gecnt8gbkn57gbrcp`, without which the live page never calls `coach-attempt`. A spending cap is also not covered: `OPENAI_DAILY_CAP_USD` exists but `coach-attempt` does not read it.
+
+## APPROVAL-0292 — Move the coaching backend to Production, switched off
+
+- **Date:** 2026-12-14.
+- **Approved by:** David Bloom (Product Owner), directly in the recording session: "I approve moving this to production", after PRs #701 and #702 merged to `main` (`f994a278`) and the session reported that Production had nothing deployed yet.
+- **Covers:** applying `20261213224822_coaching_deliveries.sql` and `20261213233319_question_issue_report_resolution.sql` to Production `pcntajvbdfqhbeewmdry`, and deploying `coach-attempt` from `main` at `f994a278` (verify_jwt on).
+- **Left as is (read as outside this approval):** `COACHING_ACTIVE_SLICES` stays unset, so the endpoint returns `none` for every request and no student text reaches a model; the Lovable app draft `drft_01m9rrrm9gecnt8gbkn57gbrcp` is not accepted or published; TASK-0080 rollout is not started. Each of these needs its own go-ahead.
 
 ## APPROVAL-0291 — Publish the outdated-claims cleanup
 
