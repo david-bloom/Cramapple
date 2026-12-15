@@ -47,3 +47,6 @@ None. Word totals from validate.py: 1207 → 1551 (+29%), PROBLEMS 0.
 
 ## Gateway cost
 About $1.01 in total, summed from the printed per-call costs: gpt about $0.22, kimi about $0.80. NO JSON calls printed no cost.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 4.1-4.6 found no draft defects; its only note is the 4.6 worked example's "cyclin-CDK activity detects DNA damage" (a source defect the draft avoids). Final words 1207 -> 1551 (+29%).

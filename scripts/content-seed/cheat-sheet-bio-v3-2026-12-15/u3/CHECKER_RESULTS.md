@@ -66,3 +66,8 @@ About $1.28 across all calls (sum of the script's cost lines; the two NO JSON Ki
 - 3.3 wsu bullet 3: "this energy-coupling logic is evidence of the pathways' common ancestry". The evidence is the conservation of the pathways across domains (EK 3.3.B.1), not the coupling logic.
 - 3.2 core bullet 2 and the Reference convention "Temperature and pH outside the optimum range" state that any departure from the optimum disrupts hydrogen bonds (core: "denaturation"). Below-optimum temperature mainly slows collisions. The draft hedges this as "can disrupt". The wording follows the CED paraphrase, so this is minor.
 - 3.4 worked example (point-attaining answer, minor): "ATP and NADPH diffuse into the stroma". Both are produced on the stromal side of the thylakoid membrane. The draft says "supply ... the Calvin cycle in the stroma".
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 3.1-3.5 found one draft defect:
+- **3.1 Link:** said temperature, pH and inhibitors "lower activity by altering enzyme structure". Now: "3.2 explains how temperature and pH change activity (collision rate, or shape outside the optimum) and how inhibitors bind the active or an allosteric site."
+- Recheck: clean on both models (`parentfix1`). The 3.3 energy-input-must-exceed-loss line follows the CED and its Reference entry; GPT noted it as a source-level simplification. Final words 1057 -> 1232 (+17%).

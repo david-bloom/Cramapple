@@ -61,3 +61,9 @@ validate.py: WARN 0, PROBLEMS 0. Words 2039 → 2196 (+8%). The old total includ
 
 ## Gateway cost
 About $1.99 summed from the script lines. The one NO JSON call did not print a cost, so it is not included.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 2.1-2.10 found one draft defect, and the parent applied one suggestion:
+- **2.8:** Know and step 2 treated every pump as ATP-driven (the CED says metabolic energy, e.g. ATP). Now "ATP-driven pump such as Na⁺/K⁺" and "For an ATP-driven pump".
+- **2.2 (suggestion applied):** microvilli and cristae enlarge different membranes; the bullet now says so.
+- Rechecks: 2.2 and 2.8 clean on both models (`parentfix1`). Other items were source notes (nuclear envelope, concentration-only gradient, osmosis condition, ions need channel proteins). Final words 2039 -> 2206 (+8%).

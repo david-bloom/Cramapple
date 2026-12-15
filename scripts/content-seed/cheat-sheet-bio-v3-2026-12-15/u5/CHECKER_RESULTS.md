@@ -44,3 +44,8 @@ Sources are treated as truth. The published Unit 5 worked examples and Links are
 
 ## WARN lines and word totals
 No WARN lines. validate.py: 5.1 128 → 246, 5.2 124 → 246, 5.3 121 → 315, 5.4 124 → 290, 5.5 131 → 230; TOTAL 628 → 1327 (+111%), PROBLEMS: 0. The rise is expected: the published Unit 5 fields are one-clause placeholders, and Know now carries the CED's Essential Knowledge (Units 4 to 8 have no Reference entries).
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 5.1-5.5 found one draft defect:
+- **5.4 steps:** "1 : 2 : 1 phenotypes" lacked its cross condition. Now "1 : 2 : 1 phenotypes for Aa × Aa with incomplete dominance or codominance"; step 1 was shortened to stay under the 320-character cap.
+- Recheck: clean on both models (`parentfix1`). Kimi plants 5.1 and 5.3 were confirmed caught in `kimi_plant_rerun/`. Parent recomputed 5.3 (3/4 × 1/2 = 3/8) and 5.4 (χ² = 109,000/250 = 436; 170/1,000 = 17% recombinants). Final words 628 -> 1332 (+112%).

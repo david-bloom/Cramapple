@@ -57,3 +57,6 @@ None (validate.py: WARN 0, PROBLEMS 0).
 
 ## Word totals (validate.py)
 7.1 121 → 236; 7.2 128 → 243; 7.3 126 → 240; 7.4 114 → 260; 7.5 152 → 364; 7.6 126 → 223. TOTAL 767 → 1566 (+104%). The rise is expected: the published fields were one-clause placeholders, and the Score cards now hold concrete worked answers.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 7.1-7.6 found nothing. Parent recomputed 7.3 (2.0 -> 2.6 g = +30%), 7.4 (p 0.60 -> 0.30) and 7.5 (q = 0.40; expected 36/48/16; χ² = 5.44 + 3.00 + 0.25 = 8.69; df = 2 is right because the expected values come from a fixed past survey, not from the sample; sample p = 0.68). Final words 767 -> 1566 (+104%).

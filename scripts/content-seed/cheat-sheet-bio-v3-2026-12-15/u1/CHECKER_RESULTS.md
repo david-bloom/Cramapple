@@ -55,3 +55,6 @@ They treat the sources as truth. Derived or standard facts (the NEW items) are j
 
 ## WARN lines and totals
 validate.py: PROBLEMS 0, WARN 0. Words 1603 → 1669 (+4%).
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 1.1-1.7 found no draft defects; it raised source notes only (adhesion Reference entry, macromolecules-as-polymers, the 1.6 worked-example antiparallel cause, cis double bonds). Kimi plants 1.1 and 1.3 were confirmed caught in `kimi_plant_rerun/`. The open Kimi recheck4 finding on the 1.4 Link ("2.4 is Plasma Membranes") is rejected: 2.4 is Membrane Permeability and LO 2.4.B covers the cell wall; GPT passed the final text and Kimi passed the same Link in recheck2. Final words 1603 -> 1669 (+4%).

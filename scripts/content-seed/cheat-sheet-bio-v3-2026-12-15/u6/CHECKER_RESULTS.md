@@ -54,3 +54,8 @@ The checkers treat the sources and the CED excerpt as truth. They judge derived 
 
 ## Cost
 Gateway market cost from the script lines: about $1.67 in total (run $0.63, kimi rerun $0.29, rechecks $0.74). The two kimi NO JSON calls reported no cost.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 6.1-6.8 found one draft defect:
+- **6.6 step 1:** "State that the cells have the same genome" was unconditional. Now "For cells that share a genome, state that their DNA is the same."
+- Recheck: clean on both models (`parentfix1`). Kimi plants 6.4 and 6.5 were confirmed caught in `kimi_plant_rerun/`. Parent recomputed every sequence in 6.2, 6.3, 6.4 and 6.7 and the 6.1 base percentages. Final words 1044 -> 1909 (+83%).

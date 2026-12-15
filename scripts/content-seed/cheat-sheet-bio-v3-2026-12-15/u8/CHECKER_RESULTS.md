@@ -49,3 +49,8 @@ No WARN lines (rₘₐₓ is written in Unicode subscripts, so there is no under
 
 ## Cost
 Gateway cost from the script lines: about $1.44 in total (full run $0.79, rechecks $0.64). Kimi made up about 85% of it ($1.22). This is above the brief's guideline of about $0.10 per topic.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over 8.1-8.7 found one draft defect:
+- **8.2 Full credit:** stated the rabbit and fox declines as inevitable. Now "if food becomes limiting and other factors stay the same, the rabbit population is expected to decline, and then the fox population."
+- Recheck: clean on both models (`parentfix1`). Parent recomputed 8.3 (75 − 25 = 50/day; 0.1/day; 100/day) and 8.4 (50/yr, 18/yr). Final words 886 -> 1872 (+111%).
