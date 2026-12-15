@@ -1,0 +1,90 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 4,
+ "ex": [
+  {
+   "t": "4.1",
+   "unit": 4,
+   "title": "Linear Momentum",
+   "core": "- Momentum is mass times velocity, so it inherits velocity direction.\n- A 2 kg cart moving left and a 2 kg cart moving right have equal momentum magnitudes but opposite momentum vectors if right is chosen positive.",
+   "wsu": "- Treat momentum as a signed or directional quantity from the first line of work.\n- The word momentum means linear momentum unless the prompt explicitly shifts to angular momentum in a later unit.",
+   "hp": "1. Set a direction convention.\n2. Compute each p = mv with that sign.\n3. Add momenta as vector quantities.\n\nIn collision setups, that signed total is the quantity that may stay constant for the system.",
+   "am": "Set a positive direction before writing p = mv; then attach that sign or direction to each object momentum before adding system totals.",
+   "cpl": "Adding momentum magnitudes and losing the direction of one object motion.",
+   "pb": "Back in practice, write a sign on every velocity before multiplying by mass. Momentum errors usually start before the multiplication, not after it.",
+   "qt": "The answer move: Set a positive direction before writing p = mv, then attach that sign or direction to each object's momentum before adding system totals.\nHow points are lost: Adding momentum magnitudes and losing the direction of one object's motion.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "41f8d81d16983781042c9b3a261657c7"
+  },
+  {
+   "t": "4.2",
+   "unit": 4,
+   "title": "Change in Momentum and Impulse",
+   "core": "- Impulse is not a new kind of momentum; it is the transfer that changes momentum.\n- For a constant average net force, J = F_avg delta t.\n- For a changing net force, J is the signed area under the net-force-versus-time graph.",
+   "wsu": "- Connect three equivalent ideas: impulse, change in momentum, and force-time area.\n- The force direction sets the impulse direction.\n- delta p must be final momentum minus initial momentum.",
+   "hp": "1. Compute delta p with signs.\n2. Read or estimate area under a force-time graph.\n3. Recognize that Newtons times seconds are the same momentum units as kg m/s.",
+   "am": "Write delta p = p_f - p_i before using any impulse equation; if a force-time graph is given, find signed area instead of multiplying one force reading by total time.",
+   "cpl": "Using p = Ft as if momentum equals force times time, instead of impulse or change in momentum equaling force-time area.",
+   "pb": "In practice, write both p_i and p_f, then subtract. If you jump straight to force times time, it is easy to miss the sign and the fact that impulse is a change.",
+   "qt": "The answer move: Write delta p = p_f - p_i before any impulse equation. With a force-time graph, find signed area, not one force reading times total time.\nHow points are lost: Using p = Ft as if momentum equals force times time, instead of impulse or change in momentum equaling force-time area.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "dc5f85e2c4e97b35eb47eff8ecc2e24e"
+  },
+  {
+   "t": "4.3",
+   "unit": 4,
+   "title": "Conservation of Linear Momentum",
+   "core": "- Momentum conservation is a system claim.\n- During a collision, each object can experience a large impulse from the other object, but those impulses are equal and opposite inside the system.\n- If external impulse is negligible, the system total momentum stays constant.",
+   "wsu": "- Choose the system boundary before writing a conservation equation.\n- One object momentum usually changes; the two-object system momentum can remain constant.\n- Center-of-mass velocity also remains constant when no net external force acts.",
+   "hp": "1. Identify the conserved system.\n2. Sum initial and final momenta with signs.\n3. Use conservation for immediately-before and immediately-after states of a collision or explosion.",
+   "am": "Draw a boundary around the system first; if the net external impulse is zero, set total initial momentum equal to total final momentum and keep directions signed.",
+   "cpl": "Saying momentum is conserved for one object during a collision instead of for the whole interacting system.",
+   "pb": "Back in practice, write the system name in the conservation equation: p_system,before = p_system,after. That keeps object-level changes from masquerading as conservation failures.",
+   "qt": "The answer move: Draw a boundary around the system first; if net external impulse is zero, set total initial momentum equal to total final momentum, keeping directions signed.\nHow points are lost: Saying momentum is conserved for one object during a collision instead of for the whole interacting system.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "65ff1b7a8fa8dc8b88e7110023a528fb"
+  },
+  {
+   "t": "4.4",
+   "unit": 4,
+   "title": "Elastic and Inelastic Collisions",
+   "core": "- Momentum conservation and kinetic-energy conservation answer different questions.\n- Momentum can be conserved in elastic, inelastic, and perfectly inelastic collisions if external impulse is negligible; kinetic energy is conserved only in elastic collisions.\n- Perfectly inelastic means the objects stick and share one final velocity.",
+   "wsu": "- Classify collisions after checking energy, not from whether momentum was conserved.\n- The 2024 AP Physics 1 collision evidence highlights this: many students missed that the center-of-mass motion can be identical in elastic and inelastic versions of the same isolated collision.",
+   "hp": "1. Use momentum conservation to determine final motion.\n2. Compare total kinetic energy before and after.\n3. If objects stick together, one final velocity is required, but the system momentum equation still applies.",
+   "am": "Use momentum conservation to find or compare final velocities, then separately compare total kinetic energy to classify the collision; do not use kinetic-energy conservation unless the collision is elastic.",
+   "cpl": "Assuming momentum is not conserved in inelastic collisions because kinetic energy decreases.",
+   "pb": "In practice, separate the two tests: first ask whether external impulse is negligible for momentum, then ask whether total kinetic energy stayed the same for collision type.",
+   "qt": "The answer move: Use momentum conservation to find or compare final velocities, then compare total kinetic energy separately to classify the collision; conserve kinetic energy only if elastic.\nHow points are lost: Assuming momentum is not conserved in inelastic collisions because kinetic energy decreases.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "19ff9f1749bf22c8607f8e5e8f712b57"
+  }
+ ],
+ "w": [
+  {
+   "t": "4.1",
+   "q": "Cart A has mass 2 kg and moves right at 3 m/s. Cart B has mass 1 kg and moves left at 6 m/s. If right is positive, what is the total momentum of the two-cart system?",
+   "weak": "Both carts have momentum 6 kg m/s, so the total momentum is 12 kg m/s.",
+   "strong": "1. Cart A: p_A = (2)(+3) = +6 kg m/s.\n2. Cart B: p_B = (1)(-6) = -6 kg m/s because it moves left.\n3. Total system momentum: +6 + (-6) = 0 kg m/s.\n\nThe equal magnitudes cancel because momentum is a vector; adding magnitudes alone gives the wrong system total."
+  },
+  {
+   "t": "4.2",
+   "q": "A 0.50 kg cart moving right at 4 m/s is brought to rest by a leftward net force. What impulse acts on the cart if right is positive?",
+   "weak": "The impulse is (0.50)(4) = +2 kg m/s because the cart had that much momentum at first.",
+   "strong": "1. Initial momentum: p_i = (0.50)(+4) = +2 kg m/s.\n2. Final momentum: p_f = 0 because the cart stops.\n3. Delta p = p_f - p_i = 0 - 2 = -2 kg m/s, so the impulse is -2 N s.\n\nThe negative sign matters: the impulse is leftward, opposite the cart initial motion."
+  },
+  {
+   "t": "4.3",
+   "q": "Two carts collide on a nearly frictionless track. Cart A slows down during the collision. A student says momentum was not conserved because Cart A lost momentum. Evaluate the claim.",
+   "weak": "The student is right because if one cart loses momentum, conservation has been broken.",
+   "strong": "1. The claim confuses one object with the system.\n2. Cart A can lose momentum while Cart B gains the same amount from the equal-and-opposite interaction impulse.\n3. If the two carts are the system and external impulse from friction is negligible during the short collision, total system momentum before equals total system momentum after.\n\nMomentum conservation applies to the selected system, not to each object separately."
+  },
+  {
+   "t": "4.4",
+   "q": "Two carts stick together after colliding on a nearly frictionless track. A student says momentum cannot be conserved because kinetic energy is lost. What is wrong with that reasoning?",
+   "weak": "The student is right: if kinetic energy is lost, momentum must be lost too.",
+   "strong": "1. Kinetic energy and momentum are different system quantities.\n2. In a perfectly inelastic collision, some kinetic energy is transformed into other forms, so total kinetic energy decreases.\n3. If the track is nearly frictionless and external impulse is negligible, total system momentum is still conserved.\n4. The stuck-together final velocity is found from momentum conservation, not from kinetic-energy conservation."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

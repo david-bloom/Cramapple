@@ -1,0 +1,526 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 1,
+ "ex": [
+  {
+   "t": "1.1",
+   "unit": 1,
+   "title": "Scalars and Vectors in One Dimension",
+   "core": "- A scalar carries only magnitude (speed, distance, time); a vector carries magnitude and direction.\n- In one dimension this course does not require vector-arrow notation.\n- A signed value like v_x = -4 m/s fully conveys direction through its sign alone, without ever writing an arrow over the symbol.",
+   "wsu": "- Every kinematics equation you'll use this unit depends on getting signs right.\n- If you can't tell a scalar from a vector, you'll add speeds when you should be subtracting velocities.\n- Every later unit (forces, momentum, energy) builds on this same signed-quantity habit.",
+   "hp": "1. Consistently assign and use a sign convention (e.g., positive = rightward or upward) for every vector quantity in a problem.\n2. Correctly identify which given quantities are scalars (speed, distance, time) versus vectors (velocity, displacement, acceleration).",
+   "am": "Before solving, state your positive direction in words or with an arrow, then attach the correct sign to every velocity, displacement, and acceleration value you write down -- a bare number without an implied or stated sign is not a complete vector value in 1-D.",
+   "cpl": "Treating speed and velocity as interchangeable, or dropping the negative sign on a value once it's plugged into an equation.",
+   "pb": "Back to practice: on every 1-D motion item, decide first whether the question asks for distance (scalar, always adds) or displacement (vector, can subtract) before doing any arithmetic.",
+   "qt": "The answer move: State your positive direction in words or with an arrow, then give every velocity, displacement and acceleration value its correct sign.\nHow points are lost: Treating speed and velocity as interchangeable, or dropping the negative sign once a value goes into an equation.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "48d2da882f98501116291b38f3f63023"
+  },
+  {
+   "t": "1.2",
+   "unit": 1,
+   "title": "Displacement, Velocity, and Acceleration",
+   "core": "- Average velocity is (delta-x)/(delta-t) and average acceleration is (delta-v)/(delta-t).\n- Instantaneous velocity and acceleration are defined as the limit of that average over a very small time interval.\n- They are never introduced via a derivative, since no derivative notation appears anywhere in this algebra-based course.",
+   "wsu": "- These three definitions are the vocabulary every other kinematics topic is written in.\n- The constant-acceleration equations, the graph slopes, and the relative-motion rules in this unit all reduce back to these two ratios.",
+   "hp": "- Correctly compute displacement, change in velocity, average velocity, or average acceleration from given position/velocity/time data.\n- Correctly distinguish an instantaneous value (read at one moment) from an average value (computed over an interval).",
+   "am": "When a problem gives you two positions or two velocities at two different times, explicitly compute the change (final minus initial) before dividing by the elapsed time -- don't skip straight to a memorized formula without showing the subtraction that defines it.",
+   "cpl": "Reporting a velocity or acceleration found from a slope calculation as if it were instantaneous when the problem actually asked for (or gave data for) an average over an interval.",
+   "pb": "Return to practice and, whenever a problem gives two times and two positions or velocities, compute the change first (final minus initial) before dividing -- and only call the result \"instantaneous\" if the interval is genuinely shrinking toward one moment.",
+   "qt": "The answer move: Compute the change (final minus initial) explicitly before dividing by elapsed time; do not jump to a memorized formula without showing the subtraction.\nHow points are lost: Reporting a slope-based velocity or acceleration as instantaneous when the problem asked for, or gave data for, an average over an interval.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "1d30d012fc25d8aa9311156a4a8bb5d8"
+  },
+  {
+   "t": "1.3",
+   "unit": 1,
+   "title": "Representing Motion",
+   "core": "- The three constant-acceleration equations (v = v0 + at, x = x0 + v0t + (1/2)at^2, v^2 = v0^2 + 2a(x - x0)) apply only when acceleration is constant.\n- Nonuniform acceleration is analyzed only qualitatively or graphically, never by plugging into these equations.\n- g = 10 m/s^2 is used for numeric problems; 9.8 or 9.81 m/s^2 is not penalized.",
+   "wsu": "- Most quantitative kinematics problems on the exam are solved by picking the one correct equation from this set or by reading a value off a graph.\n- Fluency here is the single biggest lever for points in this unit.",
+   "hp": "1. Pick the equation matching the knowns and unknown; substitute correctly.\n2. Graphs: position slope = velocity, velocity slope = acceleration, area under velocity = displacement, area under acceleration = change in velocity.\n3. Nonuniform acceleration is scored on qualitative shape/reasoning, not the three equations.",
+   "am": "Before using a constant-acceleration equation, confirm acceleration is actually constant over the interval in question -- if the acceleration is changing, switch to reading slopes and areas off the graph instead, since the constant-acceleration equations don't apply there.",
+   "cpl": "Plugging numbers into a constant-acceleration equation for a motion segment where the acceleration is actually changing, instead of switching to graphical/qualitative reasoning.",
+   "pb": "Head to practice and, before using any of the three kinematic equations, confirm the acceleration is actually constant over the interval in question -- if it isn't, switch to slopes and areas on a graph instead.",
+   "qt": "The answer move: Confirm acceleration is constant over the interval before using a constant-acceleration equation; if it changes, read slopes and areas off the graph instead.\nHow points are lost: Applying a constant-acceleration equation to a segment where acceleration is changing, instead of using graphical or qualitative reasoning.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8a90d970dfc13d9695811febe362ad90"
+  },
+  {
+   "t": "1.4",
+   "unit": 1,
+   "title": "Reference Frames and Relative Motion",
+   "core": "- Acceleration is the same in every inertial reference frame, but velocity is not.\n- Velocity combines the object's velocity in one frame with the relative velocity between frames.\n- Relative-velocity vector addition is restricted to one dimension; two-dimensional problems, such as a boat crossing a river, are outside AP Physics 1's scope.",
+   "wsu": "- Problems describing motion \"as seen from\" a moving platform (a walkway, a train, another car) only make sense once velocities are combined between frames.\n- Accelerations transfer over unchanged.",
+   "hp": "- Correctly add or subtract one-dimensional velocities to convert between reference frames.\n- Correctly state that the acceleration of an object is the same as measured in any inertial frame.",
+   "am": "When a problem gives motion relative to a moving frame (like a person walking on a moving walkway) restricted to one dimension, add the object's velocity in that frame to the frame's own velocity (with correct signs) to get velocity in the ground frame -- do not attempt this as a two-dimensional vector-addition problem, since 2-D relative-velocity situations are outside this course.",
+   "cpl": "Trying to combine relative velocities using two-dimensional vector addition (like a boat crossing a river) when this course only holds students responsible for one-dimensional relative motion.",
+   "pb": "Back to practice: on every relative-motion item, confirm both velocities lie along the same line before adding or subtracting them directly -- and remember this course never requires two-dimensional relative-velocity vector addition.",
+   "qt": "The answer move: For one-dimensional relative motion, add the object's velocity in the moving frame to the frame's velocity, with correct signs, to get ground-frame velocity.\nHow points are lost: Using two-dimensional vector addition (like a boat crossing a river); this course holds you responsible only for one-dimensional relative motion.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "f06f6d11e29146c05e18581e522cea5d"
+  },
+  {
+   "t": "1.5",
+   "unit": 1,
+   "title": "Vectors and Motion in Two Dimensions",
+   "core": "- Projectile motion decomposes into two independent 1-D motions: zero acceleration horizontally, constant g vertically, linked only by a shared time.\n- On a 2026 released FRQ, qualitative reasoning about the motion was graded as a separate requirement from the mathematical derivation.\n- It is its own scored piece, not an optional add-on to the math.",
+   "wsu": "- Projectile motion is the main way the course tests whether you can combine vector resolution with the kinematics equations from the previous topic.\n- Horizontal and vertical motion happen simultaneously but must be solved separately.",
+   "hp": "1. Resolve the initial velocity into horizontal and vertical components.\n2. Recognize horizontal acceleration is zero and vertical acceleration is constant.\n3. Solve each axis with the appropriate 1-D kinematic equation, then recombine results if needed.",
+   "am": "For projectile motion, split the initial velocity into horizontal and vertical components immediately, then solve the vertical axis (constant acceleration) and horizontal axis (constant velocity) as two separate 1-D kinematics problems linked only by a shared time variable.",
+   "cpl": "Using the initial launch speed directly in a kinematics equation instead of first resolving it into horizontal and vertical components.",
+   "pb": "Return to practice and, on every projectile item, resolve into components first, and always add a sentence of qualitative reasoning (why a quantity is zero, or why the motion behaves as it does) since it is graded separately from the math.",
+   "qt": "The answer move: Split velocity into components at once; solve vertical (constant acceleration) and horizontal (constant velocity) as separate 1-D problems linked only by time.\nHow points are lost: Using the initial launch speed directly in a kinematics equation instead of first resolving it into components.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "cb0fcc1840f92403e1cbc824398954b3"
+  }
+ ],
+ "w": [
+  {
+   "t": "1.1",
+   "q": "A ball starts at x = +2 m, moves to x = +9 m, then moves back to x = +3 m. Find the ball's total distance traveled and its net displacement, and state whether each answer is a scalar or a vector.",
+   "weak": "The ball moved 13 m total, and its displacement is also 13 m since that's how far it moved.",
+   "strong": "1. Total distance traveled is a scalar: 7 m (from +2 to +9) plus 6 m (from +9 to +3) = 13 m.\n2. Net displacement is a vector, found from final minus initial position: x_f - x_i = 3 - 2 = +1 m, i.e. 1 m in the positive direction.\n3. It is not 13 m, because the backward leg subtracts from displacement even though it adds to distance."
+  },
+  {
+   "t": "1.2",
+   "q": "A car's position is x = 4 m at t = 1 s and x = 24 m at t = 5 s. Find its average velocity over that interval, and explain why this value is not automatically its instantaneous velocity at t = 3 s.",
+   "weak": "The average velocity is 20 m/s divided by 4, so 5 m/s, which is also the car's speed at t = 3 s since that's the midpoint of the interval.",
+   "strong": "1. Average velocity = (delta-x)/(delta-t) = (24 m - 4 m)/(5 s - 1 s) = 20 m / 4 s = 5 m/s.\n2. This is not necessarily the instantaneous velocity at t = 3 s: instantaneous velocity is the limit of (delta-x)/(delta-t) as the time interval shrinks toward that single moment.\n3. Unless the car moves at constant velocity throughout, the 4-second average can differ from the instant at t = 3 s."
+  },
+  {
+   "t": "1.3",
+   "q": "A car starts from rest and accelerates at a constant 4 m/s^2 for 5 seconds. Find its final velocity and the distance it travels during that time.",
+   "weak": "Final velocity is 4 times 5, so 20 m/s, and distance is velocity times time, so 20 times 5 equals 100 m.",
+   "strong": "1. v = v0 + at: v = 0 + (4 m/s^2)(5 s) = 20 m/s.\n2. x = x0 + v0t + (1/2)at^2: x = 0 + 0 + (1/2)(4 m/s^2)(5 s)^2 = (1/2)(4)(25) = 50 m.\n3. Check with v^2 = v0^2 + 2a(x - x0): 20^2 = 400, and 2(4)(50) = 400, confirming consistency.\n\nThe distance is not simply final velocity times time, because the car wasn't moving at 20 m/s for the whole interval -- it started from rest and sped up."
+  },
+  {
+   "t": "1.4",
+   "q": "A moving walkway carries passengers forward at 1.5 m/s relative to the airport floor. A passenger walks forward at 1.2 m/s relative to the walkway. Find the passenger's velocity relative to the airport floor, and explain why this problem can be solved with simple addition rather than two-dimensional vector addition.",
+   "weak": "The passenger's velocity relative to the floor is 1.2 m/s, since that's their own walking speed.",
+   "strong": "1. Passenger's velocity relative to the floor = walkway's velocity + passenger's velocity relative to the walkway: 1.5 m/s + 1.2 m/s = 2.7 m/s, both in the same direction.\n2. Simple addition works because both velocities lie along the same one-dimensional line of motion (forward along the walkway).\n3. Only one-dimensional relative velocities are tested; a two-dimensional case such as a boat crossing a river, needing full vector addition, is not."
+  },
+  {
+   "t": "1.5",
+   "q": "A ball is launched from the ground at 20 m/s at 30 degrees above the horizontal. Using g = 10 m/s^2, find its total time in the air and its horizontal range, and briefly explain in words (not just equations) why the ball's vertical velocity is zero at the peak of its path.",
+   "weak": "Time in the air is 20 divided by 10, so 2 seconds, and range is 20 times 2, so 40 m.",
+   "strong": "1. vx0 = 20cos(30 deg) is approximately 17.3 m/s (constant, since horizontal acceleration is zero); vy0 = 20sin(30 deg) = 10 m/s.\n2. Vertically it slows, stops rising, then falls: time to peak is vy0/g = 10/10 = 1 s; by symmetry (same launch and landing height) total flight time is 2 s.\n3. Horizontal range = vx0 times t = 17.3 times 2, approximately 34.6 m.\n\nIn words: gravity continuously decelerates the upward motion until vertical velocity reverses sign -- a point separate from the calculation."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "1-D vector sum: opposite directions get opposite signs",
+   "body": "In a given one-dimensional coordinate system, add vectors as signed values, with opposite directions denoted by opposite signs.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.4"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Scalar and vector kinematic quantities",
+   "body": "The CED's examples of scalar quantities and of vector quantities.",
+   "items": [
+    {
+     "label": "Scalar",
+     "meaning": "Distance"
+    },
+    {
+     "label": "Scalar",
+     "meaning": "Speed"
+    },
+    {
+     "label": "Vector",
+     "meaning": "Position"
+    },
+    {
+     "label": "Vector",
+     "meaning": "Displacement"
+    },
+    {
+     "label": "Vector",
+     "meaning": "Velocity"
+    },
+    {
+     "label": "Vector",
+     "meaning": "Acceleration"
+    }
+   ],
+   "codes": [
+    "1.1",
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Scalar vs. vector quantity",
+   "body": "A scalar is described by magnitude only; a vector is described by both magnitude and direction.",
+   "items": [],
+   "codes": [
+    "1.1"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "diagram",
+   "title": "Vector arrow representation",
+   "body": "A vector is drawn as an arrow whose direction is the vector's direction and whose length is proportional to its magnitude.",
+   "items": [
+    {
+     "label": "Arrow direction",
+     "meaning": "Direction of the vector"
+    },
+    {
+     "label": "Arrow length",
+     "meaning": "Proportional to the magnitude of the vector"
+    }
+   ],
+   "codes": [
+    "1.1"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Vector notation vs. signed components in 1-D",
+   "body": "Vectors are written with an arrow above the symbol, but vector notation is not required for components along an axis because in one dimension the sign of the component completely describes its direction.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.3"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Velocity change under constant acceleration (vector form)",
+   "body": "\\vec{v}=\\vec{v}_0+\\vec{a}t",
+   "items": [],
+   "codes": [
+    "1.1"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Accelerating object",
+   "body": "An object is accelerating if the magnitude and/or direction of its velocity is changing.",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.3"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Average acceleration",
+   "body": "\\vec{a}_{avg}=\\frac{\\Delta \\vec{v}}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Average velocity",
+   "body": "\\vec{v}_{avg}=\\frac{\\Delta \\vec{x}}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Averages use initial and final states",
+   "body": "Averages of velocity and acceleration are calculated from the initial and final states of an object over an interval of time.",
+   "items": [],
+   "codes": [
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Displacement",
+   "body": "\\Delta x = x - x_0",
+   "items": [],
+   "codes": [
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Instantaneous velocity and acceleration",
+   "body": "Average velocity or average acceleration calculated over a very small time interval is very close to the instantaneous velocity or instantaneous acceleration.",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.3"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Object model",
+   "body": "In the object model, the object's size, shape, and internal configuration are ignored, so it may be treated as a single point with extensive properties such as mass and charge.",
+   "items": [],
+   "codes": [
+    "1.2"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Free-fall acceleration near Earth's surface",
+   "body": "g \\approx 10\\ \\text{m/s}^2 \\text{ (downward, constant)}",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Kinematic equation: position vs. time (constant acceleration)",
+   "body": "x = x_0 + v_{x0}t + \\tfrac{1}{2}a_x t^2",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Kinematic equation: velocity vs. position (constant acceleration)",
+   "body": "v_x^2 = v_{x0}^2 + 2a_x (x - x_0)",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Kinematic equation: velocity vs. time (constant acceleration)",
+   "body": "v_x = v_{x0} + a_x t",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.1",
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Kinematic equations apply to constant acceleration, in any single dimension",
+   "body": "The three kinematic equations describe constant-acceleration motion and, though written for x, can be used along any single dimension as appropriate.",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Representations of motion",
+   "body": "The CED's ways to represent an object's motion.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Motion diagrams"
+    },
+    {
+     "label": "2",
+     "meaning": "Figures"
+    },
+    {
+     "label": "3",
+     "meaning": "Graphs"
+    },
+    {
+     "label": "4",
+     "meaning": "Equations"
+    },
+    {
+     "label": "5",
+     "meaning": "Narrative descriptions"
+    }
+   ],
+   "codes": [
+    "1.3"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Slope and area relationships on motion graphs",
+   "body": "How position, velocity, and acceleration graphs relate to each other.",
+   "items": [
+    {
+     "label": "Slope of tangent on x vs. t",
+     "meaning": "Instantaneous velocity"
+    },
+    {
+     "label": "Slope of tangent on v vs. t",
+     "meaning": "Instantaneous acceleration"
+    },
+    {
+     "label": "Area under v vs. t",
+     "meaning": "Displacement during the interval"
+    },
+    {
+     "label": "Area under a vs. t",
+     "meaning": "Change in velocity during the interval"
+    }
+   ],
+   "codes": [
+    "1.3"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Acceleration is the same in all inertial frames",
+   "body": "The acceleration of any object is the same as measured from all inertial reference frames, whereas velocity depends on the observer's frame.",
+   "items": [],
+   "codes": [
+    "1.4"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Assume an inertial frame unless told otherwise",
+   "body": "Unless otherwise stated, the frame of reference of any problem may be assumed to be inertial.",
+   "items": [],
+   "codes": [
+    "1.4"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Reference frame determines measured direction and magnitude",
+   "body": "The choice of reference frame determines the direction and magnitude of quantities measured by an observer in that frame.",
+   "items": [],
+   "codes": [
+    "1.4"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Relative velocity by 1-D vector addition or subtraction",
+   "body": "An observed velocity combines the object's velocity and the velocity of the observer's frame by adding or subtracting vectors, restricted to one dimension in AP Physics 1.",
+   "items": [],
+   "codes": [
+    "1.4"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Analyze 2-D motion by separating components",
+   "body": "Motion in two dimensions can be analyzed with one-dimensional kinematic relationships applied to each component separately.",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Cosine of angle (b adjacent, c hypotenuse)",
+   "body": "\\cos\\theta = \\frac{b}{c}",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Projectile motion",
+   "body": "Projectile motion is a special case of two-dimensional motion with zero acceleration in one dimension and constant, nonzero acceleration in the second dimension.",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Pythagorean relationship for vector components",
+   "body": "a^2 + b^2 = c^2",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Sine of angle (a opposite, c hypotenuse)",
+   "body": "\\sin\\theta = \\frac{a}{c}",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Tangent of angle (a opposite, b adjacent)",
+   "body": "\\tan\\theta = \\frac{a}{b}",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Vectors resolve into perpendicular components",
+   "body": "A vector can be modeled as the resultant of two perpendicular components, found by resolving it along a chosen coordinate system.",
+   "items": [],
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  }
+ ],
+ "hooks": [
+  {
+   "hook": "SOH-CAH-TOA",
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "hook": "SOH-CAH-TOA",
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  },
+  {
+   "hook": "SOH-CAH-TOA",
+   "codes": [
+    "1.5"
+   ],
+   "unit": 1
+  }
+ ]
+}
