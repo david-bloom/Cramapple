@@ -168,9 +168,9 @@ Full credit: (Illustrative cross, chosen for this model answer.) Find P(A_ bb), 
 **Score: steps**
 
 ```
-1. State the Mendelian expectation and test the data against it (a χ² test when counts are given and the task calls for it).
+1. State the Mendelian expectation and test the data against it (χ² when counts are given and the task asks).
 2. Identify the inheritance model the deviation points to.
-3. Recalculate with that model (map distance, sex-specific ratios, 1 : 2 : 1 phenotypes).
+3. Recalculate with that model (map distance, sex-specific ratios, 1 : 2 : 1 phenotypes for Aa × Aa with incomplete dominance or codominance).
 ```
 
 **Score: Weak**

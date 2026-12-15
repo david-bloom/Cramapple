@@ -45,7 +45,7 @@ Full credit: (1) Sucrase's active site is complementary in shape and charge dist
 **Link**
 
 ```
-3.2 explains how temperature, pH and inhibitors lower activity by altering enzyme structure or occupying the active site.
+3.2 explains how temperature and pH change activity (collision rate, or shape outside the optimum) and how inhibitors bind the active or an allosteric site.
 ```
 
 ## 3.2 Environmental Impacts on Enzyme Function

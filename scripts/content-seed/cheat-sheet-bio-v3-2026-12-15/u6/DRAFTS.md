@@ -258,7 +258,7 @@ Same gene, different cells:
 **Score: steps**
 
 ```
-1. State that the cells have the same genome.
+1. For cells that share a genome, state that their DNA is the same.
 2. Name the regulators that differ and the genes they switch on or off.
 3. Connect the different set of proteins to the different cell function.
 ```

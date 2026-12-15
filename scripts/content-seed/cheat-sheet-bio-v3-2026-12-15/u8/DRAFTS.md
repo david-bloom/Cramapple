@@ -84,7 +84,7 @@ Weak: “When the foxes die, decomposers return their energy to the soil, so the
 **Score: Full credit**
 
 ```
-Full credit: (Illustrative scenario, chosen for this model answer: a drought in a grass → rabbit → fox food chain.) (1) Sunlight → grass (producer) → rabbits (primary consumers) → foxes (secondary consumers). (2) At each transfer, energy is lost as heat, so the least energy is available to the foxes. (3) The drought lowers grass biomass, so less energy reaches the rabbits and their population declines; with fewer rabbits, the fox population declines too.
+Full credit: (Illustrative scenario, chosen for this model answer: a drought in a grass → rabbit → fox food chain.) (1) Sunlight → grass (producer) → rabbits (primary consumers) → foxes (secondary consumers). (2) At each transfer, energy is lost as heat, so the least energy is available to the foxes. (3) The drought lowers grass biomass, so less energy reaches the rabbits; if food becomes limiting and other factors stay the same, the rabbit population is expected to decline, and then the fox population.
 ```
 
 **Link**

@@ -64,7 +64,7 @@ Full credit: (1) Ribosomes on the rough ER, transport vesicles, the Golgi, a sec
 For a cube, SA:V = 6s²/s³ = 6/s, so the ratio falls as the side grows:
 
 - Double the side: SA ×4, V ×8, SA:V ×½.
-- Membrane folds (microvilli, cristae) add surface without adding much volume, raising SA:V.
+- Membrane folds add surface without adding much volume: microvilli enlarge the exchange surface; cristae enlarge the inner mitochondrial membrane.
 ```
 
 **Score: steps**
@@ -330,7 +330,7 @@ Full credit: (1) Cell: Ψ = Ψp + Ψs = 0 + (−0.5) = −0.5 MPa; solution: −
 **Know**
 
 ```
-- Match the mechanism to the material and gradient: channel (ions, down the gradient), carrier (large polar molecules), pump (against the gradient, using ATP), endocytosis or exocytosis (large molecules and particles, using energy).
+- Match the mechanism to the material and gradient: channel (ions, down the gradient), carrier (large polar molecules), ATP-driven pump such as Na⁺/K⁺ (against the gradient), endocytosis or exocytosis (large molecules and particles, using energy).
 - Active transport and keeping electrochemical gradients both need metabolic energy, such as ATP.
 ```
 
@@ -350,7 +350,7 @@ Net one positive charge leaves per cycle, so the inside becomes more negative. W
 
 ```
 1. Name the mechanism and why it fits the material and gradient.
-2. For a pump, state the direction against the gradient and the ATP it uses.
+2. For an ATP-driven pump, state the direction against the gradient and the ATP it uses.
 3. State the result: the gradient or membrane potential maintained.
 ```
 
