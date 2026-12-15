@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The statements about sampling without replacement are too absolute. Such sampling changes the remaining population, but does not necessarily change the probability of the event being tracked.",
+          "evidence": "For example, if every item has the tracked characteristic, its probability remains 1 on every draw without replacement. Qualify the rule: sampling without replacement generally makes successive selections dependent; for a binary characteristic with both types present, the conditional probability changes."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Separate processes and constant probabilities do not, by themselves, establish independence.",
+          "evidence": "Two processes can share a common influence, and dependent events can have equal marginal probabilities. Say that independence must be stated or justified by the setup; do not treat 'separate processes' or constant marginal probabilities alone as sufficient."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source 2.7: what_to_understand; practice_bridge",
+          "issue": "The source itself contains the overgeneralizations about separate processes and without-replacement sampling.",
+          "evidence": "The source treats separate processes as sufficient for independence and says 'only genuine without-replacement sampling' changes selection probabilities. Dependent processes can change conditional probabilities without any finite-population depletion. Revise these source fields alongside the draft."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "Consider including the union rule, since unions are named in the topic and explicitly covered by the source.",
+          "evidence": "Source steps 3 and answer_move require P(A ∪ B) = P(A) + P(B) − P(A ∩ B). The draft covers repeated-selection multiplication but gives no guidance for 'or' questions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The boundary entry for 'at least k' is incorrect: k is included, not excluded.",
+          "evidence": "'At least k' means X ≥ k, which includes X = k. The inequality cell is correct; change the boundary cell to 'included'."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Equal probabilities are sufficient, but not necessary, for the unweighted average to equal E(X). The phrase 'only when' is false.",
+          "evidence": "As a standard-statistics counterexample, values 0, 1, 2 with probabilities 0.25, 0.50, 0.25 have E(X) = 1, equal to their unweighted average despite unequal probabilities. Replace with: 'Use the probability-weighted sum; the plain average is guaranteed to work when the values are equally likely.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source 2.9: answer_move",
+          "issue": "The source itself incorrectly makes equal likelihood necessary for numerical equality with the unweighted average.",
+          "evidence": "The wording 'never the plain average ... unless those values happen to be equally likely' overlooks coincidental equality for unequal probabilities. Distinguish the generally valid calculation method from cases where an unweighted calculation happens to give the same number."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "Consider adding the standard-deviation calculation, not just its interpretation.",
+          "evidence": "Source steps 3 and the CED include σ_X = √[Σ(x_i − μ_X)²P(x_i)]. The draft's worked mean calculation is correct, but students receive no calculation guidance for this other parameter."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

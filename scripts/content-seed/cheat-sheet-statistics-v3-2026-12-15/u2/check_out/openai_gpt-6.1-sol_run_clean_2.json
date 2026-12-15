@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The setup rules are too absolute. Separate processes do not by themselves establish independence, and sampling without replacement does not make every possible pair of events dependent.",
+          "evidence": "Separate processes can share a common influence. For without-replacement draws, dependence is the usual conclusion when tracking the same nontrivial category, but it is not universal for all events. Replace the blanket rules with conditions about whether knowing the earlier outcome changes the later event's probability. These qualifications follow from standard probability."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; practice_bridge",
+          "issue": "The source itself overgeneralizes the setup rules and should be corrected.",
+          "evidence": "The source treats separate processes as sufficient for independence and says only without-replacement sampling changes probabilities. Separate processes can be dependent, and other dependent mechanisms can change conditional probabilities."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "Consider retaining the union rule, since the topic explicitly includes unions and the source includes an 'or' step.",
+          "evidence": "The draft omits the source's instruction to use P(A ∪ B) = P(A) + P(B) − P(A ∩ B). The existing multiplication example is correct, but it does not address unions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The plain average can equal the expected value even when the values are not equally likely. Equal likelihood is sufficient, not necessary.",
+          "evidence": "For values 0, 1, and 2 with probabilities 0.25, 0.50, and 0.25, E(X) = 1, which also equals (0 + 1 + 2)/3. Replace 'equals it only when' with 'is guaranteed to equal it when'; retain probability weighting as the general calculation method. This counterexample is standard probability."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "Correct the same overstatement in the source.",
+          "evidence": "The source says the expected value is 'never the plain average ... unless those values happen to be equally likely.' Unequal probabilities can also yield the same numerical average, although unweighted averaging is not a valid general method."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

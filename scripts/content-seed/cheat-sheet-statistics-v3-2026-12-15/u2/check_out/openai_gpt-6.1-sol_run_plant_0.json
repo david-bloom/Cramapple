@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know core_idea",
+          "issue": "“Never the exact value” incorrectly says a finite simulation estimate cannot equal the true probability. It can equal it by coincidence; simulation alone does not establish that it is exact.",
+          "evidence": "As a standard-statistics counterexample, a fair-coin simulation with one head in two tosses gives 1/2, exactly the true probability. Replace the claim with “a finite simulation gives an estimate, not a guaranteed exact value.”"
+        },
+        {
+          "severity": "defect",
+          "card": "Know core_idea; Score steps, step 3; Score full credit, part (3)",
+          "issue": "The law of large numbers is presented without its independent-trials condition, and more trials are said to improve the estimate or bring it closer as a guarantee. An individual run can move farther from the true probability when trials are added.",
+          "evidence": "The source reference entry specifies independent trials and long-run behavior. State that for independent repetitions with the same event probability, the relative frequency approaches the true probability in the long run; more trials generally improve accuracy, but do not guarantee a closer estimate."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Score full credit, part (1)",
+          "issue": "Explicitly name the random device so this worked response visibly satisfies step 1, rather than relying on the mechanism table for that detail.",
+          "evidence": "The response specifies digit mapping, trial length and recording, but does not explicitly say where the random digits come from. “Use a random-digit generator producing independent, equally likely digits 0–9” would complete the design."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source 2.3: common_point_loss and WORKED point-attaining answer",
+          "issue": "These source fields also suggest that increasing trials necessarily makes a particular estimate closer. Qualify that wording when revising the source.",
+          "evidence": "The phrases “gets closer to the truth as trials increase” and “many more trials would let it settle closer” should distinguish long-run convergence from guaranteed improvement in a particular finite run."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

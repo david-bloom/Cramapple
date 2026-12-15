@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link unnecessarily restricts the graphical check before a small-sample t procedure to a dotplot or stem-and-leaf plot.",
+          "evidence": "As a matter of standard statistics, not a contradiction of the supplied topic source, other suitable graphs can help assess strong skewness and outliers. Replace 'is how you check' with 'can help you check' so these two graph types are presented as options rather than requirements."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The median-position evidence is reversed. A median closer to Q₃ makes the lower half of the box longer, which does not reinforce the longer right whisker as evidence of right skew.",
+          "evidence": "The source's point-attaining answer says 'closer to Q1 than Q3.' The draft instead says 'closer to Q₃ than to Q₁,' creating mixed evidence and making its right-skew conclusion unjustified from the stated information. Change the median position to closer to Q₁."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The named step failure does not match step 1 as written.",
+          "evidence": "Step 1 only says to check which graph was given, and the Weak answer explicitly identifies a boxplot. Its actual error is making a shape claim that a boxplot cannot establish. Revise step 1 to include determining which shape claims the graph supports, then identify that as the failure."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.6 — WORKED EXAMPLE question",
+          "issue": "The source question and its point-attaining answer give contradictory median positions.",
+          "evidence": "The question specifies a 'right-shifted median line within the box,' whereas the answer specifies a median closer to Q₁. For the intended consistent right-skew illustration, change the question to a median closer to Q₁."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.6 — core_idea, steps, and answer_move",
+          "issue": "The blanket prohibition on describing approximate symmetry from a boxplot overstates the quoted scoring guidance.",
+          "evidence": "A boxplot cannot establish modality or normality, and symmetric quartile spacing does not establish that the entire distribution is symmetric. Nevertheless, approximately balanced box sections and whiskers can support a cautious description of approximate symmetry. The supplied scoring quotation penalizes describing shape as 'just symmetric'; it does not establish a universal prohibition on every evidence-based symmetry description. Revise the source's 'only skew direction' and 'never ... symmetric' rules, then align the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
