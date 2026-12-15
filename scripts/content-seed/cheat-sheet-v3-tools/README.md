@@ -23,7 +23,7 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | subject_key | Published topics | Units in Production | v3 state |
 |---|---|---|---|
 | `ap_chemistry` | 91 | 1-9 | Drafted and checked (2026-11-21 to 12-14), not applied |
-| `ap_calculus_ab` | 81 | 1-8 | Drafted and checked (2026-12-14, PR 710), not applied |
+| `ap_calculus_ab` | 81 | 1-8 | Drafted and checked (2026-12-14, PR 710 merged), not applied |
 | `ap_calculus_bc` | 111 | 1-10 | Not started |
 | `ap_biology` | 60 | 1-8 | Not started |
 | `ap_precalculus` | 58 | 1-4 | Not started |

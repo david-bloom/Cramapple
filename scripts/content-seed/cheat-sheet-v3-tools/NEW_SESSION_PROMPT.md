@@ -2,7 +2,7 @@
 
 Copy everything below the line into a new Claude Code session started in `/Users/davidbloom/Documents/Cramapple.nosync`. Replace `<SUBJECT>` with one subject_key from the table in `README.md` (for example `ap_precalculus`). Run one subject per session.
 
-Before you start: the tools reach `main` only after PR 710 (`claude/cheat-sheet-v3-calc-ab-2026-12-14`) is merged. If it is not merged yet, the session must cut its branch from that branch instead of `origin/main`. The prompt covers both cases.
+The tools are on `main` (PR 710, merged 2026-12-15).
 
 ---
 
@@ -15,7 +15,7 @@ Start a Cramapple session on Cheat Sheet digestibility (v3) for **`<SUBJECT>`**:
 4. `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md` (what a finished subject report looks like).
 
 **Setup:**
-1. Make a worktree at `.worktrees/cheat-sheet-v3-<subject>` on a new branch `claude/cheat-sheet-v3-<subject>-<today>`. Cut it from `origin/main` if `scripts/content-seed/cheat-sheet-v3-tools/` exists there. If it does not, cut it from `origin/claude/cheat-sheet-v3-calc-ab-2026-12-14` and say so in the PR.
+1. Make a worktree at `.worktrees/cheat-sheet-v3-<subject>` on a new branch `claude/cheat-sheet-v3-<subject>-<today>` cut from `origin/main`.
 2. Symlink `scripts/vercel-gateway-check/.env.local` from the main checkout into the worktree. Never print, copy or read out the key.
 
 **Run the subject (README steps 1-6):**
