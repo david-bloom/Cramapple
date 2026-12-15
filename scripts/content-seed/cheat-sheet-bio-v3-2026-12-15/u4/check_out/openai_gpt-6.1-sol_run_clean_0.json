@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table incorrectly treats every pathway as a simple activating chain. A locked-active component does not necessarily activate downstream steps or turn the response on; an active inhibitor can suppress the response. Blocking an inhibitory component can increase a response rather than eliminate it.",
+          "evidence": "The source answer_move explicitly requires determining whether each step 'activates, inhibits, or amplifies the next.' The table's predictions are valid only for a simple activating pathway without alternative routes or overriding regulation. State those conditions or instruct students to follow the activating and inhibitory relationships. This correction also follows standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The instruction assumes that every changed component becomes either always active or always inactive. Mutations and interacting chemicals can instead increase, decrease, or otherwise modify activity without locking a component into either state.",
+          "evidence": "The sources describe activation or inhibition broadly and present permanent on/off states as a particular prediction task. Revise to: 'Determine how the change affects the component's activity; if it is locked on or off, state that explicitly.' The existing instruction works for the supplied locked-active kinase example, but not as a general pathway-analysis rule."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
