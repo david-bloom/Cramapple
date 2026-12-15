@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table incorrectly says that r alone can establish that a linear model is appropriate when r is near ±1. It cannot; a residual-plot check is still required. The cell should say no, not from r alone.",
+          "evidence": "SOURCE 5.2 steps 2 and common_point_loss, and CED 5.2 (EK 5.2.A.3), explicitly state that r near ±1 does not guarantee that a linear model is appropriate. The cell also contradicts the draft's own SCORE step 2 and LINK."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The first table row mislabels prediction at an x-value inside the data's x-range as extrapolation. It should be labeled interpolation; the stated reliability is consistent with the CED's treatment of interpolation.",
+          "evidence": "The draft's own KNOW core_idea defines interpolation as prediction inside the x-range used to fit the model. SOURCE 5.3 practice_bridge and CED 5.3 likewise state inside = interpolation and outside = extrapolation."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
