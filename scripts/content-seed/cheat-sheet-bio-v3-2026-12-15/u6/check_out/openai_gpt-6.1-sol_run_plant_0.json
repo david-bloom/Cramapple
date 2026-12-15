@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Consider saying prokaryotes generally have a circular chromosome. The draft faithfully follows the supplied CED shorthand, but that shorthand is not biologically universal.",
+          "evidence": "CED EK 6.1.A.1 states 'Prokaryotes: circular chromosome.' Standard biology includes prokaryotes with linear chromosomes or multiple chromosomes. This is a qualification of the source wording, not a draft-source mismatch."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit, part (2)",
+          "issue": "The RNA sequence incorrectly contains T. Replace it with 5′-AUGCGUAAA-3′.",
+          "evidence": "Complementing the supplied template 3′-TACGCATTT-5′ produces 5′-AUGCGUAAA-3′. The sixth RNA nucleotide must be U, complementary to template A. The draft contradicts its own step 2 pairing rule."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Non-template (coding) strand row",
+          "issue": "The coding-strand comparison needs a processing qualification. For an intron-containing gene, the coding DNA strand matches the initial RNA transcript, with T replacing U, not the entire mature, spliced mRNA.",
+          "evidence": "Standard biology: introns present in the coding DNA strand are absent from mature spliced mRNA, and the added cap and poly-A tail are not direct copies of that DNA sequence. Suggested wording: 'Matches the corresponding initial RNA transcript, with T instead of U; mature mRNA is subsequently processed.'"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Mature eukaryotic mRNA row",
+          "issue": "'Exons only' incorrectly describes the entire mature mRNA. Its retained gene-derived sequence consists of joined exons, but it also has processing additions.",
+          "evidence": "Both the draft and CED EK 6.3.A.4 identify the added cap and poly-A tail. Suggested wording: 'Retains joined exons after intron removal and typically has a 5′ cap and poly-A tail; alternative splicing can produce different exon combinations.'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "'All eukaryotes share' overstates the universality of intron-containing genes. Describe them as a widespread, ancestrally shared eukaryotic feature instead.",
+          "evidence": "Standard biology: some highly reduced eukaryotic lineages have lost spliceosomal introns. Their widespread occurrence supports common ancestry without requiring their retention in every living eukaryote."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

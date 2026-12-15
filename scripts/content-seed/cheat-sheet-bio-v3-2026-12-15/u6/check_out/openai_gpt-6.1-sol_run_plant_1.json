@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion incorrectly rules out testing codons other than AUG, rather than memorization of those codons.",
+          "evidence": "CED EK 6.4.A.3 excludes genetic-code memorization beyond the start codon. Students can still be asked to interpret other codons using a supplied codon table, as this draft's worked example correctly demonstrates. Replace with 'Not tested: translation-factor details; memorization of codons beyond AUG.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The inducible-operon table reverses the inducer's effect on the repressor.",
+          "evidence": "In the negative-control inducible operon depicted here, the inducer inactivates the repressor or reduces its operator binding, allowing transcription. 'Inducer activates the repressor: genes transcribed' is incorrect and contradicts the worked answer. This is standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The procedure treats a change in mRNA amount followed by protein amount as the required outcome of all gene regulation.",
+          "evidence": "The source answer_move explicitly includes transcription, RNA processing, translation, and protein activity. Translational regulation can change protein production without changing mRNA amount; regulation of protein activity need not change either amount. Revise step 3 to state the relevant change in mRNA production or processing, protein production, or protein activity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Clarify the distinct roles of promoters and enhancers rather than implying that RNA polymerase and transcription factors bind both interchangeably.",
+          "evidence": "CED EK 6.6.A.1 itself compresses these roles into the same wording, so this is a source-field clarification rather than a draft defect. A clearer introductory account is that transcription factors can bind enhancers and help recruit or activate the transcription machinery at a promoter."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The same-genome claim is stated as an exceptionless rule for all cells of an organism.",
+          "evidence": "The source core_idea says different cell types 'can contain the same genome.' Generally, nucleated somatic cells share the same genome, but gametes, cells with somatic mutations, and immune cells with rearranged DNA prevent this from being universal. Qualify the general rule and apply it to the cells described in the question. These qualifications are standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table makes transcription an unconditional binary consequence of transcription-factor presence or negative-regulator binding.",
+          "evidence": "Having the needed transcription factors and no blocking regulator does not alone guarantee transcription; promoter integrity and chromatin accessibility also matter. Likewise, negative regulation can reduce transcription rather than eliminate it. State the relevant conditions or use 'transcription favored' and 'transcription reduced or blocked.' These are standard-biology qualifications."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The example incorrectly claims that only the muscle cell makes contractile proteins.",
+          "evidence": "Neurons also contain actin and myosin, which participate in cellular force generation and movement. Calling the cells illustrative does not make the categorical claim accurate. Describe differential expression of particular muscle-specific contractile-protein isoforms and the organized contractile apparatus that supports muscle contraction. This correction is based on standard biology."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

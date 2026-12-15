@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Not tested: ... codons beyond the start codon” incorrectly excludes using other codons. Only memorization of those codons is excluded.",
+          "evidence": "CED 6.4.A.3 excludes “genetic-code memorization beyond start codon,” not interpreting a provided codon table. Replace with “Not tested: translation-factor details; memorizing codons other than AUG.” The worked sequence, transcription, reading frame, and supplied codon translations are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Prokaryotes: genes grouped in inducible or repressible operons” overgeneralizes operon organization to prokaryotic genes generally.",
+          "evidence": "Standard biology clarification beyond the supplied source's shorthand: not all prokaryotic genes belong to operons, and operons need not fit these two regulatory models. Say “Some prokaryotic genes are grouped in operons, including inducible and repressible operons.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table presents negative-control examples as universal definitions of inducible and repressible operons.",
+          "evidence": "Standard biology beyond the supplied sources: inducible regulation need not work through inactivation of a repressor; positive-control systems also exist. Label the table “Examples of negatively controlled inducible and repressible operons.” Its repressor/inducer/corepressor relationships are correct under that condition."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The steps make altered binding followed by changed mRNA abundance a general requirement for explaining gene regulation.",
+          "evidence": "SOURCE 6.5 answer_move explicitly includes transcription, RNA processing, translation, and protein activity. Translational regulation can change protein production without changing mRNA abundance, and regulation of protein activity need not change either abundance. Either label these steps as applying to transcriptional regulation or instruct students to identify the relevant regulatory level and explain its appropriate output change."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Clarify which molecules bind promoters versus enhancers rather than implying that RNA polymerase and transcription factors must both bind both kinds of sequence.",
+          "evidence": "The ambiguity originates in CED EK 6.6.A.1: “RNA pol/transcription factors bind promoter/enhancer sequences.” A clearer introductory formulation is: “Transcription factors bind regulatory DNA, including promoters and enhancers, and help recruit or regulate RNA polymerase at the promoter.” This is a clarification of the supplied source wording."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table makes transcription an unconditional yes/no consequence of transcription-factor presence or negative-regulator binding.",
+          "evidence": "Standard biology qualification beyond the supplied sources: required transcription factors being present does not guarantee transcription if the relevant DNA is inaccessible or the factors are inactive. Negative regulators can reduce transcription rather than eliminate it. Specify an accessible gene and active required factors for the first row, and change the final outcome to “reduced or blocked.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "“Only the muscle cell makes contractile proteins” incorrectly implies that nerve cells lack contractile proteins.",
+          "evidence": "Standard biology beyond the supplied sources: neurons also contain actin and myosin involved in cellular movement and organization. Calling the example illustrative does not make this categorical claim about real cell types correct. Refer instead to muscle-specific contractile-protein isoforms and their organized contractile apparatus, connecting that expression pattern to specialized muscle contraction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "Concentration-gradient direction alone is not a universal test for passive versus active transport. For ions, passive movement follows the electrochemical gradient. In coupled active transport, one substance can move downhill while driving another uphill.",
+          "evidence": "The draft says gradient direction “decides passive versus active,” labels high-to-low concentration movement passive without qualification, and says movement with the gradient needs no direct energy. Limit this shortcut to uncoupled transport of uncharged solutes; for ions, consider the electrochemical gradient, and for coupled transport, consider the complete mechanism. These qualifications are standard biology beyond the supplied topic wording."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table incorrectly labels energy supplied by coupling to another ion's gradient as direct energy input.",
+          "evidence": "The low-to-high row places “yes (ATP, or coupling to another ion's gradient)” under “Direct energy input.” Secondary active transport uses energy stored in an electrochemical gradient rather than direct ATP input at the cotransporter. Rename the column “Energy required” and distinguish direct ATP use from gradient coupling. This distinction is standard biology."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.5 core_idea; answer_move; practice_bridge",
+          "issue": "The source's concentration-only classification shortcut needs the same qualifications for ions and coupled transport.",
+          "evidence": "The source defines passive movement using high-to-low concentration and says gradient direction determines passive versus active. Specify electrochemical gradients for ions and distinguish a coupled mechanism from the direction of one transported substance."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 gives concentration or water potential as the relevant gradient but omits the electrochemical gradient for ions, even though ions are explicitly covered by this card set.",
+          "evidence": "The mechanism table includes Na⁺ and K⁺ channels, but step 2 says “down the concentration (or water potential) gradient.” Ions can diffuse passively through channels against their concentration gradient when the electrical component favors that movement strongly enough. Use concentration gradients for uncharged solutes, electrochemical gradients for ions, and water-potential gradients for water. This qualification is standard biology beyond the supplied wording."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.6 core_idea; what_to_understand; steps; reference entry for Facilitated diffusion",
+          "issue": "The source overgeneralizes concentration-gradient direction to all facilitated diffusion.",
+          "evidence": "In particular, what_to_understand says facilitated diffusion “always moves a substance from high to low concentration.” For ions, net passive movement follows the electrochemical gradient, not necessarily the concentration gradient alone. Qualify the source wording accordingly."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 58 published AP Precalculus topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-precalc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 111 published AP Calculus BC topics drafted and two-family checked (drafts only, nothing written to Development or Production); 81 shared topics reuse AB Learn text. Summary: `scripts/content-seed/cheat-sheet-calc-bc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 43 published AP Physics 1 topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-physics-1-v3-2026-12-15/SUMMARY.md`.
@@ -388,6 +389,34 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Biology drafted (drafts only; no approval needed)
+
+David asked for Biology after Precalculus, with read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 60 explainer md5s and all match.
+
+**Drafting.** Nine subagents drafted from scratch.
+- Placeholders: 32, all of Units 5-8. Each has a template worked example ("A free-response prompt asks you to explain an observed biological pattern using <title>") and a boilerplate Link. Their Score cards are newly written from the CED on labelled illustrative cases.
+- The fact pack's exam-wide rules (calculator and formula sheet, task verbs, chi-square in scope) and the CED exclusions were added to the `ap_biology` subject note so the checkers see them.
+
+**Checks.**
+- Plants: gpt caught 35 of 35. Kimi caught 28 in the main runs; the other 7 were in no-JSON batches, and reruns on copies caught all 7.
+- The agents fixed about 75 defects, mostly rules stated too absolutely.
+- A parent gpt-6.1-sol pass over all 60 topics found 5 more (2.8, 3.1, 5.4, 6.6, 8.2). All are fixed and rechecked clean on both models.
+- Two Kimi Link findings (1.4, 7.11) were rejected with reasons; gpt passes both.
+- Words went from 10,001 to 14,777 (+48%): Units 1-4 +13%, Units 5-8 +98%.
+- Gateway spend was about $13.6, or $0.23 a topic, above the guide.
+
+**Source defects** are reported, not edited. The main ones:
+- The 4.6 worked example says cyclin-CDK activity detects DNA damage.
+- The 1.6 worked example gives the wrong cause for antiparallel strands.
+- The Unit 1 Reference entry calls adhesion water–water hydrogen bonding.
+- 3.3 conflates ATP hydrolysis with sequential pathways.
+- Ten wsu lines make exam-frequency claims.
+- The 7.11 fields teach a different LO than the CED.
+
+Nothing was applied, rendered or human-read. The decisions for David are in the summary: the Units 5-8 Score cards, 7.11 scope, the 4.6 worked example, the 8.4 title, centrosome timing, NEW facts and labelled illustrations.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Precalculus drafted (drafts only; no approval needed)
 

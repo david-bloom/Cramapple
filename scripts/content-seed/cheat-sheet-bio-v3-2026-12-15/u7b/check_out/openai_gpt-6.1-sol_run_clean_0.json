@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "“In all eukaryotes” makes the listed features universal. Intron-containing genes, in particular, are not present in every eukaryote.",
+          "evidence": "CED EK 7.7.A.1 lists these as evidence for eukaryotic common ancestry, not exceptionless requirements. Standard biology beyond the supplied sources: some highly reduced eukaryotic genomes lack spliceosomal introns. Use “Characteristic eukaryotic features” instead."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The general rule that organisms sharing a feature have a more recent common ancestor needs a condition: the feature must provide evidence of shared inheritance, generally as a shared derived character. A subset can share a feature through convergence, while other organisms can lack it through secondary loss.",
+          "evidence": "The convergence row correctly identifies one exception, but the core rule, subset row and step 3 remain unconditional. CED EK 7.9.A.3 distinguishes shared derived characters and recognizes trait gains and losses. Revise the inference to depend on homologous, informative features and the available evidence."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Cladograms do not necessarily mark every shared feature at the node where it first appeared. Character origins are often inferred along branches, and their exact timing relative to a branching node may be unknown.",
+          "evidence": "CED EK 7.9.A.3 supports using character gains and losses to infer relationships, not assigning every character's first appearance to a node. Standard phylogenetic interpretation beyond the supplied sources places inferred character changes on branches."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps; SCORE weak",
+          "issue": "Pre-existing resistance is presented as the only route to resistance evolution. It is a valid worked-example model, but not a universal requirement: heritable resistance variants can also arise or be acquired during treatment.",
+          "evidence": "The sources require heritable population change and allele-frequency reasoning, not that every resistance variant existed before treatment began. Standard biology beyond the supplied sources includes new mutations and horizontal gene transfer during exposure. Qualify the rule with “In this model” or “Resistance often spreads by selection on pre-existing heritable variation.” The illustrative calculation itself is correct: 100/1,000,000 × 100 = 0.01%."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 incorrectly requires a shared derived character gained at the relevant node. A tree-reading answer can be supported by the branching pattern alone, and a supplied tree may not identify any character changes. Character gains also need not coincide exactly with nodes.",
+          "evidence": "The source answer_move requires finding and comparing most recent common ancestors; its steps require using branching patterns rather than tip order. The worked example validly supplies four limbs as additional evidence, but that example-specific option should not become a universal requirement. Use “Support the claim with the branching pattern and, if provided, shared derived characters.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link equates every node with a population splitting into two already reproductively isolated species. That is too absolute: nodes represent common ancestors or lineage divergences, and reproductive isolation can develop over time rather than being complete at an identifiable branching instant.",
+          "evidence": "CED EK 7.9.B.1 defines nodes as most recent common ancestors; Topic 7.10 separately addresses reproductive isolation and speciation. Standard biology beyond the supplied sources also includes gene trees whose nodes need not represent speciation. Say that 7.10 explains how lineage divergence can lead to reproductively isolated species."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

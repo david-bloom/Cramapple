@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The temperature rule is inverted: reaction rate does not generally keep increasing past the optimum.",
+          "evidence": "The draft says, \"Past the optimum, higher temperature raises collision frequency and rate.\" The source reference convention and CED EK 3.2.B.2 specify increasing rate up to the optimum. Above it, structural disruption generally causes activity to decline despite increased molecular motion."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Conditions outside the optimum are presented as necessarily disrupting hydrogen bonds and enzyme shape. Being outside the optimum does not by itself establish denaturation.",
+          "evidence": "As a standard-biology qualification, low temperature commonly slows enzyme activity through reduced molecular motion without denaturing the enzyme. Changes in pH can also affect active-site ionization without causing overall denaturation. Qualify the structural mechanism as something sufficiently disruptive conditions can cause."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The noncompetitive-inhibitor row loses the direction of the effect by saying only that enzyme activity \"changes.\"",
+          "evidence": "SOURCE 3.2 what_to_understand explicitly says noncompetitive inhibitors \"reduce activity.\" Replace \"enzyme activity changes\" with \"enzyme activity decreases\"; an inhibitor is not an activator."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.2 core_idea; REFERENCE entries",
+          "issue": "The source itself overgeneralizes the connection between nonoptimal conditions and denaturation.",
+          "evidence": "The second core_idea bullet and the reference convention \"Temperature and pH outside the optimum range\" imply that any departure from the optimum disrupts structural hydrogen bonding. Revise these to distinguish reduced activity from denaturation, particularly for low temperature."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The wording incorrectly attributes energy release to breaking ATP's terminal phosphate bond.",
+          "evidence": "Both cards say ATP hydrolysis \"breaks the bond ... releasing energy.\" In standard biology and chemistry, bond breaking requires energy; ATP hydrolysis releases energy overall because the products have lower free energy than the reactants. Say that ATP hydrolysis is energy-releasing overall, rather than that breaking the bond releases energy."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "A particular phosphorylation-driven transport mechanism is presented as the general mechanism of ATP coupling.",
+          "evidence": "The mechanism table requires phosphate transfer to the working protein followed by a shape change, and the steps require phosphate transfer to explain coupling. As standard biology, not all ATP-coupled work phosphorylates the working protein; ATP can also drive work through other mechanisms or activate a substrate. Label this sequence and these steps as applying to the phosphorylation-driven transport example."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.3 WORKED point-attaining answer",
+          "issue": "The source worked answer contains the same bond-breaking energy misconception.",
+          "evidence": "Its first sentence says ATP hydrolysis \"breaks the bond to its terminal phosphate group, releasing energy.\" Revise it to distinguish the net energy release of hydrolysis from the energy required to break a bond."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

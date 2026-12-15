@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "An insertion or deletion of exactly 3 bases does not cause a frameshift. The claim that every subsequent codon changes is also incorrect.",
+          "evidence": "Standard biology: within a coding sequence, an insertion or deletion shifts the reading frame when its length is not divisible by 3. A 3-base change preserves the downstream reading frame, although amino acids at the mutation site can change. Replace this row with an indel not divisible by 3 and state that downstream codon grouping changes and amino acids may change."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The supplied codon table is insufficient to establish that mutant B changes every amino acid after Met.",
+          "evidence": "The regrouping AUG AGU UCG GCU… is correct, and the amino-acid comparison is correct under the standard genetic code. However, the provided table includes only AUG, AAG and UAG; it omits the codons needed to compare the remaining original and mutant amino acids. Because genetic-code memorization beyond AUG is excluded, supply the relevant entries or a complete codon table."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea / CED EK 6.7.C.1",
+          "issue": "The supplied CED excerpt groups transposition under horizontal gene transfer without qualification; the draft faithfully repeats that potentially misleading grouping.",
+          "evidence": "Standard biology: transposition can move DNA within a genome and does not necessarily transfer genetic material between organisms. Consider distinguishing transposition from transformation, transduction and conjugation, while retaining its role in generating variation. This is a concern with the supplied source wording, not a draft–source contradiction."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The gel-electrophoresis row reverses the relationship between DNA fragment length and migration distance.",
+          "evidence": "Standard biology: under the usual conditions for comparing linear DNA fragments, shorter fragments travel farther through the gel than longer fragments. Replace 'longer fragments travel farther' with 'shorter fragments travel farther.' The worked example correctly places the 200 bp band farthest from the wells."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
