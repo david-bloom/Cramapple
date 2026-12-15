@@ -50,7 +50,7 @@ Author in session, no hand-patching generated content. Two non-Claude checker fa
 - Planted controls must still match the text after fixes; the checker script asserts it, and a stale plant is repointed.
 - A source defect found in a published field or worked example is reported, not silently inherited and not edited in place.
 
-Tooling: `scripts/content-seed/cheat-sheet-v3-tools/` (any subject, 2026-12-14: per-subject config and CED excerpt, read-only snapshot fetch, validator, two-family checker with a plant report, agent brief with per-subject notes). The Chemistry-only original is kept in `cheat-sheet-chem-v3-tools/` as the record of that run. Production writes only with explicit per-subject approval, an APPROVAL record, a Development rehearsal, per-row guards and an independent read-back. Rollback: save `current.json` first.
+Tooling: `scripts/content-seed/cheat-sheet-v3-tools/` (any subject, 2026-12-14: per-subject config and CED excerpt, read-only snapshot fetch, validator, two-family checker with a plant report, agent brief with per-subject notes). How to run a subject end to end: that folder's `README.md` (runbook); prompt for a new session: `NEW_SESSION_PROMPT.md`. The Chemistry-only original is kept in `cheat-sheet-chem-v3-tools/` as the record of that run. Production writes only with explicit per-subject approval, an APPROVAL record, a Development rehearsal, per-row guards and an independent read-back. Rollback: save `current.json` first.
 
 ## 8. Reference clean-up that goes with this (shared pipeline, separate approval)
 Hide Reference entries that repeat a Know bullet (same job); demote basic vocabulary to a glossary; keep entries that carry what Know does not (LaTeX formulas, qualitative definitions the topic needs).
