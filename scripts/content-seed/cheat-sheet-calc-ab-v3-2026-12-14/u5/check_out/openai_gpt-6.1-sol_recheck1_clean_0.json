@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and what_to_understand",
+          "issue": "The source's EVT statements should explicitly require continuity on the closed interval. The draft correctly supplies this condition and should not be changed.",
+          "evidence": "The source says EVT guarantees global extrema on a closed interval without stating continuity. Closedness alone is insufficient. The draft's statement, 'if f is continuous on a closed interval [a, b],' is correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.3",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "The source describes the first-derivative sign-change conditions as necessary for local extrema, but they are sufficient conditions under the test's hypotheses. A local extremum can exist even when the derivative oscillates in sign arbitrarily close to it. The draft correctly avoids this necessity claim.",
+          "evidence": "The source says a local maximum 'requires' a positive-to-negative change and a local minimum 'requires' the reverse. The draft instead gives a conditional sign table for f continuous at the critical point, which is valid standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

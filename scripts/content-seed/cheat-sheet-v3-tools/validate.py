@@ -39,7 +39,7 @@ for t, f in P.items():
     if not f["answer_move"].startswith("Full credit:"): print("Full credit must start 'Full credit:'", t); bad += 1
     steps = len(re.findall(r"(?m)^\d+\. ", f["how_this_becomes_points"]))
     if not 2 <= steps <= 3: print("steps must be 2 or 3", t, steps); bad += 1
-    labels = set(re.findall(r"\((\d)\)", f["answer_move"]))
+    labels = set(re.findall(r"(?<![\w′″)\]])\((\d)\)", f["answer_move"]))  # f(4), g′(2) are not step labels
     if not labels or not labels <= set(map(str, range(1, steps + 1))): print("Full credit (n) labels must match the steps", t, sorted(labels), steps); bad += 1
     if "quick_take" in f: print("quick_take must not be in proposed.json (retired)", t); bad += 1
     if "hooks" in S and "hook" in f and f["hook"] not in srchooks.get(t, []): print("hook is not a published hook for this topic, verbatim", t); bad += 1

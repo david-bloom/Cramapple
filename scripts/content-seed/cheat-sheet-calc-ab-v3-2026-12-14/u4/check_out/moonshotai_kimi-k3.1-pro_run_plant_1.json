@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final rate is calculated incorrectly: 9(dy/dt) = -6 gives dy/dt = -2/3, not -3/2.",
+          "evidence": "Substitution correctly gives 8(dy/dt) + 6 + 1(dy/dt) = 0, so 9(dy/dt) = -6 and dy/dt = -6/9 = -2/3."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The tangent-line formula incorrectly uses f′(x) instead of the fixed slope f′(a).",
+          "evidence": "The correct linearization is L(x) = f(a) + f′(a)(x - a), as stated in the source and in the draft's SCORE step 2. Using f′(x) generally does not produce a linear function or the tangent line at x = a."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

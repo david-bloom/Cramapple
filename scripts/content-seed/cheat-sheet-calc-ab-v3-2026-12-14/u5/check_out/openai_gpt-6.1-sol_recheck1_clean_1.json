@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source reverses the stationary-point condition. The draft correctly requires f′(c) = 0 and should retain that correction.",
+          "evidence": "The source says to check whether f′(c) is nonzero before using the Second Derivative Test. Its required conditions instead include f′(c) = 0 and f″(c) ≠ 0."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Name f, f′ and f″ in every justification” overstates the CED guidance by requiring all three names even when only one derivative is relevant. Require students to identify the functions they actually discuss, not to mention all three in every justification.",
+          "evidence": "The CED asks students to use explicit names rather than ambiguous pronouns. For example, “f is increasing because f′ > 0” is sufficient and need not mention f″."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps; SCORE weak",
+          "issue": "The unconditional peak/valley-to-inflection rule needs a change-of-monotonicity condition. State that f′ changing from increasing to decreasing, or vice versa, establishes the corresponding change in concavity of f. Merely having a local extremum of f′ is not sufficient in full generality.",
+          "evidence": "A strict local maximum need not have an increasing interval immediately to its left and a decreasing interval immediately to its right. For example, h(0) = 0 and h(x) = −x²(2 + sin(1/x)) for x ≠ 0 defines a continuous function with a strict local maximum at 0 but oscillating monotonicity arbitrarily close to 0. Taking f′ = h does not give a concavity change at 0. The draft’s particular worked example, f′(x) = 4 − x², is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand; SOURCE answer_move",
+          "issue": "The source also overgeneralizes peaks and valleys of f′ as zeros of f″. A turning point of f′ can occur where f″ does not exist. Use the change in monotonicity of f′ as the general graphical criterion.",
+          "evidence": "For f′(x) = |x|, f′ has a valley at 0 and f changes concavity there, but f″(0) does not exist. The draft appropriately avoids repeating the source’s assertion that every such point satisfies f″ = 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

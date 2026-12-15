@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Never evaluate f′ at a itself” is too absolute: the corresponding original input b can equal a. The rule is to evaluate at b = f⁻¹(a), rather than automatically at a.",
+          "evidence": "Standard calculus counterexample: if f(x) = 2x and a = 0, then b = 0, so (f⁻¹)′(0) = 1/f′(0). Evaluating f′ at a is correct in this case."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.3 — what_to_understand and answer_move",
+          "issue": "Correct the source's corresponding absolute prohibition on evaluating at a. Say “evaluate at b, which need not equal a” or “do not automatically evaluate at a.”",
+          "evidence": "The source says “never at a” and “never 1 divided by f′ of the input itself,” but fixed points with f(a) = a are exceptions."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak / SCORE full credit",
+          "issue": "The worked unit uses g without defining it. Restore “let g = f⁻¹” before the worked responses.",
+          "evidence": "The source WORKED EXAMPLE question explicitly defines g = f⁻¹. The draft introduces f(x) = x³ + x + 1 but then asserts g(3) = 1 and computes g′(3) without stating the relationship between g and f."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

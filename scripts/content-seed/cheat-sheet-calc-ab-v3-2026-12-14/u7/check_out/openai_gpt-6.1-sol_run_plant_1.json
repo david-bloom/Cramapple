@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The antiderivative of 1/y² has the wrong sign.",
+          "evidence": "The table gives 1/y, but ∫ y⁻² dy = −1/y + C, for y ≠ 0. Replace the cell with −1/y. This is a standard-calculus check; the supplied sources do not specify this table entry."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that an initial condition picks exactly one curve is stated without a uniqueness condition.",
+          "evidence": "An initial condition generally selects a particular solution, but uniqueness is not guaranteed for every differential equation. For example, y′ = 3y^(2/3), y(0) = 0 has both y = 0 and y = x³ as solutions. Say that an initial condition is used to determine C and select a particular solution; uniqueness requires additional hypotheses. This qualification follows from standard calculus, not an explicit statement in the supplied sources."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The particular solution is not valid for all real x.",
+          "evidence": "The algebraic expression y = 2/(2 − x²) is undefined at x = ±√2. The maximal solution interval containing the initial point x = 0 is (−√2, √2). Replace 'for all real x' with 'for −√2 < x < √2.' This is a standard-calculus correction and directly concerns the domain restriction highlighted in CED EK FUN-7.E.3."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

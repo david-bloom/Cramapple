@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion that F is concave down is correct, but the stated justification f′ < 0 does not follow from the supplied fact that f is decreasing. Decreasing functions can have zero derivatives at some points or fail to be differentiable.",
+          "evidence": "The answer asserts “F″ = f′ < 0” throughout (3, 5), although only positivity and decreasing behavior of f are given. For example, f(x) = 2 − (x − 4)^3 satisfies both given conditions but has f′(4) = 0. Replace the justification with “F is concave down because F′ = f is decreasing.” This is a standard-calculus issue, not a contradiction of the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The geometric-area rules need an explicit forward-orientation condition, a < b. As written, the negative-area rule and “Area above − area below” can give the wrong sign for reversed limits.",
+          "evidence": "For f(x) = −1 between 0 and 1, ∫ from 1 to 0 of f(x) dx = +1, not minus the geometric area. State that the area rules apply for a < b, and reverse limits first otherwise. The worked answer handles orientation correctly, but the standalone rules omit this condition. This is a standard-calculus qualification rather than a source contradiction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

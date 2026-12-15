@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The critical-point rule must require that c belong to the domain of f. An undefined derivative alone does not make c a critical point.",
+          "evidence": "For f(x) = 1/x, f′(0) is undefined, but 0 is not a critical point because f(0) does not exist. Add “with c in the domain of f” to the definition and candidate-finding step. This is a standard-calculus condition omitted from the supplied source."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The First Derivative Test table needs the condition that f is continuous at c, with the indicated derivative signs holding on adjacent intervals. Without continuity, the sign changes do not necessarily classify f(c) as shown.",
+          "evidence": "Define f(x) = −|x| for x ≠ 0 and f(0) = −1. Then f′ is positive immediately left of 0 and negative immediately right, but f has a local minimum at 0, not the table’s local maximum. State the continuity condition before the table. The SOURCE 5.4 what_to_understand field also omits this necessary condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.6 practice_bridge",
+          "issue": "Correct the source’s lost prime. The draft correctly avoids reproducing this error.",
+          "evidence": "The source says to confirm that the chart is built from “f′, not f′.” It should say “f″, not f′.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.6 what_to_understand",
+          "issue": "Replace the source’s “exactly where” equivalences with sufficient-condition statements. The draft correctly uses implications instead.",
+          "evidence": "An increasing f′ need not have f″ > 0 at every point: for f(x) = x⁴, f′(x) = 4x³ is strictly increasing, but f″(0) = 0. Similarly, a decreasing f′ can have f″ = 0 at an isolated point."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

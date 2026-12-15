@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source field names the wrong derivative condition. The Second Derivative Test starts with f′(c) = 0; it is f″(c) that must be nonzero to classify the point using f″(c). The draft itself uses the correct conditions.",
+          "evidence": "practice_bridge says to check whether f′(c) is nonzero before naming a maximum or minimum. This conflicts with answer_move, which correctly says to confirm f′(c) = 0 and then evaluate f″(c), classifying from its sign only if it is nonzero. Revise practice_bridge accordingly."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The rising/falling row reverses the relationship between the graph of f′ and the concavity of f. Rising f′ means f″ > 0, so f is concave up; falling f′ means f″ < 0, so f is concave down.",
+          "evidence": "The table says “rising / falling | concave down / concave up.” It should say “rising / falling | concave up / concave down.” This is also consistent with the Full-credit answer's f″(x) = −2x: f″ is positive left of 0 and negative right of 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

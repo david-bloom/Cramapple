@@ -11,7 +11,7 @@ SUBJECTS = {
     "ap_chemistry": dict(name="AP Chemistry", discipline="chemistry", pack="docs/product/AP_CHEMISTRY_CED_FACT_PACK.md"),
     "ap_biology": dict(name="AP Biology", discipline="biology", pack="docs/product/AP_BIOLOGY_CED_FACT_PACK.md"),
     "ap_calculus_ab": dict(name="AP Calculus AB", discipline="calculus", pack="docs/product/AP_CALCULUS_AB_BC_CED_FACT_PACK.md",
-                           note="AB covers Units 1-8 only; Units 9-10 and Topics 6.12, 6.13 and 8.13 are BC-only. Notation matters: f′ and f″ are different (a lost prime is a defect)."),
+                           note="AB covers Units 1-8 only; Units 9-10 and Topics 6.11, 6.12, 6.13, 7.5, 7.9 and 8.13 are BC-only. Notation matters: f′ and f″ are different (a lost prime is a defect)."),
     "ap_calculus_bc": dict(name="AP Calculus BC", discipline="calculus", pack="docs/product/AP_CALCULUS_AB_BC_CED_FACT_PACK.md",
                            note="Notation matters: f′ and f″ are different (a lost prime is a defect)."),
     "ap_precalculus": dict(name="AP Precalculus", discipline="precalculus", pack="docs/product/AP_PRECALCULUS_CED_FACT_PACK.md"),

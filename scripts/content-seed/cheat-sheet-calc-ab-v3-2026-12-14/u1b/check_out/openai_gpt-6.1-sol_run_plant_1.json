@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The piecewise-boundary check must compare one-sided limits with f(c), not necessarily the values of both piece formulas at c. Substitution requires an additional continuity condition on those formulas.",
+          "evidence": "The table says “both pieces and f(c) agree there.” For example, f(x)=x/x for x<0 and f(x)=1 for x≥0 is continuous at 0, although the left formula is undefined at 0. This is a standard-calculus qualification."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Finite one-sided limits must also be equal for a discontinuity to be removable. As written, the first clause incorrectly includes jumps and contradicts the next clause.",
+          "evidence": "“Any discontinuity where both one-sided limits are finite is removable” conflicts with the source requirement that the limiting behavior have “one finite target.” Unequal finite one-sided limits give a jump."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The general piecewise procedure substitutes into each formula at the boundary without stating when substitution is valid. The required equation compares the two one-sided limits and f(c).",
+          "evidence": "The table specifies “left piece at c = right piece at c = f(c),” and step 1 says to “use each piece at the boundary.” A piece can have a finite boundary limit even when its formula is undefined there. Direct substitution is valid when each relevant formula extends continuously to c; this qualification is standard calculus."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.13 — REFERENCE, convention: Continuity of a piecewise function at a boundary",
+          "issue": "Correct the source convention to distinguish one-sided limits from evaluating the piece formulas at the boundary.",
+          "evidence": "The source itself says the expressions on both sides and the boundary value “must all be equal.” The general condition is lim(x→c⁻) f(x) = lim(x→c⁺) f(x) = f(c); formula substitution needs appropriate continuity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "Step 1 unnecessarily requires both one-sided limits and restricts their results to ±∞. The worked answer correctly establishes the asymptote from only the given right-hand limit, so it does not fulfill the stated step.",
+          "evidence": "Step 1 says “Check each side of c and write each one-sided limit ... (∞ or −∞),” but Full credit (1) gives only lim(x→2⁺) f(x)=∞. One infinite one-sided limit suffices, and the other side may have a finite limit or different behavior. Revise step 1 to request the relevant or available one-sided limit statements."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

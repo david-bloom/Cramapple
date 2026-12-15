@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "3.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that each differentiation lowers a polynomial's degree by one needs a restriction: it holds only while the polynomial being differentiated has positive degree. A constant differentiates to the zero polynomial, whose degree is not defined.",
+          "evidence": "This added claim is judged as standard calculus. The degree-4 example is correct, but the general rule is overbroad. Revise to: “Each differentiation lowers a nonconstant polynomial's degree by one, until a constant is reached; subsequent derivatives are zero.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

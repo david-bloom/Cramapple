@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.9",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly implies that the missing 3x² factor makes the substitution inherently invalid and diagnoses the error as technique selection. The substitution is valid, although inefficient; the worked attempt actually fails to transform the integrand and differential consistently.",
+          "evidence": "Checked as standard calculus beyond the supplied sources: with u = x³ + 1, du = 3x² dx and x³ = u − 1, the integral becomes ∫ u/[3(u − 1)] du. Thus this substitution need not leave mixed variables. Replace the diagnosis with: “It breaks step 2: the substitution is not applied consistently, and dx is not converted. Dividing first is simpler.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: CED EXCERPT, Unit 6 scope summary",
+          "issue": "The source says there are nine AB-eligible Unit 6 topics, but its own listed range contains eleven. This is a source error, not a draft defect.",
+          "evidence": "Topics 6.1–6.10 comprise ten topics; adding 6.14 gives eleven."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

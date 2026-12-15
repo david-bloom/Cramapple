@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "4.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The rule is stated without its differentiability and denominator-derivative conditions. An indeterminate form and an existing derivative-ratio limit alone are not sufficient. Repeated applications must also satisfy the hypotheses.",
+          "evidence": "The first bullet says the limits are equal whenever the form is 0/0 or ∞/∞ and the derivative-ratio limit exists or is infinite. Add that f and g must be differentiable on a suitable punctured neighborhood (or eventual interval for an infinite limit), with g′ nonzero there. These are standard calculus conditions supplementing the sources."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The direct-substitution row needs a continuity condition: obtaining a number over a nonzero number by evaluating the functions at the approach point does not always determine the limit.",
+          "evidence": "The row says “A number over a nonzero number | that is the limit.” For example, if f(0)=2, f(x)=1 for x≠0, and g(x)=1, substitution at 0 gives 2/1 but the limit is 1. Qualify the row with continuity of the numerator and denominator at the approach point. This is a standard-calculus correction to a claim added by the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

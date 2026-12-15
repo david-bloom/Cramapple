@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The MVT statement omits the hypothesis that f is differentiable on (a, b). Continuity on [a, b] alone does not guarantee the stated c.",
+          "evidence": "Source 5.1 core_idea and what_to_understand require both continuity on [a, b] and differentiability on (a, b). For example, f(x) = |x| on [−1, 1] is continuous and has average rate of change 0, but no point has f′(c) = 0. Add the differentiability hypothesis."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The interior-critical-point row says that only a value comparison can confirm a global extremum. That is too absolute and excludes valid sign-based global justifications.",
+          "evidence": "Source 5.2 what_to_understand allows sign behavior or a value comparison, and the CED excerpt lists an appropriate sign-change statement and the single-critical-point relative-then-absolute argument as credit-earning global justifications. Remove 'only' or limit the statement explicitly to this candidates-test workflow; a purely local argument alone still does not justify an absolute extremum."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

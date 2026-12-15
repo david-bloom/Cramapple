@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Specify that a dropped required derivative term loses the execution point, rather than referring ambiguously to “the point.”",
+          "evidence": "The supplied scoring guidance distinguishes a setup point that tolerates at most one differentiation error from an execution point requiring every derivative term."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every term gets a rate factor” incorrectly includes constant terms. Say that variable-dependent terms require the appropriate chain-rule rate factors, while constants differentiate to zero.",
+          "evidence": "In this draft’s own example, the constant 8 differentiates to 0, not to an expression containing dx/dt or dy/dt. This is a standard-calculus correction to the added Link claim."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Label this a “follow-through credit example” rather than “Full credit,” since the deliberately incorrect slope earns only the mechanics point. The explanation itself correctly states which point is earned.",
+          "evidence": "The example explicitly says “mechanics point earned, slope point not,” consistent with the source worked example. Its arithmetic is correct: 3.5 with slope 5 and 3.7 with slope 3."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Scope the two-point scoring description to the supplied rubric example rather than presenting it as the scoring structure of every linearization question.",
+          "evidence": "The CED excerpt confirms this architecture for 2025 Q6 Part B. SOURCE 4.6 core_idea and steps also generalize that particular scoring pattern; those source fields would benefit from the same qualification."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

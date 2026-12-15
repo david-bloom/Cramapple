@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that the region does not border the axis and that every slice has a hole is too absolute. Washer setups can have an inner radius of zero at some slices, including endpoints.",
+          "evidence": "The draft's own worked region touches the x-axis at (0, 0), where r = x² = 0. Replace the claim with: 'A washer cross section has an outer radius R and an inner radius r; its area is π(R² − r²). When r = 0, the cross section is a disc.' This is a standard-calculus correction, not a restriction supplied by the source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The displayed volume formula is incomplete: it uses an indefinite integral without a differential to represent a definite volume.",
+          "evidence": "Replace 'V = π ∫ (R² − r²)' with 'V = π ∫ₐᵇ ([R(x)]² − [r(x)]²) dx', or the corresponding definite integral in y. The worked example already uses the correct definite-integral notation. This is a standard-calculus notation issue; it is not a claim that every AP structural-form point requires a differential."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

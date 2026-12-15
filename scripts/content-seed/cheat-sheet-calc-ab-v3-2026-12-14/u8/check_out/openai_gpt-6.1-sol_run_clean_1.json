@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "One test point determines the top curve only on an interval where the ordering cannot change. Specify consecutive intersection bounds, or require testing each subinterval separated by intersections.",
+          "evidence": "The mechanism says that comparing at 'one test x between the bounds' supplies everything needed, and the steps prescribe one test followed by one integral. For f(x)=x and g(x)=x³ on [-1,1], the ordering changes at 0, so one test does not determine the ordering throughout the interval. The source explicitly requires upper-minus-lower 'over each interval' and warns against failing to split when the top function changes."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Boundary curves swapping does not universally mean that outer and inner radii swap. Radii must be determined by distances from the rotation axis. The stated correspondence requires an appropriate disk/washer slicing direction and an axis outside the slice, on the same side of both boundaries.",
+          "evidence": "The link states unconditionally that 'where the region's boundary curves swap, the outer and inner radii swap too.' As a standard-calculus counterexample, rotate the region between y=x and y=2−x, for 0≤x≤2, about y=1. The boundaries swap at x=1, but each cross section is a disk with inner radius 0 and outer radius |x−1|; the boundary curves do not supply an outer/inner pair that swaps. This link is an added calculus claim, not a claim supplied by the topic source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
