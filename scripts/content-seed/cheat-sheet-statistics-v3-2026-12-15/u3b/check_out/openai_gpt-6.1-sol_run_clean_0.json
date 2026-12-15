@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The full-credit answer skips step 2, so it does not demonstrate the stated procedure completely.",
+          "evidence": "The answer labels only (1) and (3), omitting the randomization and applicable 10% checks required by step 2 and the source. Because the example supplies no sampling-design or population-size information, state that these conditions cannot be verified from the information given rather than silently omitting them."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The construction procedure checks only large counts, omitting randomization, independence of the samples, and the applicable 10% condition. This presents an incomplete set of requirements for a valid two-proportion z interval.",
+          "evidence": "The source's steps require verifying conditions for both samples, and its reference entry requires two independent random samples or a randomized experiment, plus the 10% condition when sampling without replacement. Add these checks to the steps. In the worked answer, acknowledge that the supplied information does not establish them, or supply the necessary design and population information."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.11",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}
