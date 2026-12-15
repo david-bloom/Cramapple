@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
 - 2026-12-14: Coaching switched on in Production for all subjects and question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). Three Physics subjects wait on code PR #705. Nothing shows to students until the Lovable app draft is published. Smoke test: no coaching text delivered (6 of 8 replays fail the quote post-check; tight model time budget).
 - 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
