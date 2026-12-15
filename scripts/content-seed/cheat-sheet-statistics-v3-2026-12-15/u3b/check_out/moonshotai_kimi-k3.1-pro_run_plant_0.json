@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The variance rule is inverted. For independent samples, the variance of p̂₁ − p̂₂ is the sum of the two variances, not their difference: Var(p̂₁ − p̂₂) = p₁(1 − p₁)/n₁ + p₂(1 − p₂)/n₂.",
+          "evidence": "SOURCE 3.9 what_to_understand explicitly says the variance is the SUM, never a difference. The draft's own SD formula in SCORE steps and the source reference formula also imply a sum of variances."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The row for 0 inside the interval incorrectly permits the conclusion 'convincing evidence of no difference.' An interval containing 0 gives insufficient evidence of a difference; it does not establish or provide convincing evidence that the population proportions are equal. The permitted conclusion should be that there is not convincing evidence of a difference.",
+          "evidence": "SOURCE 3.11 core_idea says that when the interval contains 0, the evidence is insufficient because 0 remains plausible. Its reference convention likewise says 'insufficient evidence of a difference.' The draft's Full-credit answer states this correctly, so the table also contradicts the worked answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

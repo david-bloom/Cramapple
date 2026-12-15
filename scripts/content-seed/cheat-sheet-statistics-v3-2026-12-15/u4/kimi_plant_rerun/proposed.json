@@ -1,0 +1,20 @@
+{
+ "4.1": {
+  "title": "Sampling Distributions for Sample Means",
+  "core_idea": "- x̄ varies from sample to sample; its sampling distribution has mean μ and standard deviation σ/√n.\n- Center and spread hold whatever the population's shape (σ/√n assumes independent observations: the 10% condition when sampling without replacement).\n- Shape is a separate claim with its own condition (Central Limit Theorem for large n).",
+  "what_students_need_to_understand": "Shape of the sampling distribution of x̄:\n\n| Population | Sampling distribution of x̄ |\n| Normal | normal, for any n |\n| Not normal, n ≥ 30 | approximately normal (extreme skew may need a larger n) |\n| Not normal, n < 30 | cannot be assumed approximately normal |",
+  "how_this_becomes_points": "1. Center: the mean of x̄ is μ.\n2. Spread: the standard deviation of x̄ is σ/√n.\n3. Shape, as its own claim: cite a normal population or n ≥ 30, and state it about x̄, not the population.",
+  "common_point_loss": "Weak: “Yes, n = 25 is a decent-sized sample, so the average should be normal.” It breaks step 3: a strongly skewed population with n = 25 meets neither shape condition, and a large n never makes the population itself normal.",
+  "answer_move": "Full credit: (1) The mean of x̄ is μ = 8 lb. (2) Its standard deviation is σ/√25 = σ/5. (3) The population is strongly right-skewed and n = 25 < 30, so the sampling distribution of x̄ cannot be assumed approximately normal; a larger sample is needed.",
+  "practice_bridge": "4.2 replaces σ with s to get the standard error s/√n, and this shape rule becomes the normality condition for t procedures."
+ },
+ "4.8": {
+  "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+  "core_idea": "- The interval gives plausible values of μ₁ − μ₂; the order of subtraction fixes what its sign means.\n- x̄₁ ≠ x̄₂ is expected from random sampling even when μ₁ = μ₂; only the interval says whether the gap is convincing.\n- If 0 is excluded, the endpoints give the plausible size of the difference.",
+  "what_students_need_to_understand": "| Interval for μ₁ − μ₂ | Reading |\n| Entirely above 0 | convincing evidence that μ₁ > μ₂ |\n| Entirely below 0 | convincing evidence that μ₁ < μ₂ |\n| Contains 0 | no convincing evidence that the means differ |",
+  "how_this_becomes_points": "1. State whether 0 is inside or outside the interval.\n2. If outside, use the sign to name which population mean is larger.\n3. Conclude in context, naming both populations, in non-definitive language.",
+  "common_point_loss": "Weak: “The methods are different because 2.1 and 8.4 aren't zero.” It breaks step 1: the check is whether 0 lies between the endpoints, not whether the endpoints are nonzero; and it gives no direction (step 2).",
+  "answer_move": "Full credit: (1) The 90% interval for μ₁ − μ₂ (Method A minus Method B) is (2.1, 8.4) minutes, which does not contain 0. (2) Both endpoints are positive, so μ₁ > μ₂. (3) There is convincing evidence that the true mean time for Method A is greater than for Method B, plausibly by 2.1 to 8.4 minutes.",
+  "practice_bridge": "4.10 reaches a decision about μ₁ − μ₂ with a test and a p-value instead of an interval."
+ }
+}

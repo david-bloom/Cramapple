@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "3.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The expected-counts bullet names the wrong counts and uses the wrong inequality, and its contrast is garbled. It should say that every expected count must be greater than 5; the check is on expected counts, not observed counts. “At least 5” would also wrongly admit an expected count equal to 5 under the supplied rule.",
+          "evidence": "SOURCE core_idea and CED 3.14–3.15 state that all expected counts must exceed 5. The draft's own mechanism table and step 1 also correctly say “each expected count is greater than 5,” contradicting this bullet."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“A larger χ² gives a smaller p-value” is overgeneralized unless degrees of freedom are held fixed. Add a qualifier such as “within a given chi-square test” or “for fixed df.”",
+          "evidence": "The p-value is the upper-tail probability under the chi-square distribution with the test's df, so it depends on both the statistic and df. Across different df, a larger χ² statistic need not produce a smaller p-value."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The Full-credit worked answer stops at part (2) and never performs step 3. It reports the p-value but does not compare it with α or conclude in context in terms of Hₐ, so it is not a complete worked unit for the listed steps.",
+          "evidence": "Steps 1–3 require the condition check, the statistic/df/p-value, and then a decision and conclusion. Full credit supplies only (1) and (2). The worked question provides neither α nor an applied context, so those should be added together with part (3), or the example should explicitly be limited to steps 1–2. The supplied arithmetic itself is correct: χ² = 1.190476…, df = 1, and the upper-tail p-value is approximately 0.275, which rounds to 0.28."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea / WORKED point-attaining answer",
+          "issue": "Correct the source fields' claim that means have a 10-count large-counts condition. The draft's LINK is right to reject that claim and should not be penalized for correcting it.",
+          "evidence": "SOURCE core_idea and the WORKED point-attaining answer describe the 10 threshold as applying to “proportion and mean procedures” or “proportions and means”; the CED 3.14–3.15 parenthetical repeats this wording. The general CED condition template instead gives means normal-population, n ≥ 30, or skewness-and-outlier shape checks. The 10-count checks belong to proportions, using p-hat for intervals, p0 for one-sample tests, and pooled p-hat for two-sample tests as appropriate."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

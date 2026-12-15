@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "The union-of-events portion of the named topic is absent; adding it would cover both parts of the source rather than only independence and repeated selections.",
+          "evidence": "Source steps 3 and answer_move, together with the reference entries, give P(A ∪ B) = P(A) + P(B) − P(A ∩ B), with the overlap equal to zero for mutually exclusive events. No draft card states this rule."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The “at least k” row incorrectly marks boundary k as excluded.",
+          "evidence": "“At least k” means X ≥ k, so X = k is included. For example, “at least 2 pets” includes households with exactly 2 pets."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that the plain average equals E(X) “only when” the values are equally likely is too strong as a statistical statement. The unweighted average is not a generally valid method with unequal probabilities, but it can coincidentally equal the expected value.",
+          "evidence": "For X = 0, 1, 2 with probabilities 0.4, 0.2, 0.4, E(X) = 0(0.4) + 1(0.2) + 2(0.4) = 1, and the plain average is also (0 + 1 + 2)/3 = 1, despite the unequal probabilities. Source answer_move supports always retaining the probability weights; it does not justify claiming that numerical equality is impossible otherwise."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

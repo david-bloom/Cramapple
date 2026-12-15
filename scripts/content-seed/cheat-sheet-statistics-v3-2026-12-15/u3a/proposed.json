@@ -10,12 +10,12 @@
  },
  "3.2": {
   "title": "Sampling Distributions for Sample Proportions",
-  "core_idea": "- The large-counts check for this sampling distribution uses the true or claimed p (np ≥ 10 and n(1 − p) ≥ 10), not an observed p̂.\n- Later procedures put p̂ (intervals) or p₀ (tests) in place of p only because the real p is unknown.",
+  "core_idea": "- The large-counts check for this sampling distribution uses the true or claimed p (np ≥ 10 and n(1 − p) ≥ 10), not an observed p̂.\n- Later procedures replace the unknown p: intervals with p̂ (the estimate), tests with p₀ (because H₀ is assumed true).",
   "what_students_need_to_understand": "Which value goes in the large-counts check:\n\n| Situation | Value used |\n| Sampling distribution of p̂, p given or claimed (3.2) | p |\n| Confidence interval for p (3.3) | p̂ |\n| Significance test of H₀: p = p₀ (3.7) | p₀ |",
   "how_this_becomes_points": "1. State the mean p and standard deviation √(p(1 − p)/n) of p̂, in context.\n2. Check randomization and the 10% condition (when sampling without replacement).\n3. Check large counts with the true or claimed p; call the shape approximately normal only if both counts are at least 10.",
   "common_point_loss": "Weak: “150(0.10) = 15 and 150(0.90) = 135, both at least 10, so p̂ is approximately normal.” It breaks step 3: it checks large counts with the observed p̂ = 0.10, not the claimed p = 0.05.",
-  "answer_move": "Full credit: (1) If the claimed defect rate p = 0.05 is true, p̂ has mean 0.05 and standard deviation √(0.05 × 0.95/150) ≈ 0.0178. (3) np = 150(0.05) = 7.5, less than 10, so large counts fails: the sampling distribution of p̂ cannot be treated as approximately normal.",
-  "practice_bridge": "4.1 repeats this check for x̄, where the shape condition becomes a normal population or n ≥ 30, not counts of at least 10."
+  "answer_move": "Full credit: (1) If the claimed defect rate p = 0.05 is true, p̂ has mean 0.05 and standard deviation √(0.05 × 0.95/150) ≈ 0.0178. (2) Assuming the 150 items are a random sample from more than 10(150) = 1,500 items, randomization and 10% hold. (3) np = 150(0.05) = 7.5, less than 10, so large counts fails: the sampling distribution of p̂ cannot be treated as approximately normal.",
+  "practice_bridge": "4.1 repeats this check for x̄, where the shape condition becomes a normal population or a large enough sample (the course uses n ≥ 30), not counts of at least 10."
  },
  "3.3": {
   "title": "Constructing a Confidence Interval for a Population Proportion",
@@ -48,9 +48,9 @@
   "title": "p-Values",
   "core_idea": "- p-value: the probability, computed assuming H₀ is true, of a result at least as extreme as the one observed, in the direction of Hₐ.\n- It is not the probability that H₀ is true: H₀ is a fixed claim about the population, not a random event.",
   "what_students_need_to_understand": "| p-value | What it says | Decision |\n| Small (≤ α) | the result would be unusual if H₀ were true: evidence for Hₐ | reject H₀ |\n| Not small (> α) | no convincing evidence for Hₐ, and not evidence that H₀ is true | fail to reject H₀ |",
-  "how_this_becomes_points": "1. Find the p-value from the test statistic, in the tail or tails Hₐ points to.\n2. Interpret it conditionally: “Assuming H₀ is true, the probability of a result at least this extreme is ...”, in context.\n3. Compare it with α and decide about H₀, without saying H₀ is proved false.",
+  "how_this_becomes_points": "1. Find the p-value from the test statistic, in the tail or tails Hₐ points to, or read the one given.\n2. Interpret it conditionally: “Assuming H₀ is true, the probability of a result at least this extreme is ...”, in context.\n3. Compare it with α and decide about H₀, without saying H₀ is proved false.",
   "common_point_loss": "Weak: “A p-value of 0.03 means a 3% chance the null hypothesis is true.” It breaks step 2: it drops “assuming H₀ is true” and turns the p-value into a probability about H₀.",
-  "answer_move": "Full credit: (2) Assuming H₀: p = 0.5 is true, there is a 0.03 probability of a sample result at least as extreme as the one observed, from sampling variability alone. (3) 0.03 < α = 0.05, so reject H₀: the result is statistically significant at the 5% level, giving convincing evidence against H₀.",
+  "answer_move": "Full credit: (Illustrative context, chosen for this model answer: p = the true proportion of all a school's students who favor a later start time; Hₐ: p ≠ 0.5.) (1) The test gives a p-value of 0.03. (2) Assuming H₀ is true (p = 0.5), there is a 0.03 probability of getting a sample proportion at least as far from 0.5 as the one observed, from sampling variability alone. (3) 0.03 < α = 0.05, so reject H₀: convincing evidence that the true proportion of all the school's students who favor a later start time differs from 0.5.",
   "practice_bridge": "3.8 names the error each decision here risks: rejecting H₀ risks a Type I error, failing to reject risks a Type II error."
  },
  "3.7": {
@@ -59,12 +59,12 @@
   "what_students_need_to_understand": "Where each value goes in z = (p̂ − p₀)/√(p₀(1 − p₀)/n):\n\n| Piece | Uses | Because |\n| Numerator p̂ − p₀ | p̂ and p₀ | the observed distance from the null value |\n| SE under the radical | p₀ | z counts SEs of the sampling distribution if H₀ is true |\n| Large counts np₀, n(1 − p₀) | p₀ | the shape is judged under H₀ |",
   "how_this_becomes_points": "1. Check randomization, 10% and large counts using p₀.\n2. Compute z with p₀ under the radical, then its p-value.\n3. Conclude in context, in terms of Hₐ, with non-definitive language.",
   "common_point_loss": "Weak: “z = 0.08/√(0.58 × 0.42/100) ≈ 0.08/0.0494 ≈ 1.62.” It breaks step 2: p̂ is under the radical, so the SE is not the one the sampling distribution would have if H₀ were true.",
-  "answer_move": "Full credit: (1) Random sample; np₀ = 100(0.5) = 50 and n(1 − p₀) = 50, both at least 10. (2) SE = √(0.5 × 0.5/100) = 0.05, so z = (0.58 − 0.5)/0.05 = 1.6; two-sided p-value ≈ 0.11. (3) The p-value is not small at typical significance levels, so we fail to reject H₀: no convincing evidence that the true proportion differs from 0.5.",
+  "answer_move": "Full credit: (1) Random sample; assume the population has at least 10(100) = 1,000 members; np₀ = 100(0.5) = 50 and n(1 − p₀) = 50, both at least 10. (2) SE = √(0.5 × 0.5/100) = 0.05, so z = (0.58 − 0.5)/0.05 = 1.6; two-sided p-value ≈ 0.11. (3) The p-value is not small at typical significance levels, so we fail to reject H₀: no convincing evidence that the true proportion of successes in the population differs from 0.5.",
   "practice_bridge": "4.5 carries out the same check, compute and conclude sequence for a population mean, with a t statistic."
  },
  "3.8": {
   "title": "Potential Errors When Performing Tests",
-  "core_idea": "- Each error has two halves: the true state of H₀ and the test's wrong decision. State both, in context.\n- Power rises (others fixed) with larger n, smaller SE, a true value farther from p₀, or larger α; a larger α also raises P(Type I).",
+  "core_idea": "- Each error has two halves: the true state of H₀ and the test's wrong decision. State both, in context.\n- Power rises (others fixed) with larger n, smaller SE, a true value farther from p₀ in the direction of Hₐ, or larger α; a larger α also raises P(Type I).",
   "what_students_need_to_understand": "| Truth | Reject H₀ | Fail to reject H₀ |\n| H₀ true | Type I error, probability α | correct |\n| H₀ false | correct, probability = power | Type II error, probability 1 − power |",
   "how_this_becomes_points": "1. Name the possible error from the decision: rejecting H₀ risks Type I, failing to reject risks Type II.\n2. Define it in context with both halves: the truth about H₀ and the test's wrong conclusion.\n3. Give its probability (α, or 1 − power) and how power changes with n, the true-versus-null gap or α.",
   "common_point_loss": "Weak: “A Type I error here would be if the drug actually doesn't work.” It breaks step 2: it states the truth about H₀ but not the test's wrong conclusion (rejecting H₀).",

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source's claim that the two conditional probabilities are “almost never equal” is too strong. The draft's “generally differ” is an appropriate correction.",
+          "evidence": "For positive-probability events with a nonzero intersection, P(A | B) = P(B | A) whenever P(A) = P(B). Both conditional probabilities also equal zero for disjoint positive-probability events."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Replacement or restocking alone does not guarantee independence. State the usual random-selection mechanism as well, rather than presenting replacement/restocking as sufficient in any setup.",
+          "evidence": "“With restocking, replacement or a stated ‘independent’, an earlier result does not change a later probability” is unconditional. Restoring the population prevents depletion, but a selection mechanism could still depend on earlier results. A suitable revision is: “Independent random selections with replacement, or random dispenses from the same fully restored stock, keep the selection probabilities unchanged.” This is a standard-statistics qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The conditional-probability independence criterion needs P(B) > 0.",
+          "evidence": "The table gives “P(A given B) = P(A), or P(A ∩ B) = P(A) · P(B)” without qualifying the first criterion. P(A | B) is undefined when P(B) = 0; the product criterion remains valid without that restriction. Add “when P(B) > 0” to the conditional criterion."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; answer_move; practice_bridge",
+          "issue": "These source fields overgeneralize the circumstances under which successive probabilities can change.",
+          "evidence": "Statements such as “Only sampling without replacement from one fixed finite group changes the fraction each time” and “if it does not, keep the probability constant on every trial” exclude other dependent mechanisms and changing trial probabilities. Restrict these claims to the described repeated random-selection models. The source's restocking/separate-process claims also need an appropriate independent random-selection assumption."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
