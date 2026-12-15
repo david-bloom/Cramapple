@@ -62,3 +62,7 @@ Sources are treated as truth; derived facts (the tail-split table in 2.11, the b
 
 ## Validator
 `PROBLEMS: 0`, `WARN: 0`. Words 3182 -> 2565 (-19%).
+
+## Parent pass (parent1, gpt-6.1-sol over all topics) and fix
+- 2.12 defect: Full credit called the finite dotplot "the sampling distribution of x̄". Fixed to "the dotplot approximates the sampling distribution of x̄". Other findings were source-only or coverage suggestions (2.1: side-by-side bars and mosaic plots not named; kept for length).
+- parentfix1 "2.12": clean on gpt-6.1-sol and kimi-k3.1-pro.

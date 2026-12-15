@@ -89,7 +89,7 @@ Full credit: (1) r = 0.91 shows a strong positive linear association between ice
 **Link**
 
 ```
-Topic 5.4's residual plot is the check that settles what r cannot: whether a linear model is appropriate.
+Topic 5.4's residual plot is the check that helps assess what r cannot: whether a linear model is appropriate.
 ```
 
 ## 5.3 Linear Regression Models

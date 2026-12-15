@@ -130,7 +130,7 @@ Weak: “Yes, the claim is proven true because 85 is a reasonable number.” It 
 **Score: Full credit**
 
 ```
-Full credit: (1) 85 mg lies between 78 and 94 mg. (2) So 85 mg is a plausible value for the true mean caffeine content of this brand: the interval gives no evidence against the claim, but it does not prove the mean is 85 mg.
+Full credit: (1) 85 mg lies between 78 and 94 mg. (2) So 85 mg is a plausible value for the true mean caffeine content of this brand: the interval gives no convincing evidence against the claim, but it does not prove the mean is 85 mg.
 ```
 
 **Link**
@@ -223,7 +223,7 @@ Weak: “Since p > 0.05, we accept H₀ and prove the mean is 500 hours.” It b
 **Score: Full credit**
 
 ```
-Full credit: (1) t = (502 − 500)/(18/√40) ≈ 0.70, df = 39, two-sided p-value ≈ 0.49. (2) 0.49 > α = 0.05, so fail to reject H₀. (3) There is not convincing evidence that the true mean life of these batteries differs from 500 hours.
+Full credit: (1) t = (502 − 500)/(18/√40) ≈ 0.70, df = 39, two-sided p-value ≈ 0.49. (2) 0.49 > α = 0.05, so fail to reject H₀. (3) There is not convincing evidence that the true mean life of all batteries of this type differs from 500 hours.
 ```
 
 **Link**
@@ -361,7 +361,7 @@ Weak: “The methods are different because 2.1 and 8.4 aren't zero.” It breaks
 **Score: Full credit**
 
 ```
-Full credit: (1) The 90% interval for μ₁ − μ₂ (Method A minus Method B) is (2.1, 8.4) minutes, which does not contain 0. (2) Both endpoints are positive, so μ₁ > μ₂. (3) There is convincing evidence that the true mean time for Method A is greater than for Method B, plausibly by 2.1 to 8.4 minutes.
+Full credit: (1) The 90% interval for μ₁ − μ₂ (Method A minus Method B) is (2.1, 8.4) minutes, which does not contain 0. (2) Both endpoints are positive, so the interval points to μ₁ > μ₂. (3) There is convincing evidence that the true mean time for Method A is greater than for Method B, plausibly by 2.1 to 8.4 minutes.
 ```
 
 **Link**

@@ -539,7 +539,7 @@ Weak: “Each dot represents one student's exam score.” It skips step 1: on th
 **Score: Full credit**
 
 ```
-Full credit: (1) Each dot is the mean of the 40 scores in one sample, not one student's score: this is the sampling distribution of x̄. (2) By the central limit theorem, with n = 40 it should be approximately normal (more so as n grows) even though the population of scores is right-skewed; the population itself stays skewed.
+Full credit: (1) Each dot is the mean of the 40 scores in one sample, not one student's score: the dotplot approximates the sampling distribution of x̄. (2) By the central limit theorem, with n = 40 it should be approximately normal (more so as n grows) even though the population of scores is right-skewed; the population itself stays skewed.
 ```
 
 **Link**

@@ -42,3 +42,7 @@ validate.py: WARN 0, PROBLEMS 0. TOTAL words 1115 -> 1063 (-5%).
 
 ## Cost
 Run: about $0.43; recheck1: about $0.06; total about $0.49.
+
+## Parent pass (parent1, gpt-6.1-sol over all topics) and fix
+- 5.2 defect: the Link said the residual plot "settles" whether a linear model is appropriate. Fixed to "helps assess".
+- parentfix1 "5.2": clean on gpt-6.1-sol and kimi-k3.1-pro.

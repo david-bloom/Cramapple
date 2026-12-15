@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "2.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The finite dotplot of simulated sample means approximates the sampling distribution; it is not the theoretical sampling distribution itself. Calling it the sampling distribution without qualification conflicts with the Know card's distinction.",
+          "evidence": "Replace “this is the sampling distribution of x̄” with “this dotplot approximates the sampling distribution of x̄.” The reference definition uses all possible samples, while the simulation reference says the resulting distribution approximates that distribution."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.12 — WORKED point-attaining answer",
+          "issue": "The source contains the same theoretical-versus-simulated conflation and should also be corrected.",
+          "evidence": "“This dotplot is the sampling distribution of the sample mean” should say that the dotplot approximates the sampling distribution, consistent with the source's own reference entries."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

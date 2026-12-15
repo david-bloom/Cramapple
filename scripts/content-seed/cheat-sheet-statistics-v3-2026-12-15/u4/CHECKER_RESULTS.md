@@ -72,3 +72,8 @@ TOTAL words 2266 → 2361 (+4%).
 - recheck2: GPT $0.056, Kimi $0.382
 - recheck3: GPT $0.026, Kimi $0.119
 - Total about $1.96, plus the unprinted cost of the NO JSON calls.
+
+## Parent checks
+- Kimi plant control for 4.8 (its planted call had returned NO JSON): rerun on a copy in `kimi_plant_rerun/` with 4.1 and 4.8 and their plants. Kimi caught both plants. Its clean call on that copy flagged 4.8 Full credit (2) "so μ₁ > μ₂" as a certainty claim: fixed to "the interval points to μ₁ > μ₂".
+- parent1 (gpt-6.1-sol over all topics): applied two suggestions. 4.3 "no evidence against the claim" became "no convincing evidence against the claim" (the source wording is too absolute). 4.5 "these batteries" became "all batteries of this type" (population, not sample). Overlap note on 4.10 (decision rule in Know and steps) left: the steps apply it.
+- parentfix1 "4.3,4.5,4.8": clean on gpt-6.1-sol and kimi-k3.1-pro (source-only suggestions).
