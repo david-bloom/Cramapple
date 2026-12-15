@@ -5,7 +5,8 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 ## Index
 
 - 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
-- 2026-12-14: Coaching switched on in Production for all subjects and question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). Three Physics subjects wait on code PR #705. Nothing shows to students until the Lovable app draft is published. Smoke test: no coaching text delivered (6 of 8 replays fail the quote post-check; tight model time budget).
+- 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
+- 2026-12-14: Coaching switched on in Production for all ten subjects and both question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). The first smoke test delivered no text. After the server-side quote fix (PR #707) and a redeploy, `coach-attempt` v3 coached 2 of 3 test misses. The app draft is published with `VITE_COACHING=on`, so students now see coaching. The roughly 2 s model budget still drops some coaching.
 - 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
 - 2026-11-30: Parent pays by default, backend slice on Development only (`APPROVAL-0289`, `DECISION-0140`): `parent_orders` and `legal_acceptances` migration, `parent-order` function, webhook change; both parent billing modes walked in Stripe test mode; marketing frontend sent to an unpublished Lovable draft. Nothing in Production. Status: design doc section 10.
@@ -382,6 +383,25 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — "Helpful?" ratings stored server-side (`APPROVAL-0294`)
+
+Since the coaching frontend went live, the app has sent ratings to `feedback-rating`, which did not exist, so ratings stayed on each student's device. PR #709 (merged `c068eaa1`) adds `app.feedback_ratings` and the `feedback-rating` Edge Function, which match the app's existing contract. The responses are:
+
+- 200: stored.
+- 409: already rated, which the app treats as success.
+- 400: malformed.
+- 401: not signed in.
+- 404: not the caller's own graded attempt.
+- 422: the coaching named was not delivered for this attempt.
+
+The stored prompt version comes from the delivery row, never the request. CI now also runs the `coach-attempt` tests, which it was not running before.
+
+- **Development:** migration and function were verified with the Development coaching student (`wmgjsdkphcyhngaffbqf`), and the test rows were removed.
+- **Production:** migration version `20261215002344` and function deployed. With the Production test student, a coaching rating returned 200, stored with `coaching-v3-2026-12-14` from the delivery although the request sent `forged`. A plain-feedback rating returned 200 with no link. A second rating returned 409, a fake coaching id 422, an unknown attempt 404, malformed bodies 400 and no auth 401. Both test rows were deleted, so the table holds only real students' ratings.
+- **Grants:** RLS is on, `service_role` has SELECT and INSERT, and `anon` and `authenticated` have none. The standing default ACL gives the non-login `content_reviewer` role SELECT; with no policies it reads no rows.
+
+Still open: no rating report or dashboard exists, and the FRQ-revision assistance event is not built.
 
 ## 2026-12-14 — Coaching switched on in Production (`APPROVAL-0293`)
 
