@@ -71,3 +71,6 @@ TOTAL words 1732 -> 1758 (+2%), WARN 6, PROBLEMS 0.
 
 ## Gateway cost (from script lines)
 GPT $0.2694, Kimi $1.1479 (priced calls), total about $1.42. The two Kimi NO JSON calls printed no cost.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

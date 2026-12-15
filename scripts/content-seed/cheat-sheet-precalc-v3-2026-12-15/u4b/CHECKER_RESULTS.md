@@ -41,3 +41,6 @@ TOTAL words 898 -> 1612 (+80%). The published Unit 4 fields are very short; the 
 
 ## Gateway cost
 run: gpt 0.0862, kimi 0.4795; recheck1: gpt 0.0260, kimi 0.1266. Total about $0.72.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

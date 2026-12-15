@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet introduces an instantaneous rate of change, contrary to the explicit no-calculus scope of this assignment.",
+          "evidence": "“The rate of change at a point can be approximated...” describes an instantaneous rate, even without using that name. Remove this bullet or replace it with a statement about average rates over shorter intervals without claiming they approximate a rate at a point."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.2 — REFERENCE entries",
+          "issue": "The reference entry about a rate of change at a point conflicts with the assignment's scope and with this source's own core_idea and what_to_understand fields.",
+          "evidence": "The reference permits approximating a pointwise rate, while the other fields say instantaneous rates are outside the course. The reference statement is mathematically reasonable, but it should be removed or explicitly marked out of scope for these sheets."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Title and KNOW mechanism",
+          "issue": "Consider using the current CED title and adding the linear-versus-quadratic rate patterns explicitly. The existing example illustrates the quadratic pattern correctly but does not state the general comparison.",
+          "evidence": "The supplied CED clarification names topic 1.3 “Rates of Change in Linear and Quadratic Functions” and includes constant average rates for linear functions and linearly changing average rates for quadratics over equal-length intervals. This is a coverage suggestion, not an error in the facts currently presented."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

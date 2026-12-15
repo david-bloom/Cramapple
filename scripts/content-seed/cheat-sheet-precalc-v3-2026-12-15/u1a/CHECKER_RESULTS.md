@@ -57,3 +57,13 @@ validate.py: WARN 0, PROBLEMS 0. TOTAL words 1562 -> 1436 (-8%).
 
 ## Gateway cost
 About $0.96 in all (run $0.59, recheck1 $0.31, recheck2 $0.06). The Kimi NO JSON call reported no cost.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic found two draft defects, both fixed:
+- **1.6 mechanism:** the four end-behavior patterns are false for a constant polynomial (degree 0 is even). The table intro now says "For a nonconstant polynomial (degree n ≥ 1)".
+- **1.2 Know:** both models again objected to the rate-at-a-point line. A shortened version the parent tried dropped the "if such values exist" condition, and both models flagged that (`parentfix1`). The line is the 1.2 Reference entry's job, so it was removed; Know now reads "An average rate of change needs two inputs: it describes an interval [a, b], not a single point."
+- Rechecks: 1.6 clean on both models (`parentfix1`); 1.2 clean on both models (`parentfix2`).
+
+**The missed 1.5 plant, rerun.** Both models had missed the first-run 1.5 plant (a dropped "With real coefficients" in step 2, while Know still stated the condition). The parent reran on a copy (`plant_rerun_1_5/`, topics 1.5 and 1.6) with a plant in the 1.5 Know line ("holds for every polynomial") and one in 1.6: both models caught both. The parent also read 1.5 against its sources: correct.
+
+Final word total: 1562 → 1423 (−9%).

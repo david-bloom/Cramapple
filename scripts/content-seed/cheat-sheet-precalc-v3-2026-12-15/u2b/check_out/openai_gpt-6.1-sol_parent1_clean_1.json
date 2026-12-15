@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.12",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Clarify the source's warning about reversing the power property. Reversing this identity is valid; the error is making the coefficient a factor rather than an exponent. The draft correctly explains and justifies the reversal.",
+          "evidence": "For valid logarithm bases and x > 0, n·log_b(x) = log_b(x^n). This follows directly from the power property; it does not require an additional mathematical condition beyond the identity's domain conditions."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.13",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.14",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Qualify the claim that checking whether increases grow or shrink determines which model family the data belongs to. This distinguishes the two stated candidate families, but does not uniquely identify a model among all possible families. The draft's wording 'point to' appropriately avoids that stronger claim.",
+          "evidence": "As a standard precalculus counterexample, f(x) = √x has shrinking increases over equal positive input steps but is not logarithmic. Constant output ratios or constant output differences over multiplicatively spaced inputs provide more specific evidence for the respective model families."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

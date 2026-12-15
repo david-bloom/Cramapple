@@ -53,3 +53,6 @@ Sources are treated as truth; derived or standard facts (the multiplicity table,
 
 ## Word totals (validate.py)
 TOTAL words 1598 -> 1813 (+13%), WARN: 1, PROBLEMS: 0.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

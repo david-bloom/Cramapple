@@ -53,8 +53,7 @@ Full credit: (3) Neither form is required. "Increasing on [2, 5]" and "increasin
 **Know**
 
 ```
-- An average rate of change needs two inputs: it describes an interval, not a point.
-- The rate of change at a point can be approximated by average rates of change over small intervals containing it, if such values exist.
+An average rate of change needs two inputs: it describes an interval [a, b], not a single point.
 ```
 
 **Know: mechanism**
@@ -247,7 +246,7 @@ Full credit: (1) Degree 4, so exactly 4 zeros counting multiplicity. (2) The coe
 **Know: mechanism**
 
 ```
-Degree parity and the sign of aₙ give four patterns:
+For a nonconstant polynomial (degree n ≥ 1), degree parity and the sign of aₙ give four patterns:
 
 | Leading term | As x → −∞ | As x → ∞ |
 | Even degree, aₙ > 0 | p(x) → ∞ | p(x) → ∞ |

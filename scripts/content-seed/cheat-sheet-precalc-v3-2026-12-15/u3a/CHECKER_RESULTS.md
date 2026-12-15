@@ -54,3 +54,6 @@ Sources are taken as true. The derived or standard facts (listed as NEW in the r
 
 ## Gateway cost
 About $1.04 in total across run, recheck1 and recheck2. That is the sum of the script's cost lines. The two NO JSON calls reported no cost, so their cost is not included.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

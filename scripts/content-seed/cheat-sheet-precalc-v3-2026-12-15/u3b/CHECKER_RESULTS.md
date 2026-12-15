@@ -49,3 +49,6 @@ None. validate.py: TOTAL words 1490 -> 1613 (+8%), WARN: 0, PROBLEMS: 0.
 
 ## Cost
 run 0.660, recheck1 0.311, recheck2 0.062: about $1.03 in total (kimi about 76%).
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

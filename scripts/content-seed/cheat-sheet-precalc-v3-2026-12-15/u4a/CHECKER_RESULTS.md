@@ -48,3 +48,6 @@ WARN lines: none. Final totals: `TOTAL words 995 -> 1529 (+54%) WARN: 0 PROBLEMS
 
 ## Gateway cost
 run: gpt 0.081, kimi 0.550; recheck1: 0.120; recheck2: 0.024. Total about $0.78.
+
+## Parent pass (2026-12-15)
+An independent gpt-6.1-sol pass (`parent1`) over every topic in this folder found no defect in the draft text. Its findings were source notes (each already reported above or in `../SUMMARY.md`), verification notes on standard-precalculus additions, and optional suggestions, which were not applied. No text changed.

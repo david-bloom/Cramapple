@@ -10,7 +10,7 @@
  },
  "1.2": {
   "title": "Rates of Change",
-  "core_idea": "- An average rate of change needs two inputs: it describes an interval, not a point.\n- The rate of change at a point can be approximated by average rates of change over small intervals containing it, if such values exist.",
+  "core_idea": "An average rate of change needs two inputs: it describes an interval [a, b], not a single point.",
   "what_students_need_to_understand": "The average rate uses only the endpoint outputs:\n\n| Average rate on [a, b] | What it says |\n| Positive | f(b) > f(a): the output rose overall |\n| Negative | f(b) < f(a): the output fell overall |\n| Zero | f(b) = f(a); the output may still vary between a and b |",
   "how_this_becomes_points": "1. Name the two distinct inputs a and b.\n2. Evaluate f(a) and f(b) from the rule, table or graph.\n3. Compute [f(b) − f(a)]/(b − a) and state it as the rate over [a, b].",
   "common_point_loss": "Weak: \"Judging by how steep the curve looks halfway between x = 1 and x = 4, the rate is about ...\" It skips step 2: no output is evaluated, and the steepness near one point is not a rate over [1, 4].",
@@ -47,7 +47,7 @@
  "1.6": {
   "title": "Polynomial Functions and End Behavior",
   "core_idea": "- End behavior (x → ±∞) comes from the leading term aₙxⁿ: the highest degree, not the largest coefficient.\n- Lower-degree terms shape the middle of the graph, not the ends.",
-  "what_students_need_to_understand": "Degree parity and the sign of aₙ give four patterns:\n\n| Leading term | As x → −∞ | As x → ∞ |\n| Even degree, aₙ > 0 | p(x) → ∞ | p(x) → ∞ |\n| Even degree, aₙ < 0 | p(x) → −∞ | p(x) → −∞ |\n| Odd degree, aₙ > 0 | p(x) → −∞ | p(x) → ∞ |\n| Odd degree, aₙ < 0 | p(x) → ∞ | p(x) → −∞ |",
+  "what_students_need_to_understand": "For a nonconstant polynomial (degree n ≥ 1), degree parity and the sign of aₙ give four patterns:\n\n| Leading term | As x → −∞ | As x → ∞ |\n| Even degree, aₙ > 0 | p(x) → ∞ | p(x) → ∞ |\n| Even degree, aₙ < 0 | p(x) → −∞ | p(x) → −∞ |\n| Odd degree, aₙ > 0 | p(x) → −∞ | p(x) → ∞ |\n| Odd degree, aₙ < 0 | p(x) → ∞ | p(x) → −∞ |",
   "how_this_becomes_points": "1. Identify the leading term: the highest power of x, with its coefficient.\n2. Note whether the degree is even or odd, and the sign of the coefficient.\n3. State both ends, in limit notation.",
   "common_point_loss": "Weak: \"Focus on 100x², since it has the biggest coefficient.\" It breaks step 1: the highest-degree term is −2x³.",
   "answer_move": "Full credit: (1) For f(x) = −2x³ + 100x² + 5, the leading term is −2x³. (2) Odd degree, negative coefficient. (3) lim x→−∞ f(x) = ∞ and lim x→∞ f(x) = −∞; the 100x² term does not change the ends.",
