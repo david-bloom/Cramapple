@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 55 AP Statistics topics applied to Production (`APPROVAL-0296`), guarded on snapshot md5s, read back 55/55. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/prod_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3 pilot: all 55 AP Statistics topics applied to Development only (`APPROVAL-0295`), guarded on snapshot md5s, read back 55/55; Production unchanged. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 58 published AP Precalculus topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-precalc-v3-2026-12-15/SUMMARY.md`.
@@ -390,6 +391,12 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Statistics applied to Production (`APPROVAL-0296`)
+
+- Owner: "I approve Statistics for Production".
+- Production matched the snapshot on all 55 rows; rollback copy saved; the six Development-rehearsed blocks ran without raising; read-back 55/55 equal to the drafts, `quick_take` null, 0 rows outside Statistics touched.
+- Open: signed-in render and human read not yet done; Lovable publish status of ap-prep-blueprint PR #67 unknown.
 
 ## 2026-12-15 — Cheat Sheet v3 pilot: AP Statistics applied to Development (`APPROVAL-0295`)
 
