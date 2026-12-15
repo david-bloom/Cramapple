@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "4.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The determinant formula is incorrect. Replace det A = ab − cd with det A = ad − bc.",
+          "evidence": "For a matrix with rows (a, b) and (c, d), the standard precalculus determinant formula is ad − bc. The draft correctly uses that formula in the inverse formula, Score steps, and worked answer, contradicting this bullet. Additional inverse and geometric facts were checked as standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The rotation direction for the matrix with rows (0, −1) and (1, 0) is reversed: it rotates 90° counterclockwise, not clockwise.",
+          "evidence": "It sends ⟨1, 0⟩ to ⟨0, 1⟩. This also agrees with the draft's general counterclockwise rotation matrix at θ = π/2. These additional matrix formulas were checked as standard precalculus."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The alternative “or another test vector” suggests that one arbitrary vector's image suffices to identify the transformation of the whole plane. Require both standard basis vectors, two linearly independent vectors, or additional justification.",
+          "evidence": "For example, the identity matrix and the shear with rows (1, 1) and (0, 1) both send ⟨1, 0⟩ to itself but act differently on the plane. One test vector can provide evidence without determining the overall transformation."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.13",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ],
+  "review_basis": "Facts not explicitly supplied by the sources, including matrix dimensions, composition, inverses, and geometric actions, were judged as standard precalculus only. No source corrections or qualifying overlaps were identified."
+}

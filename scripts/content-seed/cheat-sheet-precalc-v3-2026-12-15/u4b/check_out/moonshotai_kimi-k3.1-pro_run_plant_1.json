@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "4.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The determinant formula is incorrect.",
+          "evidence": "For the standard 2 × 2 matrix with rows (a, b) and (c, d), det A = ad − bc, not ab − cd. The draft's inverse formula and SCORE step 2 correctly use ad − bc, so this card is also internally inconsistent."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The rotation direction for the matrix with rows (0, −1) and (1, 0) is reversed.",
+          "evidence": "Using the draft's column-vector convention, this matrix sends ⟨1, 0⟩ to ⟨0, 1⟩ and ⟨0, 1⟩ to ⟨−1, 0⟩, which is a 90° counterclockwise rotation. A 90° clockwise rotation has rows (0, 1) and (−1, 0)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.13",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

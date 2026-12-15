@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Verification note only: the additional vector formulas and magnitude-equality condition are correct by standard precalculus; no revision is needed.",
+          "evidence": "Componentwise addition and scaling are valid, and ‖u + v‖ = ‖u‖ + ‖v‖ holds precisely when the nonzero vectors point in the same direction, with equality also holding if either vector is zero."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The assertion that every output entry uses every input entry is too absolute. Zero matrix entries can eliminate dependence on particular input entries.",
+          "evidence": "Judged by standard precalculus: for A = [[1, 0], [0, 1]], A⟨x, y⟩ = ⟨x, y⟩, so the first output depends only on x and the second only on y. Replace the claim with: “A matrix function in 4.13 also returns a vector; each output component is a linear combination of the input components.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Verification note only: the contextual magnitude statements are correct by standard precalculus; no revision is needed.",
+          "evidence": "A position vector’s magnitude is distance from the origin, and a velocity vector’s magnitude is speed. Neither statement requires calculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE full credit; LINK",
+          "issue": "Verification note only: the added matrix facts are correct by standard precalculus; no revision is needed.",
+          "evidence": "The operation dimensions and row-by-column multiplication rule are correct. A 2 × 3 matrix times a 3 × 2 matrix yields a 2 × 2 matrix. Determinants and ordinary two-sided matrix inverses require square matrices; the Link states this necessary condition without claiming that every square matrix is invertible."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}
