@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (2) reverses the decision rule. Because the p-value is greater than α, the correct decision is to fail to reject H₀, not reject H₀. Part (2) is also inconsistent with the fail-to-reject conclusion in part (3).",
+          "evidence": "The draft's core_idea states that p-value > α leads to failing to reject H₀, and the source WORKED point-attaining answer uses that decision. Here 0.49 > 0.05, so part (2) should say “0.49 > α = 0.05, so we fail to reject H₀.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "The source's stated p-value of 0.31 is inconsistent with its numerical data. The draft's two-sided p-value of approximately 0.49 correctly fixes that source problem and should not be treated as a draft error.",
+          "evidence": "For the source data, t = (502 − 500)/(18/√40) ≈ 0.7027 with df = 39. A two-sided t-test gives p ≈ 0.487, rounding to 0.49; even the one-sided p-value is approximately 0.243, not 0.31. Revise the source WORKED EXAMPLE question's given p-value if it is intended to match these data."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The standard-deviation formula incorrectly subtracts the second variance term. For independent samples, the variance terms add even though the statistic is a difference; the formula also contradicts the card's own wording that there is a sum under the root.",
+          "evidence": "CED 4.6–4.8 and SOURCE 4.6 give σ(x̄₁ − x̄₂) = √(σ₁²/n₁ + σ₂²/n₂). The draft's Full-credit part (1) correctly uses √(σ₁²/15 + σ₂²/45), confirming that the core_idea should have a plus sign."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

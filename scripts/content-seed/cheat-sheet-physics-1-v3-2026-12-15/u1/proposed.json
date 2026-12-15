@@ -1,0 +1,48 @@
+{
+ "1.1": {
+  "title": "Scalars and Vectors in One Dimension",
+  "core_idea": "- Distance and speed are scalars; position, displacement, velocity and acceleration are vectors.\n- In 1-D a signed component carries the direction: v_x = −4 m/s needs no arrow.",
+  "what_students_need_to_understand": "One trip with a backward leg, two different answers:\n\n| Quantity | Type | A leg in the negative direction |\n| Distance | Scalar | Adds its length |\n| Displacement | Vector | Subtracts (final minus initial position) |",
+  "how_this_becomes_points": "1. State the positive direction.\n2. Sort each quantity asked for: scalar (distance, speed) or vector (displacement, velocity, acceleration).\n3. Distance adds the leg lengths; displacement is a signed value, final minus initial position.",
+  "common_point_loss": "Weak: “The ball moved 13 m, and its displacement is also 13 m since that's how far it moved.” It breaks step 2: it treats displacement, a vector, as the scalar distance.",
+  "answer_move": "Full credit: (1) Positive is the +x direction of the given axis. (2) Distance is a scalar; displacement is a vector. (3) Distance = 7 m + 6 m = 13 m. Displacement = final − initial = 3 m − 2 m = +1 m, so 1 m in the positive direction: the backward leg adds to distance but subtracts from displacement.",
+  "practice_bridge": "Every later vector sum along an axis, such as net force in Unit 2 and total momentum in Unit 4, is added as signed values in the same way."
+ },
+ "1.2": {
+  "title": "Displacement, Velocity, and Acceleration",
+  "core_idea": "- Average velocity and average acceleration use only the initial and final states of the interval.\n- An instantaneous value is very close to the average over a very small time interval; this course never uses derivatives.\n- An object accelerates when its speed, its direction of motion, or both change.",
+  "what_students_need_to_understand": "What the data can give:\n\n| Asked for | What to do |\n| Average over an interval | Change (final − initial) ÷ elapsed time |\n| Value at one instant | Approximately the average over a very small interval around it, or a tangent slope (1.3) |\n| Instant, from two widely spaced points | Not fixed by the data; constant velocity would make it equal the average |",
+  "how_this_becomes_points": "1. Write each change as final minus initial (Δx = x − x₀, or Δv).\n2. Divide by the elapsed time Δt to get the average.\n3. Do not equate the average with an instantaneous value unless the given information establishes it; a very small interval gives a close approximation.",
+  "common_point_loss": "Weak: “20 ÷ 4 = 5 m/s, which is also the car's speed at t = 3 s since that's the midpoint.” It breaks step 3: a 4 s average is not automatically the value at one instant.",
+  "answer_move": "Full credit: (1) Δx = 24 m − 4 m = 20 m over Δt = 5 s − 1 s = 4 s. (2) Average velocity = 20 m ÷ 4 s = 5 m/s. (3) Two endpoint positions do not fix the velocity at t = 3 s: unless the car moves at constant velocity throughout, it can differ from 5 m/s. The instantaneous value is what the average approaches as the interval around t = 3 s shrinks.",
+  "practice_bridge": "Topic 1.3's constant-acceleration equations and graph slopes both reduce back to these two ratios."
+ },
+ "1.3": {
+  "title": "Representing Motion",
+  "core_idea": "- The three kinematic equations hold only for constant acceleration, along any single dimension.\n- Not tested: quantitative analysis of nonuniform acceleration; you still analyze it qualitatively, sketch its graphs and discuss it.\n- g = 10 m/s² in numeric work; 9.8 or 9.81 m/s² is not penalized.",
+  "what_students_need_to_understand": "Each equation leaves out one quantity; pick the one without the quantity you neither know nor need:\n\n| Left out | Equation |\n| Displacement x − x₀ | v = v₀ + at |\n| Final velocity v | x = x₀ + v₀t + ½at² |\n| Time t | v² = v₀² + 2a(x − x₀) |",
+  "how_this_becomes_points": "1. Check that the acceleration is constant over the interval; if it is not, do not use the equations: reason qualitatively, with graphs.\n2. List the knowns and the unknown; pick the equation from the table.\n3. Substitute with signs and units, then check with a second equation.",
+  "common_point_loss": "Weak: “v = 4 × 5 = 20 m/s, and distance = 20 m/s × 5 s = 100 m.” It breaks step 2: distance = vt assumes the car moved at 20 m/s the whole time, but it started from rest and sped up.",
+  "answer_move": "Full credit: (1) a = 4 m/s² is constant for the 5 s, so the equations apply. (2) Knowns v₀ = 0, a = 4 m/s², t = 5 s; unknowns v and x − x₀. Use v = v₀ + at (leaves out displacement) and x = x₀ + v₀t + ½at² (leaves out v). (3) v = 0 + (4 m/s²)(5 s) = 20 m/s; x − x₀ = 0 + ½(4 m/s²)(5 s)² = 50 m. Check: v² = (20 m/s)² = 400 m²/s², and 2a(x − x₀) = 2(4 m/s²)(50 m) = 400 m²/s².",
+  "practice_bridge": "Topic 1.5 runs these equations once per axis of a projectile, with acceleration g downward vertically and zero horizontally."
+ },
+ "1.4": {
+  "title": "Reference Frames and Relative Motion",
+  "core_idea": "- Velocity depends on the observer's frame; acceleration is the same in every inertial frame.\n- Assume the frame is inertial unless the problem says otherwise.\n- Not tested: adding or subtracting vectors for relative velocity beyond motion along one dimension (for example, a boat crossing a river).",
+  "what_students_need_to_understand": "v(object, ground) = v(object, frame) + v(frame, ground), all signed along one line:\n\n| Object moves, relative to the frame | Ground-frame velocity |\n| Same direction as the frame | Sum of the two speeds, in that shared direction |\n| Opposite direction | Difference of the speeds, in the direction of the larger; zero if equal |",
+  "how_this_becomes_points": "1. Confirm both velocities lie along one line; choose the positive direction.\n2. Add the signed velocity relative to the frame and the frame's signed velocity relative to the ground.\n3. Report the result with its sign and the frame it is measured in.",
+  "common_point_loss": "Weak: “The passenger's velocity relative to the floor is 1.2 m/s, since that's their own walking speed.” It skips step 2: the walkway's 1.5 m/s is never added.",
+  "answer_move": "Full credit: (1) Both velocities point forward along the walkway, one line; forward is positive. (2) v = +1.2 m/s + 1.5 m/s = +2.7 m/s. (3) The passenger moves 2.7 m/s forward relative to the airport floor; simple addition works because the motion is one-dimensional.",
+  "practice_bridge": "Because acceleration is the same in every inertial frame, Newton's second law in Unit 2 gives the same net force whichever inertial frame you analyze from."
+ },
+ "1.5": {
+  "title": "Vectors and Motion in Two Dimensions",
+  "core_idea": "- Projectile motion: zero acceleration horizontally, constant acceleration g downward vertically.\n- The two axes are independent 1-D problems; only the time is shared.\n- Components of the launch velocity: v_x0 = v₀ cos θ and v_y0 = v₀ sin θ, with θ measured from the horizontal.",
+  "what_students_need_to_understand": "Each axis, with up as positive:\n\n| Quantity | Horizontal | Vertical |\n| Acceleration | 0 | −g |\n| Velocity | v_x0, constant | v_y0 − gt; zero at the peak |\n| Usually gives | Range = v_x0 × t | Time in the air |",
+  "how_this_becomes_points": "1. Resolve the launch velocity into v_x0 and v_y0.\n2. Solve the vertical axis for the time and the horizontal axis for the distance, sharing t.\n3. When asked, explain in words why the motion behaves as it does; this reasoning can be scored separately from the math.",
+  "common_point_loss": "Weak: “Time in the air is 20 ÷ 10 = 2 s, and range is 20 × 2 = 40 m.” It skips step 1: it uses the 20 m/s launch speed directly instead of its components.",
+  "answer_move": "Full credit: (1) v_x0 = (20 m/s) cos 30° ≈ 17.3 m/s; v_y0 = (20 m/s) sin 30° = 10 m/s. (2) Time to the peak = v_y0/g = (10 m/s)/(10 m/s²) = 1 s; same launch and landing height, so 2 s in the air. Range ≈ 17.3 m/s × 2 s ≈ 34.6 m. (3) Gravity slows the upward motion until the vertical velocity is zero and then reverses sign; that instant is the peak.",
+  "practice_bridge": "Unit 2 resolves forces on an incline into perpendicular components with the same sine and cosine.",
+  "hook": "SOH-CAH-TOA"
+ }
+}

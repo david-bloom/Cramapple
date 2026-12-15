@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The heavier-side checks are overgeneralized. Unequal masses do not necessarily move the center of mass away from the geometric middle, and the side containing more total mass need not contain the center of mass; distances also matter.",
+          "evidence": "For example, equal masses at x = -100 m, +1 m and +1 m have x_cm = -98/3 m, although more mass lies on the positive side. Unequal masses can also form a symmetric distribution whose center of mass remains at the middle. Restrict the heavier-side rule to two masses, or explicitly account for both masses and positions."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The intermediate equality drops the position units. With m denoting cart mass, 12m ÷ 3m equals the dimensionless number 4, not 4 m.",
+          "evidence": "Write x_cm = [m(0 m) + m(6 m) + m(6 m)]/(3m) = [m(12 m)]/(3m) = 4 m. The numerical answer is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.1 steps; practice_bridge",
+          "issue": "Qualify the source's heavier-side heuristic so it does not encourage students to ignore distances.",
+          "evidence": "The source says qualitative answers should identify which side has 'more mass or farther mass,' and practice_bridge says, 'If one side has more mass, expect the center of mass to move toward that side.' The reliable general rule is the mass-weighted position average; the heavier-side shortcut needs a specified arrangement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly says that both forces act on the book.",
+          "evidence": "The force named in the worked question is the book pushing on the table, which acts on the table. The proposed incorrect partner—the book's weight—acts on the book. The answer is wrong because these forces are different interactions, not because both act on the book. Explain that swapping 'book on table' gives 'table on book,' not 'Earth on book.'"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer completes steps 1 and 2 but does not perform step 3's system-boundary classification.",
+          "evidence": "Step 3 requires deciding whether the interaction pair is internal or external. Add, for example: '(3) For the book–table system, this pair is internal and cancels in the system's net-force sum; for the book alone, only the table-on-book force enters.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

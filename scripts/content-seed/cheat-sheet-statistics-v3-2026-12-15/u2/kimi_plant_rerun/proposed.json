@@ -1,0 +1,110 @@
+{
+ "2.1": {
+  "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+  "core_idea": "- A cell counts the individuals in one row category and one column category; row and column totals are the margins; the corner is the grand total.\n- A segmented bar shows percentages within each group, so it hides how big each group is.",
+  "what_students_need_to_understand": "Which number answers the question?\n\n| Asked for | Where it is |\n| In one row category and one column category | the cell |\n| In one category of one variable | that row or column total |\n| Everyone | the grand total |\n| A count from a segmented bar | segment % × that group's own total |",
+  "how_this_becomes_points": "1. Write what the row variable, the column variable and one cell count.\n2. Locate the value asked: a cell, a row or column total, or the grand total.\n3. Read a bar chart as counts or percentages; turn a percentage into a count with that group's own total.",
+  "common_point_loss": "Weak: “Both walking segments are 30%, so the same number of students walk at each school.” It skips step 3: a segment is a percentage of each school's own total, not a count.",
+  "answer_move": "Full credit: (1) Each bar is one school; its segments are percentages of that school's students. (3) School A: 30% of 100 = 30 walkers. School B: 30% of 400 = 120 walkers. School B has four times as many students who walk, though the segments look the same height.",
+  "practice_bridge": "2.2 turns these cells and totals into joint, marginal and conditional relative frequencies."
+ },
+ "2.2": {
+  "title": "Summary Statistics for Two Categorical Variables",
+  "core_idea": "- The group named after “of the” (or “given”) is the denominator: divide by that group's own total.\n- Conditional relative frequencies within one row (or one column) sum to 100%.\n- Compare conditional percentages, not counts, to judge association between groups of different sizes.",
+  "what_students_need_to_understand": "One cell, three questions:\n\n| Question | Denominator | Type |\n| What % of all students are seniors in band? | grand total | joint |\n| What % of all students are seniors? | grand total (numerator: senior row total) | marginal |\n| What % of seniors are in band? | senior row total | conditional |",
+  "how_this_becomes_points": "1. Find the group named after “of the”: its total is the denominator.\n2. Divide, and say it as “of the [group], __% are [category]”.\n3. To judge association, compare conditional percentages across the groups.",
+  "common_point_loss": "Weak: “30/150 = 20% of seniors are in band.” It skips step 1: dividing by the grand total answers a different question, what % of all 150 students are senior band members.",
+  "answer_move": "Full credit: (1) “Of the seniors”, so the denominator is the 90 seniors, not all 150 students. (2) 30/90 ≈ 33.3%: of the seniors, about 33.3% are in band. (3) Of the juniors, 18/60 = 30% are in band, slightly less than the seniors' 33.3%.",
+  "practice_bridge": "2.6 reads the same “of the” denominator as the condition in P(A | B)."
+ },
+ "2.3": {
+  "title": "Estimating Probabilities Using Simulation",
+  "core_idea": "- Estimate = successful trials ÷ total trials.\n- Law of large numbers: for independent trials, the relative frequency tends to get closer to the true probability as trials increase; a finite run gives an estimate, not the exact probability.",
+  "what_students_need_to_understand": "A design names every piece (example: at least one 6 in 4 rolls of a fair die):\n\n| Piece | Example |\n| Random device | random digits |\n| Mapping | 1–6 = a die face; ignore 0, 7, 8, 9 |\n| One trial ends | after 4 valid digits |\n| Recorded | whether at least one 6 appeared |",
+  "how_this_becomes_points": "1. Describe the device, the mapping, where one trial ends and what is recorded.\n2. Count successful trials and divide by the total number of trials.\n3. Report the result as an estimate; more trials generally make it more reliable.",
+  "common_point_loss": "Weak: “3 of 5 trials had at least one 6, so the probability is exactly 0.6.” It skips step 3: 5 trials give an estimate, not the exact probability.",
+  "answer_move": "Full credit: (1) Digits 1–6 are die faces (0, 7, 8, 9 ignored); one trial is 4 valid digits; record whether a 6 appears. (2) 3 successes in 5 trials: estimate 3/5 = 0.6. (3) This is only an estimate from 5 trials; by the law of large numbers, many more trials would tend to bring it closer to the true probability.",
+  "practice_bridge": "2.12 uses the same simulation, many repeated random samples, to approximate a sampling distribution."
+ },
+ "2.4": {
+  "title": "Introduction to Probability",
+  "core_idea": "- Outcomes in E ÷ total outcomes works only when the outcomes are equally likely; countable is not enough.\n- The complement rule holds whether or not outcomes are equally likely.",
+  "what_students_need_to_understand": "Which tool?\n\n| Setting | Tool |\n| Equally likely outcomes (fair die, one name drawn at random) | count: outcomes in E ÷ total outcomes |\n| Unequal outcomes (sector sizes, weights, percentages) | use the given probabilities |\n| “None” or “at least one” | complement: 1 − P(the opposite event) |",
+  "how_this_becomes_points": "1. Decide whether the outcomes are equally likely.\n2. Count only if they are; otherwise use the given probabilities, with the complement where it is simpler.",
+  "common_point_loss": "Weak: “4 sectors, 3 of them not red, so P(not red) = 3/4 = 0.75.” It skips step 1: the sectors cover 50%, 30%, 15% and 5%, so they are not equally likely.",
+  "answer_move": "Full credit: (1) The sectors cover different fractions of the spinner, so they are not equally likely and counting does not apply. (2) P(not red) = 1 − P(red) = 1 − 0.50 = 0.50.",
+  "practice_bridge": "2.10 answers “at least one” binomial questions with the complement: P(X ≥ 1) = 1 − P(X = 0)."
+ },
+ "2.5": {
+  "title": "Mutually Exclusive Events",
+  "core_idea": "- Mutually exclusive (disjoint): no outcome is in both events, so they cannot happen on the same trial.\n- Events that sound unrelated (“even”, “greater than 4”) can still share an outcome.",
+  "what_students_need_to_understand": "| Overlap | P(A or B) |\n| None (mutually exclusive) | P(A) + P(B) |\n| Shared outcomes | P(A) + P(B) − P(A ∩ B) |",
+  "how_this_becomes_points": "1. List the outcomes in each event.\n2. Look for a shared outcome: none means mutually exclusive; any means not, and the overlap must be subtracted in P(A or B).",
+  "common_point_loss": "Weak: “Even and greater than 4 are unrelated features of the roll, so A and B are mutually exclusive.” It skips step 1: it judges from how the events sound instead of listing their outcomes.",
+  "answer_move": "Full credit: (1) For one roll of a fair six-sided die, A = {2, 4, 6} and B = {5, 6}. (2) The outcome 6 is in both, so A ∩ B = {6} and P(A ∩ B) = 1/6, not 0: A and B are not mutually exclusive.",
+  "practice_bridge": "2.7 asks a different question, independence: disjoint events with nonzero probabilities are dependent, since one happening rules the other out."
+ },
+ "2.6": {
+  "title": "Conditional Probability",
+  "core_idea": "- In P(A | B), B is the condition (P(B) > 0): B's outcomes become the whole space and the denominator.\n- P(A | B) and P(B | A) generally differ; P(A ∩ B) does not depend on the order: P(A ∩ B) = P(B) · P(A | B) = P(A) · P(B | A).",
+  "what_students_need_to_understand": "The condition sets the denominator:\n\n| Asked for | Denominator (count or probability) |\n| P(A given B), “of the B's” | B |\n| P(B given A), “of the A's” | A |\n| P(A and B) | the whole sample space |",
+  "how_this_becomes_points": "1. Name the condition: the event after “given that” or the group after “of the”.\n2. Divide the count (or probability) of both events by that of the condition.\n3. For a joint probability, multiply P(condition) by the conditional probability.",
+  "common_point_loss": "Weak: “35 of the 55 umbrella days were rainy, so 35/55 ≈ 0.636.” It skips step 1: it conditions on umbrella days, so it answers the reversed question, P(rainy | umbrella).",
+  "answer_move": "Full credit: (1) “Given that it was rainy”: the condition is the 40 rainy days. (2) P(umbrella | rainy) = 35/40 = 0.875. (3) Check: P(rainy and umbrella) = P(rainy) · P(umbrella | rainy) = (40/200)(0.875) = 0.175 = 35/200.",
+  "practice_bridge": "2.7 compares P(A | B) with P(A) to test whether A and B are independent."
+ },
+ "2.7": {
+  "title": "Independent Events and Unions of Events",
+  "core_idea": "- Read independence from the setup: restocking, replacement or a stated “independent” keeps each probability constant.\n- Drawing without replacement from one fixed finite group generally changes the probability from draw to draw.",
+  "what_students_need_to_understand": "| Evidence | Independent when |\n| The setup | an earlier result cannot change a later probability |\n| A table or given probabilities | P(A given B) = P(A), or P(A ∩ B) = P(A) · P(B) |\n| Without replacement, one finite group | generally not: each draw changes what is left |",
+  "how_this_becomes_points": "1. Read the setup: can an earlier selection change the probability of a later one?\n2. If not, state independence in context and multiply the constant probabilities; if so, use the conditional probability for each later selection.",
+  "common_point_loss": "Weak: “(100/1,000) × (99/999) ≈ 0.00991.” It skips step 1: the machine is restocked before each dispense, so nothing is depleted and the probability stays 0.10.",
+  "answer_move": "Full credit: (1) The machine is restocked to 10% before each dispense, so the first dispense cannot change the second. (2) The dispenses are independent: P(both are that snack) = 0.10 × 0.10 = 0.01.",
+  "practice_bridge": "2.10's binomial setting requires exactly this: independent trials with a constant p."
+ },
+ "2.8": {
+  "title": "Introduction to Random Variables and Probability Distributions",
+  "core_idea": "- P(X < k) = P(X ≤ k) − P(X = k): the boundary value is in “at most k” and out of “fewer than k”.\n- A missing probability is 1 minus the sum of the others; if a table's probabilities do not sum to 1, it is not a valid distribution.",
+  "what_students_need_to_understand": "| Wording | Inequality | Boundary k |\n| fewer than k | X < k | excluded |\n| at most k | X ≤ k | included |\n| more than k | X > k | excluded |\n| at least k | X ≥ k | included |",
+  "how_this_becomes_points": "1. Check that the probabilities sum to 1; find a missing one as 1 minus the rest.\n2. Translate the wording into an inequality and list the values it includes.\n3. Add the probabilities of those values.",
+  "common_point_loss": "Weak: “P(X ≤ 2) = 0.4 + 0.3 + 0.2 = 0.9.” It skips step 2: “fewer than 2” is X < 2, which excludes X = 2.",
+  "answer_move": "Full credit: (1) 0.4 + 0.3 + 0.2 + 0.1 = 1, so the distribution is valid. (2) “Fewer than 2 pets” is X < 2: X = 0 or X = 1. (3) P(X < 2) = 0.4 + 0.3 = 0.7.",
+  "practice_bridge": "2.10 uses the same boundary reading for binomial “at most” and “at least” questions."
+ },
+ "2.9": {
+  "title": "Parameters of Random Variables",
+  "core_idea": "- E(X) weights each value by its own probability; the plain average of the values is a valid method only when the values are equally likely.\n- E(X) is a long-run average per trial; it need not be a value X can take.",
+  "what_students_need_to_understand": "Interpret each parameter in context:\n\n| Parameter | Means |\n| E(X), the mean of X | the average value of X over very many trials |\n| SD of X | how far X typically varies from its mean over very many trials |",
+  "how_this_becomes_points": "1. Multiply each value by its own probability, then add.\n2. Interpret E(X) in context as a long-run average.",
+  "common_point_loss": "Weak: “E(X) = (0 + 1 + 2 + 3)/4 = 1.5.” It skips step 1: it averages the values as if equally likely, though 0 visits (probability 0.5) is far likelier than 3 (probability 0.05).",
+  "answer_move": "Full credit: (1) E(X) = 0(0.5) + 1(0.3) + 2(0.15) + 3(0.05) = 0 + 0.3 + 0.3 + 0.15 = 0.75. (2) Over very many purchases, the average number of website visits before a purchase is 0.75.",
+  "practice_bridge": "2.10's binomial mean, np, is this same weighted sum in shortcut form for a binomial count."
+ },
+ "2.10": {
+  "title": "The Binomial Distribution",
+  "core_idea": "- Full statement: “X = the number of [successes] in [n trials]; X is binomial with n = __ and p = __”, with n and p in words.\n- Calculator syntax such as binomcdf(6, 0.2, 2) earns the parameters component only when n and p are labelled in words.\n- Name it binomial, not “random” or “normal”.",
+  "what_students_need_to_understand": "Why each factor of C(n, x)pˣ(1 − p)ⁿ⁻ˣ is there:\n\n| Factor | Accounts for |\n| C(n, x) | the ways to place x successes among n trials |\n| pˣ | the x successes |\n| (1 − p)ⁿ⁻ˣ | the n − x failures |",
+  "how_this_becomes_points": "1. Define X in words as a count over n trials; check fixed n, two outcomes, independent trials, constant p.\n2. State that X is binomial, with n and p labelled.\n3. Compute with the formula or with labelled calculator work.",
+  "common_point_loss": "Weak: “The codes are distributed randomly, so P(2 winners) = (0.2)² = 0.04.” It skips step 2: it never names the binomial distribution, so it drops C(6, 2) and the (0.8)⁴ for the 4 items without a winning code.",
+  "answer_move": "Full credit: (1) X = the number of winning codes among the 6 items purchased; 6 fixed trials, win or not, independent, each with a 0.2 chance. (2) X is binomial with n = 6 items and p = 0.2, the chance an item has a winning code. (3) P(X = 2) = C(6, 2)(0.2)²(0.8)⁴ = 15 × 0.04 × 0.4096 ≈ 0.246.",
+  "practice_bridge": "3.2 reuses n and p for sample proportions: the large-counts check np ≥ 10 and n(1 − p) ≥ 10 supports an approximately normal sampling distribution of p̂."
+ },
+ "2.11": {
+  "title": "The Normal Distribution",
+  "core_idea": "- z = (x − mean)/SD: how many SDs a value lies from the mean.\n- The CED's interval notation writes p as a percentage (0 to 100) and divides by 100 for the probability; elsewhere probabilities are 0 to 1. Label every answer as a percent or a proportion.",
+  "what_students_need_to_understand": "The curve is symmetric, so the outside area splits evenly between the tails (approximate):\n\n| Within | Both tails | One tail |\n| 1 SD | 32% | 16% |\n| 2 SD | 5% | 2.5% |\n| 3 SD | 0.3% | 0.15% |",
+  "how_this_becomes_points": "1. Standardize the boundary and shade the side or region asked.\n2. Find the area: the empirical rule at 1, 2 or 3 SD, otherwise technology.\n3. Report it labelled, as a proportion (0 to 1) or a percent.",
+  "common_point_loss": "Weak: “2 SD above the mean, 5% in both tails, split evenly: the answer is 2.5.” It skips step 3: a proportion was asked, and an unlabelled 2.5 is 100 times too large.",
+  "answer_move": "Full credit: (1) z = (220 − 180)/20 = 2.0; shade above 220 g. (2) About 95% lie within 2 SD, leaving 5% in the two tails, so about 2.5% in the upper tail. (3) The proportion of apples heavier than 220 g is about 0.025 (2.5%).",
+  "practice_bridge": "2.12's central limit theorem lets these normal areas approximate probabilities for sample means from large random samples, not only for individual values."
+ },
+ "2.12": {
+  "title": "Sampling Distributions and the Central Limit Theorem",
+  "core_idea": "- A sampling distribution is theoretical (every possible sample of one size); simulating many random samples approximates it.\n- Larger samples tend to give less variability in the statistic.\n- A randomization distribution comes from reallocating responses to treatment groups, not from new samples.",
+  "what_students_need_to_understand": "What does one dot represent?\n\n| Distribution | One dot | Shape if the population is skewed |\n| Population | one individual | skewed |\n| One sample's data | one individual in that sample | tends to resemble the population |\n| Sampling distribution of x̄ | one whole sample's mean | approximately normal for large n (CLT) |",
+  "how_this_becomes_points": "1. Name what one dot represents: one individual, or one whole sample's statistic.\n2. Apply the central limit theorem only to the sampling distribution of x̄: approximately normal for a large sample, better as n grows.",
+  "common_point_loss": "Weak: “Each dot represents one student's exam score.” It skips step 1: on this plot a dot is a whole sample's mean, not an individual.",
+  "answer_move": "Full credit: (1) Each dot is the mean of the 40 scores in one sample, not one student's score: this is the sampling distribution of x̄. (2) By the central limit theorem, with n = 40 it should be approximately normal (more so as n grows) even though the population of scores is right-skewed; the population itself stays skewed.",
+  "practice_bridge": "3.2 and 4.1 build the sampling distributions of p̂ and x̄ on this idea."
+ }
+}

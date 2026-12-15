@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link states momentum conservation without its external-impulse condition. A collision or explosion alone does not guarantee that the chosen system's initial and final momenta are equal.",
+          "evidence": "Draft: \"4.3 sets this signed system total before a collision or explosion equal to the total after it.\" Source 4.3 core_idea: \"If external impulse is negligible, the system total momentum stays constant.\" Add \"when the net external impulse on the system is zero or negligible.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Equal-and-opposite internal impulses cancel their contributions to total momentum, but do not by themselves establish that total system momentum stays constant. The external-impulse condition is missing.",
+          "evidence": "Draft: \"4.3 uses the equal and opposite impulses two colliding objects exert on each other to show that the system's total momentum stays constant.\" Source 4.3 conditions conservation on negligible external impulse. Revise to say that the internal impulses cancel, so total momentum stays constant if the net external impulse is zero or negligible."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that only the kinetic-energy check distinguishes elastic, inelastic, and stick-together collisions is misleading. A kinetic-energy conservation check distinguishes elastic from inelastic collisions; sticking together identifies the perfectly inelastic subset of inelastic collisions.",
+          "evidence": "Draft: \"only the kinetic-energy check tells them apart.\" CED 4.4 defines elastic collisions by conserved system kinetic energy, inelastic collisions by decreased system kinetic energy, and perfectly inelastic collisions by objects sticking together and sharing a final velocity. Replace with: \"Kinetic-energy conservation distinguishes elastic from inelastic collisions; objects sticking together identifies a perfectly inelastic collision.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

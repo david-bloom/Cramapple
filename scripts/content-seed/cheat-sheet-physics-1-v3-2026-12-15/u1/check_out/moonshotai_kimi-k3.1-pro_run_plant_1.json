@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The first bullet reverses the topic's key distinction. Velocity depends on the observer's frame, but acceleration is the same in every inertial frame and transfers unchanged; under the draft's default inertial-frame assumption, it does not need to be converted to a different value. The bullet should say that velocity requires frame conversion while acceleration is invariant across inertial frames.",
+          "evidence": "SOURCE 1.4 core_idea states, \"Acceleration is the same in every inertial reference frame, but velocity is not,\" and what_to_understand states, \"Accelerations transfer over unchanged.\" The CED excerpt and the draft's own LINK also state the inertial-frame invariance of acceleration."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The range arithmetic in part (2) is wrong: (17.3 m/s)(2 s) = 34.6 m, not 37.6 m. Using the unrounded horizontal component gives 34.64 m, which also rounds to 34.6 m.",
+          "evidence": "The components and flight time are correct: v_x0 = 20 cos 30° ≈ 17.3 m/s and t = 2 s. SOURCE 1.5's WORKED point-attaining answer likewise gives a range of approximately 34.6 m."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

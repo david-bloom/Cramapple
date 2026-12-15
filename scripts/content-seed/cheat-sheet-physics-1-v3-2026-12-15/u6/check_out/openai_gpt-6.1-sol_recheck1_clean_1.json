@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion line paraphrases the CED boundaries rather than quoting their scope exactly, as requested.",
+          "evidence": "Use the supplied verbatim statements: \"Rolling friction is beyond the scope of AP Physics 1.\" and \"The precise mathematical relationships between linear and angular quantities while a rigid body is rolling while slipping are beyond the scope of AP Physics 1 and 2, and students will not be expected to model those relationships quantitatively. However, students are expected to qualitatively explain the changes to linear and angular quantities while a rigid body is rolling while slipping.\""
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link applies a_cm = rα to a rolling object without stating the necessary condition that it rolls without slipping.",
+          "evidence": "The CED restricts this relationship to rolling without slipping. Change the ending to \"a_cm = rα joins the two equations for an object rolling without slipping.\" Combining Newton's second law and rotational dynamics this way is otherwise standard physics."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.5 answer_move",
+          "issue": "The source wording incorrectly appears to make the total-kinetic-energy formula conditional on rolling without slipping. The draft correctly avoids this restriction.",
+          "evidence": "The source says to use both v_cm = rω and K = ½mv_cm² + ½Iω² \"only when that condition applies.\" Only the rolling constraint requires no slipping; the kinetic-energy decomposition remains valid for a slipping rigid body, with I and ω taken about its center of mass."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

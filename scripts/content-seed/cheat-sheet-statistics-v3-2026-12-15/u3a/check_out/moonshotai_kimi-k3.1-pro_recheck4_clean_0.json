@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table changes the decision rule at the boundary p-value = α. It classifies that case as “Small (≤ α)” and says to reject H₀, whereas the source rejects only when the p-value is less than α and otherwise fails to reject. To match the source, use “< α” for rejection and “≥ α” for failure to reject.",
+          "evidence": "SOURCE 3.6 what_to_understand: “reject H0 if the p-value is less than alpha; otherwise fail to reject H0.” The draft instead pairs “≤ α” with “reject H₀” and “> α” with “fail to reject H₀.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

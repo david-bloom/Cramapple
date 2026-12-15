@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "“The longer side names the skew” is too categorical for a boxplot. Whisker lengths and the median's position can give conflicting indications, and a five-number summary does not uniquely determine distribution shape. Describe these features as evidence suggesting a skew direction, rather than an automatic classification rule.",
+          "evidence": "Step 2 directs students to name the skew by the longer side without addressing conflicting evidence. The CED excerpt specifically warns against unjustifiable skew directions. Standard statistics supports using boxplot asymmetry as suggestive evidence, not a guarantee."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; steps; answer_move; common_point_loss",
+          "issue": "The source overgeneralizes the prohibition on calling a boxplot symmetric. Approximately balanced box sections and whiskers can suggest approximate symmetry, although they cannot establish it. The draft's references to rough balance are a reasonable correction; distinguish suggestive evidence from a definitive shape claim.",
+          "evidence": "The quoted scoring restriction concerns describing either particular distribution in that exam question as “just symmetric”; it does not establish a universal ban on discussing approximate symmetry from boxplot evidence. This correction is based on standard statistics."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "Correct the source question's median position so it agrees with its worked answer. The draft already uses the intended position consistently.",
+          "evidence": "The source question says “a right-shifted median line within the box,” which means closer to Q3. Its point-attaining answer instead says the median is closer to Q1 than Q3. The draft follows the latter, consistent with the intended right-skew evidence."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

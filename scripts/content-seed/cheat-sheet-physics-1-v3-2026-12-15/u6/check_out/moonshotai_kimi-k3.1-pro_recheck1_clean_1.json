@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link drops the rolling-without-slipping condition and overgeneralizes a_cm = rα to any rolling object. The standard dynamics equations are appropriate for a rigid, constant-I roller, but this constraint can join them only when the object rolls without slipping; it cannot be used that way for rolling while slipping. The final phrase should therefore say \"for an object rolling without slipping.\"",
+          "evidence": "The draft's core card and the CED 6.5 excerpt list Δx_cm = rΔθ, v_cm = rω, and a_cm = rα specifically under rolling without slipping. The CED states that during slipping, center-of-mass motion and rotational motion cannot be directly related."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

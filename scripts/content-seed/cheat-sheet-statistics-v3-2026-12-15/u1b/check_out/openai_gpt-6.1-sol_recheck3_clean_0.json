@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The shape-reading rule omits outlier points. Approximately equal box halves and whiskers do not justify calling the distribution roughly symmetric if extreme outliers extend one tail.",
+          "evidence": "The instruction says to read skew 'from the box and whiskers,' and the table maps equal lengths to 'Roughly symmetric.' Under the stated modified-boxplot convention, outliers are excluded from the whiskers but remain part of the distribution. As a standard-statistics correction, instruct students to consider the box, whiskers, and outlier positions together when inferring possible skew."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's claim that the mean-versus-median rule follows from the outlier rule that built the five-number summary.",
+          "evidence": "The five-number summary is computed from the ordered data independently of the outlier rule. The outlier rule determines which observations are plotted separately and where modified-boxplot whiskers end; it does not determine the mean–median relationship. The draft appropriately does not repeat this source error."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

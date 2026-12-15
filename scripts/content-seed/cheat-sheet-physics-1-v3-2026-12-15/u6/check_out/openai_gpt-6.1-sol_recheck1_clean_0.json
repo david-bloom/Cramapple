@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The equation τΔt = ΔL needs a torque condition: τ must be the constant net torque or the average net torque over the interval. An arbitrary instantaneous torque cannot be multiplied by the entire interval.",
+          "evidence": "The draft also discusses torque-vs-time graphs, where torque can vary. Write angular impulse = τ_net,avg Δt = ΔL, or explicitly restrict τ_net Δt to constant net torque. This qualification follows standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "Changing the reference point can change angular momentum, but does not necessarily change it. Both the table and worked answer turn this possibility into a certainty.",
+          "evidence": "The source says the same moving object 'can have different angular momentum values about different points.' Distinct reference points can have the same perpendicular distance to a straight-line path, and therefore the same angular momentum magnitude. Replace 'A different L' and 'would give a different d and a different L' with conditional wording."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The identification of r sin θ with the perpendicular distance to the object's path needs the condition that the path is straight.",
+          "evidence": "For general motion, r sin θ is the perpendicular distance from P to the instantaneous line of motion, not necessarily the distance to the curved path or its closest-approach distance. The CED explicitly describes an object 'traveling in a straight line.' Add that condition to the table row."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 presents I₀ω₀ = Iω as the general equation for conservation of a system's total angular momentum. That form requires the relevant parts to share a common angular velocity at each endpoint; it does not cover every system described by this topic.",
+          "evidence": "The source's general step is 'Write L_initial = L_final for the chosen system,' and the draft correctly states that total angular momentum is the sum of the parts' angular momenta. Use that general equation first, then specialize to I₀ω₀ = Iω for the student-platform example. Independently rotating parts require their angular momenta to be added."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The satellite-conservation statement omits the reference point and the central-force condition.",
+          "evidence": "A satellite's angular momentum is constant about the central object in the ideal central-gravity model, not about an arbitrary point. The 6.6 excerpt assumes a massive central object whose motion is negligible. Specify conservation about that central object under gravity alone."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

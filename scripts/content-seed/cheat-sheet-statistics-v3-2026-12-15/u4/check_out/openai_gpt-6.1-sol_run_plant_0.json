@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The normal-population row incorrectly imposes a minimum sample size. Replace “normal, once n ≥ 30” with “normal for any n.”",
+          "evidence": "SOURCE what_to_understand explicitly says a normal population needs no minimum n; the CED likewise states that the sampling distribution is normal for any n."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The condition checklist does not state when the 10% condition applies, potentially teaching it as mandatory for randomized experiments. Qualify it as applying when sampling without replacement and waived for randomized experiments.",
+          "evidence": "The CED general condition-checking convention explicitly waives the 10% condition for randomized experiments."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (2) addresses only the shape condition, although step 2 requires randomization, the applicable 10% condition, and shape. The worked unit therefore does not fulfill its own full-credit checklist. State that randomization and population-size information are not supplied, rather than implying that all conditions have been checked.",
+          "evidence": "The runners example supplies neither random selection or assignment nor a population size. The draft's step 2 and SOURCE steps require all three conditions to be checked."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Prefer “no convincing evidence against the claim” to “no evidence against the claim.” The latter wording is inherited from the source, but is stronger than interval inclusion warrants.",
+          "evidence": "SOURCE WORKED point-attaining answer uses “There is no evidence against,” while the draft's KNOW mechanism appropriately uses “no convincing evidence.” As a standard statistical distinction, inclusion in a confidence interval indicates compatibility at that confidence level, not necessarily an absence of all evidence against the value."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

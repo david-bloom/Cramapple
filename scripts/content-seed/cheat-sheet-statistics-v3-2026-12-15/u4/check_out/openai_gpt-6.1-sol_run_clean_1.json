@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The 10% condition is presented without its applicability condition. It is checked for sampling without replacement, not required for randomized experiments.",
+          "evidence": "Step 3 unconditionally lists “random, 10%.” The CED conventions explicitly waive the 10% condition for randomized experiments. Write “10% when sampling without replacement.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer addresses steps 1 and 2 but never addresses the condition checks required by step 3.",
+          "evidence": "The answer supplies hypotheses and procedure identification only. The source question provides no sampling information with which to check conditions. Either limit this worked unit's stated steps to the requested setup or supply additional information and a condition-checking component."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "The source's supplied p-value is inconsistent with its sample statistics. The draft correctly repairs the calculation and should retain that correction.",
+          "evidence": "For x̄ = 502, μ₀ = 500, s = 18 and n = 40, t = 0.7027 with df = 39, giving a two-sided p-value of approximately 0.486, which rounds to 0.49, not the source's 0.31. The decision remains fail to reject H₀."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table presents n ≥ 30 as an unconditional guarantee of adequate approximate normality for any nonnormal population. Extremely skewed populations can require larger samples.",
+          "evidence": "The CED's sampling-distribution statement in 4.1 explicitly says “n ≥ 30 (more if extreme skew).” Qualify the table with “generally n ≥ 30; larger samples may be needed for extreme skew.” The worked example's use of the course's n = 45 convention need not change."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

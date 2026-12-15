@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The speed-doubled row gives the wrong scaling and contradicts the statement immediately above the table.",
+          "evidence": "K = ½mv² implies K ∝ v² at fixed mass. Doubling speed multiplies K by 4, not 2. Replace the cell with “K × 4 (K ∝ v²).”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The 180° row has the wrong sign for work.",
+          "evidence": "With cos 180° = −1, W = Fd cos θ = −Fd, not +Fd. A force opposite the displacement does negative work."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The rotational work formula is missing its constant-torque condition.",
+          "evidence": "Standard physics, assessed independently of the supplied topic sources: W = τΔθ applies directly when the relevant torque is constant. For varying torque, use the signed area under the torque-versus-angular-position graph. Add “for constant torque” to the formula statement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; LINK",
+          "issue": "The general gravitational potential-energy formula is presented without its zero-reference convention, despite the card emphasizing that the zero is arbitrary.",
+          "evidence": "Standard physics clarification to the supplied formula: U_g = −Gm₁m₂/r uses U_g = 0 at infinite separation. Other zero choices require an additive constant. State the infinity convention when introducing this expression."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“For satellites, where mgΔy no longer applies” incorrectly makes the approximation's validity depend on whether the object is a satellite.",
+          "evidence": "Standard physics, assessed independently of the supplied topic sources: ΔU_g ≈ mgΔy remains valid for sufficiently small height changes over which g is approximately constant, including locally for satellites. Replace the categorical claim with a condition such as “for large changes in distance, where treating g as constant is not accurate.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.3 — steps",
+          "issue": "The source labels ½k(Δx)² as a general change in spring potential energy. The draft correctly treats it as potential energy relative to the natural-length zero.",
+          "evidence": "For arbitrary initial and final deformations, the change is ΔU_s = ½k[(Δx_f)² − (Δx_i)²]. The source's expression gives the change only when the initial deformation is zero. Correct or qualify the source field; this is not a defect in the draft's worked answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

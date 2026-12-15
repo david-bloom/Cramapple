@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; practice_bridge",
+          "issue": "The source overstates when selection probabilities can change. Sampling without replacement is not the only mechanism that can change probabilities, and separate processes are not automatically independent. The draft appropriately avoids these blanket claims.",
+          "evidence": "The source says, “Only sampling without replacement from one fixed finite group changes the fraction each time.” Probabilities could also change because the supply composition or selection mechanism changes between trials."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Revise the source's claim that a rare outcome contributes little even when its value is large. Its contribution depends on the product of value and probability. The draft correctly avoids this overgeneralization.",
+          "evidence": "The source says, “a rare outcome adds little even if its raw number is large.” For example, an outcome of 1,000,000 with probability 0.001 contributes 1,000 to the expected value."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

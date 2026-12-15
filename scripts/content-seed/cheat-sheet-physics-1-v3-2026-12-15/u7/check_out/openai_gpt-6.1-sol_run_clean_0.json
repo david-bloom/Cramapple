@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The instruction incorrectly treats changes to denominator variables like changes to numerator variables. If k or g increases by a factor r, the period changes by 1/√r, not √r. Replace with: “Find the factor change in the entire ratio inside the square root; T changes by the square root of that factor.”",
+          "evidence": "The source and CED equations are Tₛ = 2π√(m/k) and Tₚ = 2π√(ℓ/g). For example, quadrupling k with m fixed halves the period. This follows directly from the supplied equations; the worked mass-change example is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

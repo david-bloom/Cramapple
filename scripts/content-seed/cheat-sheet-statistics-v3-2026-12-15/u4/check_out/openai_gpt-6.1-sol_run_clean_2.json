@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "4.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The conditions list makes the 10% condition unconditional, including for randomized experiments.",
+          "evidence": "The draft covers independent samples or groups but lists 'random, 10%' for every sample. The general CED convention explicitly waives the 10% condition for randomized experiments. Specify random sampling or random assignment, and apply the 10% condition when sampling without replacement."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (3) does not complete the condition checks required by step 3.",
+          "evidence": "The answer checks randomness and sample shape but omits the 10% condition for both plant populations. The supplied sample sizes do not establish that condition. State that each population must contain at least ten times its respective sample size, or acknowledge that this information is needed."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked method omits the confidence level needed to select t*.",
+          "evidence": "The source question requests a 95% interval. Part (2) identifies the source of df but never specifies a 95% critical value. State that t* is the 0.975 quantile of the t distribution with the technology-calculated df."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The full-credit worked unit does not address step 3, checking conditions for both samples.",
+          "evidence": "The steps require separate condition checks, but the full-credit answer ends after hypotheses and procedure identification. Independence of the groups and unknown population standard deviations do not establish randomization, the applicable 10% checks, or the distributional conditions. The source worked question supplies insufficient information for those checks; either align the steps with its narrower setup task or add the necessary information and a third worked component."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

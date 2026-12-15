@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link states momentum conservation without its required condition. A collision or explosion does not by itself guarantee that an arbitrary chosen system's before and after totals are equal; specify that the net external impulse is zero or negligible.",
+          "evidence": "Source 4.1 says only that the signed total 'may stay constant for the system.' Source 4.3 and CED 4.3 make conservation conditional on negligible external impulse or zero net external force on the selected system."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Equal and opposite internal impulses alone do not prove that the two-object system's total momentum stays constant. Add the condition that external impulse is zero or negligible; otherwise, external impulse changes the system's total momentum.",
+          "evidence": "Source 4.3 states: 'If external impulse is negligible, the system total momentum stays constant.' The draft omits that condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Saying that 'only the kinetic-energy check' tells elastic, inelastic, and stick-together collisions apart is misleading. Kinetic energy distinguishes elastic collisions from inelastic ones, but both an ordinary inelastic collision and a perfectly inelastic stick-together collision lose kinetic energy. The stick-together case is identified by the objects sticking and having the same final velocity.",
+          "evidence": "CED 4.4 defines elastic collisions by equal system KE before and after, inelastic collisions by decreased total system KE, and perfectly inelastic collisions by objects sticking together and moving with the same final velocity."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

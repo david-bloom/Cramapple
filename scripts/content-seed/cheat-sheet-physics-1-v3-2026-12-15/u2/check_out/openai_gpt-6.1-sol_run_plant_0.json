@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps, step 3",
+          "issue": "The heavier-side check is not a general rule for arbitrary particle arrangements. Center of mass depends on distances as well as the total mass on each side of a geometric midpoint.",
+          "evidence": "For masses 1 kg at 0 m, 10 kg at 4 m, and 4 kg at 10 m, x_cm = 80/15 m = 5.33 m. Although 11 kg lies left of the endpoints' midpoint and only 4 kg lies right, the center of mass is right of that midpoint. Restrict the heavier-side rule to two masses or equally spaced clusters, or require checking the mass-weighted positions."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final position is correct, but the intermediate algebra uses m as the cart mass while omitting the position units, making the displayed equality dimensionally incorrect.",
+          "evidence": "As written, “12m ÷ 3m” equals the dimensionless number 4, not 4 m. Write the numerator as m(0 m) + m(6 m) + m(6 m), or cancel the common cart mass first and write (0 m + 6 m + 6 m)/3 = 4 m."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.1 practice_bridge",
+          "issue": "Qualify the source's heavier-side shortcut so it does not encourage a general test based only on how much mass is on each side.",
+          "evidence": "“If one side has more mass, expect the center of mass to move toward that side” needs a stated positional condition. The source's steps correctly acknowledge that farther mass also matters."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly says that both compared forces act on the book.",
+          "evidence": "The original force is the book pushing on the table, which acts on the table. The proposed partner, the book's weight, acts on the book. The proposed answer is wrong because these are different interactions, not because both forces act on the book."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer covers steps 1 and 2 but does not perform step 3's system-boundary decision.",
+          "evidence": "No system is selected and neither an internal nor an external classification is given. Add, for example: “(3) For the book–table system, both forces are internal and cancel in the system's net-force sum; for the book alone, only the table-on-book force enters.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

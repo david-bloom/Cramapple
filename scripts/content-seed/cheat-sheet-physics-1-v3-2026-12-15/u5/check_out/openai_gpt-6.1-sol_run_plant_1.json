@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Doubling a point mass's distance from the axis multiplies its rotational inertia by four, not two.",
+          "evidence": "m(2r)² = 4mr². Replace “Its mr² becomes 2 times larger” with “Its contribution becomes four times as large.” The Full-credit calculation already uses the correct factor."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The last table row incorrectly says angular velocity changes when the net torque is zero.",
+          "evidence": "For ΣF ≠ 0 and Στ = 0, the intended result is “Center of mass accelerates; ω remains constant.” Both the topic source and the draft's core idea identify zero net torque with constant angular velocity."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The torque calculations require perpendicular lever arms, but d₁ and d₂ are introduced only as distances from the pivot. The same-side/opposite-side conclusions also need the bar-and-force geometry stated.",
+          "evidence": "Standard physics gives torque magnitude rF sinθ, or F times the perpendicular lever arm—not generally F times the distance to the application point. Specify a horizontal bar with vertical forces and d₁, d₂ measured along the bar, or explicitly define d₁ and d₂ as perpendicular lever arms and state the rotational senses."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt, Documented misconceptions, first bullet",
+          "issue": "The source's explanation that a horizontal hinge force “cannot balance torque about the hinge” is misleading: no force applied at the hinge produces torque about that hinge, regardless of direction.",
+          "evidence": "Standard physics gives zero lever arm for every hinge-force component about the hinge. Any reason a horizontal-only hinge force is inadequate must instead involve force balance or torque balance about another axis. This is a source issue, not an additional draft defect."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Multiplying net torque by elapsed time gives angular impulse only when the net torque is constant, or when the torque used is the time-averaged net torque.",
+          "evidence": "As a standard-physics extension beyond the supplied 5.6 source, write “6.3 uses ΔL = τ_net Δt for constant net torque (or ΔL = τ_net,avg Δt).” The current wording omits that condition."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

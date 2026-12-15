@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps; SCORE full credit",
+          "issue": "The repeated rule that a boxplot supports only a skew direction is too restrictive. Balanced box sections and whiskers can suggest approximate symmetry, although they cannot establish normality or modality. Step 2 also needs an approximately symmetric/no-clear-skew option rather than always requiring a skew direction.",
+          "evidence": "This is a standard-statistics issue, even though the supplied source repeats the restriction. Replace the rule with: 'A boxplot can suggest skewness or approximate symmetry from its box sections and whiskers, but cannot establish modality or normality.' The delivery-time example still supports a right-skew interpretation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.6: core_idea, what_to_understand, steps, answer_move, common_point_loss, practice_bridge; CED excerpt 1.6",
+          "issue": "Review the source's blanket prohibition on describing approximate symmetry from a boxplot. The quoted scoring restriction does not establish that approximate symmetry is universally an impermissible boxplot interpretation.",
+          "evidence": "A boxplot with balanced quartile sections and whiskers can support an approximately symmetric interpretation without establishing the distribution's detailed shape. Distinguish this from claiming normality or modality, neither of which a boxplot establishes."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.6: WORKED EXAMPLE question",
+          "issue": "The source question's 'right-shifted median line within the box' contradicts its worked answer. The draft correctly follows the worked answer rather than that wording.",
+          "evidence": "A median closer to Q1 than Q3 is left-shifted within the box, not right-shifted. Change the source question to 'a median closer to Q1 than Q3' to match both the source answer and the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

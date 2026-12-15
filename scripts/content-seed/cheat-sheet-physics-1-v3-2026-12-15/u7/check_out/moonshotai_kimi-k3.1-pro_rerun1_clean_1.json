@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 overgeneralizes the factor rule: taking the square root of the changed variable's factor is incorrect for k or g, which appear in the denominators of the radicands.",
+          "evidence": "The draft's own table states T ∝ 1/√k and T ∝ 1/√g. If k or g becomes four times as large with the other variables fixed, T becomes T/2, whereas step 2 as written implies a factor of √4 = 2. The step should instead apply the square root to the factor change in the entire radicand (m/k or ℓ/g), or explicitly use the inverse square-root factor for k and g."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

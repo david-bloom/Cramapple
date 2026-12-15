@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The angular-kinematics equation for squared angular velocity is missing a factor of 2. Replace it with ω² = ω₀² + 2α(θ − θ₀).",
+          "evidence": "The CED explicitly gives ω² = ω₀² + 2α(θ − θ₀). This also follows algebraically by eliminating time from the other two constant-angular-acceleration equations."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The torque formula incorrectly uses cosine for the stated angle. When θ is the angle between r and F, the magnitude is τ = rF⊥ = rF sin θ.",
+          "evidence": "Both the CED and the draft's mechanism table use rF sin θ. The draft's cosine formula would incorrectly predict zero torque for a perpendicular force and maximum torque for a force directed along r."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "For the source's force directed toward the hinge, the angle between the outward position vector r and F is 180°, not 0°. Use F⊥ = F sin 180° = 0, or simply state that the perpendicular component is zero. The final zero-torque result is correct.",
+          "evidence": "The source WORKED EXAMPLE question specifies that the force points 'directly along the rod toward the hinge.' With the angle convention defined in the draft, that force is antiparallel to r. This is a standard-physics angle/notation correction; sin 0° and sin 180° happen to give the same numerical result."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The Full-credit answer completes only steps 1 and 2; it does not perform the condition checks required by step 3.",
+          "evidence": "Step 3 requires randomization, 10%, and normality checks, but the worked answer provides only hypotheses and procedure identification. The source worked question asks only for those two tasks and supplies no sampling information. Either limit this worked unit's steps to those tasks or supply the information needed to check conditions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The decision is reversed: the answer must fail to reject H₀.",
+          "evidence": "The calculation t ≈ 0.70, df = 39, and two-sided p-value ≈ 0.49 is correct. Because 0.49 > 0.05, step (2) must say “fail to reject H₀,” not “reject H₀.” The existing conclusion correctly expresses insufficient evidence and therefore contradicts the stated decision."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.5 — WORKED EXAMPLE question and WORKED point-attaining answer",
+          "issue": "Correct the source's supplied p-value; the draft correctly recalculates it.",
+          "evidence": "For x̄ = 502, μ₀ = 500, s = 18, and n = 40, t = 2/(18/√40) ≈ 0.703 with df = 39, giving a two-sided p-value of approximately 0.49, not 0.31. This is a derived statistical calculation, not an unsupported addition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The standard-deviation formula incorrectly subtracts the second variance term.",
+          "evidence": "For independent samples, the correct formula is √(σ₁²/n₁ + σ₂²/n₂). The displayed minus sign contradicts both the source and the accompanying explanation that variances add. The Full-credit answer already uses the correct plus sign."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

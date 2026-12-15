@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final addition is incorrect. The total momentum is zero, not −12 kg·m/s.",
+          "evidence": "+6 + (−6) = 0 kg·m/s, as correctly calculated in the source worked example."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The conservation statement needs the condition that the net external impulse on the chosen system is zero or negligible.",
+          "evidence": "The draft unconditionally equates the before-and-after totals. SOURCE 4.3 core_idea states: “If external impulse is negligible, the system total momentum stays constant.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The momentum terminology is correct, but use the exact boundary quotation to meet the requested verbatim-scope convention.",
+          "evidence": "CED boundary: \"Unless otherwise stated, the general term 'momentum' will refer specifically to linear momentum.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The momentum-versus-time table row incorrectly identifies area as net force. Net force is the slope of the graph; average net force over an interval is Δp/Δt.",
+          "evidence": "The CED explicitly states: “net force = slope of a momentum-vs-time graph.” Area under a momentum-versus-time graph has units kg·m, not N."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Equal-and-opposite interaction impulses alone do not guarantee constant system momentum. Add that external impulse on the two-object system must be zero or negligible.",
+          "evidence": "Internal impulses cancel, but external impulse can still change total momentum. SOURCE 4.3 conditions conservation on negligible external impulse."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The mass-change exclusion is accurate, but use the exact boundary quotation to meet the requested verbatim-scope convention.",
+          "evidence": "CED boundary: \"AP Physics 1 does not require students to quantitatively analyze systems in which the mass of the system changes with respect to time.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Replace “Zero net internal force” with “Zero net external force.” Internal-force cancellation does not establish conservation when a net external force acts.",
+          "evidence": "The CED states that zero net external force on the selected system implies constant total momentum. The draft's current condition also conflicts with the second clause of its own bullet."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "A kinetic-energy check does not by itself distinguish all three listed cases. Perfectly inelastic collisions are a subset of inelastic collisions; identifying that subset requires the objects to stick together and share a final velocity. Momentum conservation also retains the negligible-external-impulse condition.",
+          "evidence": "CED 4.4 distinguishes elastic from inelastic by total kinetic energy and defines perfectly inelastic collisions by sticking together. Standard physics, consistent with SOURCE 4.3, requires zero or negligible net external impulse to equate initial and final system momentum."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The dimensional-scope summary is substantially accurate, but use the exact boundary quotation to meet the requested verbatim-scope convention.",
+          "evidence": "CED boundary: \"AP Physics 1 includes a quantitative and qualitative treatment of conservation of momentum in one dimension and a semiquantitative treatment of conservation of momentum in two dimensions. Exam questions involving solution of simultaneous equations are not included in AP Physics 1, but the AP Physics 1 Exam may include questions that assess whether students can set up the equations properly and reason about how changing a given mass, speed, or angle would affect other quantities. AP Physics 2 includes a full treatment of conservation of momentum in two dimensions for problems that include one unknown final velocity.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
