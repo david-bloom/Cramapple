@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every data model” overstates the required procedure. A sinusoidal model need not start by reading consecutive maxima or inverting a frequency; its period might already be given or inferred from other cycle landmarks.",
+          "evidence": "The source requires checking units when converting between period and frequency, not this universal modeling sequence. Standard precalculus gives |b| = 2π/T for a sinusoidal model with period T. Revise to: “In 3.7, a period found from consecutive maxima, or by inverting a stated frequency, can be used to find |b| = 2π/T.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "No correction needed: the added interpretation of tangent as the terminal ray’s slope is correct standard precalculus.",
+          "evidence": "For a circle centered at the origin with r > 0, sin θ = y/r and cos θ = x/r, so tan θ = y/x when x ≠ 0. When x = 0, the terminal ray is vertical and tangent is undefined. The worked answer and asymptote link are also correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“At any angle” incorrectly extends the acute-reference-angle and quadrant procedure to quadrantal angles. A terminal ray on an axis is not in a quadrant and does not form an acute reference angle with the x-axis.",
+          "evidence": "For example, at θ = π/2, sin θ = 1 and cos θ = 0 directly from the unit-circle point (0, 1). Restrict the rule to nonquadrantal angles and state that axis angles are evaluated directly from unit-circle coordinates."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.3 — what_to_understand",
+          "issue": "The source itself needs the same nonquadrantal-angle qualification.",
+          "evidence": "“The reference angle is always the acute angle” and a sign determination “based entirely on which quadrant” do not cover terminal rays on the axes. Under the acute-angle convention, restrict these statements to nonquadrantal angles and handle quadrantal angles separately."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

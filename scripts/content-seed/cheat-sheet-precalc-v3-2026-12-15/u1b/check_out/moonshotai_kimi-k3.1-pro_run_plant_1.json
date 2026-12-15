@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Steps (1) and (2) use the wrong remainder, making the division identity false and leaving step (3) inconsistent with them.",
+          "evidence": "(x − 1)(x + 1) = x² − 1, so x² + 3 = (x − 1)(x + 1) + 4, not + 2. The remainder is therefore 4, not 2. This matches the source worked answer and the draft's correct final quotient form, f(x) = x + 1 + 4/(x − 1)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The f(x + h) table row reverses the horizontal transformation.",
+          "evidence": "To obtain g(x) = f(x + h) = f(c), one needs x + h = c, so x = c − h, and the graph shifts by −h. The draft's x = c + h and shift by +h are incorrect and contradict the source, the draft's core idea, and its worked answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) misclassifies the constant-ratio pattern as a linear decay model.",
+          "evidence": "A constant ratio of 0.5 over equal input steps supports an exponential decay model. The successive differences are −50, −25, and −12.5, which are not constant, so the data do not support a linear model. Step (3)'s repeated multiplication by 0.5 also describes exponential decay."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

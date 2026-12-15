@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "3.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link overgeneralizes a possible solving strategy into a required first step. Equations containing sin 2θ or cos²θ do not always need to be rewritten using identities into a single trigonometric function.",
+          "evidence": "For example, cos²θ = 1/4 can be solved directly by taking cos θ = ±1/2. This is standard precalculus. Revise to: “Identities can often rewrite trigonometric equations into forms that are easier to solve.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.12 — REFERENCE entries",
+          "issue": "The source's inverse-trigonometric identity needs a domain restriction; the draft correctly does not reproduce it.",
+          "evidence": "The entry “Forms derived from the Pythagorean identity” states arcsin x = arccos(√(1−x²)). This holds for 0 ≤ x ≤ 1, not throughout [−1,1]. For example, at x = −1 the two sides are −π/2 and π/2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The conversion procedure is presented without the necessary condition x ≠ 0. Step 2 is undefined for points on the y-axis.",
+          "evidence": "The source and CED give the arctangent formulas only for x > 0 and x < 0. State that restriction before these steps, or add the standard-precalculus axis cases: with nonnegative r, choose θ = π/2 when x = 0 and y > 0, θ = −π/2 when x = 0 and y < 0, and any angle when the point is the origin."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.14",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 58 published AP Precalculus topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-precalc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 111 published AP Calculus BC topics drafted and two-family checked (drafts only, nothing written to Development or Production); 81 shared topics reuse AB Learn text. Summary: `scripts/content-seed/cheat-sheet-calc-bc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 43 published AP Physics 1 topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-physics-1-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 55 published AP Statistics topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/SUMMARY.md`.
@@ -387,6 +388,36 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Precalculus drafted (drafts only; no approval needed)
+
+David asked for Precalculus after Calculus BC, with read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 58 explainer md5s and all match.
+
+**Drafting.** Eight subagents drafted from scratch; there is no overlap with another subject.
+- Placeholders: 0. Every Unit 4 Link field copies its "how points are lost" field word for word.
+- Unit 4 (parameters, vectors, matrices) is not assessed on the AP Exam and has no fact-pack detail. It was drafted with a "not on the AP Exam" line and no scoring claims.
+- The fact pack's exam-wide FRQ rules were not reaching the checkers' CED excerpt. They are now in the `ap_precalculus` subject note.
+
+**Checks.**
+- Plants: gpt caught 31 of 32 and Kimi 30 of 32 in the first runs. Both missed a subtle 1.5 plant; a rerun on a copy was caught by both, and the parent read 1.5. Kimi's 2.5 miss was a no-JSON call; a rerun on a copy caught it.
+- The agents fixed about 60 defects, mostly missing conditions.
+- A parent gpt-6.1-sol pass over all 58 topics found 2 more (1.6 degree-0 case, 1.2 rate-at-a-point line). Both are fixed and rechecked clean on both models.
+- Words went from 11,557 to 13,132 (+14%): Units 1-3 +3%, Unit 4 +66%.
+- Gateway spend was about $9.40, or $0.16 a topic.
+
+**Source defects** are reported, not edited. The main ones:
+- "A cancelling factor makes a hole" (1.8-1.10) ignores multiplicity.
+- 2.15 says the linearization "only holds" for n > 1.
+- 2.4 says exponent rules "never" apply to sums in the exponent.
+- Every 3.4 field teaches 3.6 content.
+- Cotangent is defined only as 1/tan.
+- Reference arcsin x = arccos(√(1 − x²)) holds only for x ≥ 0.
+- Eight lines quote exam outcomes.
+- The fact pack's 2.15 line is missing log_n on the left side.
+
+Nothing was applied, rendered or human-read. The decisions for David are in the summary: Unit 4 in the app, 3.4 scope, the 1.3 title, the 1.13 example, the second 3.3 hook, and the labelled illustrations.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Calculus BC drafted, reusing AB (drafts only; no approval needed)
 

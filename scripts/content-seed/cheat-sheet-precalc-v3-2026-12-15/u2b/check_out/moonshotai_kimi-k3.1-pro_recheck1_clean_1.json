@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "2.14",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Clarify the source's wording that the linearization \"only holds\" when n > 1. That is too strong if it describes the algebra; n > 1 remains the AP semi-log requirement. The draft distinguishes these correctly.",
+          "evidence": "For y = ab^x with a > 0 and b > 0, log_n y = (log_n b)x + log_n a for every valid logarithm base n > 0, n ≠ 1. In particular, base 1/2 gives slope log_(1/2)(2) = −1, as the draft states."
+        },
+        {
+          "severity": "suggestion",
+          "card": "CED excerpt — Key formulas confirmed",
+          "issue": "The semi-log linear form appears to have a left-hand-side typo; the draft uses the correct form.",
+          "evidence": "For y = ab^x, the linearized equation should be log_n y = (log_n b)x + log_n a, not y = (log_n b)x + log_n a."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

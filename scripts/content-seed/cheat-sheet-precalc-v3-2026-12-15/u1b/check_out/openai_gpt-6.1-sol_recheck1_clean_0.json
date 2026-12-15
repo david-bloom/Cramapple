@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's claim that any cancellation produces a hole. Partial cancellation can leave a vertical asymptote. The draft correctly supplies the multiplicity condition and should retain it.",
+          "evidence": "For x/x², canceling x leaves 1/x, so x = 0 is a vertical asymptote, not a hole. The draft's requirement that numerator multiplicity be at least denominator multiplicity avoids this error."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "State the nondegeneracy conditions for the sinusoid's phase shift and period: a ≠ 0 and b ≠ 0.",
+          "evidence": "For a·sin(b(θ + c)) + d, the stated fundamental period 2π/|b| applies when a and b are nonzero. If b = 0, the expression is constant and the period formula is undefined; if a = 0, it is constant and has no fundamental period. This link is an added standard-precalculus fact, judged independently of the supplied transformation sources."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "1.5": {
+  "title": "Polynomial Functions and Complex Zeros",
+  "core_idea": "- Count zeros with multiplicity: a degree-n polynomial has exactly n complex zeros.\n- The conjugate pairing (a + bi and a − bi) needs real coefficients.\n- So with real coefficients, nonreal zeros come in pairs, and an odd-degree polynomial has at least one real zero.",
+  "what_students_need_to_understand": "Which zeros show on the graph:\n\n| Zero | Graph near it |\n| Real, odd multiplicity | Output changes sign; crosses the x-axis |\n| Real, even multiplicity | Output keeps its sign; tangent to the x-axis |\n| Nonreal | No x-intercept |",
+  "how_this_becomes_points": "1. Use the degree: that many zeros, counting multiplicity.\n2. With real coefficients, add the conjugate of every nonreal zero.\n3. Check that the list matches the degree.",
+  "common_point_loss": "Weak: \"2, −1 and 3 + 2i are the complete set of zeros.\" It skips step 2: 3 − 2i must also be a zero, and three zeros cannot complete a degree-4 polynomial.",
+  "answer_move": "Full credit: (1) Degree 4, so exactly 4 zeros counting multiplicity. (2) The coefficients are real, so 3 − 2i is a zero too. (3) Zeros: 2, −1, 3 + 2i, 3 − 2i, four in all, matching the degree.",
+  "practice_bridge": "1.6 adds the ends: with the real zeros and their multiplicities fixed, the leading term decides where the graph comes from and where it goes."
+ },
+ "1.6": {
+  "title": "Polynomial Functions and End Behavior",
+  "core_idea": "- End behavior (x → ±∞) comes from the leading term aₙxⁿ: the highest degree, not the largest coefficient.\n- Lower-degree terms shape the middle of the graph, not the ends.",
+  "what_students_need_to_understand": "For a nonconstant polynomial (degree n ≥ 1), degree parity and the sign of aₙ give four patterns:\n\n| Leading term | As x → −∞ | As x → ∞ |\n| Even degree, aₙ > 0 | p(x) → ∞ | p(x) → ∞ |\n| Even degree, aₙ < 0 | p(x) → −∞ | p(x) → −∞ |\n| Odd degree, aₙ > 0 | p(x) → −∞ | p(x) → ∞ |\n| Odd degree, aₙ < 0 | p(x) → ∞ | p(x) → −∞ |",
+  "how_this_becomes_points": "1. Identify the leading term: the highest power of x, with its coefficient.\n2. Note whether the degree is even or odd, and the sign of the coefficient.\n3. State both ends, in limit notation.",
+  "common_point_loss": "Weak: \"Focus on 100x², since it has the biggest coefficient.\" It breaks step 1: the highest-degree term is −2x³.",
+  "answer_move": "Full credit: (1) For f(x) = −2x³ + 100x² + 5, the leading term is −2x³. (2) Odd degree, negative coefficient. (3) lim x→−∞ f(x) = ∞ and lim x→∞ f(x) = −∞; the 100x² term does not change the ends.",
+  "practice_bridge": "1.7 applies the same leading-term idea to a quotient: a rational function's end behavior comes from the ratio of its numerator's and denominator's leading terms."
+ }
+}

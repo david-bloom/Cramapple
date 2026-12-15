@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "3.12",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — REFERENCE entries, “Forms derived from the Pythagorean identity”",
+          "issue": "The source’s inverse-trigonometric identity needs a domain restriction. The draft correctly avoids reproducing this error.",
+          "evidence": "arcsin x = arccos(√(1−x²)) holds for 0 ≤ x ≤ 1, not throughout [−1,1]. For example, at x = −1 the two sides are −π/2 and π/2."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — REFERENCE entries, “Secant, cosecant, and cotangent definitions”",
+          "issue": "The reciprocal-tangent expression needs both sine and cosine nonzero; it does not represent cotangent’s entire domain.",
+          "evidence": "At θ = π/2, cot θ = cos θ/sin θ = 0, but tan θ and therefore 1/tan θ are undefined. The draft does not reproduce this source issue."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: the equation-solving connection is valid as standard precalculus rather than as an explicit claim in the supplied topic source.",
+          "evidence": "Derived identities can often rewrite mixed trigonometric forms before solving; “can often” appropriately avoids promising that every such equation reduces to a single function."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.13",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.14",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: the connection to motion toward or away from the origin is valid as standard precalculus, although the supplied 3.14 source does not explicitly state it.",
+          "evidence": "Distance from the origin is |r|. Where r > 0, increasing r increases distance; where r < 0, increasing r decreases distance. Thus both sign and increasing/decreasing behavior matter, without requiring calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

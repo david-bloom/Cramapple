@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand; answer_move",
+          "issue": "Revise the source's claim that a common factor necessarily produces a hole. Partial cancellation can leave a vertical asymptote. The draft correctly avoids this source error.",
+          "evidence": "For r(x)=(x−2)/(x−2)^2, the common factor cancels but a denominator factor remains, giving a vertical asymptote at x=2. The draft correctly requires numerator zeros to lie in the original domain. Its inequality table and Link hole coordinate (2,5) are also correct by standard precalculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The row for 0<m<n incorrectly labels the discontinuity a hole. It must say vertical asymptote because denominator factors remain after cancellation.",
+          "evidence": "For example, (x−a)/(x−a)^2 simplifies to 1/(x−a) away from a and has a vertical asymptote at x=a. This row contradicts both the source's reference entry on vertical asymptote conditions and the draft's own Score step 3."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand; answer_move; practice_bridge",
+          "issue": "Qualify the source's cancellation-versus-hole rule: a hole requires cancellation of every denominator factor at that input, not merely a shared factor.",
+          "evidence": "The source's reference entry correctly identifies a vertical asymptote when denominator multiplicity exceeds numerator multiplicity. The draft's Score steps use that correct rule. The Link's tangent-asymptote test is also correct by standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The claim that the simplified expression equals r(x) 'for every x≠c' omits other possible domain exclusions. State that the expressions agree on the original domain. Also specify cancellation of all denominator copies of (x−c) before evaluating at c.",
+          "evidence": "For r(x)=(x−1)/[(x−1)(x−2)], cancellation gives 1/(x−2), but x=2 is still excluded despite being different from c=1. For repeated factors, such as (x−1)^2/[(x−1)^2(x−2)], canceling only one copy of (x−1) still leaves an expression undefined at c=1."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand",
+          "issue": "Replace the claim that any canceling factor creates a hole with the full multiplicity condition, and qualify what cancellation removes from the expression.",
+          "evidence": "A hole requires denominator multiplicity n≥1 and numerator multiplicity m≥n at the input; partial cancellation with m<n leaves a vertical asymptote. The draft's Score step 1 correctly supplies the multiplicity condition. The worked hole (3,5) and the Link transformation to (4,7) are correct by standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 1",
+          "issue": "The parenthetical incorrectly identifies any angle satisfying the trig equation as a reference angle. A reference angle is not an arbitrary solution angle.",
+          "evidence": "By standard precalculus terminology, the reference angle for 3π/4 is π/4, not 3π/4. For negative inputs, the reference angle generally does not itself have the requested signed trig value. Remove '(reference angle)' so that step 1 correctly permits the candidate used in the Full-credit answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The universal instruction to evaluate tangent and then take its reciprocal fails at angles where cotangent is defined but tangent is undefined. The statement that cotangent has the same sign as tangent also needs a shared-domain qualification.",
+          "evidence": "In standard precalculus, cot θ = cos θ/sin θ for sin θ ≠ 0. Thus cot(π/2) = 0, although tan(π/2) is undefined. Define cotangent using cos θ/sin θ, and state cot θ = 1/tan θ only where tangent is defined and nonzero. Qualify the sign comparison with 'where both functions are defined.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.11 core_idea, what_to_understand, steps, answer_move, and REFERENCE formula",
+          "issue": "The source itself encourages the same incomplete reciprocal-of-tangent rule and should be corrected.",
+          "evidence": "The reference formula gives cot θ = 1/tan θ with only tan θ ≠ 0, then equates it to cos θ/sin θ on the broader domain sin θ ≠ 0. The reciprocal expression additionally requires tangent to be defined; cotangent's full domain excludes only sin θ = 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

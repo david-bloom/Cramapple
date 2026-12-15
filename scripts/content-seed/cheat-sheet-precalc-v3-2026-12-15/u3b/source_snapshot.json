@@ -1,0 +1,417 @@
+{
+ "subject": "ap_precalculus",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.9",
+   "unit": 3,
+   "title": "Inverse Trigonometric Functions",
+   "core": "- Inverse sine, inverse cosine, and inverse tangent are each restricted to their own range: [-π/2,π/2], [0,π], and (-π/2,π/2) respectively.\n- Returning any other angle that happens to satisfy the original trig equation is not a valid inverse-function output, even if it looks like a reasonable answer.",
+   "wsu": "- Sine, cosine, and tangent each repeat the same output value at multiple angles.\n- So their inverses can only be genuine functions by restricting to one specific range per output value.\n- Every inverse trig evaluation must land inside that function's own defined range.",
+   "hp": "1. Check the inverse trig value explicitly against its function's specific restricted range.\n2. Replace any out-of-range angle with the correct in-range equivalent.",
+   "am": "Compute the inverse trig value, then explicitly verify it falls within that specific function's restricted range before finalizing the answer.",
+   "cpl": "Returning an angle outside the principal range for the inverse trig function.",
+   "pb": "After computing any inverse trig value, always verify it falls within that specific function's restricted range before finalizing the answer.",
+   "qt": "The answer move: Compute the inverse trig value, then verify it lies within that function's restricted range before finalizing.\nHow points are lost: Returning an angle outside the principal range of the inverse trig function.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "00a477e6d6c12c6227eda5e08a182634"
+  },
+  {
+   "t": "3.10",
+   "unit": 3,
+   "title": "Trigonometric Equations and Inequalities",
+   "core": "- A trigonometric equation typically has more than one solution within a given interval, since the same output value repeats at multiple angles.\n- Finding only the first solution reached, even if entirely correct, reports an incomplete answer.",
+   "wsu": "- Within one full period, a sine or cosine equation like sin(θ)=k (for -1<k<1, k≠0) has exactly two solutions, one in each of two quadrants sharing the same reference angle.\n- Finding only one of them misses exactly half the required answer.",
+   "hp": "1. Find every solution within the stated interval explicitly.\n2. Use the reference angle and both applicable quadrants.\n3. Add periodicity beyond one period if the interval is wider.\n4. Don't stop at the first solution reached.",
+   "am": "Find the reference angle for the equation, identify all quadrants where the sign condition matches, then list every resulting solution within the stated interval using periodicity as needed.",
+   "cpl": "Finding one solution and forgetting the second or repeated solutions in the required interval.",
+   "pb": "Before finalizing a trigonometric equation's solution, check every quadrant where the sign condition holds, not just the first solution found.",
+   "qt": "The answer move: Find the reference angle, identify every quadrant where the sign condition holds, then list all solutions in the stated interval, using periodicity as needed.\nHow points are lost: Finding one solution and forgetting the second or repeated solutions in the required interval.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "0ffb4abe9f4f9319be44cbcf15212a4e"
+  },
+  {
+   "t": "3.11",
+   "unit": 3,
+   "title": "The Secant, Cosecant, and Cotangent Functions",
+   "core": "- Secant, cosecant, and cotangent are defined as reciprocals (1/cosine, 1/sine, 1/tangent).\n- This is a completely different operation from the inverse trig functions; computing arccos instead of secant, for instance, answers an entirely different question.",
+   "wsu": "- A reciprocal function flips the output value (1/x) after evaluating the original function.\n- An inverse function reverses which value is the input and which is the output.\n- These two operations produce different results for the same starting angle.",
+   "hp": "1. Compute secant, cosecant, and cotangent explicitly as reciprocals of their base functions' evaluated output.\n2. Never use an inverse (arc-) trig function.",
+   "am": "Evaluate the base trig function (cosine, sine, or tangent) at the given angle first, then take the reciprocal of that output to get secant, cosecant, or cotangent.",
+   "cpl": "Treating reciprocal trig functions as inverse trig functions.",
+   "pb": "Before evaluating secant, cosecant, or cotangent, confirm you're taking the reciprocal of the base function's output, not computing an inverse (arc-) trig function.",
+   "qt": "The answer move: Evaluate the base function (cosine, sine, or tangent) at the angle first, then take the reciprocal of that output for secant, cosecant, or cotangent.\nHow points are lost: Treating reciprocal trig functions as inverse trig functions.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "bcb500e23ceb5da1f694abdb9a41fae7"
+  },
+  {
+   "t": "3.12",
+   "unit": 3,
+   "title": "Equivalent Representations of Trigonometric Functions",
+   "core": "- The required identities are the Pythagorean identity and the sum identities for sine and cosine.\n- Difference and double-angle identities are fully valid and usable, but must be derived from these, since they are not given as their own separate formulas.",
+   "wsu": "- cos(α-β) is derived from cos(α+β) by substituting -β for β (using that cosine is even and sine is odd).\n- Double-angle identities come from setting β=α in the sum identities.\n- Both are legitimate, derivable rewrites, not missing content.",
+   "hp": "1. When a difference or double-angle form is used, derive it explicitly from the sum identities or Pythagorean identity.\n2. Do not assume it as an independently given formula.",
+   "am": "Identify whether the needed identity is one of the given starting identities (Pythagorean, sum) or must be derived from them, and show that derivation step explicitly when it's the latter.",
+   "cpl": "Treating a derivable identity (difference, double-angle) as unusable because it isn't given as its own separate formula.",
+   "pb": "When a needed trig identity isn't one of the directly given starting identities, derive it explicitly from the Pythagorean or sum identities rather than treating it as unavailable.",
+   "qt": "The answer move: Decide whether the identity is a given starting one (Pythagorean, sum) or must be derived from them. Show the derivation step explicitly when it is derived.\nHow points are lost: Treating a derivable identity (difference, double-angle) as unusable because it is not given as its own formula.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "666df391f2980e46a0b721a5b5777e59"
+  },
+  {
+   "t": "3.13",
+   "unit": 3,
+   "title": "Trigonometry and Polar Coordinates",
+   "core": "- Converting (x,y) to polar coordinates requires r=√(x²+y²) always.\n- θ=arctan(y/x) works directly only when x>0.\n- When x<0, π must be added to that arctan result, since arctan's own range can't distinguish opposite-direction points with the same ratio y/x.",
+   "wsu": "- The points (3,3) and (-3,-3) have the identical ratio y/x=1, so arctan(1)=π/4 for both.\n- Only the first point is actually at angle π/4; the second is diametrically opposite, at π/4+π, which is exactly why the x<0 adjustment is required.",
+   "hp": "1. Check the sign of x explicitly before finalizing θ.\n2. Add π to the arctan result whenever x is negative.",
+   "am": "Compute r as √(x²+y²), compute arctan(y/x), then check the sign of x explicitly and add π to θ if x is negative before finalizing the answer.",
+   "cpl": "Using arctangent without adjusting theta for the quadrant.",
+   "pb": "When converting to polar coordinates, always check the sign of x before finalizing θ, adding π to the arctan result whenever x is negative.",
+   "qt": "The answer move: Compute r as √(x²+y²) and arctan(y/x), then check the sign of x. Add π to θ if x is negative.\nHow points are lost: Using arctangent without adjusting theta for the quadrant.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "a84c3c0d24accd01919be9baeef492a0"
+  },
+  {
+   "t": "3.14",
+   "unit": 3,
+   "title": "Polar Function Graphs",
+   "core": "- A polar point with negative r plots at the opposite direction from the stated angle, at a distance equal to the absolute value of r.\n- Treating a negative r as if it simply meant 'this distance, in this direction' places the point on the wrong side of the origin entirely.",
+   "wsu": "- The polar point (-2, 0) is not near the point (2,0) at all; it's the same point as (2, π), located in the opposite direction from angle 0.\n- A negative radius reverses direction rather than just describing a smaller or negative-looking distance.",
+   "hp": "1. Plot a negative signed radius in the opposite direction from the stated angle.\n2. Use the absolute value of r as the distance.\n3. Do not plot at the stated angle with the radius treated as positive.",
+   "am": "Check whether r is negative; if so, plot the point in the direction opposite the stated angle, using the absolute value of r as the distance from the origin.",
+   "cpl": "Plotting negative r as if it were positive at the same angle.",
+   "pb": "Before plotting any polar point, check the sign of r explicitly -- a negative r means plotting in the opposite direction from the stated angle, not the same direction.",
+   "qt": "The answer move: Check whether r is negative. If so, plot the point opposite the stated angle, using the absolute value of r as the distance from the origin.\nHow points are lost: Plotting negative r as if it were positive at the same angle.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "92d3036c6e8dae3a21de3db16c917462"
+  },
+  {
+   "t": "3.15",
+   "unit": 3,
+   "title": "Rates of Change in Polar Functions",
+   "core": "- A polar function's rate of change in this course is always the average rate of change of signed r with respect to θ over a stated interval, computed as [r(θ2)-r(θ1)]/(θ2-θ1).\n- This topic is explicitly scoped to average rate only, never a derivative or instantaneous rate.",
+   "wsu": "- A rate 'at' a specific angle sounds like it might ask for an instantaneous value.\n- This course has no derivative tools, so any such request is answered with the average rate of change over a small stated interval around that angle instead.",
+   "hp": "1. Compute the average rate of change of r with respect to θ explicitly as a difference quotient over the stated interval.\n2. Use no derivative or instantaneous-rate language anywhere in the response.",
+   "am": "Identify r at each of the two given angle values, then compute the difference in r divided by the difference in θ as the average rate of change.",
+   "cpl": "Using derivative or instantaneous-rate language in a Precalculus polar-rate question.",
+   "pb": "Whenever asked for a polar function's rate of change, compute it as the average rate of change of r with respect to θ over the stated interval, and never use derivative or instantaneous-rate language.",
+   "qt": "The answer move: Find r at both given angles, then divide the difference in r by the difference in θ for the average rate of change.\nHow points are lost: Using derivative or instantaneous-rate language in a Precalculus polar-rate question.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "09a6921240ba407ae51c5be4e517ee23"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.9",
+   "q": "A student evaluates arcsin(√2/2) and reports the answer as 3π/4, since sin(3π/4) does equal √2/2.",
+   "weak": "This is correct, since sin(3π/4) does indeed equal √2/2.",
+   "strong": "1. 3π/4 is outside arcsin's restricted range of [-π/2,π/2].\n2. Even though sin(3π/4)=√2/2 is a true statement, arcsin must return the angle within its own range that satisfies this.\n3. That angle is π/4, since sin(π/4) also equals √2/2 and π/4 does fall within [-π/2,π/2]."
+  },
+  {
+   "t": "3.10",
+   "q": "Solve sin(θ) = 1/2 on [0, 2π). A student finds θ = π/6 and reports this as the complete solution set.",
+   "weak": "π/6 is correct and complete, since it satisfies the equation.",
+   "strong": "1. π/6 is correct but incomplete.\n2. Sine is also positive in Quadrant II, where the reference angle π/6 gives a second solution, π - π/6 = 5π/6.\n3. The complete solution set on [0, 2π) is θ = π/6 and θ = 5π/6, since both angles have the same reference angle and share the same positive sine value in their respective quadrants."
+  },
+  {
+   "t": "3.11",
+   "q": "A student is asked to evaluate sec(π/3) and computes it as arccos(π/3).",
+   "weak": "This is the correct approach, since secant is related to cosine.",
+   "strong": "1. Secant is the reciprocal of cosine, not the inverse cosine function.\n2. The correct evaluation is sec(π/3) = 1/cos(π/3) = 1/(1/2) = 2.\n3. arccos(π/3) is an entirely different operation, and arccos wouldn't even accept π/3, roughly 1.047, as a valid input, since arccos only accepts inputs between -1 and 1."
+  },
+  {
+   "t": "3.12",
+   "q": "A student needs cos(α-β) and says 'this isn't given anywhere, so I can't use it without it being a separate memorized formula.'",
+   "weak": "Correct -- without a separately given difference identity, this expression can't be rewritten.",
+   "strong": "1. cos(α-β) is fully derivable from the given sum identity cos(α+β)=cos(α)cos(β)-sin(α)sin(β) by substituting -β for β.\n2. cos(α+(-β)) = cos(α)cos(-β)-sin(α)sin(-β) = cos(α)cos(β)+sin(α)sin(β), using that cosine is even and sine is odd.\n3. Not being given as its own separate formula doesn't mean it's unusable, only that it must be derived when needed."
+  },
+  {
+   "t": "3.13",
+   "q": "A student converts the point (-3,3) to polar coordinates and reports θ = arctan(3/-3) = arctan(-1) = -π/4.",
+   "weak": "This is correct, since arctan(-1) does equal -π/4.",
+   "strong": "1. Since x=-3 is negative, π must be added to the raw arctan result: θ = -π/4 + π = 3π/4, not -π/4.\n2. The point (-3,3) lies in the second quadrant (135°), while -π/4 points into the fourth quadrant, exactly the opposite direction.\n3. This confirms the required adjustment for negative x."
+  },
+  {
+   "t": "3.14",
+   "q": "A student is asked to plot the polar point (-2, 0) and places it 2 units from the origin along the angle-0 direction (the positive x-axis).",
+   "weak": "This is correct, since the point is 2 units from the origin as stated.",
+   "strong": "1. The negative sign on r changes the direction, not just the distance.\n2. (-2, 0) plots in the direction opposite angle 0, which is angle π (the negative x-axis), 2 units from the origin.\n3. Placing it along the positive x-axis treats the negative r as if it were positive, putting the point on the completely wrong side of the origin."
+  },
+  {
+   "t": "3.15",
+   "q": "A polar function has r(θ)=3+cos(θ). A student is asked for its average rate of change on [0, π/2] and describes the answer using 'the derivative of r with respect to θ.'",
+   "weak": "Using derivative language here is fine, since it's a more precise way to describe rate of change.",
+   "strong": "1. Derivative language is not accepted in this course; this topic is explicitly scoped to average rate of change only.\n2. Compute [r(π/2)-r(0)]/(π/2-0) = [(3+0)-(3+1)]/(π/2) = -1/(π/2) = -2/π.\n3. Use the average-rate-of-change formula directly, never a derivative."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Solving trigonometric equations and inequalities",
+   "body": "Inverse trig functions help solve trig equations and inequalities, but because trig functions are periodic there are often infinitely many solutions, and the inverse's output may need to be modified for the domain restriction.",
+   "items": [],
+   "codes": [
+    "3.10",
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Graph features of secant, cosecant, and cotangent",
+   "body": "Key graph characteristics of the reciprocal trigonometric functions.",
+   "items": [
+    {
+     "label": "Secant",
+     "meaning": "vertical asymptotes where cosine is zero; range (-\\infty,-1]\\cup[1,\\infty)"
+    },
+    {
+     "label": "Cosecant",
+     "meaning": "vertical asymptotes where sine is zero; range (-\\infty,-1]\\cup[1,\\infty)"
+    },
+    {
+     "label": "Cotangent",
+     "meaning": "vertical asymptotes where tan θ = 0; decreasing between consecutive asymptotes"
+    }
+   ],
+   "codes": [
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Secant, cosecant, and cotangent definitions",
+   "body": "\\sec\\theta=\\frac{1}{\\cos\\theta}\\ (\\cos\\theta\\neq0),\\qquad \\csc\\theta=\\frac{1}{\\sin\\theta}\\ (\\sin\\theta\\neq0),\\qquad \\cot\\theta=\\frac{1}{\\tan\\theta}\\ (\\tan\\theta\\neq0)=\\frac{\\cos\\theta}{\\sin\\theta}\\ (\\sin\\theta\\neq0)",
+   "items": [],
+   "codes": [
+    "3.11",
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Difference and double-angle identities come from the sum identities",
+   "body": "The sine and cosine sum identities can also be used as difference and double-angle identities, and known identities plus algebraic properties can verify additional identities.",
+   "items": [],
+   "codes": [
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Forms derived from the Pythagorean identity",
+   "body": "\\tan^2\\theta=\\sec^2\\theta-1,\\qquad \\arcsin x=\\arccos\\left(\\sqrt{1-x^2}\\right)",
+   "items": [],
+   "codes": [
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Pythagorean identity",
+   "body": "\\sin^2\\theta+\\cos^2\\theta=1",
+   "items": [],
+   "codes": [
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Sum identities for sine and cosine",
+   "body": "\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta,\\qquad \\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta",
+   "items": [],
+   "codes": [
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Complex number in rectangular and polar form",
+   "body": "a+bi\\ \\text{for rectangular }(a,b);\\qquad (r\\cos\\theta)+i\\,(r\\sin\\theta)\\ \\text{for polar }(r,\\theta)",
+   "items": [],
+   "codes": [
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Polar coordinates (r, θ)",
+   "body": "Polar coordinates (r, θ) locate a point using the angle θ of a terminal ray in standard position and the signed radial displacement r from the origin.",
+   "items": [],
+   "codes": [
+    "3.13",
+    "3.14"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Polar to rectangular conversion",
+   "body": "x=r\\cos\\theta,\\qquad y=r\\sin\\theta",
+   "items": [],
+   "codes": [
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Rectangular to polar conversion",
+   "body": "r=\\sqrt{x^2+y^2},\\qquad \\theta=\\begin{cases}\\arctan\\left(\\dfrac{y}{x}\\right), & x>0\\\\[2mm] \\arctan\\left(\\dfrac{y}{x}\\right)+\\pi, & x<0\\end{cases}",
+   "items": [],
+   "codes": [
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Meaning of a polar function graph r = f(θ)",
+   "body": "The graph of r = f(θ) consists of input-output pairs in which the input is an angle measure from the polar axis and the output is a signed radius, and its domain can be restricted by choosing endpoints for the desired angle and radius.",
+   "items": [],
+   "codes": [
+    "3.14",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Average rate of change of a polar function",
+   "body": "\\frac{f(\\theta_2)-f(\\theta_1)}{\\theta_2-\\theta_1}",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Distance from the origin for r = f(θ)",
+   "body": "How the sign and direction of change of f(θ) determine whether the point's distance from the origin increases or decreases.",
+   "items": [
+    {
+     "label": "Positive and increasing",
+     "meaning": "distance from the origin is increasing"
+    },
+    {
+     "label": "Negative and decreasing",
+     "meaning": "distance from the origin is increasing"
+    },
+    {
+     "label": "Positive and decreasing",
+     "meaning": "distance from the origin is decreasing"
+    },
+    {
+     "label": "Negative and increasing",
+     "meaning": "distance from the origin is decreasing"
+    }
+   ],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Relative extrema of a polar function",
+   "body": "If a polar function changes from increasing to decreasing or from decreasing to increasing on an interval, it has a relative extremum there, corresponding to a point relatively closest to or farthest from the origin.",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Angle in standard position and terminal ray",
+   "body": "An angle is in standard position when its vertex is at the origin and one ray lies on the positive x-axis; the other ray is the terminal ray.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Direction of angle rotation and coterminal angles",
+   "body": "Positive angle measures rotate counterclockwise and negative measures rotate clockwise from the positive x-axis; angles in standard position with the same terminal ray differ by an integer number of revolutions.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Tangent as sine over cosine",
+   "body": "\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta},\\quad \\cos\\theta\\neq 0",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.8",
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Contextual domain for models and equations",
+   "body": "A sinusoidal model of data is often useful only over its contextual domain, and a domain restriction implied by the context limits the number of solutions to a trigonometric equation or inequality.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Inverse trigonometric functions (arcsine, arccosine, arctangent)",
+   "body": "Inverse trigonometric functions, written arcsin x, arccos x, arctan x or sin⁻¹x, cos⁻¹x, tan⁻¹x, switch the inputs and outputs of the trig functions, so the input is a trig value and the output is often interpreted as an angle measure.",
+   "items": [],
+   "codes": [
+    "3.9",
+    "3.10",
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Restricted domains that define inverse trig functions",
+   "body": "Domain restrictions that make sine, cosine, and tangent invertible.",
+   "items": [
+    {
+     "label": "Sine",
+     "meaning": "\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]"
+    },
+    {
+     "label": "Cosine",
+     "meaning": "[0,\\pi]"
+    },
+    {
+     "label": "Tangent",
+     "meaning": "\\left(-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right)"
+    }
+   ],
+   "codes": [
+    "3.9",
+    "3.10"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": []
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The arccos row gives the wrong output interval for negative inputs.",
+          "evidence": "For −1 ≤ x < 0, arccos x lies in (π/2, π], not [−π/2, 0). For example, arccos(−1) = π. This contradicts the source's stated arccos range [0, π]."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 incorrectly labels any angle satisfying the trig equation a reference angle.",
+          "evidence": "A reference angle is an acute angle measured to the x-axis, not an arbitrary solution angle. The Full-credit answer uses 3π/4 as its step-1 candidate; that is a valid candidate but not a reference angle. Replace '(reference angle)' with '(candidate angle)' to match the worked method. This is a standard-precalculus terminology issue."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The cos θ = −k row lists the wrong quadrants and one incorrect solution.",
+          "evidence": "For 0 < k < 1 and reference angle α, the solutions in [0, 2π) are π − α and π + α, in Quadrants II and III. The listed angle 2π − α has cosine +k, not −k."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The unconditional instruction to evaluate tangent and then take its reciprocal does not cover cotangent's full domain. The cotangent/tangent sign comparison also needs a shared-domain qualification.",
+          "evidence": "Cot θ = cos θ/sin θ is defined whenever sin θ ≠ 0. In particular, cot(π/2) = 0 even though tan(π/2) is undefined. Use cos θ/sin θ for cotangent generally; cot θ = 1/tan θ applies only where tangent is defined and nonzero. Cotangent and tangent have the same sign where both are defined. These are standard-precalculus domain facts."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.11 core_idea; what_to_understand; steps; answer_move; practice_bridge; REFERENCE definitions",
+          "issue": "Correct the source's own overgeneralized reciprocal-tangent rule so it does not propagate the cotangent domain error.",
+          "evidence": "These fields present cotangent evaluation universally as taking the reciprocal of tangent. The REFERENCE definitions likewise need to distinguish the domain of 1/tan θ from the larger domain of cos θ/sin θ. State cot θ = cos θ/sin θ for sin θ ≠ 0, and qualify the reciprocal-tangent identity as valid where tan θ is defined and nonzero."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and what_to_understand",
+          "issue": "Correct the source's assertion that any shared numerator/denominator zero produces a hole. A vertical asymptote remains if its denominator multiplicity is greater. The draft correctly fixes this and should not be marked wrong.",
+          "evidence": "For example, x/x² has a vertical asymptote, not a hole, at x = 0. The draft correctly excludes shared zeros from the domain regardless of the discontinuity type. Its worked zero x = −3 and linked hole (2, 5) are correct; the hole coordinate is also verified directly by standard precalculus simplification."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea, what_to_understand, answer_move, and practice_bridge",
+          "issue": "Clarify that partial cancellation does not necessarily produce a hole. A hole requires cancellation of every denominator copy of the factor. The draft's multiplicity rule correctly resolves the source's overgeneralization.",
+          "evidence": "For (x − a)/(x − a)², one denominator factor remains, giving a vertical asymptote. All draft table entries and worked multiplicities are correct. The tangent link is a correct standard-precalculus application: cosine's zeros have nonzero sine values and give vertical asymptotes."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and steps",
+          "issue": "Qualify 'a hole appears exactly where a factor cancels' and the instruction to identify a hole from a canceling factor: the denominator's entire multiplicity at that input must cancel. The draft correctly supplies this condition.",
+          "evidence": "The source's REFERENCE hole condition supports the draft's multiplicity requirement. The worked hole (3, 5) is correct. The linked transformation to (4, 7) is a correct standard-precalculus deduction: f(x − 1) + 2 shifts the graph right 1 and up 2."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

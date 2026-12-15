@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "4.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 allows a single alternative test vector, but steps 2–3 then imply that its image is sufficient to identify the transformation. One test vector generally does not determine a plane's linear transformation. Require both standard basis vectors, two other linearly independent vectors, or enough information to distinguish explicitly restricted possibilities.",
+          "evidence": "This is a standard-precalculus issue, not a contradiction of the worked example. For example, matrices with rows (2, 0), (0, 3) and (2, 0), (0, 4) both send ⟨1, 0⟩ to ⟨2, 0⟩ but have different vertical scaling. The full-credit answer correctly uses both basis vectors."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.13",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

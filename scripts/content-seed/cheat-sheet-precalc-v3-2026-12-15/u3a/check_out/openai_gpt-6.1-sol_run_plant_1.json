@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The Minimum row gives a model that starts at the midline, not the minimum.",
+          "evidence": "With a > 0 and b > 0, −a sin(bt) + d equals d at t = 0 and initially decreases. A minimum-start model with no phase shift is −a cos(bt) + d. This correction follows standard precalculus."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim about modeling periodic data needs a sinusoidal-data condition. Periodicity alone does not make data representable by a single transformed sine or cosine.",
+          "evidence": "Replace 'the same periodic data' with 'the same sinusoidal model' or qualify the data as sinusoidal. A phase shift makes sine and cosine representations interchangeable, but does not make them fit arbitrary periodic patterns."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "The source itself overgeneralizes when it says either function can model 'any given periodic data.'",
+          "evidence": "Revise to 'any given sinusoidal function' or otherwise state the sinusoidal-model assumption. General periodic functions need not be sinusoidal."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The stated phase shift contradicts the correctly factored expression.",
+          "evidence": "sin(2θ + π) = sin(2(θ + π/2)) has c = π/2, so its phase shift is −π/2, not −π. Reverse the final comparison."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE weak",
+          "issue": "Calling b the horizontal dilation factor confuses the input multiplier with the graph's horizontal scale factor.",
+          "evidence": "The horizontal dilation factor is 1/|b|, as stated in SOURCE 3.6 reference entries. For b = 4, the horizontal scale factor is 1/4. Call b the input multiplier or the parameter controlling horizontal scaling in both locations."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The general period rule omits the nonzero-parameter conditions needed for a nonconstant sinusoidal function.",
+          "evidence": "State a ≠ 0 and b ≠ 0, as the source's general-form reference does. If b = 0, 2π/|b| is undefined; if a = 0, the function is constant and has no smallest positive period."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

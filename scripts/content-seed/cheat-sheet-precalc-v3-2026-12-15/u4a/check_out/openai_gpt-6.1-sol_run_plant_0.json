@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table gives an incorrect y-coordinate at t = 2. Replace (3, 6) with (3, 4).",
+          "evidence": "For x(t) = t + 1 and y(t) = t², x(2) = 3 and y(2) = 4."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The “How fast, on average?” row conflates average speed with average velocity. Relabel the question as asking for average velocity, or explain that average speed is total distance traveled divided by elapsed time.",
+          "evidence": "By standard precalculus, change in position divided by elapsed time is average velocity. It does not generally determine average speed, because the object can travel along a curved path or reverse direction. The source does not make this added speed claim."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The horizontal- and vertical-velocity labels require t to represent time. State that condition; for a general parameter, these are average rates of change of x and y with respect to t.",
+          "evidence": "The draft introduces a general parameter interval. By standard precalculus, velocity is change in position per unit time, not per unit of an arbitrary parameter."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "State b ≠ a for the two quotients whose denominator is b − a.",
+          "evidence": "Both quotients are undefined when b = a. The table explicitly states the corresponding nonzero-denominator condition for the y-per-x quotient but omits it for the first two."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every exponential equation” overgeneralizes the role of the logarithmic rewrite. Some exponential equations have no real solution, and others can be solved directly by equating exponents.",
+          "evidence": "The example eˣ = 4 → x = ln 4 is correct, but eˣ = −3 has no real solution and 2ˣ = 8 can be solved directly. Replace with: “2.13 uses this rewrite to solve exponential equations such as eˣ = 4, giving x = ln 4.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Review basis, not a correction: the added logarithm identities, argument restriction, and illustrative evaluations are correct standard precalculus facts.",
+          "evidence": "For valid bases, log_b 1 = 0 and log_b b = 1; log₄ 8 = 3/2, log₃(1/9) = −2, and log₂ 5 ≈ 2.322. These additions were checked mathematically rather than treated as unsupported source claims."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Review basis, not a correction: the added domain, range, anchor-point, and asymptote table is correct standard precalculus.",
+          "evidence": "For b > 0 and b ≠ 1, inversion exchanges the domains and ranges, maps (0, 1) to (1, 0), and reflects the asymptote y = 0 to x = 0. The worked answer also correctly follows both listed steps."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.10 — REFERENCE entries: inverse-composition formulas",
+          "issue": "The source should state the domains on which each composition equals x.",
+          "evidence": "For f(x) = log_b x and g(x) = bˣ, g(f(x)) = x requires x > 0, whereas f(g(x)) = x holds for every real x. The draft does not reproduce the source's unqualified composition identity."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Levels off” can misleadingly suggest that an increasing logarithmic model approaches a finite horizontal asymptote.",
+          "evidence": "An increasing a·log_b x is unbounded as x → ∞, even though its average rates of change over equal-length input intervals decrease. Replace with: “2.14 fits logarithmic models to context data that increases at decreasing average rates.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Review basis, not a correction: all four increasing/decreasing and concavity classifications are correct standard precalculus.",
+          "evidence": "A negative coefficient reverses both monotonicity and concavity; changing between b > 1 and 0 < b < 1 does likewise. The worked example correctly identifies −2 as the coefficient, 3 as the base, and the function as decreasing."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.11 — REFERENCE entry: Recognizing logarithmic behavior via additive transformation",
+          "issue": "The converse does not establish that f has the stated general form a·log_b x; horizontal shifts must be accounted for.",
+          "evidence": "Take f(x) = ln(x − 1) and k = 1. Then g(x) = f(x + 1) = ln x has proportional inputs over equal-length output intervals, but f is not of the form a·log_b x. The draft does not reproduce this source claim."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

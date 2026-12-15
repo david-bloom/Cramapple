@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet introduces an instantaneous rate of change, contrary to the stated no-calculus boundary. Remove it or replace it with an explanation of secant slope over an interval.",
+          "evidence": "“The rate of change at a point can be approximated by average rates of change over small intervals containing it” describes an instantaneous rate, even without derivative notation. The subject note explicitly excludes instantaneous rates."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.2 — REFERENCE entries",
+          "issue": "Resolve the source inconsistency that led to the draft's point-rate statement.",
+          "evidence": "The reference entry “Rate of change at a point” introduces approximation of a point rate, while SOURCE 1.2 core_idea and what_to_understand explicitly place instantaneous rates outside this course. The supplied subject note also excludes them."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

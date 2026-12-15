@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The point at t = 0 is incorrect. Replace (2, 2) with (5, −1).",
+          "evidence": "Substitution gives x = 2 + 3cos(0) = 5 and y = −1 + 3sin(0) = −1. This is a standard precalculus calculation."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly asserts that x and y both change with t on every parametric curve.",
+          "evidence": "For example, x = 2, y = t parametrizes a vertical line while x remains constant. The intended correction is that both coordinates depending on t does not establish that the graph is a line. This is standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table incorrectly labels subtracted squared terms as an ellipse. In the stated standard-form setting, they identify a hyperbola.",
+          "evidence": "For positive a and b, (x − h)²/a² − (y − k)²/b² = 1 is a hyperbola, not an ellipse. This is standard precalculus and is consistent with the source's instruction to check signs and the full squared-variable structure."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 presents center and radius or half-axes as features to state for conics generally, although this feature list does not apply to every conic included in the sheet.",
+          "evidence": "A parabola has no center; appropriate features include its vertex, axis, and opening direction. Scope this step to circles and ellipses, or make the requested features conditional on conic type. This qualification follows standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

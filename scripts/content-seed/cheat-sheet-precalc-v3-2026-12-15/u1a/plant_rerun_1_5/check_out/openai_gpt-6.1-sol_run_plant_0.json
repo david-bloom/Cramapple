@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Conjugate pairing does not hold for every polynomial; it requires real coefficients.",
+          "evidence": "The second bullet omits the condition explicitly required by the source's what_to_understand field. For example, p(x) = x − i has zero i but not −i. Replace the bullet with: 'For polynomials with real coefficients, nonreal zeros occur in conjugate pairs a + bi and a − bi.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Both end-behavior limits in step (3) are reversed.",
+          "evidence": "For f(x) = −2x³ + 100x² + 5, the odd degree and negative leading coefficient give lim_{x→−∞} f(x) = ∞ and lim_{x→∞} f(x) = −∞. The draft states the opposite, contradicting its own table and the source worked example."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

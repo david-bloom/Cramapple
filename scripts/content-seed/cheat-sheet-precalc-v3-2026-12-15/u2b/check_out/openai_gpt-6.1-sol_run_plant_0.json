@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The common-base procedure needs a stated condition. It is not a general method for evaluating every logarithm exactly by equating explicitly known exponents.",
+          "evidence": "The source conditions this method on the base and argument being powers of the same number. The draft itself includes log₂ 5, for which the proposed common-base procedure does not produce an explicitly known numerical exponent. Introduce the steps with 'When the base and argument are recognizable powers of a common base.'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every exponential equation” is an incorrect universal claim.",
+          "evidence": "The example eˣ = 4 → x = ln 4 is correct, but exponential equations need not finish with a logarithmic rewrite. For example, 2ˣ = 2³ gives x = 3 directly, while eˣ = −3 has no real solution. Replace 'every' with 'many' or describe the rewrite as one method used in 2.13."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The logarithmic anchor point is incorrect.",
+          "evidence": "The row lists (0, 1) for y = log_b x, but the correct point is (1, 0), since log_b 1 = 0. The exponential point (0, 1) becomes (1, 0) when coordinates are exchanged. This follows both from the supplied reflection reference and standard precalculus."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.10 — REFERENCE entries: inverse-composition formulas",
+          "issue": "The source should state the domain conditions on its inverse-composition identities.",
+          "evidence": "For f(x) = log_b x and g(x) = bˣ, g(f(x)) = x holds for x > 0, whereas f(g(x)) = x holds for every real x. The source writes the identities together without these qualifications. This is a source clarification, not an additional draft defect."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The concavity is wrong in the row a > 0, 0 < b < 1.",
+          "evidence": "This case is decreasing and concave up, not concave down. By change of base, a·log_b x = (a/ln b)·ln x; here a/ln b is negative, so the graph is a vertical reflection and scaling of ln x. This is a standard precalculus deduction. The other three shape rows are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Clarify “levels off” so it does not suggest a horizontal asymptote.",
+          "evidence": "An increasing logarithmic model continues increasing without bound; its increases over equal input intervals become smaller. 'Rises quickly at first, then continues rising more slowly' conveys the intended modeling behavior more precisely."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
