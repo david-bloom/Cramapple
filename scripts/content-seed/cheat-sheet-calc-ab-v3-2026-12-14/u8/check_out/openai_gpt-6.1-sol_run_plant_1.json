@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "One test point identifies the subtraction order throughout an interval only when that order cannot change inside the interval. The procedure needs to specify consecutive intersection bounds and testing each resulting subinterval.",
+          "evidence": "The source steps require upper minus lower 'over each interval,' and common_point_loss explicitly includes failing to split when the top function changes. As standard calculus, x and x³ have intersections at −1, 0, and 1; one test between the outer bounds cannot establish the order throughout. Add the no-interior-intersection condition or explicitly direct students to split and test each subinterval."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The heading 'Why one integral of f − g fails' needs the condition that the subtraction order changes. More than two intersections alone does not make a single signed-difference integral incorrect.",
+          "evidence": "The source core_idea says the region 'may need' splitting, and common_point_loss conditions the error on the upper and lower functions switching. As a standard-calculus counterexample, f(x) = x²(x−1)²(x+1)² and g(x) = 0 intersect at −1, 0, and 1, but f ≥ g throughout, so integrating f−g once gives the area. Change the heading to 'Why one integral of f − g fails when the top curve changes.'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Boundary curves switching order does not unconditionally mean the outer and inner radii switch. Radii depend on distance from the axis, and a slice crossing the axis produces a disk rather than a washer with the two boundary distances as its radii.",
+          "evidence": "This addition is judged as standard calculus, not as a claim supplied by the topic source. For example, revolving the region between y = x and y = −x about the x-axis gives disk slices with outer radius |x| and inner radius 0; the boundary curves exchange top/bottom roles at zero, but outer and inner radii do not swap. Qualify the link for washer slices whose boundaries remain on the same side of the axis, and emphasize checking distances from the axis."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

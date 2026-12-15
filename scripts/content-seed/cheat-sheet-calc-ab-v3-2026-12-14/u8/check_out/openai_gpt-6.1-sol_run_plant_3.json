@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "8.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final arithmetic is incorrect. The volume is 8π/3, not 4π/3.",
+          "evidence": "The setup and antiderivative evaluation are correct, but 16 − 64/3 + 8 = 24 − 64/3 = 8/3. This is a standard-calculus and arithmetic check of the illustrative example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The outer and inner radii are reversed in the row where the rotation line is above the region.",
+          "evidence": "When y = k is above the region, the bottom curve is farther from the line. The correct entries are R = k − bottom and r = k − top. The drafted entries would produce a negative cross-sectional area. This follows from standard distance geometry and contradicts the source's outer-minus-inner structure."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The displayed volume formula is incomplete: it lacks integration bounds and a differential.",
+          "evidence": "“V = π ∫ (R² − r²)” does not specify a definite integral or its integration variable. Write, for example, V = π ∫ from a to b ([R(x)]² − [r(x)]²) dx, with the analogous dy form for horizontal slices. This is a mathematical-notation issue, not a claim that every AP scoring point requires a differential."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

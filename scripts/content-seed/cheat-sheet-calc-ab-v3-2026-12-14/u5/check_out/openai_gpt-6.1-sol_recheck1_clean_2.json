@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "The second core-idea bullet and step 3 repeat the same instruction to answer the original question in context with units rather than report a bare critical value.",
+          "evidence": "“The final answer is the quantity the question asks for, in context with units” repeats “Compute the quantity asked for and state it in context with units.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea / steps / common_point_loss",
+          "issue": "Revise the source's scoring language to distinguish justification credit from final-answer credit. The draft correctly avoids claiming that a missing justification necessarily forfeits a separately correct contextual answer.",
+          "evidence": "The source says that conclusion credit requires justification plus a contextual answer and associates missing justification with losing the final-answer point. The supplied CED excerpt explicitly treats justification and final-answer points as separable."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "Make the global justification explicit in the source example, as the draft already does. A second-derivative test at a point establishes a local maximum; an additional global argument is needed.",
+          "evidence": "The source says “A''(x)=-4<0 confirms a maximum at x=10” without explicitly connecting that local result to the requested absolute maximum. The draft supplies the valid single-critical-point argument. This argument is standard calculus and is also supported by the supplied CED excerpt."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.12",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "The first core-idea bullet and step 1 give the same differentiation instruction in essentially equivalent wording.",
+          "evidence": "“Differentiate every term with respect to x; each time y is differentiated, attach a dy/dx factor” repeats “Differentiate each term with respect to x, attaching dy/dx wherever y is differentiated.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Qualify the source's statement that the circle defines y as a function of x. It defines local branches where y is nonzero, not one global function y(x). The draft appropriately does not repeat the erroneous global claim.",
+          "evidence": "The source says “An implicit relation like x^2+y^2=25 defines y as a function of x.” For example, x=0 corresponds to both y=5 and y=-5. This correction follows from standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

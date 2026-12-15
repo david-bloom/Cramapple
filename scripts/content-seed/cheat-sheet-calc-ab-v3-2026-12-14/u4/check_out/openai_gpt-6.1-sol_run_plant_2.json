@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "4.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The first bullet incorrectly includes ∞ − ∞ among the forms to which L'Hospital's Rule applies directly. It also contradicts the card's own exclusion bullet.",
+          "evidence": "The draft says “0/0, ∞/∞ or ∞ − ∞.” Both the source core_idea and the CED restrict direct application to 0/0 and ∞/∞. Remove ∞ − ∞ from the rule's hypotheses."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The general rule omits necessary hypotheses and presents the indeterminate form alone as sufficient authorization to differentiate. State the differentiability and nonzero-denominator-derivative conditions once, and make the application instructions subject to them.",
+          "evidence": "As standard calculus, not an additional claim supplied by the sources, L'Hospital's Rule requires f and g to be differentiable on the relevant punctured interval, with g′ nonzero there, together with the specified limiting form and an existing derivative-ratio limit (finite or infinite). The draft states only the limiting-form and derivative-ratio-limit conditions. The worked exponential example does satisfy the missing hypotheses."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The first table row overgeneralizes direct substitution: obtaining a number over a nonzero number by evaluating at the approach point establishes the limit only when the relevant continuity conditions hold.",
+          "evidence": "The row says “A number over a nonzero number” means “that is the limit.” As a standard-calculus counterexample, let f(0)=1, f(x)=2 for x≠0, and g(x)=1. Substitution at 0 gives 1/1, but the quotient's limit is 2. Qualify the row with continuity, or describe known numerator and denominator limits rather than point-value substitution."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

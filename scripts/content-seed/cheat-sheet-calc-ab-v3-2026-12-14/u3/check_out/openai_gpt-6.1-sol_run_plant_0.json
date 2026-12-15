@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The inner derivative in the tan(2x − 1) row is incorrect.",
+          "evidence": "d/dx(2x − 1) = 2, not 2x. The derivative is 2 sec²(2x − 1)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Source: CED excerpt, High-risk authoring and review boundaries",
+          "issue": "Correct the supplied source's claim that Topics 7.5 and 7.9 are BC-only. This does not affect the draft's implicit-differentiation content.",
+          "evidence": "Euler's Method (7.5) and Logistic Models with Differential Equations (7.9) are shared AP Calculus AB/BC topics. The excerpt's purported correction incorrectly excludes them from AB."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final reciprocal is incorrect.",
+          "evidence": "The preceding step correctly finds f′(1) = 4, so g′(3) = 1/f′(1) = 1/4, not 1/3. The source worked answer also gives 1/4."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Never evaluate f′ at a itself” is too absolute: the corresponding original input b can equal a.",
+          "evidence": "As a standard-calculus counterexample, f(x) = 2x has f⁻¹(0) = 0, so (f⁻¹)′(0) = 1/f′(0). Replace the prohibition with: “Evaluate f′ at b = f⁻¹(a), not automatically at a.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak / SCORE full credit",
+          "issue": "The worked unit uses g without defining it as the inverse of f.",
+          "evidence": "The source question explicitly states g = f⁻¹, but that definition is absent from the draft. Add “let g = f⁻¹” when introducing f."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: 3.3 what_to_understand and answer_move",
+          "issue": "The source itself uses the same overly absolute prohibition against evaluating at a.",
+          "evidence": "These fields say “never at a” or “never 1 divided by f′ of the input itself.” The correct requirement is evaluation at f⁻¹(a), which can equal a."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

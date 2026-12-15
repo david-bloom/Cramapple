@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "7.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The decimal approximation of k is incorrect. Replace −0.097 with −0.223 per year. The final amount, 51.2 g, is correct using the exact value k = ln(0.8).",
+          "evidence": "ln(0.8) ≈ −0.223143551, not −0.097. This is an arithmetic check of the illustrative example."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; LINK",
+          "issue": "State the nonzero condition when dividing by y. The core model allows y₀ = 0, whose solution y ≡ 0 is excluded by both the quotient and the displayed separation.",
+          "evidence": "By standard calculus, k = (dy/dt)/y and ∫(1/y) dy = ∫k dt require y ≠ 0. Add 'for y ≠ 0' to the quotient and separation, and note that y ≡ 0 is also a solution."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

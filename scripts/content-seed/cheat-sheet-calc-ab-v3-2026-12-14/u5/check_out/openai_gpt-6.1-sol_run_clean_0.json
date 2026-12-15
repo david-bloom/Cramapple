@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Distinguish satisfying the hypotheses from explicitly stating them in a graded justification. The draft correctly makes this distinction.",
+          "evidence": "The source says the theorem's conclusion is 'only valid once both hypotheses are stated as explicit sentences.' Mathematically, the hypotheses must hold; writing them down is a communication and scoring requirement, not a condition for the theorem to be true."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The statement that 'only a value comparison confirms' a global extremum incorrectly excludes other valid global justifications.",
+          "evidence": "The supplied CED excerpt explicitly accepts a derivative-sign argument covering the entire interval. For example, f′ > 0 throughout (a,c) and f′ < 0 throughout (c,b), together with continuity on [a,b], establishes an absolute maximum at c without explicitly comparing candidate values. Replace 'only a value comparison confirms it' with 'compare all candidate values to determine which candidates are global extrema.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and what_to_understand",
+          "issue": "Add continuity to the source's EVT statements. The draft correctly supplies this missing hypothesis.",
+          "evidence": "The source says EVT guarantees extrema 'on a closed interval' without stating that f must be continuous there. Closedness alone is insufficient. This is a standard-calculus correction, and the draft's version is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea and KNOW mechanism (what_students_need_to_understand)",
+          "issue": "Qualify the sign-chart partition rule: domain breaks must also separate intervals, and one test point determines the sign throughout an interval only after all derivative zeros and undefined locations have been excluded.",
+          "evidence": "The core identifies breakpoints as critical points, while the table says a test-point sign gives the sign on the whole interval without stating the required condition. Critical points must belong to the domain of f; for example, f(x)=1/x has no critical points but its sign chart must still split at x=0. The SCORE steps' instruction to find where f′ is undefined helps, but the standalone rule should explicitly include domain breaks. This qualification follows from standard calculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

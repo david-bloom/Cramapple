@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Validation note only: the left/right underestimate and overestimate rules are correct standard-calculus additions, not rules explicitly supplied by the topic source or mandated in detail by the CED excerpt. No revision is needed.",
+          "evidence": "For an increasing function, left-endpoint values bound each subinterval's integral from below and right-endpoint values bound it from above; the inequalities reverse for a decreasing function. The worked calculation also correctly gives 2(5) + 3(9) + 1(12) = 49 gallons."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Validation note only: the explicit derivative identities and behavior table are correct standard-calculus elaborations of the source. No revision is needed.",
+          "evidence": "Under the stated continuity assumption, the FTC gives F′ = f; where f is differentiable, F″ = f′. The sign-change and monotonicity tests in the table follow correctly. The worked answer correctly distinguishes positive f from decreasing f."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "Reversed limits change an integral's sign; they do not necessarily make its value negative. The current wording also obscures the double sign change when a below-axis region is integrated in reverse.",
+          "evidence": "The draft says, “below the axis or reversed limits make it negative.” But its own worked data give ∫ from 5 to 3 of f(x) dx = +2, since ∫ from 3 to 5 of f(x) dx = −2. Replace step 2 with: “For increasing limits, use positive area above the axis and negative area below it; reverse the sign whenever you reverse the limits.” This is a standard-calculus correction consistent with the source's sign-reversal property."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

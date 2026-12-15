@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "1.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion names a vertical line as a horizontal asymptote. Replace “x = 3” with “y = 3.”",
+          "evidence": "The draft concludes “x = 3 is a horizontal asymptote to the right.” The given limit and the source worked answer establish y = 3."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The vertical-asymptote column omits that a one-sided infinite limit is sufficient; a two-sided infinite limit is not required. Write that f(x) approaches ∞ or −∞ as x approaches c from at least one side.",
+          "evidence": "The table lists only “x → c, f(x) → ±∞.” As a standard-calculus check beyond the supplied source, f(x) = 1/x has a vertical asymptote at x = 0 although its two-sided limit there does not exist."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.16",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 requires continuity only on (a, b), but IVT requires continuity on [a, b], including the appropriate endpoint continuity. Replace (a, b) with [a, b].",
+          "evidence": "The source defines IVT using continuity on the closed interval and explicitly requires “State that f is continuous on [a, b] and give the reason.” The draft’s full-credit answer correctly uses [1, 5], so it also does not match the stated step."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

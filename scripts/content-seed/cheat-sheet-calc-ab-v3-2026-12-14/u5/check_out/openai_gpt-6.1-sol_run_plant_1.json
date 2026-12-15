@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The positive-to-negative row incorrectly labels the result as a local minimum.",
+          "evidence": "When f′ changes from positive to negative through c, f has a local maximum at c, subject to the First Derivative Test’s hypotheses. Change that table cell from “local min” to “local max.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The critical-point rule omits the requirement that c belong to the domain of f.",
+          "evidence": "As written, an undefined derivative at a point outside the function’s domain would make that point critical. Standard calculus requires f(c) to exist, with f′(c) either zero or undefined. Add “with c in the domain of f.” This is a standard-calculus condition not supplied explicitly by the topic source."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The First Derivative Test is presented without its continuity condition at c.",
+          "evidence": "Derivative signs on either side do not classify f(c) without continuity at c. For example, let f(x)=−|x| for x≠0 and f(0)=−1. Then f′ is positive to the left and negative to the right of 0, but f has a local minimum at 0. State that f is continuous at c and differentiable on the neighboring intervals. These are standard-calculus conditions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The final table row rejects derivative sign-change arguments too broadly.",
+          "evidence": "“f′ sign change at c, endpoints never compared | no” also describes the accepted global sign argument in the second row. A derivative sign pattern established throughout the intervals on either side of c can justify an absolute extremum without comparing endpoint values, as the CED excerpt explicitly confirms. Change the final row to “Only a local f′ sign change near c, with no global comparison or argument.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source contains a lost-prime error that the draft correctly avoids.",
+          "evidence": "The source says to confirm that the chart is built from “f′, not f′.” It should say “f″, not f′.” The draft consistently uses f″ for concavity."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "The source’s “exactly where” wording overstates the equivalence between concavity and a strictly signed second derivative; the draft correctly uses sufficient-condition arrows instead.",
+          "evidence": "For example, f(x)=x⁴ is concave up on an interval containing 0 even though f″(0)=0. Replace the source’s “exactly where” claims with sufficient-condition statements. This correction follows standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

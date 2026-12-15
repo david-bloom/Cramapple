@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The direct-substitution rule needs a continuity condition. Obtaining a real value with no zero denominator does not by itself establish the limit.",
+          "evidence": "The row says, “Substitution gives a real number, no zero denominator | that is the limit.” By standard calculus, direct substitution is valid when the function is continuous at c, including quotients of continuous functions with a nonzero denominator there. For example, f(0)=1 and f(x)=0 for x≠0 gives a real substitution value of 1, but the limit at 0 is 0. Revise the cue to specify continuity or an expression built from functions continuous at c."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The squeeze theorem statement omits the requirement that the lower bound also approach L.",
+          "evidence": "The draft requires g(x) ≤ f(x) ≤ h(x) and lim h(x)=L, but never requires lim g(x)=L. Both the source core_idea and reference definition require matching outer limits. For example, g(x)=0, f(x)=1, and h(x)=2 satisfy the stated hypotheses with L=2, but lim f(x)=1. Replace the limit hypothesis with lim g(x)=lim h(x)=L."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

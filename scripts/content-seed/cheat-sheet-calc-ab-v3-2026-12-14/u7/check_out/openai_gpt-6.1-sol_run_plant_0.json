@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The initial-condition row implies that checking y(x₀) = y₀ alone establishes that the function is a solution. This conclusion requires the differential-equation check as well.",
+          "evidence": "Standard calculus: passing through the initial point does not establish that a function satisfies the differential equation. Change the second row's conclusion to 'y satisfies the initial condition; together with the equation check, this verifies a solution through (x₀, y₀).'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The stated verification procedure omits comparing the derivative with the differential equation's right-hand side. Differentiating and checking the initial point are not sufficient.",
+          "evidence": "Source 7.2 answer_move requires computing the derivative, substituting into the differential equation, and showing a match. Revise to 'differentiate it, verify that it satisfies the differential equation, and confirm it passes through the given point.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) gives the wrong slope at (1, −1): it lists 1 instead of −1.",
+          "evidence": "For dy/dx = xy, (1)(−1) = −1. Step (2) and the Weak-answer explanation correctly use −1, so change the step (1) entry to 'at (1, −1): −1.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

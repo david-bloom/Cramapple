@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet incorrectly reverses the relationship between differentiability and continuity.",
+          "evidence": "“Not differentiable at a means not continuous at a” is false: g(x) = |x − 2| is continuous but not differentiable at 2, as the draft itself demonstrates. Replace with “Not continuous at a means not differentiable at a.” The source correctly states that differentiability implies continuity, not conversely."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The derivative in the last table row has the wrong exponent.",
+          "evidence": "For 1/√x = x^(−1/2), subtracting 1 gives −1/2 − 1 = −3/2. The derivative is −(1/2)x^(−3/2), not −(1/2)x^(1/2)."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.5 — WORKED weak answer",
+          "issue": "Correct the source's explanation of the weak answer; the draft appropriately avoids repeating it.",
+          "evidence": "The source describes −1/x and 1 as reciprocal and radical terms left “undifferentiated as if they were constants.” They are neither unchanged original terms nor the zero derivatives that treating those terms as constants would produce. They are incorrect attempted derivatives."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "1.9",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The classification procedure implies that every discontinuity matches one of the three rows. Oscillatory discontinuities need not match any row.",
+          "evidence": "Step 2 requires students to 'Match them to a row of the table,' but the CED explicitly includes oscillation such as sin(1/x) at 0. Its one-sided limits do not exist and neither is infinite. State that the table covers the three listed types and that oscillation may fall outside them."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "Step 1 requires finding f(c), but the worked answer neither supplies nor needs f(1). The procedure makes an unnecessary requirement that the worked example cannot fulfill from its given information.",
+          "evidence": "Step 1 says to find both one-sided limits 'and f(c).' Full-credit part (1) gives only the one-sided limits, matching the source question. Unequal finite one-sided limits establish a jump regardless of f(1). Revise the step to check f(c) when needed."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.10 — REFERENCE entries",
+          "issue": "The source definitions need qualifications; the draft correctly adds them.",
+          "evidence": "The source's jump definition should require finite, unequal one-sided limits. Its vertical-asymptote definition should require at least one one-sided limit of ∞ or −∞; unboundedness alone is insufficient. These are standard-calculus corrections, not defects in the draft's table."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.11",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

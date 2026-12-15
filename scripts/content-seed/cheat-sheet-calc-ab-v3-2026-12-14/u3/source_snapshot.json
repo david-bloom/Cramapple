@@ -1,0 +1,278 @@
+{
+ "subject": "ap_calculus_ab",
+ "unit": 3,
+ "ex": [
+  {
+   "am": "Identify the inner expression first, differentiate the outer function leaving the inner expression untouched inside it, then multiply the whole thing by the inner expression's own derivative.",
+   "core": "- The chain rule requires two separate factors: the outer function's derivative evaluated at the inner expression, times the inner expression's own derivative.\n- A documented, reader-quoted error is garbling this into a product-rule-shaped pattern, e.g. differentiating e^u as u*e^u instead of the correct e^u*u'.",
+   "cpl": "Differentiating e^u as u*e^u instead of e^u*u' -- a documented, reader-quoted garbled pattern that looks like the product rule but drops the actual inner-derivative factor.",
+   "hp": "1. Differentiate the outer function at the inner expression.\n2. Multiply by the inner function's derivative as a separate, visible factor.\n3. Differentiating only the outer layer, or folding the inner expression into the base instead of multiplying by its derivative, does not earn the point.",
+   "md5": "8bfdc5c619f1f594e3413035deb82cfb",
+   "pb": "Return to practice and circle the inner function on every composite before differentiating, every single time.",
+   "qt": "The answer move: Identify the inner expression, differentiate the outer function leaving the inner untouched inside it, then multiply by the inner expression's own derivative.\nHow points are lost: Differentiating e^u as u*e^u instead of e^u*u', a documented garbled pattern that resembles the product rule but drops the inner-derivative factor.\nRemember it: Times the derivative of what's inside",
+   "t": "3.1",
+   "title": "The Chain Rule",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- A composite function's derivative is never just the outer rule applied and left alone.\n- Every layer of nesting (sin of something, e raised to something, a power of something) contributes its own multiplied derivative factor.\n- Skipping or misidentifying the inner function is the single most common chain-rule failure mode."
+  },
+  {
+   "am": "Differentiate term by term, attach dy/dx to every derivative of a y-expression, then explicitly parenthesize the full coefficient of dy/dx before dividing it out.",
+   "core": "- After implicitly differentiating both sides and collecting every dy/dx term, the coefficient multiplying dy/dx must be wrapped in parentheses before dividing.\n- A documented, reader-quoted error is dropping those parentheses (writing x + 3y^2*dy/dx = ... instead of (x + 3y^2)*dy/dx = ...), which changes what the expression actually means.",
+   "cpl": "Omitting parentheses around the collected coefficient of dy/dx after gathering terms -- a documented, reader-quoted error that changes the meaning of the resulting expression even when every individual derivative was computed correctly.",
+   "hp": "1. Differentiate every term correctly, with dy/dx attached wherever a y-expression was differentiated.\n2. Factor dy/dx out of the collected terms with the remaining coefficient clearly grouped.\n3. An ambiguous or missing parenthesization is treated as changing the expression, not as a stylistic slip.",
+   "md5": "97dc24354a9a035d47a57cfbfc0d8dff",
+   "pb": "Go back to practice and rewrite every implicit-differentiation coefficient in parentheses before dividing, until it stops being optional.",
+   "qt": "The answer move: Differentiate term by term, attach dy/dx to every derivative of a y-expression, then parenthesize the full coefficient of dy/dx before dividing it out.\nHow points are lost: Omitting parentheses around the collected coefficient of dy/dx, which changes the expression's meaning even when every derivative was correct.",
+   "t": "3.2",
+   "title": "Implicit Differentiation",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Implicit differentiation applies d/dx to both sides of an equation relating x and y.\n- Attach dy/dx to every term that differentiates a y-expression.\n- Then isolate dy/dx by factoring it out of every term it appears in.\n- That factoring step is where the parenthesization error happens."
+  },
+  {
+   "am": "Find the original x-value b with f(b) equal to the inverse's input, then compute (f^-1)'(a) as 1 divided by f'(b), never 1 divided by f' of the input itself.",
+   "core": "- An inverse function's derivative at a point uses the reciprocal of the original function's derivative.\n- It is evaluated at the original x-value that corresponds to the inverse's input, not at the inverse's input value itself.\n- That is the single most common error on this topic.",
+   "cpl": "Taking the reciprocal derivative at the inverse function's input value (here, 3) instead of at the original x-value that actually maps to it (here, 1) -- or confusing f^{-1} itself with 1/f.",
+   "hp": "1. Identify the original x-value that maps to the given inverse input.\n2. Then take the reciprocal derivative.\n3. Evaluating f' at the inverse's input value instead of the corresponding original x-value produces a plausible-looking but wrong number and does not earn the point.",
+   "md5": "e0660ca7d492acf0923155f0220fb8b5",
+   "pb": "Back to practice: before reporting an inverse-function derivative, write down the original x-value it corresponds to, not the inverse input.",
+   "qt": "The answer move: Find the original x-value b with f(b) equal to the inverse's input. Then (f^-1)'(a) = 1 divided by f'(b), never 1 divided by f' of the input.\nHow points are lost: Taking the reciprocal derivative at the inverse's input (here, 3) instead of the original x-value mapping to it (here, 1), or confusing f^{-1} with 1/f.",
+   "t": "3.3",
+   "title": "Differentiating Inverse Functions",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Finding (f^-1)'(a) means first finding the x-value b such that f(b) = a.\n- Then compute 1/f'(b).\n- The reciprocal is taken at b, the original input, never at a, the value that was just plugged into the inverse."
+  },
+  {
+   "am": "Name the specific inverse trig function first, write its exact derivative template, then multiply by the derivative of its argument if that argument is not simply x.",
+   "core": "- Each inverse trig function has its own specific derivative denominator form: arcsin uses sqrt(1-u^2), arctan uses 1+u^2, arcsec uses |u|*sqrt(u^2-1).\n- Swapping one function's denominator form for another's is a documented, common error when the functions are not clearly distinguished before differentiating.",
+   "cpl": "Substituting arcsine's sqrt(1-u^2) denominator (or arcsecant's |u|*sqrt(u^2-1) form) into an arctangent problem, or the reverse -- the three denominator forms are easy to cross once the specific function is not named first.",
+   "hp": "1. Select the exact denominator form that matches the inverse trig function being differentiated.\n2. Multiply by the inner derivative when the argument is not just x.\n3. A correct-looking but wrong function's denominator form does not earn the point even if the chain-rule factor is handled correctly.",
+   "md5": "bd0a19189846497ab847a982100f3204",
+   "pb": "Return to practice and drill the three inverse trig derivative denominators side by side until they stop blurring together.",
+   "qt": "The answer move: Name the specific inverse trig function and write its exact derivative template. Then multiply by the derivative of its argument if the argument is not simply x.\nHow points are lost: Substituting arcsine's sqrt(1-u^2) denominator (or arcsecant's |u|*sqrt(u^2-1)) into an arctangent problem, or the reverse, when the function is not named first.",
+   "t": "3.4",
+   "title": "Differentiating Inverse Trigonometric Functions",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Inverse trig derivatives are memorized templates, each paired with a specific algebraic denominator that must not be interchanged.\n- Whenever the argument is not simply x, the chain rule contributes an extra multiplied factor on top of the template."
+  },
+  {
+   "am": "Name the outer structure first, apply that rule's form, and then check every individual factor or term for its own nested structure before finishing.",
+   "core": "- Many derivative problems combine rules in one structure, e.g. a product of two nonconstant factors where one factor is itself a composite function.\n- A common, specific hybrid error: correctly picking the outer rule (product) while forgetting to apply the inner rule (chain) to the nested factor.",
+   "cpl": "Correctly identifying the outer product-rule structure but then treating the composite factor (here, sin(3x)) as if it needed no chain-rule factor of its own -- picking the right outer rule does not guarantee every nested factor gets its own correct treatment.",
+   "hp": "1. Select the correct outer rule for the expression's overall structure.\n2. Apply any further rule required within that structure, such as a chain-rule factor nested inside one term of a product.\n3. Correctly starting a product rule but leaving a nested chain-rule factor out costs that inner factor's point.",
+   "md5": "cff5fd45c8e57d11fa701772ec51a620",
+   "pb": "Go back to practice and name every rule involved in a mixed expression -- product, quotient, chain -- before writing a single derivative.",
+   "qt": "The answer move: Name the outer structure first, apply that rule's form, then check every factor or term for its own nested structure before finishing.\nHow points are lost: Identifying the outer product-rule structure correctly but treating the composite factor (here, sin(3x)) as needing no chain-rule factor of its own.",
+   "t": "3.5",
+   "title": "Selecting Procedures for Calculating Derivatives",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Before differentiating, name the expression's outer structure (sum, product, quotient, composition, or implicit relation).\n- Once a rule like product rule is chosen, each factor still needs its own correct treatment.\n- A factor that is itself a composite function still needs the chain rule applied within the product-rule computation."
+  },
+  {
+   "am": "Differentiate one order at a time, explicitly label each result by its order before continuing, and only substitute a value into the derivative order the question actually asked for.",
+   "core": "- A higher-order derivative is found by repeating the derivative operation on the previous result, one order at a time.\n- A common, specific error is losing track of which order was actually requested: reporting f' when f'' was asked for, especially after substituting a value too early.",
+   "cpl": "Stopping at an intermediate derivative order and reporting it as the final answer, or substituting a numeric value before reaching the specific order the question asked for.",
+   "hp": "1. Compute the correct order of derivative.\n2. Label or report the specific order the question asked for.\n3. A numerically correct but mislabeled derivative (reporting the first derivative when the second was requested) does not earn the point for the requested quantity.",
+   "md5": "45ca28ffa80ba6d435e88b47a3aacdc1",
+   "pb": "Back to practice: underline which derivative order the question asks for before computing anything.",
+   "qt": "The answer move: Differentiate one order at a time, label each result by its order, and substitute a value only into the derivative order the question asked for.\nHow points are lost: Stopping at an intermediate derivative order and reporting it as final, or substituting a number before reaching the order asked for.",
+   "t": "3.6",
+   "title": "Calculating Higher-Order Derivatives",
+   "unit": 3,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Second and higher derivatives are computed by differentiating the immediately preceding derivative, not by differentiating the original function some fixed number of times all at once.\n- Label each intermediate result by its order (f', f'', or the requested notation) before the next step or substituting any value."
+  }
+ ],
+ "w": [
+  {
+   "q": "Differentiate f(x) = e^(x^2), showing which factor is the inner function before multiplying by its derivative.",
+   "strong": "1. With u = x^2, the outer function is e^u.\n2. f'(x) = e^u * u' = e^(x^2) * 2x = 2x*e^(x^2).\n3. The inner derivative 2x is carried through as a multiplied factor, not folded into the base.",
+   "t": "3.1",
+   "weak": "f'(x) = x^2 * e^(x^2), applying a product-rule-shaped pattern instead of the chain rule."
+  },
+  {
+   "q": "For x^2 + xy + y^3 = 7, find dy/dx using implicit differentiation, writing the coefficient of dy/dx in parentheses before solving.",
+   "strong": "1. Differentiating both sides: 2x + (y + x*dy/dx) + 3y^2*dy/dx = 0.\n2. Collecting dy/dx terms: (x + 3y^2)*dy/dx = -(2x + y).\n3. So dy/dx = -(2x+y)/(x+3y^2), with the coefficient of dy/dx parenthesized before dividing.",
+   "t": "3.2",
+   "weak": "2x + y + x*dy/dx + 3y^2*dy/dx = 0, so dy/dx = -(2x+y)/x + 3y^2, without parentheses around the collected coefficient."
+  },
+  {
+   "q": "Let f(x) = x^3 + x + 1, and let g = f^{-1}. Given f(1) = 3, find g'(3).",
+   "strong": "1. Since f(1) = 3, g(3) = 1.\n2. g'(3) = 1/f'(1).\n3. f'(x) = 3x^2 + 1, so f'(1) = 4, giving g'(3) = 1/4.",
+   "t": "3.3",
+   "weak": "g'(3) = 1/f'(3) = 1/(3(3)^2+1) = 1/28, evaluating f' at the inverse-input value instead of the corresponding original x-value."
+  },
+  {
+   "q": "Find the derivative of f(x) = arctan(3x).",
+   "strong": "1. Using d/dx arctan(u) = u'/(1+u^2) with u = 3x, u' = 3.\n2. f'(x) = 3/(1+(3x)^2) = 3/(1+9x^2).",
+   "t": "3.4",
+   "weak": "f'(x) = 3/sqrt(1-9x^2), using the arcsine denominator form instead of the arctangent form."
+  },
+  {
+   "q": "Find the derivative of f(x) = x^2 sin(3x), naming which rules apply to which part before differentiating.",
+   "strong": "1. f'(x) = 2x*sin(3x) + x^2*3*cos(3x) = 2x*sin(3x) + 3x^2*cos(3x).\n2. The product rule is applied to the two factors, and the chain rule to sin(3x)'s inner 3x.",
+   "t": "3.5",
+   "weak": "f'(x) = 2x sin(3x) + x^2 cos(3x), applying the product rule correctly but forgetting the chain-rule factor of 3 on cos(3x)."
+  },
+  {
+   "q": "For f(x) = x^4 - 3x^3 + 2x, find f''(x), the second derivative, not the first.",
+   "strong": "1. f'(x) = 4x^3 - 9x^2 + 2.\n2. Then f''(x) = 12x^2 - 18x.\n3. Each derivative is labeled by order before substituting any value.",
+   "t": "3.6",
+   "weak": "f''(x) = 4x^3 - 9x^2 + 2, reporting the first derivative when the second derivative was requested."
+  }
+ ],
+ "ref": [
+  {
+   "body": "\\frac{dy}{dx}=\\frac{dy}{du}\\cdot\\frac{du}{dx}",
+   "codes": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Chain rule (Leibniz notation)",
+   "unit": 3
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[f\\left(g(x)\\right)\\right]=f'\\left(g(x)\\right)\\cdot g'(x)",
+   "codes": [
+    "3.1",
+    "3.5"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Chain rule for a composite f(g(x))",
+   "unit": 3
+  },
+  {
+   "body": "A composite function is a function embedded in another function; to differentiate it, decompose it into an outer function and an inner function, where y is a function of u and u is a function of x.",
+   "codes": [
+    "3.1",
+    "3.2"
+   ],
+   "items": [],
+   "kind": "vocabulary",
+   "title": "Composite function: outer and inner functions",
+   "unit": 3
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[g(y)\\right]=g'(y)\\cdot\\frac{dy}{dx}\\qquad\\text{e.g. }\\frac{d}{dx}\\left(y^{2}\\right)=2y\\,\\frac{dy}{dx}",
+   "codes": [
+    "3.2"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Chain rule applied to y in implicit differentiation",
+   "unit": 3
+  },
+  {
+   "body": "\\left(f^{-1}\\right)'(a)=\\frac{1}{f'\\left(f^{-1}(a)\\right)},\\quad f'\\left(f^{-1}(a)\\right)\\neq 0",
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative of an inverse function",
+   "unit": 3
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[\\arccos x\\right]=-\\frac{1}{\\sqrt{1-x^{2}}}",
+   "codes": [
+    "3.4"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative of arccos x",
+   "unit": 3
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[\\arcsin x\\right]=\\frac{1}{\\sqrt{1-x^{2}}}",
+   "codes": [
+    "3.4"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative of arcsin x",
+   "unit": 3
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[\\arctan x\\right]=\\frac{1}{1+x^{2}}",
+   "codes": [
+    "3.4"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative of arctan x",
+   "unit": 3
+  },
+  {
+   "body": "For y = f(x), the second derivative is written in these ways, and the nth derivative has its own notations.",
+   "codes": [
+    "3.6"
+   ],
+   "items": [
+    {
+     "label": "d²y/dx²",
+     "meaning": "Leibniz notation for the second derivative"
+    },
+    {
+     "label": "f″(x)",
+     "meaning": "prime notation for the second derivative"
+    },
+    {
+     "label": "y″",
+     "meaning": "prime notation for the second derivative of y"
+    },
+    {
+     "label": "dⁿy/dxⁿ",
+     "meaning": "Leibniz notation for the nth derivative"
+    },
+    {
+     "label": "f⁽ⁿ⁾(x)",
+     "meaning": "nth derivative of f"
+    }
+   ],
+   "kind": "list_sequence",
+   "title": "Notations for higher-order derivatives",
+   "unit": 3
+  },
+  {
+   "body": "Differentiating f′ produces the second derivative f″, provided the derivative of f′ exists, and repeating this process produces higher-order derivatives of f.",
+   "codes": [
+    "3.6"
+   ],
+   "items": [],
+   "kind": "vocabulary",
+   "title": "Second and higher-order derivatives",
+   "unit": 3
+  }
+ ],
+ "hooks": [
+  {
+   "codes": [
+    "3.2"
+   ],
+   "hook": "Times the derivative of what's inside",
+   "unit": 3
+  },
+  {
+   "codes": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5"
+   ],
+   "hook": "Times the derivative of what's inside",
+   "unit": 3
+  }
+ ]
+}

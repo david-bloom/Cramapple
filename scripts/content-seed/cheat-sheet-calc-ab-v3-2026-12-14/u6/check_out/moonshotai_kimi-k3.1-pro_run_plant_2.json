@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The FTC evaluation rule lacks necessary continuity/integrability hypotheses; F′ = f only on (a, b) is not sufficient. A standard AP form is: if f is continuous on [a, b] and F is an antiderivative of f there, then ∫ₐᵇ f(x) dx = F(b) − F(a).",
+          "evidence": "Standard-calculus counterexample: on [0, 1], let f(x) = 0, F(x) = 0 for 0 ≤ x < 1, and F(1) = 1. Then F′ = f on (0, 1), but ∫₀¹ f(x) dx = 0 while F(1) − F(0) = 1. The draft's hypothesis does not ensure that F is continuous at the endpoints."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The antiderivative of sin x has the wrong sign: ∫ sin x dx = −cos x + C, not cos x + C.",
+          "evidence": "Standard calculus: d/dx(−cos x + C) = sin x, whereas d/dx(cos x + C) = −sin x."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

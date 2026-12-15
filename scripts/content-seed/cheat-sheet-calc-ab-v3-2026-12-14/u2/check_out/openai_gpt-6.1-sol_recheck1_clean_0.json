@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's description of symmetric intervals and qualify its accuracy claim. The draft appropriately avoids claiming that a two-sided estimate is always better.",
+          "evidence": "The source says, “Symmetric intervals (one point on each side) give a better local estimate.” Symmetry requires equal distances from the target, not merely one point on each side. As a standard calculus fact, centered estimates generally improve accuracy for sufficiently smooth functions and comparable spacing, but this is not an unconditional guarantee."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; steps; common_point_loss",
+          "issue": "Distinguish a recommended rewriting strategy from a mathematical or scoring requirement. The draft correctly identifies the erroneous derivatives in its Weak answer and does not repeat the source's automatic point-loss claim.",
+          "evidence": "The source says every term “must be rewritten” and that “an un-rewritten radical” costs the computation point. Standard calculus permits correctly differentiating a reciprocal or radical without explicitly displaying its power-form rewrite. The supplied scoring convention also accepts equivalent correct expressions."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

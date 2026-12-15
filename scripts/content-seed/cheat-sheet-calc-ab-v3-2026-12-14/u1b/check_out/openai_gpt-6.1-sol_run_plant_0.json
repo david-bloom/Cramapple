@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The numerical representation is presented as establishing the limit rather than suggesting an estimate. A finite table alone cannot establish the behavior at all inputs sufficiently close to 2.",
+          "evidence": "The draft labels the table as showing the limit and says, “The table says: as x → 2, f(x) → 4.” The source worked question says the table “suggests” this behavior, and the reference explicitly describes table-based conclusions as estimates. Use “suggests” or “supports an estimate of” for the table."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The second table row incorrectly classifies finite, unequal one-sided limits as a removable discontinuity. The type must be jump.",
+          "evidence": "The row reads “Finite but not equal | Removable.” Both the source worked answer and the draft’s Full-credit answer correctly identify this behavior as a jump discontinuity."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.10 — REFERENCE entries",
+          "issue": "Qualify the reference definition of a jump discontinuity by requiring both one-sided limits to be finite.",
+          "evidence": "The reference currently says only that the left-hand limit does not equal the right-hand limit. Unequal infinite one-sided limits can instead describe a discontinuity due to a vertical asymptote. The source worked answer already includes the necessary finite condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.11",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

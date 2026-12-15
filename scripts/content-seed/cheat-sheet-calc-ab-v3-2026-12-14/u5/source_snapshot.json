@@ -1,0 +1,250 @@
+{
+ "subject": "ap_calculus_ab",
+ "unit": 5,
+ "ex": [
+  {
+   "am": "State continuity on [a,b] and differentiability on (a,b) first, compute the average rate of change (f(b)-f(a))/(b-a), then set f'(c) equal to that value and solve for c inside the open interval.",
+   "core": "- The Mean Value Theorem's conclusion is only valid once both hypotheses are stated as explicit sentences: continuity on the closed interval [a,b] and differentiability on the open interval (a,b).\n- Jumping straight to solving f'(c) equal to the secant slope skips the justification step, even if the numeric c-value is correct.",
+   "cpl": "Solving for the guaranteed c-value without ever stating the continuity-on-closed-interval and differentiability-on-open-interval hypotheses that make the theorem's conclusion valid in the first place.",
+   "hp": "1. State f is continuous on the closed interval and differentiable on the open interval (polynomials and sums/products of familiar differentiable functions justify this in one sentence).\n2. Compute the average rate of change, then solve f'(c) equal to it.\n3. Solving for c without the hypotheses earns no justification point.",
+   "md5": "888a27d89acdebc16b5f81d9c79df061",
+   "pb": "Return to practice and write the continuity/differentiability sentence before computing any average rate, every single time.",
+   "qt": "The answer move: State continuity on [a,b] and differentiability on (a,b), compute (f(b)-f(a))/(b-a), then set f'(c) equal to it and solve for c inside the open interval.\nHow points are lost: Solving for the guaranteed c without stating the continuity-on-closed-interval and differentiability-on-open-interval hypotheses that make the conclusion valid.",
+   "t": "5.1",
+   "title": "Using the Mean Value Theorem",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- MVT guarantees at least one point c in (a,b) where the instantaneous rate f'(c) equals the average rate of change over [a,b].\n- That holds only under its two named hypotheses.\n- A function can fail to be differentiable at even one interior point and the guaranteed c may not exist.\n- The hypothesis check is graded content, not optional scaffolding."
+  },
+  {
+   "am": "Solve f'(x)=0 and note where f' is undefined to get every critical point, add both endpoints to the candidate list, then evaluate f at every candidate to identify the global extrema.",
+   "core": "- The Extreme Value Theorem guarantees a global max and min exist on a closed interval, but locating them is not the same step as finding critical points.\n- A documented near-miss: a critical x-value with no equation-setting step or explicit critical-point language.\n- Another common error: comparing only critical-point values, never evaluating the endpoints.",
+   "cpl": "Reporting a critical x-value without showing the equation-setting step behind it, or building a candidate list from critical points alone and never evaluating the interval's endpoints.",
+   "hp": "1. Show the equation-setting work that produces each critical x-value (not just stating the value).\n2. Build a complete candidate list that includes both interior critical points and both endpoints.\n3. Then name the global max and min.",
+   "md5": "ede3b9f32d91fad50f081bfe1726e206",
+   "pb": "Go back to practice and build a full endpoints-plus-critical-points candidate list before naming any extreme value.",
+   "qt": "The answer move: Solve f'(x)=0 and note where f' is undefined for every critical point. Add both endpoints, then evaluate f at every candidate to find the global extrema.\nHow points are lost: Reporting a critical x-value without showing the equation-setting step, or listing only critical points and never evaluating the endpoints.",
+   "t": "5.2",
+   "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Critical points occur only where f'(x)=0 or where f' is undefined.\n- On a closed interval, EVT guarantees the global extrema occur either at one of those critical points or at an endpoint.\n- A critical point is not automatically a local or global extremum until sign behavior or a value comparison confirms it."
+  },
+  {
+   "am": "Find every critical point of f, build a sign chart for f' using a test point in each resulting interval, then state increasing or decreasing using x-intervals, not y-value comparisons.",
+   "core": "- Increasing and decreasing intervals are determined by the sign of f' on a sign chart.\n- Never determine them by directly comparing two f-values at chosen points.\n- Comparing endpoint function values alone can look like it proves monotonic behavior while missing a dip or rise strictly between them.",
+   "cpl": "Comparing raw f-values at two chosen x-values instead of building a sign chart from f' -- a comparison of endpoints can be numerically consistent with the right conclusion while completely missing interior behavior.",
+   "hp": "1. Test the sign of f' in each interval created by the critical points.\n2. Report increasing/decreasing conclusions by x-interval.\n3. Comparing f-values at two isolated points instead of building the sign chart does not earn the point, even when the comparison happens to point the right direction.",
+   "md5": "85cffdbf90c9403c90a32430129ef8af",
+   "pb": "Back to practice: build the f' sign chart before writing any increasing/decreasing conclusion, never skip straight to comparing values.",
+   "qt": "The answer move: Find every critical point of f and build a sign chart for f' with a test point in each interval. State increasing or decreasing using x-intervals, not y-value comparisons.\nHow points are lost: Comparing raw f-values at two chosen x-values instead of building a sign chart from f'; that can match the right conclusion yet miss interior behavior.",
+   "t": "5.3",
+   "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- A sign chart for f' partitions the domain at critical points.\n- The sign of f' on each resulting sub-interval (not the raw value of f) tells you whether f is increasing or decreasing there.\n- Intervals are always reported using x-values, since increasing/decreasing describes behavior over a range of x, not a single y comparison."
+  },
+  {
+   "am": "Find each critical point, test the sign of f' just to the left and just to the right of it, then name a local max only for a positive-to-negative change and a local min only for a negative-to-positive change.",
+   "core": "- The First Derivative Test classifies a critical point only after checking that f' actually changes sign around it.\n- f'(c)=0 alone proves the point is critical, not that it is a maximum or minimum.\n- Treating f'(c)=0 as sufficient on its own is the single most common error on this topic.",
+   "cpl": "Naming a critical point a maximum or minimum immediately after finding f'(c)=0, without ever showing the sign of f' on both sides that actually justifies the classification.",
+   "hp": "1. Test f' on both sides of the critical point.\n2. Show the sign change (or lack of one) explicitly before naming the extremum.\n3. Stating f'(c)=0 and immediately naming a maximum or minimum without the two-sided sign check does not earn the point.",
+   "md5": "28d9f17dc1203326cdc3a38d21f9b4f3",
+   "pb": "Return to practice and test both sides of every critical point before writing the word maximum or minimum.",
+   "qt": "The answer move: Find each critical point and test the sign of f' just left and right of it. Name a local max only for positive-to-negative and a local min only for negative-to-positive.\nHow points are lost: Naming a critical point a maximum or minimum right after finding f'(c)=0, without showing the sign of f' on both sides.",
+   "t": "5.4",
+   "title": "Using the First Derivative Test",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- A local maximum requires f' to change from positive to negative moving left to right through the critical point.\n- A local minimum requires the reverse (negative to positive).\n- If f' does not change sign there, the point is neither a local max nor a local min, no matter what f'(c) equals."
+  },
+  {
+   "am": "List every critical point in the domain plus both endpoints, evaluate the original function at each candidate, then select the largest value as the absolute maximum and the smallest as the absolute minimum.",
+   "core": "- The Candidates Test is a distinct global-extrema tool from the First and Second Derivative Tests, and real AP scoring treats them as non-interchangeable.\n- A local sign-change argument alone for an absolute extremum earns no justification point even when the final numeric answer is correct.\n- It remains eligible only for the separate answer point.",
+   "cpl": "Justifying an absolute extremum with only a local sign-change argument (First or Second Derivative Test) instead of building and comparing the full endpoints-plus-critical-points candidates table -- this blocks the justification point even when the numeric answer is correct.",
+   "hp": "1. Evaluate f at the complete candidate list (every interior critical point plus both endpoints).\n2. Compare those values directly.\n3. Justifying the global extremum with a local-only argument, such as a First Derivative Test sign change with no endpoint comparison, does not earn the justification point.",
+   "md5": "ea898ea33de50bff245fc8b4ff5538e3",
+   "pb": "Go back to practice and build the full candidates table every time the question asks for an absolute extremum, never justify globally with a local test alone.",
+   "qt": "The answer move: List every critical point in the domain plus both endpoints and evaluate the original function at each. The largest value is the absolute maximum; the smallest is the minimum.\nHow points are lost: Justifying an absolute extremum with only a local sign-change argument instead of comparing the full candidates table; this blocks the justification point.",
+   "t": "5.5",
+   "title": "Using the Candidates Test to Determine Absolute Extrema",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Absolute extrema on a closed interval are found by evaluating the original function (never the derivative) at every critical point in the domain and at both endpoints.\n- Then compare that full set of function values.\n- A critical point's local behavior, confirmed by a sign change in f', says nothing by itself about how that value compares to the endpoints."
+  },
+  {
+   "am": "Find f'', locate where it is zero or undefined, build a sign chart for f'' using test points, then report concave up where f''>0 and concave down where f''<0.",
+   "core": "- Concavity is governed by the sign of f'', never the sign of f'.\n- A response that reuses the increasing/decreasing sign chart from f' to answer a concavity question has tested the wrong derivative.\n- The f' sign describes slope direction, not whether that slope is itself increasing or decreasing.",
+   "cpl": "Building the sign chart from f' (the increasing/decreasing test) instead of f'' (the concavity test) -- the two derivatives answer structurally different questions and are not interchangeable.",
+   "hp": "1. Build the sign chart from f'' specifically.\n2. Translate that sign into concave up or concave down by interval.\n3. A sign chart built from f' instead of f'' does not earn the point even if the increasing/decreasing conclusions it produces are individually correct.",
+   "md5": "e83440cc0a9f6f546cb7278ff13679a5",
+   "pb": "Back to practice: before answering any concavity question, confirm the sign chart is built from f', not f'.",
+   "qt": "The answer move: Find f'', locate where it is zero or undefined, and build a sign chart with test points. Report concave up where f''>0 and concave down where f''<0.\nHow points are lost: Building the sign chart from f' (the increasing/decreasing test) instead of f'' (the concavity test); they answer different questions and are not interchangeable.",
+   "t": "5.6",
+   "title": "Determining Concavity",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Concave up means the slope f' is increasing, which happens exactly where f''>0.\n- Concave down means f' is decreasing, exactly where f''<0.\n- Concavity is a statement about the second derivative's sign.\n- Confusing it with the first derivative's sign produces a plausible-looking but structurally wrong sign chart."
+  },
+  {
+   "am": "Confirm f'(c)=0 first, then evaluate f''(c) -- classify using the sign of f''(c) only if it is nonzero, and fall back to the First Derivative Test if f''(c)=0.",
+   "core": "- The Second Derivative Test only applies when f''(c) is nonzero.\n- If f''(c)=0, the test is explicitly inconclusive.\n- Treating that inconclusive result as if it still classified the point (rather than falling back to the First Derivative Test) is the topic's most common error.",
+   "cpl": "Reaching a classification directly from f''(c)=0 instead of recognizing the test is inconclusive there and switching to the First Derivative Test to actually justify the classification.",
+   "hp": "1. Check whether f''(c) is actually nonzero before applying the classification rule.\n2. Switch to the First Derivative Test when f''(c)=0.\n3. Reporting a classification from an inconclusive f''(c)=0 result does not earn the point, regardless of whether the classification is coincidentally correct.",
+   "md5": "2cd24ae4eefdad74c81a3b2160ada71d",
+   "pb": "Return to practice and check whether f'(c) is nonzero before ever naming a maximum or minimum from the Second Derivative Test.",
+   "qt": "The answer move: Confirm f'(c)=0, then evaluate f''(c); classify by its sign only if it is nonzero, and fall back to the First Derivative Test if f''(c)=0.\nHow points are lost: Classifying directly from f''(c)=0 instead of recognizing the test is inconclusive there and switching to the First Derivative Test to justify the classification.",
+   "t": "5.7",
+   "title": "Using the Second Derivative Test",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- When f'(c)=0 and f''(c)>0, c is a local minimum; when f''(c)<0, c is a local maximum.\n- But when f''(c)=0, the test gives no information at all.\n- The correct response is to abandon it and check the sign change of f' directly instead of forcing a conclusion from an inconclusive result."
+  },
+  {
+   "am": "Build the f' sign chart to mark increasing/decreasing intervals and extrema, build the f'' sign chart to mark concavity and inflection points, then sketch only the features that evidence supports.",
+   "core": "- A graph sketch of f is only as good as the derivative evidence behind it.\n- Every increasing/decreasing interval, extremum, concavity interval, and inflection point drawn must trace back to an explicit sign chart for f' and f''.\n- It must not come from what the curve intuitively looks like it should do.",
+   "cpl": "Drawing a graph from the general shape one expects rather than from an explicit f' and f'' sign chart -- a sketch with no derivative evidence behind each labeled feature does not earn credit, even if it happens to look plausible.",
+   "hp": "1. Annotate the sign charts for f' and f'' before drawing.\n2. Produce a sketch whose increasing/decreasing behavior, extrema, concavity, and inflection points all match that annotated evidence.\n3. A sketch produced from intuition, without a derivative sign chart behind each feature, does not earn the point.",
+   "md5": "be2fc772528d5237a0f8a47add57d858",
+   "pb": "Go back to practice and write both sign charts out fully before drawing a single point of the sketch.",
+   "qt": "The answer move: Build the f' sign chart for increasing/decreasing intervals and extrema, build the f'' sign chart for concavity and inflection points, then sketch only supported features.\nHow points are lost: Drawing a graph from the shape one expects rather than from explicit f' and f'' sign charts; a sketch without derivative evidence earns no credit.",
+   "t": "5.8",
+   "title": "Sketching Graphs of Functions and Their Derivatives",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Sketching coordinates three separate pieces of derivative evidence at once: the sign of f' locates increasing/decreasing intervals and extrema.\n- The sign of f'' locates concavity intervals and inflection points.\n- The two sign charts must agree with each other everywhere the sketch is drawn."
+  },
+  {
+   "am": "Confirm which function's graph is shown, then translate: zeros of f' where it changes sign give extrema of f, and peaks/valleys of the f' graph (zeros of f'') give inflection points of f.",
+   "core": "- The CED's own guidance for this unit is explicit: refer to f, f', and f'' by name, never as \"it\" or \"the function\".\n- When a graph shown is of f' itself, that graph's own peaks and valleys are not the extrema of f.\n- They are the points where f''=0, which locate inflection points of f, not local maxima or minima of f.",
+   "cpl": "Reading a peak or valley of the graph actually shown (f') as if it belonged to f itself, instead of correctly translating it into the feature it actually represents for f.",
+   "hp": "1. Identify which graph is actually given (f, f', or f'').\n2. Translate its features correctly into statements about f.\n3. Reading an extremum of the f' graph itself as an extremum of f, instead of as an inflection point of f, does not earn the point.",
+   "md5": "443e01e0da8278152de1e18c2963c10f",
+   "pb": "Back to practice: before answering, write down in words which function's graph is shown, then translate its features into statements about f explicitly.",
+   "qt": "The answer move: Confirm which function's graph is shown. Zeros of f' where it changes sign give extrema of f; peaks and valleys of the f' graph give inflection points of f.\nHow points are lost: Reading a peak or valley of the graph shown (f') as if it belonged to f, instead of translating it into f's feature.",
+   "t": "5.9",
+   "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Extrema of f occur where the graph of f' crosses zero (changes sign).\n- Inflection points of f occur where the graph of f' itself has a peak or valley (since that is where f'', the slope of f', equals zero).\n- Confusing a feature of the f' graph for a feature of the f graph produces a specific, predictable, and named misclassification."
+  },
+  {
+   "am": "Define the variables, write the objective quantity's formula, use the constraint to substitute and reduce to one variable, then state the domain before differentiating.",
+   "core": "- An optimization setup is not complete until the quantity to be optimized is written as a function of exactly one variable, with any constraint already substituted in.\n- Differentiating a two-variable expression like A=xy before using the constraint to eliminate one variable is the topic's most common structural error.",
+   "cpl": "Differentiating an expression that still has two independent variables in it, before the given constraint has been used to reduce the objective to a genuine one-variable function.",
+   "hp": "1. Define variables.\n2. Write the objective as a function of one variable using the constraint.\n3. State the resulting domain.\n\nDifferentiating an expression that still contains two independent variables, before the constraint has been substituted in, does not earn the setup point.",
+   "md5": "5337a136b3d3cdcb310c67e79c196550",
+   "pb": "Go back to practice and write the reduced one-variable objective function and its domain before touching a derivative.",
+   "qt": "The answer move: Define the variables, write the objective's formula, use the constraint to substitute down to one variable, and state the domain before differentiating.\nHow points are lost: Differentiating an expression that still has two independent variables, before the constraint has reduced the objective to a one-variable function.",
+   "t": "5.10",
+   "title": "Introduction to Optimization Problems",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Name every variable.\n- Write the objective quantity's formula (which usually starts with two or more variables).\n- Use the given constraint to substitute and reduce that formula to a single-variable function before any derivative work begins.\n- State the domain that constraint implies."
+  },
+  {
+   "am": "Differentiate the objective function, solve f'(x)=0 for candidates, justify the extremum with a second-derivative or endpoint check, then answer the original question in context with units.",
+   "core": "- Finding a critical point of the objective function is not the same as proving it gives the requested maximum or minimum.\n- A response that solves f'(x)=0 and stops has found a candidate, not a justified answer.\n- AP credit for the conclusion requires the extra justification step plus a final answer stated in context with units.",
+   "cpl": "Solving for the critical x-value and stopping there, without justifying that it actually produces the requested maximum or minimum and without answering the original applied question in its own context and units.",
+   "hp": "1. Differentiate and solve for critical points.\n2. Justify which candidate gives the requested extremum.\n3. Answer the actual applied question with correct units and variables.\n\nStopping at the critical point without the justification and contextual answer steps does not earn the final answer point.",
+   "md5": "2f2cc3a597d57a12b2747b4548cae8b8",
+   "pb": "Return to practice and finish every optimization problem with the justification step and a contextual answer, never a bare critical value.",
+   "qt": "The answer move: Differentiate the objective, solve f'(x)=0 for candidates, justify the extremum with a second-derivative or endpoint check, then answer the original question in context with units.\nHow points are lost: Stopping at the critical x-value without justifying that it gives the requested maximum or minimum, and without answering the applied question in context and units.",
+   "t": "5.11",
+   "title": "Solving Optimization Problems",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- After the objective function and its domain are set up, solving f'(x)=0 gives candidate x-values.\n- A full solution still needs to justify that a specific candidate is the maximum or minimum (via the Second Derivative Test, endpoint comparison, or a sign chart).\n- Then answer the original applied question in its own terms, not just report a bare x-value."
+  },
+  {
+   "am": "Differentiate every term with respect to x, attach dy/dx via the chain rule wherever a y-expression was differentiated, then solve algebraically for dy/dx.",
+   "core": "- Differentiating an implicit relation requires applying the chain rule to every y-term, attaching a dy/dx factor each time y is differentiated.\n- Treating y as if it were a constant (differentiating y^2 to 0 instead of 2y*dy/dx) drops that factor entirely and produces a derivative that is not even structurally close to correct.",
+   "cpl": "Differentiating a y-term as though y were a constant, which drops the required dy/dx chain-rule factor entirely, or assuming the relation needs to be solved explicitly for y before it can be differentiated at all.",
+   "hp": "1. Apply the chain rule correctly to each y-term (producing a dy/dx factor every time).\n2. Then solve algebraically for dy/dx.\n3. Differentiating a y-term as if y were a constant, or assuming the relation must first be solved explicitly for y, does not earn the differentiation point.",
+   "md5": "9bafadc4e68e87a8236e614d2fa7f371",
+   "pb": "Back to practice: attach a dy/dx factor to every y-term before doing any algebra, never treat y as a constant.",
+   "qt": "The answer move: Differentiate every term with respect to x, attach dy/dx via the chain rule wherever a y-expression is differentiated, then solve algebraically for dy/dx.\nHow points are lost: Differentiating a y-term as though y were constant, dropping the dy/dx chain-rule factor, or assuming you must solve explicitly for y before differentiating.",
+   "t": "5.12",
+   "title": "Exploring Behaviors of Implicit Relations",
+   "unit": 5,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- An implicit relation like x^2+y^2=25 defines y as a function of x without ever solving for y explicitly.\n- Differentiating it term by term still requires the chain rule on every y-containing term.\n- The relation's slope, extrema, and concavity all depend on dy/dx being computed this way, not by first trying to isolate y."
+  }
+ ],
+ "w": [
+  {
+   "q": "Let f(x) = x^3 - 3x on [0,3]. Use the Mean Value Theorem to find all values of c guaranteed by the theorem.",
+   "strong": "1. f is a polynomial, so it is continuous on [0,3] and differentiable on (0,3), satisfying MVT's hypotheses.\n2. f(0)=0, f(3)=18, so the average rate is (18-0)/3=6.\n3. Setting f'(c)=3c^2-3=6 gives c^2=3, so c=sqrt(3), which lies in (0,3).",
+   "t": "5.1",
+   "weak": "The average rate is (18-0)/3 = 6, and solving 3c^2-3=6 gives c = sqrt(3), reported with no mention of continuity or differentiability anywhere in the response."
+  },
+  {
+   "q": "Let f(x) = x^3 - 6x^2 + 5 on [-1,5]. Find the absolute maximum and absolute minimum values of f on this interval.",
+   "strong": "f'(x)=3x^2-12x=3x(x-4)=0 gives critical points x=0 and x=4. Evaluating all candidates:\n\n| x | f(x) |\n| -1 | -2 |\n| 0 | 5 |\n| 4 | -27 |\n| 5 | -20 |\n\nThe absolute maximum is 5 at x=0, and the absolute minimum is -27 at x=4.",
+   "t": "5.2",
+   "weak": "f'(x)=3x^2-12x=0 gives critical points x=0 and x=4, and the response calls x=0 the maximum and x=4 the minimum without ever evaluating the endpoints x=-1 or x=5."
+  },
+  {
+   "q": "Let f(x) = x^3 - 3x^2. Determine the intervals on which f is increasing and decreasing.",
+   "strong": "f'(x)=3x^2-6x=3x(x-2)=0 gives critical points x=0 and x=2. Testing f'(-1)=9>0, f'(1)=-3<0, f'(3)=9>0 gives the sign chart:\n\n| Interval | f' sign | f is |\n| (-infinity,0) | positive | increasing |\n| (0,2) | negative | decreasing |\n| (2,infinity) | positive | increasing |",
+   "t": "5.3",
+   "weak": "Since f(3)=0 is greater than f(1)=-2, the response concludes f is increasing on [1,3], never checking that f actually dips between x=1 and x=2 before rising again."
+  },
+  {
+   "q": "Let f(x) = x^3 - 3x^2 - 9x + 5. Use the First Derivative Test to classify each critical point.",
+   "strong": "f'(x)=3x^2-6x-9=3(x-3)(x+1)=0 gives critical points x=-1 and x=3. Testing f'(-2)=15>0, f'(0)=-9<0, f'(4)=15>0 shows:\n\n| Critical point | f' changes | Result |\n| x=-1 | positive to negative | local max, f(-1)=10 |\n| x=3 | negative to positive | local min, f(3)=-22 |",
+   "t": "5.4",
+   "weak": "f'(-1)=0 and f'(3)=0, so the response reports x=-1 as a local maximum and x=3 as a local minimum without ever testing the sign of f' on either side of those points."
+  },
+  {
+   "q": "Let g(x) = x^4 - 8x^2 on [-1,3]. Use the Candidates Test to find the absolute maximum and absolute minimum values of g.",
+   "strong": "Candidates are x=-1, 0, 2, 3 (critical points 0 and 2, both endpoints):\n\n| x | g(x) |\n| -1 | -7 |\n| 0 | 0 |\n| 2 | -16 |\n| 3 | 9 |\n\nComparing all four values: the absolute maximum is 9 at x=3, and the absolute minimum is -16 at x=2.",
+   "t": "5.5",
+   "weak": "g'(x)=4x(x-2)(x+2)=0 gives x=0 and x=2 as candidates in [-1,3]; testing g' around x=2 shows a sign change from negative to positive, so the response concludes x=2 gives the absolute minimum using only that local sign-change argument, without ever evaluating the endpoints."
+  },
+  {
+   "q": "Let h(x) = x^4 - 6x^2. Determine the intervals on which h is concave up and concave down.",
+   "strong": "h''(x)=12x^2-12=12(x-1)(x+1). Testing h''(0)=-12<0 and h''(2)=36>0 gives:\n\n| Interval | h is |\n| (-1,1) | concave down |\n| (-infinity,-1) and (1,infinity) | concave up |",
+   "t": "5.6",
+   "weak": "h'(x)=4x^3-12x, and the response tests the sign of h' at x=-2,0,2 and reports those as the concavity intervals, never computing h'' at all."
+  },
+  {
+   "q": "Let k(x) = x^4. Use the Second Derivative Test to classify the critical point at x=0, if the test applies.",
+   "strong": "1. k'(x)=4x^3=0 gives the critical point x=0.\n2. k''(x)=12x^2, so k''(0)=0 and the Second Derivative Test is inconclusive.\n3. Falling back to the First Derivative Test: k'(x)=4x^3 is negative for x<0 and positive for x>0, so x=0 is a local minimum by that test instead.",
+   "t": "5.7",
+   "weak": "k''(0)=12(0)^2=0, and the response states that since f''(0) is not negative, x=0 must be a local minimum, treating the inconclusive result as if it still supported a conclusion."
+  },
+  {
+   "q": "Let m(x) = -x^3 + 3x. Sketch the graph, labeling all local extrema and inflection points using derivative evidence.",
+   "strong": "1. m'(x)=-3x^2+3=-3(x-1)(x+1).\n2. Testing m'(-2)=-9, m'(0)=3, m'(2)=-9 gives sign pattern negative-positive-negative, so m has a local min at x=-1 (m(-1)=-2) and a local max at x=1 (m(1)=2).\n3. m''(x)=-6x is positive for x<0 and negative for x>0, giving an inflection point at x=0 (m(0)=0).\n4. The sketch is drawn to match exactly these labeled features.",
+   "t": "5.8",
+   "weak": "The response draws a smooth S-shaped curve through a few plotted points and labels a high point and low point by eye, without computing m'(x) or m''(x) anywhere to justify their locations."
+  },
+  {
+   "q": "The graph of f'(x) = 4 - x^2 is given. Using this graph of f', identify any local extrema and inflection points of f.",
+   "strong": "1. f'(x)=4-x^2 changes sign from negative to positive at x=-2 (local min of f) and from positive to negative at x=2 (local max of f).\n2. f''(x)=-2x, so f''(0)=0 with f'' changing from positive to negative there, giving an inflection point of f at x=0.\n3. The peak of the given f' graph corresponds to an inflection point of f, not an extremum of f.",
+   "t": "5.9",
+   "weak": "Since the graph of f'(x)=4-x^2 has its own maximum at x=0, the response reports x=0 as a local maximum of f, never checking where f' actually changes sign."
+  },
+  {
+   "q": "A rectangular garden uses an existing wall as one side, so only the other three sides need fencing, and exactly 40 feet of fencing is available. Set up the area as a one-variable function before differentiating.",
+   "strong": "1. Let x be the width of each of the two fenced sides perpendicular to the wall and y be the length of the fenced side parallel to the wall.\n2. The fencing constraint is 2x+y=40, so y=40-2x.\n3. Substituting gives A(x)=x(40-2x)=40x-2x^2, with domain 0<x<20.\n4. Only now is the function ready to differentiate.",
+   "t": "5.10",
+   "weak": "The response writes A=xy and immediately sets dA/dx=y+x(dy/dx)=0, differentiating the two-variable area formula directly instead of ever substituting the fencing constraint to eliminate y first."
+  },
+  {
+   "q": "Using A(x) = 40x - 2x^2 on the domain 0<x<20 from a fencing problem, find the maximum possible area and state it in context.",
+   "strong": "1. A'(x)=40-4x=0 gives x=10.\n2. A''(x)=-4<0 confirms a maximum at x=10 (or comparing A(0)=0, A(20)=0, A(10)=200 confirms it directly).\n3. With x=10, y=40-2(10)=20, so the maximum possible area is 200 square feet, achieved when the fenced sides are 10 ft and 20 ft.",
+   "t": "5.11",
+   "weak": "A'(x)=40-4x=0 gives x=10, and the response reports \"x=10\" as the final answer, never confirming this is a maximum or computing the actual maximum area in square feet."
+  },
+  {
+   "q": "For the circle x^2 + y^2 = 25, find dy/dx and determine the points where the tangent line is horizontal.",
+   "strong": "1. Differentiating implicitly: 2x + 2y*(dy/dx) = 0, so dy/dx = -x/y.\n2. A horizontal tangent requires dy/dx=0 with y defined, so x=0, giving the points (0,5) and (0,-5) on the circle.",
+   "t": "5.12",
+   "weak": "Differentiating term by term, the response writes d/dx(y^2)=0 (treating y as a constant), giving 2x+0=0 and dy/dx=-2x, with no dy/dx factor ever appearing from the y^2 term."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

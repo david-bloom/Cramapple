@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The FTC evaluation rule omits necessary hypotheses. F′ = f on (a, b) alone does not guarantee that the integral exists or that the endpoint values F(a) and F(b) give its value.",
+          "evidence": "This added formula is assessed as standard calculus, not as a quotation from the source. One sufficient statement is: If f is continuous on [a, b], F is continuous on [a, b], and F′ = f on (a, b), then ∫ₐᵇ f(x) dx = F(b) − F(a). Interior derivative information alone does not constrain endpoint values."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The antiderivative of sin x has the wrong sign. Replace ∫ sin x dx = cos x + C with ∫ sin x dx = −cos x + C.",
+          "evidence": "This added identity is assessed as standard calculus. Since (cos x)′ = −sin x, differentiating the stated answer does not recover the integrand."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

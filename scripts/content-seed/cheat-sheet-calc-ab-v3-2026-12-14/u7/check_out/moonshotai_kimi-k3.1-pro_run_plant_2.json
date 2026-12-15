@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "7.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numerical value of k is wrong, making the worked answer internally inconsistent. The claim k = ln(0.8) ≈ −0.097 per year appears to use a base-10 logarithm rather than the natural logarithm.",
+          "evidence": "ln(0.8) = −0.2231435513..., so k ≈ −0.223 per year, whereas log₁₀(0.8) ≈ −0.09691. Using k ≈ −0.097 would give neither 80 g at t = 1 nor 51.2 g at t = 3. The subsequent exact calculation y(3) = 100e^(3k) = 100(0.8)^3 = 51.2 g is correct because e^k = 0.8."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

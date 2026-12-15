@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Not differentiable at a means not continuous at a” reverses the correct implication and contradicts both the source and the draft's worked example. A function can be continuous but not differentiable, as g(x) = |x − 2| is at x = 2. The intended contrapositive is: “Not continuous at a means not differentiable at a.”",
+          "evidence": "Source core_idea: “Differentiability implies continuity, but continuity never implies differentiability.” Thus differentiability ⇒ continuity, and noncontinuity ⇒ nondifferentiability; nondifferentiability does not imply noncontinuity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The derivative table entry for 1/√x has the wrong exponent. It lists −(1/2)x^(1/2), but the derivative is −(1/2)x^(−3/2).",
+          "evidence": "Since 1/√x = x^(−1/2), the power rule gives (−1/2)x^(−1/2 − 1) = (−1/2)x^(−3/2)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

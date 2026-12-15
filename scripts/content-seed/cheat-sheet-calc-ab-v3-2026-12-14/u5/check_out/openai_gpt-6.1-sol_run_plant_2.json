@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The explanation equates f″(c) > 0 at a single point with concavity up on a neighborhood. Pointwise positivity alone does not establish that neighborhood concavity.",
+          "evidence": "Standard calculus check of the added explanation: the Second Derivative Test conclusion is correct, but the parenthetical identification of concavity with f″(c) > 0 needs qualification. Explain that f′ changes from negative to positive at the stationary point, or explicitly assume f″ is positive on a neighborhood."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link does not distinguish confirming a local optimization extremum from justifying an absolute optimum.",
+          "evidence": "The CED excerpt explicitly distinguishes local Second Derivative Test evidence from global justification. Replace with: “5.11 can use the Second Derivative Test at a stationary point to confirm a local maximum or minimum; an absolute optimum needs global justification.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.7 practice_bridge",
+          "issue": "The source's instruction to check whether f′(c) is nonzero is misleading in this context. The draft correctly checks f′(c) = 0.",
+          "evidence": "The Second Derivative Test requires a stationary point, f′(c) = 0, followed by a nonzero second derivative. Correct the source practice_bridge to agree with its answer_move and the draft."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The rising/falling row reverses the concavity conclusions.",
+          "evidence": "Standard calculus: when f′ is rising, f is concave up; when f′ is falling, f is concave down. Replace “concave down / concave up” with “concave up / concave down.” The Full-credit answer already uses the correct relationship."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Name f, f′ and f″ in every justification” overstates the CED guidance by requiring all three functions in every justification.",
+          "evidence": "The CED asks students to identify the function or derivative they mean rather than use ambiguous pronouns. A complete justification such as “f is increasing because f′ > 0” does not need to mention f″. Use: “Explicitly name the function or derivative being discussed.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.9 core_idea, what_to_understand, and answer_move",
+          "issue": "The source incorrectly identifies every peak or valley of f′ with a zero of f″. The draft appropriately avoids repeating that equality.",
+          "evidence": "Standard calculus: f′ can have a corner extremum where f″ is undefined. For example, f(x) = x|x|/2 has f′(x) = |x|, whose minimum at 0 corresponds to an inflection point of f even though f″(0) does not exist. Base the explanation on a change in the monotonicity of f′, not necessarily f″ = 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

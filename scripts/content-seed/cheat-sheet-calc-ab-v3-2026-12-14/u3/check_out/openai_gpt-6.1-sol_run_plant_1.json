@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The arccos row has the wrong denominator. Replace √(1 + u²) with √(1 − u²).",
+          "evidence": "The source reference gives (arccos x)′ = −1/√(1 − x²). By the chain rule, (arccos u)′ = −u′/√(1 − u²)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) incorrectly states f″(x) = 12x² − 9x. Replace it with f″(x) = 12x² − 18x. The correct final answer in step (2) does not eliminate the contradictory intermediate equation.",
+          "evidence": "Differentiating f′(x) = 4x³ − 9x² + 2 gives 12x² − 18x, as also stated in the source worked example."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

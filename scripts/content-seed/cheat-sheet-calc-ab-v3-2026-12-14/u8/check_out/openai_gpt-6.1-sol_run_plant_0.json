@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — introductory sentence",
+          "issue": "“Distance and displacement differ only when the particle turns around” is false. Motion entirely in the negative direction gives positive distance and negative displacement without any turnaround.",
+          "evidence": "By standard calculus, distance = ∫|v(t)| dt and displacement = ∫v(t) dt. For v(t) = −1 on [0, 1], distance is 1 and displacement is −1. Replace the sentence with: “Distance exceeds the magnitude of displacement when the particle travels in both directions.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — table, v ≤ 0 throughout",
+          "issue": "The cell incorrectly states “distance = displacement.” It should state “distance = −displacement = |displacement|.”",
+          "evidence": "By standard calculus, when v ≤ 0, |v| = −v, so ∫|v(t)| dt = −∫v(t) dt. Equality of distance and signed displacement occurs here only when both are zero."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: CED excerpt — High-risk authoring and review boundaries",
+          "issue": "The supplied source incorrectly labels Topic 7.5, Euler’s Method, as BC-only. Euler’s method is included in AP Calculus AB; Topic 7.9, Logistic Models, is BC-only. This source error does not affect the draft’s motion calculations.",
+          "evidence": "The official AP Calculus AB/BC topic framework includes Topic 7.5 in AB. Correct the source’s exclusion statement rather than propagating it into future AB materials."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

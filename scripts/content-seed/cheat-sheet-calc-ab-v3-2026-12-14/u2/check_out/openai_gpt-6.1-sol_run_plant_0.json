@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The Mean Value Theorem also requires differentiability on (a, b). Continuity alone does not guarantee the stated conclusion.",
+          "evidence": "Judged as standard calculus: f(x) = |x| is continuous on [−1, 1] and has average rate 0, but its derivative is never 0. Revise to require continuity on [a, b] and differentiability on (a, b), with a < b."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source overstates the accuracy advantage of symmetric intervals and incorrectly equates symmetry with merely having one point on each side. The draft appropriately hedges the accuracy claim with “generally”; no draft defect is assigned.",
+          "evidence": "The source says, “Symmetric intervals (one point on each side) give a better local estimate.” Symmetric inputs must be equally distant from the target, and greater accuracy is not guaranteed for every function and choice of points."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

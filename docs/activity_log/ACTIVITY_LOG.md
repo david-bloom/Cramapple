@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-14: Cheat Sheet v3 tools generalized to any subject; all 81 published AP Calculus AB topics drafted and two-family checked (drafts only, nothing written to Development or Production). Units 6-8 sources are placeholders. Summary: `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md`.
 - 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
 - 2026-12-14: Coaching switched on in Production for all subjects and question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). Three Physics subjects wait on code PR #705. Nothing shows to students until the Lovable app draft is published. Smoke test: no coaching text delivered (6 of 8 replays fail the quote post-check; tight model time budget).
 - 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
@@ -382,6 +383,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-14 — Cheat Sheet v3: tools generalized, AP Calculus AB drafted (drafts only; no approval needed)
+
+David asked to generalize the v3 tooling and draft Calculus AB while he reviews Chemistry. New `scripts/content-seed/cheat-sheet-v3-tools/` works for any subject (subject from the snapshot; per-subject CED excerpt; read-only snapshot fetch with per-row md5; validator fails ASCII primes in maths subjects and fixes the Chemistry copy's sign bug and `f(4)`-as-label bug; checker plant report and dry run). Production read only: one SELECT on `pcntajvbdfqhbeewmdry` (ref confirmed with `--debug`). Nine subagents drafted the 81 AB topics; both checker models caught all 36 plants; a parent gpt-6.1-sol pass over the final text found 3 more defects (4.5, 4.6, 6.14), fixed and rechecked clean by both models. Gateway about $13. Found: Units 6-8 (30 topics) have placeholder worked examples and boilerplate Links in Production; lost primes in 5.6 and 5.7 `practice_bridge`; fact-pack BC-only list incomplete (6.11, 7.5, 7.9). Nothing applied, rendered or human-read. Decisions for David in the summary.
 
 ## 2026-12-14 — Coaching switched on in Production (`APPROVAL-0293`)
 

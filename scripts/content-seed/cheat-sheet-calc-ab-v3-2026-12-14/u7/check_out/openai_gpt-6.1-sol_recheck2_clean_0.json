@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The identification A = y₀ requires the initial condition to be given at t = 0. That condition is missing.",
+          "evidence": "By standard calculus, y(t₀) = y₀ in y = Ae^(kt) gives A = y₀e^(−kt₀), not generally A = y₀. Write: 'For y(0) = y₀, A is the initial amount y₀.' More generally, use y = y₀e^(k(t−t₀)). This is a calculus-based correction, not a contradiction of the topic source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
