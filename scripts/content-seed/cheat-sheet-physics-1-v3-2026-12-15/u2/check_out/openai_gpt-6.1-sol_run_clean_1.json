@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Being connected does not by itself give two blocks the same acceleration. State that these blocks move together with a shared acceleration before using that constraint.",
+          "evidence": "The draft introduces only 'Two connected blocks' and then asserts 'The shared acceleration links the equations.' The worked-example source explicitly specifies that the blocks 'accelerate together'; the what_to_understand field more generally says constraints can connect accelerations. Connected blocks can have different acceleration directions or, with some pulley arrangements, different acceleration magnitudes."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numbered response does not correspond to the numbered steps. Either revise the steps for this conceptual equation-checking task or make the response explicitly carry out those steps.",
+          "evidence": "Step 1 requires drawing a free-body diagram, but response (1) only selects an object or system. Step 2 requires choosing axes and summing force components, but response (2) only identifies which forces belong in each force list. Response (3) does correctly match the selected mass to the force list."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Apparent weight does not necessarily differ from mg whenever the system accelerates. Qualify this using the vertically accelerating elevator situation, or say that apparent weight can differ from mg.",
+          "evidence": "An object accelerating horizontally on a level surface can have N = mg. For an elevator with upward positive and only gravity and the normal force acting vertically, N - mg = ma_y; the difference depends on vertical acceleration, not merely on having any acceleration."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.6 REFERENCE entries: vocabulary: Apparent weight; CED excerpt 2.6",
+          "issue": "Correct the source's own overgeneralization about acceleration and apparent weight.",
+          "evidence": "The reference entry says the normal-force magnitude 'differs from the gravitational force when the system is accelerating,' and the CED excerpt repeats this without a directional condition. Horizontal acceleration with N = mg is a counterexample. The source what_to_understand field's accelerating-elevator context provides the appropriate restricted setting."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Specify a circular orbit before applying the circular-motion equation with gravity as the inward force.",
+          "evidence": "The draft refers generally to 'an orbiting object' while linking Gm₁m₂/r² to the circular-motion equation from 2.9. In an elliptical orbit, the central body's direction is generally not the local inward normal to the trajectory, so one cannot generally set GMm/r² = mv²/r using the orbital separation as r. This is a standard-physics scope correction to the added link, not a requirement to teach elliptical-orbit laws."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

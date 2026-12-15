@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "An ideal fluid must be both incompressible and nonviscous. Allowing viscosity contradicts the ideal-fluid definition.",
+          "evidence": "Draft: “Ideal fluid: incompressible; viscosity may be present.” Source core_idea and CED 8.1 explicitly require incompressibility and no viscosity. Replace with “Ideal fluid: incompressible and nonviscous.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Absolute row, Force on area A",
+          "issue": "The absolute-pressure force must be pressure multiplied by area, not divided by area.",
+          "evidence": "The table gives “(P₀ + ρgh)/A.” Since P = F⊥/A, the correct entry is “(P₀ + ρgh)A,” as correctly stated in SCORE step 3 and the Full-credit answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The density in the buoyant-force formula is the fluid’s density, not the object’s density.",
+          "evidence": "Draft: “F_b = ρVg ... (ρ of the object, V the displaced volume).” Source core_idea specifies ρ_fluid V_displaced g. The draft’s mechanism table and worked answer correctly use the fluid’s density, creating an internal contradiction."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Net force row",
+          "issue": "Being instantaneously at rest does not imply zero net force. Use “in equilibrium” rather than “at rest.”",
+          "evidence": "Draft: “ΣF = 0 at rest.” By standard Newtonian mechanics, an object can have zero instantaneous velocity and nonzero acceleration. SCORE step 3 correctly uses “ΣF = 0 in equilibrium.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Not a force balance” creates a misleading exclusion: Newton’s laws still apply to moving fluids, and pressure differences exert forces that can accelerate fluid. Describe the conservation-law approach without excluding force analysis.",
+          "evidence": "Draft: “conservation of mass flow and of energy, not a force balance, relate speed, pressure and height.” CED 8.3 applies Newton’s laws to fluid particles, and CED 8.4 states that a pressure difference causes flow. A suitable replacement is: “8.4 uses conservation of mass and mechanical energy to relate flow speed, pressure and height.” This correction also follows standard physics."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

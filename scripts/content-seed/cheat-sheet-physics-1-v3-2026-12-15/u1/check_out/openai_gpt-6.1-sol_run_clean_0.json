@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The procedure incorrectly generalizes distance and displacement rules to all scalars and vectors named in step 2. Adding leg lengths does not calculate speed, and final minus initial position gives displacement, not velocity or acceleration.",
+          "evidence": "The draft says, “Add leg lengths for a scalar; give a vector as a signed value, final minus initial.” Restrict this to distance and displacement. Other quantities need their own definitions; only the signed-component convention generalizes to all one-dimensional vectors."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, first bullet",
+          "issue": "“An average” is too broad. Endpoint states and elapsed time determine average velocity and average acceleration, but not every average.",
+          "evidence": "SOURCE 1.2 limits the endpoint rule to averages of velocity and acceleration. Average speed, for example, requires total distance traveled and can depend on the intervening path. Replace “An average” with “Average velocity or average acceleration.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps, step 3; SCORE full credit, part 3",
+          "issue": "A finite, very small interval generally gives an approximation to an instantaneous value, not its exact definition or a guarantee of equality.",
+          "evidence": "The source reference says the small-interval average is “very close to” the instantaneous value; the CED defines the instantaneous value through the limiting process. Use “approximately” for a finite small interval and describe the exact value as what the average approaches as the interval shrinks toward the instant."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, last row; SCORE steps, step 3; SCORE full credit, part 3",
+          "issue": "Constant velocity is sufficient, but not necessary, for an interval's average velocity to equal the velocity at a particular instant. The repeated “only if” condition is false.",
+          "evidence": "As a standard-physics consequence of constant-acceleration kinematics, average velocity equals instantaneous velocity at the interval's midpoint even when acceleration is nonzero. Thus the given car can have an instantaneous velocity of 5 m/s at t = 3 s without moving at constant velocity throughout. Say the endpoint data alone do not establish the instantaneous value; constant velocity would guarantee equality."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link incorrectly identifies graph areas as representations of the same average-velocity and average-acceleration ratios.",
+          "evidence": "Those ratios correspond to secant slopes. According to SOURCE 1.3 and the CED, area under velocity gives displacement, while area under acceleration gives change in velocity—not the averages themselves. State the slope relationships separately from the area relationships."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numbered full-credit parts do not follow the numbered procedure. Step 2 calls for listing knowns and the unknown and selecting an equation, while substitution is assigned to step 3; the worked answer performs its substitutions in part 2 and uses part 3 only for checking.",
+          "evidence": "The arithmetic and equations are correct. To meet the requested correspondence, put the constant-acceleration check in part 1, the knowns/unknowns and equation selection in part 2, and substitution plus the independent check in part 3."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps, step 1; SOURCE 1.3 answer_move and practice_bridge",
+          "issue": "Clarify that switching to graphs for nonuniform acceleration does not mean quantitative slope or area calculations are required. The source fields use the same potentially ambiguous instruction.",
+          "evidence": "The exact CED boundary is: “AP Physics 1 does not expect students to quantitatively analyze nonuniform acceleration. However, students will be expected to be able to qualitatively analyze, sketch appropriate graphs of, and discuss situations in which acceleration is nonuniform.” Consider saying “use qualitative graphical reasoning” rather than simply “use graph slopes and areas.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The kinetic-friction example needs a stationary-surface condition. Kinetic friction does not always oppose an object's displacement in the chosen frame.",
+          "evidence": "The 180° row gives “kinetic friction on a sliding object” without qualification. A moving conveyor belt can exert kinetic friction along an object's displacement and do positive work. Use “kinetic friction on an object sliding across a stationary surface.” This is a standard-physics qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The formula W = τΔθ requires constant torque.",
+          "evidence": "The link presents W = τΔθ without that condition. Specify constant torque; for torque that varies with angular position, use signed area under the torque-versus-angular-position graph. This is a standard-physics condition on the added rotational connection."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The near-surface expression approximates a change in the general gravitational potential energy, not the absolute value given by the displayed general formula.",
+          "evidence": "“ΔU_g = mgΔy approximates U_g = −Gm₁m₂/r” compares a change with a value. Write “Near a planet's surface, changes calculated from U_g = −Gm₁m₂/r are approximately ΔU_g = mgΔy when g is effectively constant.” The source core_idea uses similarly loose wording; the CED describes a near-surface approximation."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that mgΔy no longer applies to satellites is too absolute.",
+          "evidence": "The approximation depends on whether the gravitational field varies appreciably over the height change, not on whether the object is a satellite. For a sufficiently small radial change, ΔU_g ≈ mgΔy remains usable with the local g. Say that the general formula is needed when changes in distance make the constant-g approximation unsuitable. This qualification follows from standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea / LINK",
+          "issue": "The general gravitational potential-energy formula omits its mass-distribution condition.",
+          "evidence": "The reference entry and CED specify “two spherical masses.” State that U_g = −Gm₁m₂/r applies to point masses or nonoverlapping spherically symmetric masses, with r their center-to-center separation; it is not a general formula for arbitrary extended mass distributions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE steps",
+          "issue": "The source calls ½k(Δx)² a change in spring potential energy without specifying an initially undeformed spring.",
+          "evidence": "With Δx denoting deformation from natural length, this is U_s relative to the natural-length zero. Between arbitrary initial and final deformations, ΔU_s = ½k[(Δx_f)² − (Δx_i)²]. The draft correctly labels its worked result U_s rather than ΔU_s."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

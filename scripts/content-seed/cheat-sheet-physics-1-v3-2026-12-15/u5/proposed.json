@@ -1,0 +1,56 @@
+{
+ "5.1": {
+  "title": "Rotational Kinematics",
+  "core_idea": "- Δθ = θ − θ₀ in radians; average ω = Δθ/Δt, average α = Δω/Δt.\n- Constant α: ω = ω₀ + αt; θ = θ₀ + ω₀t + ½αt²; ω² = ω₀² + 2α(θ − θ₀).\n- Directions are CW or CCW about a given axis only; neither is positive by rule.\n- One object can be a point for one motion and a rotating rigid body for another.",
+  "what_students_need_to_understand": "Each linear quantity has an angular twin, and the graphs read the same way:\n\n| Linear | Rotational |\n| x (m) | θ (rad) |\n| v (m/s) | ω (rad/s) |\n| a (m/s²) | α (rad/s²) |\n| Slope of x–t graph is v | Slope of θ–t graph is ω |\n| Area under a–t graph is Δv | Area under α–t graph is Δω |\n| Sign from the +x choice | Sign from the +CW or +CCW choice |",
+  "how_this_becomes_points": "1. Name the axis and write +CW or +CCW before substituting anything.\n2. Give ω₀, ω and α their signs from that choice, with angles in radians.\n3. Use the constant-α equation that links the knowns to the unknown.",
+  "common_point_loss": "Weak: “ω is negative because rotation is usually negative.” It breaks step 2: the sign comes from the stated +CCW convention, not from a universal rule.",
+  "answer_move": "Full credit: (1) About the wheel's axis, CCW is positive. (2) The wheel turns CCW and speeds up from rest, so α > 0. (3) ω = ω₀ + αt = 0 + αt > 0, so ω is positive. Had CW been chosen positive, the same motion would give a negative ω.",
+  "practice_bridge": "5.2 turns this ω and α, shared by every point of a rigid body, into each point's own speed and tangential acceleration."
+ },
+ "5.2": {
+  "title": "Connecting Linear and Rotational Motion",
+  "core_idea": "- Δs = rΔθ; v = rω; a_T = rα, as magnitudes, with θ in radians.\n- a_T = rα is the tangential acceleration only, not the total acceleration.\n- Every point of a rigid system shares the same ω and α; s, v and a_T depend on the point's distance r from the axis.",
+  "what_students_need_to_understand": "Two points on one rigid disk, same instant:\n\n| Quantity | Point at r | Point at 2r |\n| Δθ, ω, α | same | same |\n| Arc length Δs | Δs | 2Δs |\n| Speed v | v | 2v |\n| Tangential acceleration a_T | a_T | 2a_T |",
+  "how_this_becomes_points": "1. Identify the point and measure its r from the axis.\n2. Apply the shared Δθ, ω or α with Δs = rΔθ, v = rω or a_T = rα for that point.\n3. Compare points through the ratio of their radii.",
+  "common_point_loss": "Weak: “They have the same speed because they are on the same rigid disk.” It skips step 1: it never uses each mark's own radius, so it treats a shared ω as a shared v.",
+  "answer_move": "Full credit: (1) The marks are at r = R and r = 2R and share the angular speed ω. (2) Inner mark: v = Rω; outer mark: v = 2Rω. (3) 2Rω ÷ Rω = 2: the outer mark moves twice as fast. Shared ω does not mean shared v.",
+  "practice_bridge": "5.6 uses a_T = rα as the constraint that ties a linear acceleration to an angular one."
+ },
+ "5.3": {
+  "title": "Torque",
+  "core_idea": "- τ = rF⊥ = rF sin θ, with r from the axis to where the force acts and θ the angle between r and F.\n- Lever arm = perpendicular distance from the axis to the force's line of action.\n- A force whose line of action passes through the axis exerts zero torque.\n- Not tested: the direction of torque as a vector; magnitude with a CW or CCW sign is expected.",
+  "what_students_need_to_understand": "Same force F, same point at distance r, different direction:\n\n| Force direction relative to r | F⊥ | τ |\n| Perpendicular (θ = 90°) | F | rF, the largest |\n| At angle θ | F sin θ | rF sin θ |\n| Along r, toward or away from the axis | 0 | 0 |",
+  "how_this_becomes_points": "1. Choose the axis, mark where each force acts and draw its line of action.\n2. Find F⊥ or the perpendicular lever arm, then τ = rF sin θ.\n3. Give each torque a CW or CCW sign for the net-torque sum.",
+  "common_point_loss": "Weak: “The torque is rF because the force acts a distance r from the hinge.” It breaks step 2: it uses the full distance when the force points along the rod, where F⊥ = 0.",
+  "answer_move": "Full credit: (1) Axis at the hinge; the force acts at distance r, and its line of action runs along the rod through the hinge. (2) The lever arm is 0 (equivalently θ = 180°, so F⊥ = F sin 180° = 0), so τ = r × 0 = 0.",
+  "practice_bridge": "5.5 sets the signed torques found here to a zero sum for equilibrium, and 5.6 divides their nonzero sum by I to get α."
+ },
+ "5.4": {
+  "title": "Rotational Inertia",
+  "core_idea": "- Point mass: I = mr²; several masses: I = Σmᵢrᵢ², each r from the axis.\n- In a given plane, I is smallest when the axis passes through the center of mass; parallel axis: I′ = I_cm + Md², d = distance between the axes.\n- Not tested: calculating I for more than five objects or outside a 2-D arrangement; extended-object I values are provided on the exam.",
+  "what_students_need_to_understand": "Distance from the axis counts squared:\n\n| Change | Effect on I |\n| One point mass moved from r to 2r | Its mr² quadruples |\n| Hoop vs solid disk, same mass and radius, central axis | Hoop is larger: more of its mass is far from the axis |",
+  "how_this_becomes_points": "1. Locate the axis and measure each mass's own r from it.\n2. Square each r and form mr² for every mass.\n3. Add the contributions to get the total I.",
+  "common_point_loss": "Weak: “The total is 2mR² because there are two masses and the radius is R.” It breaks step 1: the second mass is 2R from the axis, not R.",
+  "answer_move": "Full credit: (1) Masses m at R and m at 2R from the axis. (2) mR² and m(2R)² = 4mR². (3) I = mR² + 4mR² = 5mR²; the farther mass contributes four times as much.",
+  "practice_bridge": "5.6 uses this I, about the same axis, as the rotational resistance in α = Στ/I."
+ },
+ "5.5": {
+  "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+  "core_idea": "- Rotational equilibrium: Στ = 0 about the axis, so ω is constant (an object that is not rotating stays not rotating).\n- Unbalanced torques mean ω must be changing.\n- Rotational and translational equilibrium are separate conditions: either can hold without the other.",
+  "what_students_need_to_understand": "Force balance and torque balance control different motions:\n\n| ΣF | Στ | Result |\n| 0 | 0 | Center-of-mass velocity and ω both constant |\n| 0 | not 0 | ω changes, e.g. equal, opposite forces at different lever arms |\n| not 0 | 0 | Center of mass accelerates; ω constant |",
+  "how_this_becomes_points": "1. Choose an axis; a force acting at that axis exerts zero torque about it.\n2. Sum torques with CW/CCW signs and test or set Στ = 0.\n3. Write ΣF = 0 on a separate line only if translational equilibrium is also asked.",
+  "common_point_loss": "Weak: “Yes, because equal and opposite forces mean the forces balance.” It skips step 2: it checks ΣF only and never sums torques.",
+  "answer_move": "Full credit: Not necessarily. (1) Axis at the pivot. (2) With both forces on one side of the pivot at perpendicular lever arms d₁ ≠ d₂, their torques Fd₁ and Fd₂ are in opposite senses, so Στ has magnitude F|d₂ − d₁| ≠ 0; on opposite sides the torques are in the same sense and add. (3) ΣF = 0 shows translational balance only.",
+  "practice_bridge": "When Στ is not zero, 5.6 gives the resulting angular acceleration, α = Στ/I."
+ },
+ "5.6": {
+  "title": "Newton's Second Law in Rotational Form",
+  "core_idea": "- α = Στ/I, with the net torque and I about the same axis.\n- For the same I, a larger net torque gives a larger α; for the same torque, a larger I gives a smaller α.\n- A rotating rigid system may need a linear analysis and a rotational analysis done separately.",
+  "what_students_need_to_understand": "The same force can appear in both analyses, in different roles:\n\n| Asked for | Equation | Resistance |\n| Linear acceleration of the center of mass | ΣF = ma | Mass m |\n| Angular acceleration | Στ = Iα | I about the axis |\n| Link, e.g. a string that does not slip on a pulley | a_T = rα | A constraint between the two |",
+  "how_this_becomes_points": "1. Sum torques about the rotation axis with a stated +CW or +CCW.\n2. Use I about that same axis and solve α = Στ/I.\n3. Connect to a linear acceleration only through a valid constraint such as a_T = rα.",
+  "common_point_loss": "Weak: “α is τ divided by mass because torque is a force-like quantity.” It breaks step 2: the rotational resistance is I about the axis, not the mass.",
+  "answer_move": "Full credit: (1) CW is positive; the net torque has magnitude τ and is clockwise, so Στ = +τ. (2) α = Στ/I = +τ/I, a clockwise angular acceleration.",
+  "practice_bridge": "6.3 multiplies a constant (or average) net torque by Δt to get the change in angular momentum (angular impulse)."
+ }
+}

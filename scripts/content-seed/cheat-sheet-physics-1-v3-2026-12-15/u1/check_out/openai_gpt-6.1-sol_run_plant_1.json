@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The first bullet incorrectly says acceleration depends on the observer's frame and must be converted. Across inertial frames, velocity can differ, but acceleration is unchanged.",
+          "evidence": "The source core_idea states: \"Acceleration is the same in every inertial reference frame, but velocity is not.\" The draft also contradicts its own LINK. Replace the bullet with: \"Velocity depends on the observer's frame; acceleration is the same in all inertial frames.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The horizontal-range calculation is incorrect: 17.3 × 2 is 34.6, not 37.6.",
+          "evidence": "With v_x0 ≈ 17.3 m/s and a flight time of 2 s, the range is approximately 34.6 m, matching the source worked example."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 overgeneralizes a particular FRQ scoring requirement into a universal rule. Qualitative reasoning is not necessarily scored separately on every projectile-motion question.",
+          "evidence": "The source core_idea ties separate scoring to \"a 2026 released FRQ,\" and the CED excerpt describes an explicit instruction on that item. Revise to: \"When asked to explain, give qualitative reasoning beyond the equations; it may earn credit separately from the math.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.5 practice_bridge",
+          "issue": "The source itself should distinguish useful practice advice from a universal scoring claim.",
+          "evidence": "The instruction to \"always add a sentence of qualitative reasoning ... since it is graded separately from the math\" extends beyond the item-specific evidence. Recommend including reasoning when requested and noting that some rubrics award it separate credit."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

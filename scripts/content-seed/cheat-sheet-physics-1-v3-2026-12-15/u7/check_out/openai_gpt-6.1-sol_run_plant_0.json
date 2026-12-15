@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The pendulum row incorrectly extends the proportional restoring-torque relationship to any angle. It applies approximately for small angular displacement.",
+          "evidence": "The draft says “Pendulum, any angle | restoring torque ∝ angular displacement.” Both what_to_understand and the CED specify small angular displacement. In standard physics, the restoring torque is −mgℓ sin θ, approximately −mgℓθ at small angles. Replace “any angle” with “small angle.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The pendulum’s dependence on g is inverted in the table.",
+          "evidence": "The draft lists T ∝ √ℓ and √g. The source and CED equation Tₚ = 2π√(ℓ/g) instead gives T ∝ √ℓ and 1/√g, with other variables fixed."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 incorrectly gives the same square-root scaling rule for numerator and denominator variables.",
+          "evidence": "“Find the factor change in the variable inside the root; T changes by the square root of that factor” works for m or ℓ, but not for k or g. As derived from the supplied equations, multiplying k or g by a factor r divides T by √r. Revise the step to find the factor change in the entire ratio inside the square root, then take its square root."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The equilibrium row gives both velocity and acceleration incorrectly: speed is maximum and acceleration is zero.",
+          "evidence": "The draft’s equilibrium row lists v = 0 and a = “maximum magnitude.” The source what_to_understand explicitly states that at equilibrium, acceleration is zero and speed is maximum. Replace the velocity cell with “maximum magnitude” and the acceleration cell with “0.” This also resolves the contradiction with the Full-credit answer and Link."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

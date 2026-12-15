@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; LINK",
+          "issue": "Torricelli’s formula is presented without its necessary conditions. An opening Δy below a fluid surface does not by itself guarantee v = √(2gΔy). State that the surface and outlet have equal pressures and that the surface speed is negligible, as for a large open reservoir draining through a small opening. In the free-fall comparison, specify falling from rest.",
+          "evidence": "Standard physics derived from Bernoulli gives v_exit² = v_surface² + 2(P_surface − P_exit)/ρ + 2gΔy. The stated result requires the first two terms to vanish or be negligible. Ideal fluid and completely filled pipes alone do not establish these conditions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.4 what_to_understand; CED EXCERPT 8.4",
+          "issue": "The supplied Torricelli summaries also omit these conditions. Add them to the supporting material so the formula is not taught as applying to every outlet below a fluid surface.",
+          "evidence": "The source says only that Torricelli’s result concerns fluid exiting from a height difference, and the excerpt lists v = √(2gΔy) without pressure or surface-speed conditions. This is an incompleteness in the supplied source summaries."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

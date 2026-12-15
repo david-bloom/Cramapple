@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link applies a_cm = rα to “a rolling object's acceleration” without stating the required no-slip condition. It should be limited to an object rolling without slipping; the constraint cannot be assumed for rolling while slipping.",
+          "evidence": "The draft's KNOW card and CED 6.5 list Δx_cm = rΔθ, v_cm = rω, and a_cm = rα specifically under rolling without slipping. CED 6.5 states that when slipping, center-of-mass motion and rotational motion cannot be directly related."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.5 answer_move",
+          "issue": "Read literally, the source's “only when that condition applies” restricts both v_cm = rω and K = ½mv_cm² + ½Iω² to rolling without slipping. The energy decomposition itself remains valid for a rigid body while it is slipping; only the no-slip constraint and the substitution between v_cm and ω require that condition. The draft correctly keeps both kinetic-energy terms.",
+          "evidence": "CED 6.1 gives a rigid system's total kinetic energy as translational kinetic energy of the center of mass plus rotational kinetic energy about the center of mass, without a no-slip condition. CED 6.5 separately withdraws the direct linear-angular relationships when slipping."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

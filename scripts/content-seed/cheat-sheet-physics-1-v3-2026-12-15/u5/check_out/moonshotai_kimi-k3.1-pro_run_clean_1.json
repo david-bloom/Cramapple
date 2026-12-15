@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / KNOW mechanism",
+          "issue": "The last mechanism-table row purely repeats the center-of-mass minimum already stated in core_idea, without adding an explanation or distinct application.",
+          "evidence": "core_idea says “I is smallest when the axis passes through the center of mass”; the mechanism row says “Axis through vs away from the center of mass | Smallest through it.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“An object at rest stays at rest” broadens rotational rest to overall rest, which is not guaranteed by Στ = 0. It should say that an object that was not rotating stays non-rotating.",
+          "evidence": "Source 5.5 core_idea specifically says “if the object was not rotating, it stays not rotating.” With ΣF ≠ 0 and Στ = 0—the draft’s own last table row—the center of mass accelerates, so an initially stationary object need not remain at rest."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The torque calculation treats distances from the pivot as perpendicular lever arms without stating the required geometry. Either define d₁ and d₂ as perpendicular lever arms or state that the bar is perpendicular to the vertical forces.",
+          "evidence": "CED 5.3 gives τ = rF⊥ = rF sinθ. If d₁ and d₂ are along-bar distances from the pivot, the torque magnitudes are Fd₁sinθ and Fd₂sinθ, not generally Fd₁ and Fd₂. For example, vertical forces applied along a vertical bar produce zero torques, so the stated magnitudes and nonzero-net-torque conclusion do not follow merely from the distances being different."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The angular-impulse statement omits the constant-torque or average-torque condition. It should give ΔL = τ_netΔt for constant net torque, or ΔL = τ_net,avgΔt in the general algebra-based form.",
+          "evidence": "This is an added standard-physics claim rather than a conflict with the 5.6 source: angular impulse equals ΔL, but multiplying one instantaneous or changing net torque by Δt does not generally give the change in angular momentum."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The inward-motion row reverses the angular-speed change. When I decreases at constant nonzero L, angular speed increases, not decreases.",
+          "evidence": "L = Iω implies ω = L/I. Both source what_to_understand and the worked example explicitly say that pulling mass inward increases angular speed."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The general conservation equation is incorrectly equated with the special common-angular-speed form. A multipart system need not have one angular speed, so its total angular momentum cannot always be written as Iω.",
+          "evidence": "Source steps specifies L_initial = L_final for the chosen system. Write that general equation first; use I₀ω₀ = Iω when the parts share an angular speed in each state, as in the platform example. Otherwise sum the parts' signed angular momenta about the same axis."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, v_cm and ω row",
+          "issue": "The no-slip relationship is inverted. Replace v_cm = ω/r with v_cm = rω.",
+          "evidence": "The source and CED give v_cm = rω. The draft's expression is also dimensionally inconsistent: ω/r does not have units of speed."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The acceleration constraint is presented for a rolling object without restricting it to rolling without slipping. That condition is required.",
+          "evidence": "The CED places a_cm = rα under rolling without slipping. Its slipping boundary states: \"The precise mathematical relationships between linear and angular quantities while a rigid body is rolling while slipping are beyond the scope of AP Physics 1 and 2, and students will not be expected to model those relationships quantitatively. However, students are expected to qualitatively explain the changes to linear and angular quantities while a rigid body is rolling while slipping.\" Add 'for rolling without slipping' to the Link."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.5 answer_move",
+          "issue": "The source's final 'only when that condition applies' appears to restrict both the rolling constraint and the kinetic-energy decomposition to no-slip motion. Only the rolling constraint requires no slipping. The draft appropriately avoids repeating this source problem.",
+          "evidence": "Standard rigid-body physics, also supported by CED 6.1: K = ½mv_cm² + ½I_cmω² applies whether or not the body slips. Revise source answer_move to attach the condition only to v_cm = rω."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, escape-speed bullet",
+          "issue": "The escape-speed formula is missing a factor of 2 inside the square root. Replace it with v_esc = √(2GM/r).",
+          "evidence": "Setting total mechanical energy to zero gives ½mv_esc² − GMm/r = 0, hence v_esc² = 2GM/r, consistent with the CED. The draft's √(GM/r) is instead the circular-orbit speed at radius r in this model."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "“Any speed or height found from that energy equation changes” is more absolute than warranted. Use “usually changes the calculated speed or height.”",
+          "evidence": "The source steps field explicitly says missing rotational kinetic energy “usually changes the final speed or height result.” In general, omitted rotational-energy terms can cancel between initial and final states when the rotational kinetic energy is unchanged. Including all relevant terms remains the correct rule."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The angular displacement in W = τΔθ must be in radians, not degrees. This also contradicts SCORE step 1.",
+          "evidence": "SOURCE 6.2, what_to_understand: “Angular displacement must be in radians when used in W = tau Delta theta.” Replace “with Δθ in degrees” with “with Δθ in radians.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The angular-impulse equations need torque conditions. Write ΔL = τ_net,avg Δt, or specify that τ_net is constant when using ΔL = τ_net Δt. Likewise, torque-time graph area equals ΔL only when the plotted torque is the net torque; an individual torque's area gives its contribution to the angular impulse.",
+          "evidence": "These are standard algebra-based physics qualifications. SOURCE 6.3 describes angular impulse as torque-time graph area, while the CED identifies net torque with the rate of change of angular momentum. The draft's unqualified τΔt rule could lead students to multiply an arbitrary instantaneous torque by the entire interval or equate one torque's impulse with the total change in angular momentum."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "Changing the reference point can change angular momentum, but does not necessarily do so. Replace “A different L” with “L may differ,” and replace “a different point would give a different d and a different L” with “a different point can give a different d and hence a different L.”",
+          "evidence": "SOURCE 6.3, what_to_understand, says the same object “can have different angular momentum values about different points.” As a standard-physics counterexample, shifting the reference point parallel to a straight-line trajectory preserves the perpendicular distance and the angular momentum about that point."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source check: CED excerpt, 6.3 angular-impulse equation",
+          "issue": "The supplied CED excerpt also writes angular impulse = τΔt without explicitly stating the constant-torque or average-torque qualification. Clarify that shorthand in the source material.",
+          "evidence": "For varying torque, angular impulse is the signed torque-time graph area; it equals τ_avg Δt. For the system's total ΔL, use the net torque."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

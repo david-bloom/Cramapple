@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The general conservation equation is incorrectly equated with I₀ω₀ = Iω. A system can contain parts rotating at different angular speeds, so its total angular momentum need not have a single Iω form.",
+          "evidence": "The source steps require L_initial = L_final for the chosen system. Write that general equation first, using signed sums of the parts’ angular momenta when necessary; reduce it to I₀ω₀ = Iω when the parts share a common angular speed at each endpoint, as in the worked platform example. This restriction is standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link applies a_cm = rα to a rolling object without requiring rolling without slipping. That constraint does not generally hold during slipping.",
+          "evidence": "The CED introduces a_cm = rα specifically under “Rolling without slipping.” Change the link to say “for an object rolling without slipping.” The exact slipping boundary is: “The precise mathematical relationships between linear and angular quantities while a rigid body is rolling while slipping are beyond the scope of AP Physics 1 and 2, and students will not be expected to model those relationships quantitatively. However, students are expected to qualitatively explain the changes to linear and angular quantities while a rigid body is rolling while slipping.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.5 answer_move",
+          "issue": "The source incorrectly makes both the rolling constraint and the kinetic-energy decomposition conditional on rolling without slipping. The draft correctly avoids that restriction on the energy formula.",
+          "evidence": "The source says to use “v_cm = r omega and K = 1/2 mv_cm^2 + 1/2 I omega^2 only when that condition applies.” For a rigid body, the kinetic-energy decomposition remains valid during slipping, with I measured about the center of mass; only v_cm = rω requires rolling without slipping. This is standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

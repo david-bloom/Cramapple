@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The claim that omitting rotational kinetic energy changes “any speed or height” is too absolute. Missing rotational terms usually changes the result, but terms can cancel between initial and final states.",
+          "evidence": "SOURCE 6.1 steps says missing K_rot “usually changes the final speed or height result.” Replace “any speed or height found from that energy equation changes” with “the calculated final speed or height will generally be incorrect.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The unqualified equation τΔt = ΔL needs net torque and a constant-torque or average-torque condition. A single torque's angular impulse does not necessarily equal the total change in angular momentum when other external torques act.",
+          "evidence": "Use “For constant net external torque, τ_net Δt = ΔL; otherwise use the signed area under the net-external-torque-versus-time graph.” Equivalently, use average net external torque over the interval. These conditions are standard physics; the CED also identifies net torque as the rate of change of angular momentum."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "Changing the reference point does not necessarily change angular momentum. Both “Same object, another point → A different L” and “a different point would give a different d and a different L” overstate the dependence.",
+          "evidence": "SOURCE 6.3 says the same object “can have different angular momentum values about different points.” For straight-line motion, distinct reference points on the same side of the trajectory can have the same perpendicular distance and the same angular momentum. Replace “a different” with “potentially a different,” or state that changing the perpendicular distance changes the magnitude."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion is substantively accurate, but the requested verbatim CED scope would be clearer than a quoted fragment followed by a paraphrase.",
+          "evidence": "The complete boundary statement is: “While AP Physics 1 expects that students can mathematically manipulate the magnitude of angular momentum using one-dimensional vector conventions, the direction of angular momentum and angular impulse is beyond the scope of the course.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The worked answer correctly covers steps 1 and 2, but does not demonstrate step 3. Since this example asks only for angular momentum, an angular-impulse calculation is unnecessary.",
+          "evidence": "Keep step 3 explicitly conditional, as it already is, and clarify that it is not needed in this example; alternatively, add a separate change-in-angular-momentum example if every worked unit must demonstrate all three steps."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

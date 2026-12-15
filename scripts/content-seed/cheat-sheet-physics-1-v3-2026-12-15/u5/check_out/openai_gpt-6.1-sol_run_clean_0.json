@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Part (1) states the positive direction but does not explicitly name the axis, as step 1 requests.",
+          "evidence": "Step 1 says, “Name the axis and write +CW or +CCW.” The worked answer gives only “CCW is positive.” For closer alignment, write “About the wheel’s central axis, CCW is positive.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE full credit",
+          "issue": "The draft calls v a speed but does not distinguish angular-speed magnitude from the signed angular velocity established in 5.1. With signed ω, speed is r|ω|, not rω.",
+          "evidence": "Topic 5.1 explicitly allows negative ω. Here the table labels v “Speed,” and the worked answer uses v = Rω and v = 2Rω without specifying that ω is an angular-speed magnitude. A negative ω would therefore produce a negative speed. State that ω denotes angular-speed magnitude in the speed formulas and example, or use v = r|ω| for speed. The source uses the same shorthand, but its worked-example question explicitly identifies ω as angular speed; that qualification should be retained. This distinction follows from standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The sine argument is incorrect for the source example’s force directed toward the hinge.",
+          "evidence": "The core card defines θ as the angle between r, directed from the axis to the application point, and F. The source example specifies that F points along the rod toward the hinge, so θ = 180°, not 0°. Replace “F⊥ = F sin 0° = 0” with “F⊥ = F sin 180° = 0,” or simply “F⊥ = 0.” The zero-torque conclusion remains correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The first table row incorrectly sets static friction equal to its maximum when the needed friction is below that maximum.",
+          "evidence": "The source says static friction adjusts to the needed value. Replace the result with: “No slipping; friction equals the needed value, less than μₛF_N.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Doubling displacement doubles the spring-force magnitude; it does not quadruple it.",
+          "evidence": "Hooke’s law gives |F_s| = k|Δx|. Thus k|2Δx| = 2k|Δx|. This table entry is a derived physics claim and is incorrect."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The minimum speed at the top of the loop is √(gr), not √(2gr), when gravity alone supplies the inward force.",
+          "evidence": "With F_N = 0, mg = mv²/r gives v = √(gr), matching the source reference entry “Minimum speed at top of a vertical loop.” Replace √(2gr) with √(gr)."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
