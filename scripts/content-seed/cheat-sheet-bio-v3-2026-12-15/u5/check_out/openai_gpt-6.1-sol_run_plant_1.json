@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The answer counts parental offspring as recombinants and therefore gives the wrong recombination frequency and map distance.",
+          "evidence": "With parental haplotypes AB and ab, AaBb and aabb are parental classes; Aabb and aaBb are recombinant classes. Recombination frequency = (90 + 80)/1,000 × 100 = 17%, giving an estimated distance of about 17 map units. The chi-square calculation, df, critical value and rejection decision are correct."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The recombination-frequency-to-map-distance rule needs a limitation.",
+          "evidence": "As standard genetics, 1% observed recombination approximates 1 map unit for relatively short intervals. Multiple crossovers cause observed recombination frequency to underestimate longer distances, and observed recombination frequency cannot exceed 50%. The unqualified rule could mislead students into treating any observed percentage as an accurate map distance."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The sex-linkage and organelle-inheritance rows present suggestive patterns as uniquely identifying models.",
+          "evidence": "Different male and female ratios can also result from sex-influenced expression or sex-specific survival. Exclusively maternal transmission can also reflect a maternal-effect gene rather than organelle DNA. These are standard-biology qualifications beyond the supplied sources. Label these patterns as supporting or suggesting the models, with other evidence needed to distinguish alternatives."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE weak",
+          "issue": "The instructions make chi-square mandatory whenever counts are provided and imply that omitting it necessarily invalidates an inheritance-model answer.",
+          "evidence": "Chi-square is in scope, but counts alone do not make a statistical test necessary for every task. The source instead directs students to choose a model from the evidence before calculating outcomes. Say to use chi-square when asked to test agreement with a specified expected distribution. In this worked example, the weak answer's substantive error is dismissing the pronounced parental-class excess as chance without support."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that plasticity rewrites the DNA sequence is false and contradicts both the source and the worked answer.",
+          "evidence": "Phenotypic plasticity describes different phenotypes produced by the same genotype under different environmental conditions; a DNA-sequence change is not required. The source explicitly identifies attributing plasticity to a sequence change as a common error. Replace the sentence with an explanation involving altered expression or development without a change in genotype."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table overstates what the comparisons establish, especially by treating a phenotype difference as direct evidence of changed gene expression.",
+          "evidence": "A controlled comparison of one genotype across environments can demonstrate plasticity, but phenotype measurements alone do not establish that gene expression changed. Likewise, a shared-environment comparison supports a genetic contribution when environmental history, replication and other relevant controls are adequate; a phenotype difference alone does not establish genetic causation. These qualifications are standard experimental biology beyond the supplied sources. Use 'supports an environmental effect/plasticity' and 'supports a genetic contribution,' and distinguish the observed phenotype from an inferred mechanism."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
