@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED EXCERPT, Unit 7 exclusion statements",
+          "issue": "The supplied source incorrectly labels Topics 7.5 and 7.9 BC-only. Euler’s method and logistic differential-equation models are included in AP Calculus AB. Correct the source’s repeated exclusion statements. This does not create a defect in this draft.",
+          "evidence": "The excerpt repeatedly states that “7.5 Euler’s Method” and “7.9 Logistic Models” are BC-only. The draft itself neither makes that claim nor excludes these topics."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The second row overstates what checking the initial condition proves. That check alone establishes only that the proposed function passes through the specified point, not that it solves the differential equation. Even after both checks, uniqueness is not established in general. Replace the conclusion with “the proposed function passes through (x₀, y₀).”",
+          "evidence": "The table maps “The proposed y at x₀ equals y₀” to “it is the solution through (x₀, y₀).” The supplied source explicitly distinguishes checking the equation from checking the initial condition."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The stated verification procedure omits comparing the derivative with the differential equation’s right-hand side after substitution. Merely differentiating a function and confirming its initial value does not verify a solution.",
+          "evidence": "The link says “differentiate it and confirm it passes through the given point.” Add “substitute into the differential equation and show both sides agree” before the initial-condition check."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, closed-interval row",
+          "issue": "The Candidates Test needs continuity on the closed interval; a closed interval alone is insufficient.",
+          "evidence": "The row says only “Closed interval.” State “Objective continuous on a closed interval,” then compare its values at all critical points and both endpoints. Without continuity, an absolute extremum can occur at a discontinuity or fail to exist."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, single-critical-point row",
+          "issue": "The local-to-absolute shortcut omits the requirement that the objective be continuous on an interval. Having only one critical point on an arbitrary domain is insufficient.",
+          "evidence": "As a standard-calculus counterexample, let f(x)=−x² on (−1,1) and f(x)=x on (2,3). Its only critical point is a local maximum at x=0, but that is not an absolute maximum. Revise the situation to “Objective continuous on an interval, with exactly one critical point.” The garden worked answer does satisfy these conditions and is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.11 what_to_understand and answer_move",
+          "issue": "The source's references to a second-derivative check as sufficient justification should distinguish local classification from global justification.",
+          "evidence": "The Second Derivative Test alone establishes a local extremum. An absolute-extremum conclusion needs an additional global argument or applicable shortcut, as the supplied CED explains. The draft's garden solution correctly supplies the single-critical-point argument."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.12",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea and SCORE steps",
+          "issue": "Make the chain-rule wording more precise for mixed products: attach dy/dx whenever y is differentiated, rather than implying that the entire derivative of every y-containing term has that factor.",
+          "evidence": "The draft's correct table gives d(xy)/dx = y + x·dy/dx; the first summand has no dy/dx factor. The table prevents a substantive error, but the wording could better match it."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.12 what_to_understand",
+          "issue": "The source incorrectly says the circle relation defines y as a function of x without qualification.",
+          "evidence": "As standard calculus, x²+y²=25 does not globally define a single-valued y-function. Its upper and lower branches define separate functions, and implicit differentiation applies locally where the relevant branch is differentiable. The draft appropriately avoids repeating the source's global-function claim."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

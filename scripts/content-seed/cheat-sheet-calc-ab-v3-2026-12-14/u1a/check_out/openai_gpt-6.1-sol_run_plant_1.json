@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The last table row incorrectly gives 0 when the numerator approaches a nonzero number and the denominator approaches 0.",
+          "evidence": "Standard calculus: these conditions do not determine a two-sided limit. For example, as x→0, 1/x has mismatched infinite one-sided behavior, while 1/x²→+∞. Replace 0 with 'The quotient property does not apply; analyze one-sided behavior.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (3) has an arithmetic error: the limit is 6, not 9.",
+          "evidence": "lim x→3 (x + 3) = 3 + 3 = 6, matching the source WORKED point-attaining answer. The factoring and cancellation in step (2) are correct."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that every derivative-definition calculation produces 0/0 and is finished by an algebraic rewrite is overgeneralized.",
+          "evidence": "Standard calculus beyond the supplied source: the difference quotient has the indeterminate form 0/0 when the function is continuous at the point, but not for every function at every point. Furthermore, an algebraic rewrite alone need not evaluate the limit; trigonometric derivatives can require special limits, and a derivative may fail to exist. Revise to: '2.2 uses limits of difference quotients; for continuous functions these have the form 0/0, and algebraic rewriting can help evaluate them.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

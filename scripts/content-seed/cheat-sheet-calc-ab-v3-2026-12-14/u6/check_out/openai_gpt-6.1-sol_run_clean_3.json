@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quadratic-denominator rule needs a numerator qualification. Completing the square does not necessarily turn the whole integrand into the displayed arctangent form.",
+          "evidence": "For example, ∫ x/(x² + 1) dx = (1/2) ln(x² + 1) + C, not an arctangent. For a general linear numerator, first separate a multiple of the denominator's derivative from the constant remainder; the latter gives the arctangent term. This is a standard-calculus qualification, not a fact supplied by the topic source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "“Power of polynomials → Expand, then basic rules” omits the restriction needed for finite polynomial expansion.",
+          "evidence": "Nonnegative integer powers can be expanded into polynomials, but expressions such as (x² + 1)^(-1) or (x² + 1)^(1/2) cannot generally be handled this way. Change the entry to products of polynomials or nonnegative integer powers of polynomials. This is a standard-calculus correction."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The displayed substitution is incomplete, but the explanation incorrectly says substitution fails merely because 3x² dx is not visibly a factor.",
+          "evidence": "With u = x³ + 1, dx/x = du/[3(u − 1)], so the integral becomes (1/3)∫ u/(u − 1) du, a valid substitution that can be completed. The actual error in the weak work is leaving x and dx unconverted, not choosing an impossible substitution. Say that division is simpler and that the displayed substitution has not been completed. This follows from standard calculus."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every integral in Units 7 and 8 ... starts with this classification” overgeneralizes symbolic-antidifferentiation strategy to all integration tasks.",
+          "evidence": "Area and volume problems may require setting up an integral and evaluating it numerically, without choosing an antidifferentiation technique. Replace “Every integral” with a qualified claim about integrals evaluated by finding antiderivatives. The source describes choosing an antidifferentiation procedure; it does not make this universal cross-unit claim."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

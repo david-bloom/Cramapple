@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The general volume rule is stated only with dx, without limiting it to slices indexed by x. For cross sections perpendicular to the y-axis, the thickness and integration variable must use dy.",
+          "evidence": "This is standard calculus, not a source-specific quotation: if k is the shape constant, x-slices give V = k∫s(x)² dx, whereas y-slices give V = k∫s(y)² dy. The worked x-based example is correct; the general rule should say “for x-slices” or include both orientations."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The radius cells equate a radius with the curve's coordinate without stating the necessary positive-side condition. A radius is a nonnegative distance, not generally a signed y-value or x-value.",
+          "evidence": "This is standard calculus: about the x-axis, R = |f(x)|, with R = f(x) when f(x) ≥ 0; about the y-axis, R = |x(y)|, with R = x(y) when x(y) ≥ 0. Squaring can hide the sign in the integrand, but the table's general definition of R is incorrect without the distance or sign condition. The worked √x example is unaffected."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

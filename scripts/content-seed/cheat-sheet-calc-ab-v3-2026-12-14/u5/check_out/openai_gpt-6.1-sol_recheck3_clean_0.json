@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The final row incorrectly makes the absence of endpoint comparisons sufficient to reject a derivative-sign argument. A sign argument covering the entire interval can justify an absolute extremum without evaluating endpoints.",
+          "evidence": "The row says “f′ sign change at c, endpoints never compared | no,” but the preceding global-sign row correctly says yes. The CED excerpt explicitly accepts f′ > 0 throughout (a, c) and f′ < 0 throughout (c, b) as justification for an absolute maximum. Revise the final row to say “Only a local sign change at c, with no endpoint comparison or other global argument.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

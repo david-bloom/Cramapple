@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The draft treats numerical table evidence as establishing an exact limit rather than suggesting or estimating it. A finite table alone cannot establish the behavior at all sufficiently nearby inputs.",
+          "evidence": "The table labels nearby sampled values as showing the limit, and the worked answer says, “The table says: as x → 2, f(x) → 4.” The source worked question says the table “suggests” this behavior, and the reference explicitly describes tables as estimating limits. Use “suggests” in the worked answer and “suggests the limit” in the table heading."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Clarify that the vertical-asymptote criterion requires a one-sided limit of +∞ or −∞, not merely unbounded behavior. The parenthetical “±∞” appears intended to express this, but the wording can be more precise.",
+          "evidence": "The row says, “At least one side unbounded (±∞).” The same imprecision appears in SOURCE 1.10, REFERENCE entries, “Discontinuity due to a vertical asymptote.” As a standard calculus distinction, an oscillating function can be unbounded near a point without tending to either infinity. Prefer “At least one one-sided limit is +∞ or −∞.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Checking only “special points” establishes continuity over an interval only when continuity everywhere else has already been justified. That condition is missing.",
+          "evidence": "The link says, “1.12 runs this check at every special point of an interval.” As a standard calculus requirement, continuity over an interval requires continuity at every point, with the appropriate one-sided condition at included endpoints. Revise to say that known continuity rules handle ordinary points and the checklist handles remaining special points."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

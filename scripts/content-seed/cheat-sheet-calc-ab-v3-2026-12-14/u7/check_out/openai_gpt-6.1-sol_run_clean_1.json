@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Verification note, not a defect: retain the explicit illustrative-example label. The added example is correct standard calculus, rather than an example supplied by the source.",
+          "evidence": "The solution is y = 2 − 2e^(−x). It passes through (0, 0), remains below 2, increases, and has slope approaching 0 as x increases. The table, equilibrium statement, and worked-step correspondence are also correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The general-solution procedure can lose constant solutions when dividing by h(y). Add a step to check h(y) = 0 separately and retain any resulting equilibrium solutions.",
+          "evidence": "The stated h(y) ≠ 0 condition correctly qualifies the division, but the subsequent recipe never addresses the excluded case. For example, separating dy/dx = y² gives y = −1/(x + C), which does not include the valid solution y = 0. This is a standard-calculus completeness issue, not a contradiction of the supplied source. The antiderivative table and the illustrative worked example are otherwise correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“An initial condition ... picks one curve” asserts uniqueness without the conditions needed to guarantee it. Qualify this as applying when the initial-value problem has a unique solution.",
+          "evidence": "As a standard-calculus counterexample, dy/dx = 3y^(2/3), y(0) = 0 has both y = 0 and y = x³ as solutions. The source says that an initial condition determines the constant in a general solution; it does not establish unconditional uniqueness. The draft’s particular worked example does have a unique solution, and its algebra and interval −√2 < x < √2 are correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

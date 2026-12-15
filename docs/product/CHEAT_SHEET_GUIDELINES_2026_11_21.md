@@ -50,7 +50,7 @@ Author in session, no hand-patching generated content. Two non-Claude checker fa
 - Planted controls must still match the text after fixes; the checker script asserts it, and a stale plant is repointed.
 - A source defect found in a published field or worked example is reported, not silently inherited and not edited in place.
 
-Tooling: `scripts/content-seed/cheat-sheet-chem-v3-tools/` (agent brief, validator, checker; the script is written for AP Chemistry's CED fact pack). Production writes only with explicit per-subject approval, an APPROVAL record, a Development rehearsal, per-row guards and an independent read-back. Rollback: save `current.json` first.
+Tooling: `scripts/content-seed/cheat-sheet-v3-tools/` (any subject, 2026-12-14: per-subject config and CED excerpt, read-only snapshot fetch, validator, two-family checker with a plant report, agent brief with per-subject notes). The Chemistry-only original is kept in `cheat-sheet-chem-v3-tools/` as the record of that run. Production writes only with explicit per-subject approval, an APPROVAL record, a Development rehearsal, per-row guards and an independent read-back. Rollback: save `current.json` first.
 
 ## 8. Reference clean-up that goes with this (shared pipeline, separate approval)
 Hide Reference entries that repeat a Know bullet (same job); demote basic vocabulary to a glossary; keep entries that carry what Know does not (LaTeX formulas, qualitative definitions the topic needs).
@@ -59,4 +59,4 @@ Hide Reference entries that repeat a Know bullet (same job); demote basic vocabu
 - The Cheat Sheet (formerly Deep Dive) opens as a modal from the question page (DECISION-0133) and also on the topic route. A render check covers both, at desktop and phone width.
 - App changes needed before any apply: one merged Score card with "Weak" and "Full credit" labels, and no recap when `quick_take` is null.
 - **Open:** where a hook that Production attaches to several topics should show; whether standard-chemistry facts beyond the published fields stay; whether short model answers are enough for conceptual topics; whether a unit-level roll-up sheet becomes a product (mock only).
-- State of the drafts: AP Chemistry, all 91 published topics, drafted and checked, not rendered, not human-read, not applied. See `scripts/content-seed/cheat-sheet-chem-v3-tools/UNITS_2_TO_9_SUMMARY.md` (decisions and source defects). Other subjects are untouched.
+- State of the drafts: AP Chemistry, all 91 published topics, drafted and checked, not rendered, not human-read, not applied. See `scripts/content-seed/cheat-sheet-chem-v3-tools/UNITS_2_TO_9_SUMMARY.md` (decisions and source defects). AP Calculus AB, all 81 published topics, drafted and checked on 2026-12-14, same status; Units 6 to 8 rest on labelled illustrative examples because their published worked examples are placeholders. See `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md`. Other subjects are untouched.

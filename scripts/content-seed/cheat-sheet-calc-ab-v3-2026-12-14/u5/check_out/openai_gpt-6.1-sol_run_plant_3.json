@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The maximum area is 200 square feet, not 300 square feet.",
+          "evidence": "A(10) = 40(10) − 2(10²) = 400 − 200 = 200, also confirmed by the stated dimensions 10 ft by 20 ft. The source worked answer correctly gives 200."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The closed-interval rule omits the continuity condition needed for the standard Candidates Test.",
+          "evidence": "As a standard-calculus condition, the objective must be continuous on the closed interval for comparison at all critical points and endpoints to guarantee absolute extrema. A closed interval alone is insufficient."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The single-critical-point shortcut needs an interval-domain condition; it is not valid on an arbitrary domain.",
+          "evidence": "The CED excerpt describes the only critical point 'on the interval.' For example, f(x) = −x² on (−1,1) and f(x) = 10+x on (2,3) has only one critical point, x=0, which is a local but not absolute maximum. State the shortcut for a continuous function on an interval with exactly one critical point. The garden application itself satisfies these conditions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "Saying every y-containing term gets a dy/dx factor overgeneralizes the chain rule for mixed terms. The factor belongs wherever y is differentiated, not necessarily to the whole term.",
+          "evidence": "The draft's own correct table gives d(xy)/dx = y + x·dy/dx: the first summand has no dy/dx factor. Replace the blanket wording with 'include dy/dx each time y is differentiated, and use product or quotient rules as needed.' This is a standard-calculus clarification."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.12 practice_bridge",
+          "issue": "The source's instruction to 'attach a dy/dx factor to every y-term before doing any algebra' should receive the same qualification for mixed terms.",
+          "evidence": "For xy, the product rule produces y + x·dy/dx, not a derivative with dy/dx multiplying the entire result. The source's answer_move is more precise: attach the factor 'wherever a y-expression was differentiated.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

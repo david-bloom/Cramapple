@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The antiderivative table has a sign error for (1/y²) dy.",
+          "evidence": "By standard calculus, ∫ y^(-2) dy = -y^(-1) + C = -1/y + C, not 1/y. Differentiating the listed 1/y gives -1/y²."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The domain statement \"for all real x\" is false for the particular solution.",
+          "evidence": "The algebra correctly gives y = 2/(2 - x²), but this expression is undefined at x = ±√2. Since the initial condition is at x = 0, the particular solution's maximal domain is -√2 < x < √2."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

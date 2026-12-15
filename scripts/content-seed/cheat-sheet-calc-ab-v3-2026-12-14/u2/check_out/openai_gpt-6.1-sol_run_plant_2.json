@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The instruction to give a calculator value to three decimal places is unconditional. An exact answer can earn full credit; calculator evaluation and three-decimal presentation are not required for every product-rule problem.",
+          "evidence": "The CED excerpt conditions its calculator-answer convention on calculator-permitted items requiring numeric evaluation, and also says correct unsimplified expressions earn full credit. Revise to: “Substitute and evaluate; if using a decimal approximation, report three digits after the decimal point.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; underlying SOURCE 2.8 core_idea and steps",
+          "issue": "The source overstates AP scoring as universally awarding separate structure and value points and requiring a purely symbolic structure line before any numerical substitution. Retaining visible product-rule work is sound advice, but the precise point allocation depends on the rubric, and a correctly substituted product-rule expression can demonstrate structure.",
+          "evidence": "SOURCE 2.8 says structure and value are “two separate points” and requires the structure “before any number.” The supplied CED excerpt repeats this overstatement. This is a source-level correction suggestion, not a draft defect for following the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit, step 3",
+          "issue": "The denominator is not squared, making the stated derivative value incorrect.",
+          "evidence": "The draft gives (6·3 − 2·1)/3 = 16/3. Since v(1) = 3, the denominator must be 3² = 9, so f′(1) = 16/9. This contradicts SCORE step 3 and the source worked answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

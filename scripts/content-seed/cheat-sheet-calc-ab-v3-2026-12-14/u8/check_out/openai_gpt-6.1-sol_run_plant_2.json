@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The semicircle area is simplified incorrectly. With diameter s, the area is πs²/8, not πs²/4.",
+          "evidence": "By standard geometry, (1/2)π(s/2)² = (1/2)πs²/4 = πs²/8. The Full-credit answer correctly uses πx/8, so the Know card also contradicts that worked answer. This formula is assessed as standard geometry, rather than as a claim supplied by the sources."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The integration instructions need an orientation condition. The stated dx formula and width-at-x steps apply to cross sections perpendicular to the x-axis; perpendicular-to-y-axis cross sections require widths expressed in y, y-bounds, and dy.",
+          "evidence": "The mechanism states 'V = constant × ∫ s² dx' without restricting the slice direction, and the steps likewise prescribe A(x). Standard cross-section calculus permits either orientation, as the 8.7 mechanism correctly explains. Add the x-axis condition or give both versions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "A region merely bordering the axis does not guarantee discs throughout the solid. The no-hole condition must hold at each relevant perpendicular slice.",
+          "evidence": "For example, the region x ≤ y ≤ x + 1 for 0 ≤ x ≤ 1 touches the x-axis at the origin, but rotation about the x-axis produces washers for x > 0. The source core_idea explicitly requires rotation 'without a hole.' Replace the condition with one requiring each perpendicular base-region slice to extend from the axis to its outer boundary."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The radius table treats signed coordinates as radii without a nonnegativity condition.",
+          "evidence": "By standard geometry, a radius is a nonnegative distance. About the x-axis, a boundary y = f(x) gives R(x) = |f(x)|, unless f(x) ≥ 0 is assumed. About the y-axis, a boundary x = g(y) similarly gives R(y) = |g(y)|. Squaring the signed coordinate still produces the correct area, but labeling a possibly negative coordinate as the radius is misleading."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

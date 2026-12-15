@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "The instruction to name the inverse trig function first is repeated for the same procedural purpose.",
+          "evidence": "KNOW: “Name the function first.” SCORE step 1: “Name the inverse trig function.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "Both cards give essentially the same two-part procedure: identify the outer structure, then check the factors or terms for additional rules.",
+          "evidence": "KNOW says to name the outer structure and give each factor or term its own rule; SCORE steps 1–2 repeat those instructions, including the nested chain-factor reminder."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The acceleration connection needs the condition that f represents position as a function of time. An arbitrary function’s second derivative is not acceleration.",
+          "evidence": "“f″ returns as acceleration in 4.2” omits that condition. This addition is assessed as standard calculus, rather than against the topic’s sources: if position is s(t), acceleration is s″(t). Suggested replacement: “When f represents position versus time, f″ gives acceleration in 4.2; f″ also determines concavity in 5.6.”"
+        },
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "The instruction to label each intermediate derivative by order before continuing is repeated for the same purpose.",
+          "evidence": "KNOW: “Label each result by its order before the next step.” SCORE step 1: “Differentiate one order at a time, labelling each result (f′, then f″).”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

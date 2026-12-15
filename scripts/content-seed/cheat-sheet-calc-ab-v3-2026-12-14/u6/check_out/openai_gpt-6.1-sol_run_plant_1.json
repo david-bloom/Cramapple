@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final evaluation has a sign error: h′(√π) = −2√π, not 2√π.",
+          "evidence": "The correctly derived formula gives cos(π)·2√π = (−1)·2√π = −2√π. This is a standard-calculus and arithmetic check of the illustrative example, not a contradiction with the source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The stated graph information does not justify F″ = f′ < 0 throughout (3, 5). A decreasing function need not have an everywhere-existing, strictly negative derivative.",
+          "evidence": "By standard calculus, a differentiable decreasing function can have derivative zero at isolated points; continuity alone also does not guarantee differentiability. The conclusion that F is concave down is supported directly by F′ = f being decreasing. Replace the final justification with 'concave down there because F′ = f is decreasing.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 incorrectly says reversed limits make a piece negative. Reversing limits changes the sign; it does not necessarily produce a negative value.",
+          "evidence": "The source specifies sign reversal, and standard calculus gives ∫ from b to a of f = −∫ from a to b of f. If the forward integral is negative, the reversed integral is positive. Revise to 'Use signed areas, then change the sign whenever you reverse the limits.' The worked example itself handles these signs correctly."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

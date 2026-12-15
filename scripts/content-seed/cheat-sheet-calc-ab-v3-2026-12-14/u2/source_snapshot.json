@@ -1,0 +1,427 @@
+{
+ "subject": "ap_calculus_ab",
+ "unit": 2,
+ "ex": [
+  {
+   "am": "Read whether the prompt says 'over the interval' (compute (f(b)-f(a))/(b-a)) or 'at the instant/at x=a' (use the derivative or a local slope estimate) before writing any formula.",
+   "core": "- Instantaneous rate at x=a is the limit of the average rate (secant slope) over shrinking intervals around a.\n- That limit is the difference quotient (f(a+h)-f(a))/h as h->0.\n- It turns a table of change into a single point-value derivative.",
+   "cpl": "Answering an 'at x=a' instantaneous-rate question with the average-rate formula computed over some interval, or vice versa.",
+   "hp": "1. The scoring checks whether you used the interval endpoints (average) or set up a limiting/tangent argument (instantaneous).\n2. It must match what the question asked.\n3. A numerically plausible answer built from the wrong quantity earns no credit.",
+   "md5": "1ed040e05558d372e7d7f7ebe86a3a1e",
+   "pb": "Go back to practice and drill the difference: for every rate-of-change prompt, underline whether it says 'over an interval' or 'at a point' before picking a formula.",
+   "qt": "The answer move: Check whether the prompt says 'over the interval' (use (f(b)-f(a))/(b-a)) or 'at x=a' (use the derivative or a local slope estimate) before writing a formula.\nHow points are lost: Answering an 'at x=a' instantaneous-rate question with an average rate over some interval, or vice versa.",
+   "t": "2.1",
+   "title": "Defining Average and Instantaneous Rates of Change at a Point",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Average rate over [a,b] is a secant-line slope computed from two endpoint values.\n- Instantaneous rate at a is the limiting slope those secants approach as the second point moves toward a.\n- Confusing which is asked costs the whole answer, not partial credit."
+  },
+  {
+   "am": "Write the full derivative notation the first time (e.g. x_H'(t)), state in words what it represents, and keep using that exact notation -- never quietly swap to a shorter unlabeled symbol partway through.",
+   "core": "- A derivative's value at a point is a rate, not a y-value of the original function.\n- Once a derivative expression is written, renaming it later without redefining it (e.g. silently calling x_H'(t) just H'(t)) is a documented, scored notation error even when the calculus is correct.",
+   "cpl": "Treating f'(a) as if it were f(a), or silently renaming a defined derivative expression to shorter unlabeled notation partway through a solution.",
+   "hp": "1. Points require both the correct derivative value and consistent, defined notation throughout.\n2. Introducing a shortened or renamed derivative symbol without stating what it refers to can cost the point even when the underlying computation is right.",
+   "md5": "2fd05f1d7ff88d1e46dcf52ba21c13e6",
+   "pb": "Return to practice and check every derivative problem for one thing: does your final notation match the notation you started with, with nothing silently renamed?",
+   "qt": "The answer move: Write the full derivative notation the first time (e.g. x_H'(t)), say what it represents, and keep that exact notation throughout.\nHow points are lost: Treating f'(a) as if it were f(a), or silently renaming a defined derivative to shorter unlabeled notation midway.",
+   "t": "2.2",
+   "title": "Defining the Derivative of a Function and Using Derivative Notation",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- f'(a) means the instantaneous rate of change or tangent slope at x=a, computed as the limit of the difference quotient.\n- It is a completely different kind of number from f(a).\n- Every new derivative symbol you introduce must be defined before you reuse it."
+  },
+  {
+   "am": "Identify the two table rows immediately surrounding the target x-value, compute (change in output)/(change in input) between them, and label the result as an estimate, with units.",
+   "core": "- Estimating a derivative from a table means using the two data points closest to the target input and computing their slope.\n- Symmetric intervals (one point on each side) give a better local estimate than using only points on one side.",
+   "cpl": "Reporting a raw function value instead of a computed slope, or building the estimate from data points that are not the closest available to the target x-value.",
+   "hp": "1. Choose genuinely nearby data (not the widest or most convenient interval).\n2. Compute the slope correctly.\n3. Label the result as an estimate with correct units when the table has them.",
+   "md5": "c2f110b8d563e0f50c9a63b3dc488f63",
+   "pb": "Head back to practice and check each estimation problem for the same habit: circle the two closest table rows before computing any slope.",
+   "qt": "The answer move: Take the two table rows immediately surrounding the target x-value, compute (change in output)/(change in input), and label it an estimate, with units.\nHow points are lost: Reporting a raw function value instead of a slope, or using data points that are not the closest to the target x-value.",
+   "t": "2.3",
+   "title": "Estimating Derivatives of a Function at a Point",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- A derivative estimate from data is a secant slope between nearby points, not the true instantaneous rate.\n- Select the closest available x-values.\n- Report the estimate with the context's units, never as an exact derivative."
+  },
+  {
+   "am": "At a suspicious point (corner, sharp bend, or piecewise boundary), compute the left-hand and right-hand derivative limits separately and confirm they are equal before claiming the derivative exists.",
+   "core": "- Differentiability implies continuity, but continuity never implies differentiability.\n- A function can be continuous at a point while still failing to have a derivative there because of a corner, cusp, vertical tangent, or a mismatch between left- and right-hand slopes.",
+   "cpl": "Concluding differentiability from continuity alone, without checking that the one-sided derivative limits actually agree at the point in question.",
+   "hp": "1. Show that continuity holds.\n2. Show that the one-sided derivative limits are equal.\n3. Asserting differentiability from a smooth-looking graph or from continuity alone, without checking the slopes on each side, does not earn the point.",
+   "md5": "47c2f5cc13132b27cacd67671504dc07",
+   "pb": "Back to practice: for every corner-point or piecewise question, write both one-sided derivative limits side by side before deciding whether the derivative exists.",
+   "qt": "The answer move: At a corner, sharp bend, or piecewise boundary, compute the left-hand and right-hand derivative limits separately; confirm they are equal before claiming the derivative exists.\nHow points are lost: Concluding differentiability from continuity alone, without checking that the one-sided derivative limits agree at the point.",
+   "t": "2.4",
+   "title": "Connecting Differentiability and Continuity",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Checking differentiability at a point requires two separate checks.\n- First: is the function continuous there?\n- Second: do the left-hand and right-hand derivative limits agree to one finite value?\n- Passing only the continuity check is not enough to claim a derivative exists."
+  },
+  {
+   "am": "Rewrite every root and reciprocal as a power of x first, then apply d/dx x^n = n*x^(n-1) term by term, carrying every coefficient through unchanged.",
+   "core": "- The power rule, d/dx x^n = n*x^(n-1), applies directly to negative and fractional exponents once a radical or reciprocal is rewritten as a power of x first.\n- Skipping that rewrite step is where most power-rule errors start.",
+   "cpl": "Leaving a reciprocal or radical term unrewritten as a power of x, so the power rule is never actually applied to it, or dropping a coefficient during the exponent step.",
+   "hp": "1. Rewrite every non-polynomial term as a power of x.\n2. Apply n*x^(n-1) to each term, preserving every coefficient.\n3. A dropped coefficient or an un-rewritten radical both cost the computation point.",
+   "md5": "1bb258949ec0b61fa16cef684e6582bf",
+   "pb": "Return to practice and rewrite every radical and reciprocal as x^n before touching the power rule, every single time, until it becomes automatic.",
+   "qt": "The answer move: Rewrite every root and reciprocal as a power of x, then apply d/dx x^n = n*x^(n-1) term by term, carrying every coefficient through.\nHow points are lost: Leaving a reciprocal or radical unrewritten so the power rule is never applied to it, or dropping a coefficient in the exponent step.",
+   "t": "2.5",
+   "title": "Applying the Power Rule",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Every term must be rewritten in the form (coefficient)*x^n before the power rule is applied.\n- That includes turning 1/x^2 into x^(-2) and sqrt(x) into x^(1/2).\n- The exponent rule works identically once that rewriting is done."
+  },
+  {
+   "am": "Differentiate one additive term at a time, keep every coefficient and sign attached to its term, and explicitly set the derivative of any standalone constant to zero.",
+   "core": "- Sum, difference, and constant-multiple rules let you differentiate each term of an expression independently and add the results.\n- This only works because the derivative of a constant term is exactly zero, not because constants can be ignored.",
+   "cpl": "Carrying a standalone constant term through unchanged into the derivative instead of correctly reducing it to zero.",
+   "hp": "1. Differentiate every term correctly and independently.\n2. Correctly set a lone constant term's derivative to zero.\n3. A sign error introduced while separating terms, or a constant term left un-zeroed, both cost points.",
+   "md5": "1c9507550ccca80c2d1ee78c5c4725d0",
+   "pb": "Go back to practice and check every multi-term derivative for one thing: did every standalone constant actually vanish?",
+   "qt": "The answer move: Differentiate one additive term at a time, keep each coefficient and sign attached, and explicitly set the derivative of any standalone constant to zero.\nHow points are lost: Carrying a standalone constant term unchanged into the derivative instead of reducing it to zero.",
+   "t": "2.6",
+   "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Every additive term in an expression gets its own derivative, computed separately.\n- Any constant multiplier is carried through unchanged.\n- Any standalone constant term differentiates to zero.\n- These are separate facts, not one shortcut."
+  },
+  {
+   "am": "Identify which function family each term belongs to (sine, cosine, exponential, or logarithmic), state its exact derivative fact, then combine with other rules as needed.",
+   "core": "- The four base derivative facts must be recalled exactly: d/dx sin x = cos x, d/dx cos x = -sin x, d/dx e^x = e^x, and d/dx ln x = 1/x.\n- e^x is its own derivative.\n- The trig pair swaps sign only for cosine, not sine.",
+   "cpl": "Reversing the sign on cosine's derivative, or misremembering ln x's derivative as x or as ln(1/x) instead of 1/x.",
+   "hp": "1. Recall each base derivative fact correctly, including the sign on cos x's derivative.\n2. Do this before combining it with sum, product, or chain-rule structure.\n3. A single sign or function-family error in the base fact invalidates everything built on top of it.",
+   "md5": "f6480ddc62ec4c79fb243c5835972c1f",
+   "pb": "Back to practice: drill flashcards on these four base derivatives until you can state all four without hesitation, sign included.",
+   "qt": "The answer move: Identify each term's function family (sine, cosine, exponential, or logarithmic), state its exact derivative fact, then combine with other rules as needed.\nHow points are lost: Reversing the sign on cosine's derivative, or misremembering ln x's derivative as x or as ln(1/x) instead of 1/x.",
+   "t": "2.7",
+   "title": "Derivatives of cos x, sin x, e^x, and ln x",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- These four rules are memorized facts, not derived on the fly.\n- e^x differentiates to itself unchanged, and ln x differentiates to 1/x.\n- sin x differentiates to cos x, and cos x differentiates to -sin x.\n- The negative sign belongs only to cosine's derivative."
+  },
+  {
+   "am": "Write f'(x) = u(x)v'(x) + v(x)u'(x) as its own explicit line before plugging in any numbers, then substitute and simplify only after that structural line is visible.",
+   "core": "- The product rule needs both terms shown as an explicit structural step: f'(a) = u(a)v'(a) + v(a)u'(a), written out before any number.\n- AP scoring treats the structure and the final value as two separate points.\n- Skipping the visible structure costs the point even with a correct number.",
+   "cpl": "Reporting only the final numeric value without ever writing the explicit u(a)v'(a) + v(a)u'(a) structural step -- this loses the structure point even when the number is correct.",
+   "hp": "1. Show the explicit u(a)v'(a) + v(a)u'(a) structure (one point).\n2. Evaluate it correctly (a separate point).\n3. A response with the right final number but no visible structural step loses the structure point even when the arithmetic is flawless.",
+   "md5": "b4e757d8f228d26818295bd1fb329623",
+   "pb": "Return to practice and force yourself to write the product-rule structure as its own line, every time, before computing any number.",
+   "qt": "The answer move: Write f'(x) = u(x)v'(x) + v(x)u'(x) as its own line before plugging in numbers, then substitute and simplify.\nHow points are lost: Reporting only the final number without writing the explicit u(a)v'(a) + v(a)u'(a) step, which loses the structure point even if the number is correct.",
+   "t": "2.8",
+   "title": "The Product Rule",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Differentiating a product means computing u'v + uv', not multiplying u' by v' or differentiating both factors as if they didn't interact.\n- The structural line itself, not just the final number, is what a reader checks for credit."
+  },
+  {
+   "am": "Write f'(x) = (u'v - uv')/v^2 with u' and v computed first, keep that exact term order, square the denominator, and only simplify after the structure is correct.",
+   "core": "- The quotient rule's order matters: (u'v - uv')/v^2, never uv' - u'v.\n- The denominator must be squared, not left as v.\n- Both are documented as the most common quotient-rule point losses.",
+   "cpl": "Reversing the subtraction order in the quotient-rule numerator, which flips the sign of the entire result, or leaving the denominator unsquared.",
+   "hp": "1. Preserve the exact subtraction order in the numerator.\n2. Square the denominator correctly before any simplification.\n3. A numerator with the terms swapped changes the sign of the whole result and loses the point even with correct individual derivatives.",
+   "md5": "7c083ff5d1791a217c78f761508d1414",
+   "pb": "Back to practice: say 'low d-high minus high d-low, over low squared' out loud before writing any quotient-rule derivative.",
+   "qt": "The answer move: Write f'(x) = (u'v - uv')/v^2, computing u' and v first, keeping that term order and squaring the denominator; simplify only afterward.\nHow points are lost: Reversing the subtraction order in the quotient-rule numerator, which flips the sign of the result, or leaving the denominator unsquared.",
+   "t": "2.9",
+   "title": "The Quotient Rule",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- The numerator of a quotient derivative is (derivative of top)(bottom) minus (top)(derivative of bottom), always in that order.\n- It is divided by the bottom squared.\n- Reversing the subtraction order or forgetting to square the denominator both change the answer's sign or value."
+  },
+  {
+   "am": "Before differentiating, recall which family the function belongs to: tan/cot give a squared derivative, sec/csc give a two-factor product derivative -- then apply the exact fact for that function.",
+   "core": "- Beyond sine and cosine, d/dx tan x = sec^2 x, d/dx cot x = -csc^2 x, d/dx sec x = sec x tan x, and d/dx csc x = -csc x cot x.\n- The two 'squared' derivatives and the two 'product' derivatives are easy to cross, especially confusing sec x tan x with sec^2 x.",
+   "cpl": "Confusing sec x's two-factor derivative (sec x tan x) with tan x's squared derivative (sec^2 x), or dropping the negative sign on cot x or csc x's derivative.",
+   "hp": "1. Recall the exact derivative form for each trig function.\n2. Know which functions get a squared derivative and which get a two-factor product derivative.\n3. Swapping sec x's derivative for a squared form (or vice versa) invalidates the term even if everything else is correct.",
+   "md5": "7f063a026014c04000b65742d084f8b2",
+   "pb": "Go back to practice and drill all four extended trig derivatives together until the squared-vs-product distinction stops being a guess.",
+   "qt": "The answer move: Recall the function's family first: tan/cot give a squared derivative; sec/csc give a two-factor product. Then apply the exact fact.\nHow points are lost: Confusing sec x's derivative (sec x tan x) with tan x's (sec^2 x), or dropping the negative sign on cot x or csc x's derivative.",
+   "t": "2.10",
+   "title": "Derivatives of tan x, cot x, sec x, and csc x",
+   "unit": 2,
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "wsu": "- Each of these four derivative facts pairs a specific trig function with its own distinct derivative form.\n- tan and cot produce squared-function derivatives.\n- sec and csc produce two-factor product derivatives.\n- Mixing the two families produces a wrong but plausible-looking answer."
+  }
+ ],
+ "w": [
+  {
+   "q": "For f(x) = x^2 + 3x, find the average rate of change on [1,4] and the instantaneous rate of change at x = 1.",
+   "strong": "| Quantity | Work | Value |\n| Average rate on [1,4] | (f(4)-f(1))/(4-1) = (28-4)/3 | 8 |\n| Instantaneous rate at x=1 | f'(x) = 2x+3, so f'(1) | 5 |\n\nThese are two different numbers because they answer two different questions.",
+   "t": "2.1",
+   "weak": "The rate of change is 8, using (f(4)-f(1))/(4-1)."
+  },
+  {
+   "q": "A hiker's height above sea level is modeled by x_H(t) = t^3 - 2t. Find the derivative and interpret it at t = 2, keeping notation consistent.",
+   "strong": "1. x_H'(t) = 3t^2 - 2, so x_H'(2) = 3(4) - 2 = 10 feet per unit time.\n2. The notation x_H'(t) is defined once and used consistently.\n3. The value is reported with units and context.",
+   "t": "2.2",
+   "weak": "H'(2) = 10."
+  },
+  {
+   "q": "A table gives f(2) = 5 and f(4) = 13, with no data between them. Estimate f'(3).",
+   "strong": "1. Using the closest surrounding values, f'(3) is approximately (f(4) - f(2)) / (4 - 2) = (13 - 5) / 2 = 4.\n2. This is an estimate of the local slope, not an exact derivative.",
+   "t": "2.3",
+   "weak": "f'(3) = 13, using the value at x = 4."
+  },
+  {
+   "q": "Is g(x) = |x - 2| differentiable at x = 2? Justify using both continuity and the one-sided derivatives.",
+   "strong": "1. g is continuous at x = 2.\n2. The left-hand derivative is -1 and the right-hand derivative is +1.\n3. These one-sided limits disagree, so g is not differentiable at x = 2 despite being continuous there.",
+   "t": "2.4",
+   "weak": "Yes, it's differentiable at x = 2 because the graph is continuous there with no gaps."
+  },
+  {
+   "q": "Find the derivative of f(x) = 4x^3 - 1/x^2 + sqrt(x).",
+   "strong": "1. Rewrite as 4x^3 - x^(-2) + x^(1/2).\n2. Differentiate term by term: f'(x) = 12x^2 + 2x^(-3) + (1/2)x^(-1/2).\n3. This can be rewritten back as 12x^2 + 2/x^3 + 1/(2*sqrt(x)).",
+   "t": "2.5",
+   "weak": "f'(x) = 12x^2 - 1/x + 1, leaving the reciprocal and radical terms undifferentiated as if they were constants."
+  },
+  {
+   "q": "Find the derivative of g(x) = 5x^4 - 7x + 9.",
+   "strong": "Differentiating term by term:\n\n| Term | Derivative |\n| d/dx(5x^4) | 20x^3 |\n| d/dx(-7x) | -7 |\n| d/dx(9) | 0 |\n\nSo g'(x) = 20x^3 - 7.",
+   "t": "2.6",
+   "weak": "g'(x) = 20x^3 - 7x + 9, leaving the constant term unchanged instead of differentiating it to zero."
+  },
+  {
+   "q": "Find the derivative of h(x) = 3 sin x - 2e^x + 5 ln x.",
+   "strong": "Applying each base fact:\n\n| Term | Derivative |\n| d/dx(3 sin x) | 3 cos x |\n| d/dx(-2e^x) | -2e^x |\n| d/dx(5 ln x) | 5/x |\n\nSo h'(x) = 3 cos x - 2e^x + 5/x.",
+   "t": "2.7",
+   "weak": "h'(x) = 3 cos x - 2e^x + 5x, mishandling the logarithmic term as if its derivative were 5x instead of 5/x."
+  },
+  {
+   "q": "Given f(x) = x^2 * e^x, find f'(2), showing the product-rule structure explicitly before evaluating.",
+   "strong": "1. With u = x^2, v = e^x: f'(x) = u'(x)v(x) + u(x)v'(x) = 2x*e^x + x^2*e^x.\n2. So f'(2) = u(2)v'(2) + v(2)u'(2) = (4)(e^2) + (e^2)(4) = 8e^2 ≈ 59.112.\n3. The structural step is shown before the number.",
+   "t": "2.8",
+   "weak": "f'(2) = 59.112."
+  },
+  {
+   "q": "Given f(x) = (3x^2 - 1)/(x + 2), find f'(1).",
+   "strong": "1. With u = 3x^2-1, v = x+2, u'=6x, v'=1: f'(x) = (u'v - uv')/v^2.\n2. At x=1: u(1)=2, v(1)=3, u'(1)=6, v'(1)=1.\n3. So f'(1) = (6*3 - 2*1)/3^2 = (18-2)/9 = 16/9.",
+   "t": "2.9",
+   "weak": "f'(1) = (u*v' - u'*v)/v^2 = (2*1 - 6*3)/9 = -16/9, reversing the numerator's term order."
+  },
+  {
+   "q": "Find the derivative of h(x) = 4 tan x - 3 sec x.",
+   "strong": "1. Use d/dx tan x = sec^2 x and d/dx sec x = sec x tan x separately.\n2. h'(x) = 4 sec^2 x - 3 sec x tan x.",
+   "t": "2.10",
+   "weak": "h'(x) = 4 sec^2 x - 3 sec^2 x, treating sec x's derivative as if it were the same squared form as tan x's."
+  }
+ ],
+ "ref": [
+  {
+   "body": "\\frac{f(a+h)-f(a)}{h}\\quad\\text{or}\\quad\\frac{f(x)-f(a)}{x-a}",
+   "codes": [
+    "2.1",
+    "2.3"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Average rate of change as a difference quotient",
+   "unit": 2
+  },
+  {
+   "body": "f'(a)=\\lim_{h\\to 0}\\frac{f(a+h)-f(a)}{h}=\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}",
+   "codes": [
+    "2.1",
+    "2.2",
+    "2.7"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative at a point: two equivalent limit forms",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}[\\tan x]=\\sec^{2}x,\\quad \\frac{d}{dx}[\\cot x]=-\\csc^{2}x,\\quad \\frac{d}{dx}[\\sec x]=\\sec x\\tan x,\\quad \\frac{d}{dx}[\\csc x]=-\\csc x\\cot x",
+   "codes": [
+    "2.10"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivatives of tan, cot, sec, csc",
+   "unit": 2
+  },
+  {
+   "body": "\\tan x=\\frac{\\sin x}{\\cos x},\\quad \\cot x=\\frac{\\cos x}{\\sin x},\\quad \\sec x=\\frac{1}{\\cos x},\\quad \\csc x=\\frac{1}{\\sin x}",
+   "codes": [
+    "2.10"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Rewriting tan, cot, sec, csc with identities",
+   "unit": 2
+  },
+  {
+   "body": "The CED names three notations for the derivative of y = f(x).",
+   "codes": [
+    "2.2"
+   ],
+   "items": [
+    {
+     "label": "dy/dx",
+     "meaning": "Leibniz notation for the derivative of y with respect to x"
+    },
+    {
+     "label": "f'(x)",
+     "meaning": "Function notation for the derivative of f"
+    },
+    {
+     "label": "y'",
+     "meaning": "Prime notation for the derivative of y"
+    }
+   ],
+   "kind": "list_sequence",
+   "title": "Derivative notations for y = f(x)",
+   "unit": 2
+  },
+  {
+   "body": "f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}",
+   "codes": [
+    "2.2"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivative of f as a function",
+   "unit": 2
+  },
+  {
+   "body": "The derivative can be represented in four ways.",
+   "codes": [
+    "2.2",
+    "2.3"
+   ],
+   "items": [
+    {
+     "label": "Graphical",
+     "meaning": "Slope of the tangent line on the graph; the graph of f' is not the graph of f"
+    },
+    {
+     "label": "Numerical",
+     "meaning": "Values in a table, e.g. estimated from difference quotients"
+    },
+    {
+     "label": "Analytical",
+     "meaning": "An expression or limit definition"
+    },
+    {
+     "label": "Verbal",
+     "meaning": "A description of an instantaneous rate of change"
+    }
+   ],
+   "kind": "list_sequence",
+   "title": "Representations of the derivative",
+   "unit": 2
+  },
+  {
+   "body": "y-f(a)=f'(a)\\,(x-a)",
+   "codes": [
+    "2.2"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Tangent line at x = a",
+   "unit": 2
+  },
+  {
+   "body": "C'(3.5)\\approx\\frac{C(4)-C(3)}{4-3}=\\frac{12.8-11.2}{1}",
+   "codes": [
+    "2.3"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Estimating a derivative from a table (difference quotient)",
+   "unit": 2
+  },
+  {
+   "body": "If a function is differentiable at a point, it is continuous there, but a continuous function may fail to be differentiable at a point in its domain.",
+   "codes": [
+    "2.4"
+   ],
+   "items": [],
+   "kind": "convention",
+   "title": "Differentiable implies continuous (not the converse)",
+   "unit": 2
+  },
+  {
+   "body": "CED illustrative examples of non-differentiability at a point in the domain.",
+   "codes": [
+    "2.4"
+   ],
+   "items": [
+    {
+     "label": "Unequal one-sided limits",
+     "meaning": "The left and right limits of the difference quotient are not equal, as in f(x)=|x| at x=0"
+    },
+    {
+     "label": "Vertical tangent",
+     "meaning": "The tangent line is vertical and has no slope, as in f(x)=\\sqrt[3]{x} at x=0"
+    }
+   ],
+   "kind": "list_sequence",
+   "title": "How a continuous function can fail to be differentiable",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[x^{r}\\right]=r\\,x^{r-1}",
+   "codes": [
+    "2.5",
+    "2.6"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Power rule",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}[c]=0,\\quad \\frac{d}{dx}[c\\,f(x)]=c\\,f'(x),\\quad \\frac{d}{dx}[f(x)\\pm g(x)]=f'(x)\\pm g'(x)",
+   "codes": [
+    "2.6"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Constant, constant multiple, sum and difference rules",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}[\\sin x]=\\cos x,\\quad \\frac{d}{dx}[\\cos x]=-\\sin x,\\quad \\frac{d}{dx}[e^{x}]=e^{x},\\quad \\frac{d}{dx}[\\ln x]=\\frac{1}{x}\\ (x>0)",
+   "codes": [
+    "2.7",
+    "2.10"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Derivatives of sin x, cos x, e^x, ln x",
+   "unit": 2
+  },
+  {
+   "body": "If a limit has the form of the difference quotient defining the derivative of a function whose derivative is known, evaluate the limit as that derivative at the indicated point.",
+   "codes": [
+    "2.7"
+   ],
+   "items": [],
+   "kind": "convention",
+   "title": "Evaluate a limit by recognizing a derivative",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[u(x)\\,v(x)\\right]=u(x)\\,v'(x)+v(x)\\,u'(x)",
+   "codes": [
+    "2.8"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Product rule",
+   "unit": 2
+  },
+  {
+   "body": "\\frac{d}{dx}\\left[\\frac{u(x)}{v(x)}\\right]=\\frac{v(x)\\,u'(x)-u(x)\\,v'(x)}{\\left[v(x)\\right]^{2}}",
+   "codes": [
+    "2.9",
+    "2.10"
+   ],
+   "items": [],
+   "kind": "formula",
+   "title": "Quotient rule",
+   "unit": 2
+  }
+ ],
+ "hooks": []
+}

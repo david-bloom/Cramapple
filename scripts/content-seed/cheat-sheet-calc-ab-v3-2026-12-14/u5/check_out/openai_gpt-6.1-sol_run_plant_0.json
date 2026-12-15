@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The MVT statement omits differentiability on (a, b). Continuity alone does not guarantee the conclusion. The later hypothesis checks do not make this standalone theorem statement correct.",
+          "evidence": "The draft says, “if f is continuous on [a, b], then at least one c...” Both differentiability and continuity are required by the source. For example, f(x) = |x| on [-1, 1] is continuous and has secant slope 0, but its derivative is never 0. Add “and differentiable on (a, b).”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Distinguish the theorem's mathematical hypotheses from the requirement to state them in a written justification.",
+          "evidence": "The source says the conclusion is “only valid once both hypotheses are stated as explicit sentences.” Mathematically, the guarantee follows when the hypotheses hold; stating and justifying them is a separate communication/scoring requirement. The draft appropriately emphasizes stating them in its Score steps."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "“Only a value comparison confirms it” incorrectly makes the Candidates Test the exclusive way to establish a global extremum.",
+          "evidence": "The critical-point row says “possibly: only a value comparison confirms it.” The supplied CED excerpt also accepts a derivative-sign argument covering the entire interval. For example, increasing throughout the interval before c and decreasing throughout the interval after c establishes an absolute maximum at c. Replace the cell with “possibly: compare all candidate values when using the Candidates Test.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and what_to_understand",
+          "issue": "The source's EVT summaries omit continuity; the draft correctly restores that necessary hypothesis.",
+          "evidence": "The source says EVT guarantees extrema “on a closed interval” without requiring continuity in those statements. Closedness alone is insufficient. This is a source issue, not a draft defect: the draft's theorem statement and candidate table both specify continuity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

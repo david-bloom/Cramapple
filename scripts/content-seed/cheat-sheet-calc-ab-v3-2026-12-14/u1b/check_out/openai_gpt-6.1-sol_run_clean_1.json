@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The piecewise-boundary check needs one-sided limits, not necessarily equality of the two piece expressions evaluated at the boundary. Direct substitution requires an additional condition.",
+          "evidence": "“both pieces and f(c) agree there” can reject a continuous function: let f(x) = (x² − 1)/(x − 1) for x < 1 and f(x) = 2 for x ≥ 1. The left expression is undefined at 1, but both one-sided limits equal f(1) = 2. Replace the check with lim x→c⁻ f(x) = lim x→c⁺ f(x) = f(c). This is a standard-calculus qualification."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The piecewise equation and the instruction to “use each piece at the boundary” overgeneralize direct substitution. Equate the one-sided limits and the assigned function value; evaluate the piece expressions at c only when that evaluation gives their respective one-sided limits.",
+          "evidence": "The table says “left piece at c = right piece at c = f(c).” For a left piece (x² − 1)/(x − 1) at c = 1, substitution is undefined even though its left-hand limit is 2. A right piece f(x) = k for x ≥ 1 produces continuity when k = 2. The current instruction does not correctly handle this removable-discontinuity case."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.13 — REFERENCE entries, convention: Continuity of a piecewise function at a boundary",
+          "issue": "The source convention itself should be qualified to refer to one-sided limits rather than unconditionally equating the piece expressions at the boundary.",
+          "evidence": "The source says “the expression on one side, the expression on the other side, and the function's value at the boundary must all be equal.” That substitution shortcut requires the side expressions to extend continuously to the boundary."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The full-credit answer does not satisfy step 1's requirement to check and write each one-sided limit. The worked prompt supplies only right-hand behavior, and only that side is needed to establish the vertical asymptote.",
+          "evidence": "Step 1 requires “Check each side of c and write each one-sided limit,” but Full credit (1) gives only lim x→2⁺ f(x) = ∞. Revise the step to request the relevant or supplied one-sided limit(s), checking both sides when requested or needed; do not invent left-hand behavior."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

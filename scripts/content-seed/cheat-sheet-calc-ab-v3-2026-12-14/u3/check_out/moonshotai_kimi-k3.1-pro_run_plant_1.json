@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The arccos u row has the wrong denominator. It should be √(1 − u²), not √(1 + u²); thus d/du[arccos u] = −1/√(1 − u²), with a factor of u′ when differentiating arccos u with respect to x.",
+          "evidence": "Source 3.4's REFERENCE entries give d/dx[arccos x] = −1/√(1 − x²). The draft's table would give students an incorrect template."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked unit gives two different formulas for f″. In part (1), f″(x) = 12x² − 9x is an arithmetic error: differentiating f′(x) = 4x³ − 9x² + 2 gives f″(x) = 12x² − 18x. Part (2) states the correct result, but the unexplained contradiction leaves the Full-credit work incorrect and potentially confusing.",
+          "evidence": "Source 3.6's WORKED point-attaining answer, step 2, gives f″(x) = 12x² − 18x."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

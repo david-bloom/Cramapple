@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Bordering the axis somewhere does not guarantee that every perpendicular cross section is a solid circle. State the no-hole condition explicitly: each relevant slice of the region must extend from the axis to its outer boundary.",
+          "evidence": "The source core_idea specifies rotation 'without a hole.' For example, the region 0 ≤ x ≤ 1, x ≤ y ≤ x + 1 touches the x-axis at the origin but produces washers for x > 0 when revolved about that axis. This counterexample is standard calculus, independent of the supplied sources."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The radius entries identify a radius with a signed coordinate without requiring nonnegative coordinates. A radius is a distance: use |f(x)| about the x-axis and |g(y)| about the y-axis when the boundary is x = g(y), or explicitly restrict the table to nonnegative boundary coordinates.",
+          "evidence": "For a region between y = −2 and the x-axis, the radius is 2, not the curve's y-value −2. Squaring the signed coordinate still gives the correct disc area, but identifying that coordinate as the radius is incorrect. This is a standard geometry/calculus check; the source steps correctly describe the radius as perpendicular to the axis."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

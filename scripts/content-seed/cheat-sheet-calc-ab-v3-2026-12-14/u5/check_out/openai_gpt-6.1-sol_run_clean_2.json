@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source reverses the required first-derivative condition. The draft correctly fixes this and should not be changed to match the source.",
+          "evidence": "The source says to check whether f′(c) is nonzero before using the Second Derivative Test. The required stationary-point condition is f′(c) = 0, as stated in the draft."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Consider specifying that the Second Derivative Test confirms a local optimization extremum; an absolute-extremum conclusion needs additional global reasoning.",
+          "evidence": "This cross-topic link is independently supported by standard calculus, rather than the topic’s published fields. Its wording, “can use,” is valid, but the supplied CED excerpt emphasizes the local-versus-global distinction."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea, what_to_understand, and answer_move",
+          "issue": "The source overstates that peaks and valleys of f′ must be zeros of f″. A turning point of f′ can occur where f″ does not exist. The draft appropriately avoids repeating that claim.",
+          "evidence": "For example, f′(x) = |x| has a valley at x = 0, and f changes concavity there, but f″(0) does not exist. The draft’s particular worked example is smooth and all of its derivative calculations and classifications are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "For precision, state the usual continuity condition when identifying g′ with the integrand.",
+          "evidence": "Independently checked as standard calculus: for g(x) = ∫ from a to x of f(t) dt, the Fundamental Theorem of Calculus gives g′(x) = f(x) wherever f is continuous. The link is correct in the usual continuous-integrand setting."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}
