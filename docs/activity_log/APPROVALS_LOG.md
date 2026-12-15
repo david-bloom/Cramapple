@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0294 (2026-12-15): store "Helpful?" ratings server-side in Production (`feedback_ratings` table + `feedback-rating` function)
 - APPROVAL-0293 (2026-12-14): turn post-grade coaching on in Production for all students, questions and subjects; supersedes DECISION-0141's seven-subject slice scope
 - APPROVAL-0292 (2026-12-14): move the coaching backend (`coach-attempt`, `coaching_deliveries`, question-report resolution columns) to Production, switched off
 - APPROVAL-0291 (2026-11-30): publish the outdated-claims cleanup to cramapple.com
@@ -242,6 +243,15 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0294 — Store "Helpful?" ratings server-side in Production
+
+- **Date:** 2026-12-15 (UTC).
+- **Approved by:** David Bloom (Product Owner), directly in the recording session. He first said "build the feedback-rating endpoint", then answered "Once #709 is merged, apply it to Production?" with "Merge and ship it".
+- **Covers:** merging code PR #709 (merge `c068eaa1`) and applying the `feedback_ratings` migration to Production `pcntajvbdfqhbeewmdry`. Production recorded it as version `20261215002344`; the file is `20261215001843_feedback_ratings.sql`, named for the version Development recorded. It also covers deploying the `feedback-rating` Edge Function (verify_jwt on).
+- **What it stores:** one 1–5 rating per graded attempt, only for the student's own attempt. A coaching rating is linked to that attempt's delivered coaching, and its prompt version is read from the delivery row. RLS is on, there are no policies, and `service_role` has SELECT and INSERT. `anon` and `authenticated` have no grants. Production's standing default ACL also gives the non-login `content_reviewer` role SELECT, as on every `app` table; with no policies that role reads no rows.
+- **Resolves:** the open plan item "server-side rating capture design" (`COACHING_VIA_GRADER_V2_PLAN_2026_11_14.md` §7(b)) for ratings. The assistance event is still open.
+- **Does not cover:** any frontend change (the live app already sends this contract), a rating dashboard or analysis, or a spending cap.
 
 ## APPROVAL-0293 — Turn coaching on in Production for all students, questions and subjects
 
