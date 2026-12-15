@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3 pilot: all 55 AP Statistics topics applied to Development only (`APPROVAL-0295`), guarded on snapshot md5s, read back 55/55; Production unchanged. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 58 published AP Precalculus topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-precalc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 111 published AP Calculus BC topics drafted and two-family checked (drafts only, nothing written to Development or Production); 81 shared topics reuse AB Learn text. Summary: `scripts/content-seed/cheat-sheet-calc-bc-v3-2026-12-15/SUMMARY.md`.
@@ -389,6 +390,14 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3 pilot: AP Statistics applied to Development (`APPROVAL-0295`)
+
+- Owner: "Yes. I approve the statistic pilot" (Development only).
+- Development matched the Production snapshot on all 55 rows; six guarded blocks wrote the v3 text and cleared `quick_take`; read-back 55/55 equal to the drafts, 0 rows outside Statistics touched.
+- Production read only: unchanged.
+- App side: ap-prep-blueprint PR #67 merged (one "How to earn the point" card; no derived recap).
+- Next: render check on a Lovable preview address with `?backend=dev`, the owner's read, then a separate Production approval.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Biology drafted (drafts only; no approval needed)
 

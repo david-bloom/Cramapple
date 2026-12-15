@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0295 (2026-12-15): Cheat Sheet v3 pilot, AP Statistics (55 topics) applied to Development only; Production not covered
 - APPROVAL-0294 (2026-12-15): store "Helpful?" ratings server-side in Production (`feedback_ratings` table + `feedback-rating` function)
 - APPROVAL-0293 (2026-12-14): turn post-grade coaching on in Production for all students, questions and subjects; supersedes DECISION-0141's seven-subject slice scope
 - APPROVAL-0292 (2026-12-14): move the coaching backend (`coach-attempt`, `coaching_deliveries`, question-report resolution columns) to Production, switched off
@@ -243,6 +244,16 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0295 — Cheat Sheet v3 pilot: AP Statistics applied to Development
+
+**Approved by:** David, in chat, 2026-12-15: "Yes. I approve the statistic pilot." Scope: AP Statistics, Development only.
+
+**What changed:** 55 published `app.topic_explainers` rows in Development (`wmgjsdkphcyhngaffbqf`) now carry the v3 text in six fields, with `quick_take` null. Each row was guarded on its snapshot md5.
+
+**Evidence:** independent read-back 55/55 equal to the drafts; Production unchanged (read only). Record: `APPROVAL-0295_CHEAT_SHEET_V3_STATISTICS_DEVELOPMENT_PILOT_2026_12_15.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/current.json`.
 
 ## APPROVAL-0294 — Store "Helpful?" ratings server-side in Production
 

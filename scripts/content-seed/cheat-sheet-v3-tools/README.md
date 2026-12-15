@@ -27,7 +27,7 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | `ap_calculus_bc` | 111 | 1-10 | Drafted and checked (2026-12-15; AB Learn text reused for 81 shared topics), not applied |
 | `ap_biology` | 60 | 1-8 | Drafted and checked (2026-12-15; Units 5-8 are placeholders in Production, Score cards newly written), not applied |
 | `ap_precalculus` | 58 | 1-4 | Drafted and checked (2026-12-15; Unit 4 is not assessed on the AP Exam), not applied |
-| `ap_statistics` | 55 | 1-5 | Drafted and checked (2026-12-15), not applied |
+| `ap_statistics` | 55 | 1-5 | Drafted and checked (2026-12-15); applied to Development only (APPROVAL-0295, 2026-12-15), not Production |
 | `ap_physics_1` | 43 | 1-8 | Drafted and checked (2026-12-15), not applied |
 | `ap_physics_2` | 46 | 9-15 | Not started (no `quick_take` in Production; v3 retires it anyway) |
 | `ap_physics_c_mechanics` | 41 | 1-7 | Not started (no `quick_take`) |
