@@ -1,0 +1,65 @@
+{
+ "2.9": {
+  "title": "Logarithmic Expressions",
+  "core_idea": "- log_b c is an exponent: the power of b that gives c (b > 0, b ≠ 1, c > 0).\n- log_b 1 = 0 and log_b b = 1 for every valid base.\n- No-calculator answers must be exact: log₂ 8 = 3, written as 3, not ≈ 3.",
+  "what_students_need_to_understand": "Exact or approximate? (illustrative values)\n\n| Argument and base | Value |\n| Powers of one number: log₄ 8 → 4ʸ = 8, so 2²ʸ = 2³ | exact: 3/2 |\n| Argument a power of the base: log₃(1/9) → 3ʸ = 3⁻² | exact: −2 |\n| Not powers of one number: log₂ 5 | between 2 and 3 (4 < 5 < 8); calculator ≈ 2.322 |",
+  "how_this_becomes_points": "1. Set the log equal to y and rewrite it in exponential form: log_b c = y becomes bʸ = c.\n2. Write both sides as powers of the same base and equate the exponents.\n3. State the exact value, with no decimal estimate.",
+  "common_point_loss": "Weak: “About 3, found by calculator trial; the value is right, so any method is fine.” It skips steps 1 and 2: with no exponential rewrite, nothing shows the value is exact rather than an estimate.",
+  "answer_move": "Full credit: (1) log₂ 8 = y means 2ʸ = 8. (2) 8 = 2³, so 2ʸ = 2³ and y = 3. (3) log₂ 8 = 3 exactly, shown without a calculator.",
+  "practice_bridge": "2.13 uses this rewrite to finish solving an exponential equation once the power is isolated: eˣ = 4 gives x = ln 4."
+ },
+ "2.10": {
+  "title": "Inverses of Exponential Functions",
+  "core_idea": "- f(x) = bˣ (initial value 1, b > 0, b ≠ 1) has inverse f⁻¹(x) = log_b x.\n- This topic derives the inverse from bˣ, not from the general abˣ.\n- ln x is the inverse of eˣ.",
+  "what_students_need_to_understand": "The swap exchanges inputs and outputs, so every feature trades places:\n\n| Feature | y = bˣ | y = log_b x |\n| Domain | all reals | x > 0 |\n| Range | y > 0 | all reals |\n| Anchor point | (0, 1) | (1, 0) |\n| Asymptote | y = 0 | x = 0 |",
+  "how_this_becomes_points": "1. Write y = bˣ and swap x and y: x = bʸ.\n2. Rewrite with the definition of a logarithm to get y = log_b x, and state it as f⁻¹(x).",
+  "common_point_loss": "Weak: “Handle the general a·3ˣ first, since that is the fully general form, then solve for a.” It breaks step 1: f(x) = 3ˣ has initial value 1, so the swap starts from y = 3ˣ; an extra constant a builds a different function.",
+  "answer_move": "Full credit: (1) y = 3ˣ; swapping gives x = 3ʸ. (2) By the definition of a logarithm, y = log₃ x, so f⁻¹(x) = log₃ x.",
+  "practice_bridge": "2.11 scales this inverse by a nonzero coefficient: f(x) = a·log_b x."
+ },
+ "2.11": {
+  "title": "Logarithmic Functions",
+  "core_idea": "- In f(x) = a·log_b x, a is the coefficient (a vertical dilation; a < 0 adds a reflection over the x-axis) and b is the base, written as the subscript.\n- a and b are separate parameters; here a may be any nonzero number, unlike 2.10's initial-value-1 derivation.",
+  "what_students_need_to_understand": "The signs of a and the side of 1 that b is on set the shape:\n\n| a | b | Graph of a·log_b x |\n| a > 0 | b > 1 | increasing, concave down |\n| a > 0 | 0 < b < 1 | decreasing, concave up |\n| a < 0 | b > 1 | decreasing, concave up |\n| a < 0 | 0 < b < 1 | increasing, concave down |",
+  "how_this_becomes_points": "1. Match the model to a·log_b x: a is the coefficient in front, b the subscript base.\n2. Describe a: |a| > 1 stretches, 0 < |a| < 1 compresses, a < 0 reflects over the x-axis.\n3. Combine a's sign with b > 1 or 0 < b < 1 to state increasing or decreasing.",
+  "common_point_loss": "Weak: “For f(x) = −2·log₃ x, the base is −2, the number attached to the logarithm.” It breaks step 1: −2 is the coefficient a; the base is the subscript 3, and a base is never negative.",
+  "answer_move": "Full credit: (1) f(x) = −2·log₃ x has a = −2 and base b = 3. (2) |a| = 2: vertical stretch by a factor of 2; a < 0: reflection over the x-axis. (3) a < 0 and b = 3 > 1, so f is decreasing.",
+  "practice_bridge": "2.14 fits this form to context data whose increases shrink over equal input steps."
+ },
+ "2.12": {
+  "title": "Logarithmic Function Manipulation",
+  "core_idea": "- For x, y > 0 the quotient rewrite is derived, not given: log_b(x/y) = log_b(x·y⁻¹) = log_b x + (−1)·log_b y = log_b x − log_b y.\n- For k > 0, log_b(kx) = log_b k + log_b x: a horizontal dilation of a log graph is a vertical translation.\n- No-calculator answers combine logs: ln 3 + ln 5 = ln 15.",
+  "what_students_need_to_understand": "Look-alikes that are not equal (x, y > 0):\n\n| Expression | Equals | Does not equal |\n| n·log_b x | log_b(xⁿ) | log_b(nx) |\n| log_b(x/y) | log_b x − log_b y | log_b x ÷ log_b y |\n| log_b(x + y) | no property splits a sum | log_b x + log_b y |",
+  "how_this_becomes_points": "1. Name the property that matches the expression's form (product, power or change of base).\n2. Apply it as a written step; for a quotient, write x/y as x·y⁻¹ and use the product, then the power property.",
+  "common_point_loss": "Weak: “3·log_b x = log_b(3x), the power property in reverse.” It breaks step 2: reversed, the power property makes the coefficient an exponent, x³, not a factor, 3x.",
+  "answer_move": "Full credit: (1) A coefficient times a log matches the power property, log_b(xⁿ) = n·log_b x. (2) Read right to left: 3·log_b x = log_b(x³). By the product property, log_b(3x) = log_b 3 + log_b x, a different expression.",
+  "practice_bridge": "2.15 uses the product and power properties to turn log(abˣ) into log a + x·log b, a straight line in x."
+ },
+ "2.13": {
+  "title": "Exponential and Logarithmic Equations and Inequalities",
+  "core_idea": "- e²ˣ = (eˣ)², so e²ˣ − eˣ − 12 = 0 is a quadratic in u = eˣ.\n- eˣ > 0 for every real x: a root u ≤ 0 is rejected in writing, never carried as ln(−3).\n- In log equations, reject any x that makes a log argument ≤ 0.\n- No-calculator solutions must be real numbers.",
+  "what_students_need_to_understand": "Each root of the quadratic in u gives:\n\n| Root u = eˣ | Solutions for x |\n| u > 0 | exactly one: x = ln u |\n| u ≤ 0 | none: eˣ is never 0 or negative |",
+  "how_this_becomes_points": "1. Substitute u = eˣ (so e²ˣ = u²) and solve the quadratic in u.\n2. Reject any u ≤ 0 in writing, because eˣ > 0.\n3. Solve eˣ = u for each remaining u: x = ln u.",
+  "common_point_loss": "Weak: “(u − 4)(u + 3) = 0, so x = ln 4 or x = ln(−3); the factoring was correct.” It skips step 2: u = −3 would need eˣ = −3, which is impossible, and ln(−3) is not a real number.",
+  "answer_move": "Full credit: (1) With u = eˣ: u² − u − 12 = 0, so (u − 4)(u + 3) = 0 and u = 4 or u = −3. (2) eˣ = −3 is impossible since eˣ > 0: reject u = −3. (3) eˣ = 4, so x = ln 4.",
+  "practice_bridge": "2.14 uses the same inverse rewrite to solve a model for the input that gives a target output."
+ },
+ "2.14": {
+  "title": "Logarithmic Function Context and Data Modeling",
+  "core_idea": "- For increasing data, increases that shrink over equal input steps (a fast rise that slows) point to a logarithmic model; increases that grow point to exponential growth.\n- “Increasing quickly” does not separate them: both can rise fast over a short stretch.\n- Read model outputs in the context's units, within the contextual domain.",
+  "what_students_need_to_understand": "| Check | Exponential growth (a > 0, b > 1) | Logarithmic (a > 0, b > 1) |\n| Successive increases over equal input steps | grow | shrink |\n| Concavity | up | down |\n| Constant pattern | equal input steps: outputs × same ratio | inputs × same factor: outputs + same difference |",
+  "how_this_becomes_points": "1. Compute the successive increases over equal input steps.\n2. Name the pattern as the reason: growing increases point to exponential growth, shrinking increases to a logarithmic model.",
+  "common_point_loss": "Weak: “For 10, 100, 1000, 10000, logarithmic fits, since the data is clearly increasing quickly.” It skips step 1: no increases are computed, and rising quickly fits both families.",
+  "answer_move": "Full credit: (1) Over equal time steps, the increases are 90, 900 and 9000: each is 10 times the last. (2) The increases grow (outputs × 10 each step), which is exponential growth, not logarithmic; a logarithmic model needs increases that shrink.",
+  "practice_bridge": "2.15 confirms the same call on a semi-log plot: log₁₀ of 10, 100, 1000, 10000 is 1, 2, 3, 4, a straight line."
+ },
+ "2.15": {
+  "title": "Semi-log Plots",
+  "core_idea": "- A semi-log plot log-scales the y-axis with a base n > 1; exponential data with positive outputs (a > 0) then appear linear.\n- log_n y = (log_n b)x + log_n a holds for any valid base; n > 1 is the semi-log plot's convention, not an algebraic need.\n- Logs of outputs trending linear for large inputs support an exponential model.",
+  "what_students_need_to_understand": "Read the line back into y = abˣ:\n\n| Part of the line | Encodes | Recover it |\n| Slope log_n b | base b | b = n raised to the slope |\n| Intercept log_n a | initial value a | a = n raised to the intercept |",
+  "how_this_becomes_points": "1. Take log_n of both sides with n > 1 (10 or e) and expand with the product and power properties.\n2. Read the slope as log_n b and the intercept as log_n a.\n3. Report them exactly, or to three decimal places.",
+  "common_point_loss": "Weak: “For y = 5·2ˣ, base n = 1/2 is fine, since the only requirement is n ≠ 1.” It breaks step 1: a semi-log plot uses n > 1. With n = 1/2 the algebra still holds, but the slope, log base 1/2 of 2, is −1, so growing data plot as a falling line.",
+  "answer_move": "Full credit: (1) y = 5·2ˣ with base 10: log y = log 5 + x·log 2. (2) Slope = log 2, intercept = log 5. (3) Slope ≈ 0.301, intercept ≈ 0.699.",
+  "practice_bridge": "2.5 and 2.6 build and justify exponential models from data; a linear semi-log plot is the graphical case, and its slope and intercept give back b and a."
+ }
+}

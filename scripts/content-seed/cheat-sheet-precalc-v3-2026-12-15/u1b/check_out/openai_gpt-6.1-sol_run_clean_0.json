@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand",
+          "issue": "The source overgeneralizes that a shared, canceling factor produces a hole. Partial cancellation can leave a vertical asymptote. The draft correctly fixes this and should retain its wording.",
+          "evidence": "For r(x) = (x − 1)/(x − 1)², the shared factor cancels, but x = 1 is a vertical asymptote. A hole requires numerator multiplicity at least as large as denominator multiplicity."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand; answer_move; practice_bridge",
+          "issue": "The source's cancellation-versus-hole wording needs to distinguish partial from complete cancellation of the denominator factor. The draft's multiplicity table and steps correctly make that distinction.",
+          "evidence": "For r(x) = (x − 1)/(x − 1)², cancellation occurs but leaves a denominator factor and a vertical asymptote. The draft's one-sided-limit statement and tangent connection are also correct standard precalculus facts."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The cancellation statement needs domain and multiplicity qualifications. Equality holds on the original domain, not necessarily for every x ≠ c. Also, canceling just one copy of a shared factor does not necessarily make evaluation at c possible.",
+          "evidence": "For r(x) = (x − 1)/[(x − 1)(x − 2)], cancellation gives 1/(x − 2), but x = 2 remains excluded despite being different from c = 1. For r(x) = (x − 1)²/(x − 1)², canceling only one copy still leaves an expression undefined at c. Revise to: 'When the numerator multiplicity is at least the denominator multiplicity, cancel all denominator copies of (x − c). The simplified expression agrees with r on its original domain and is defined at c; its value there is L.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; steps; answer_move",
+          "issue": "The source should explicitly require complete cancellation of the denominator factor before identifying a hole. The draft's SCORE step 1 correctly supplies this condition.",
+          "evidence": "A shared factor alone is insufficient: (x − 1)/(x − 1)² has a vertical asymptote, not a hole. The worked hole coordinates and the transformation to (4, 7) are correct; the transformation is standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

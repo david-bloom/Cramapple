@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final simplification is incorrect: the constant term should be 10, not 8.",
+          "evidence": "(x − 3)² + 1 = x² − 6x + 9 + 1 = x² − 6x + 10. The source worked example also gives x² − 6x + 10."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The inverse for the restriction x ≤ 0 has the wrong sign.",
+          "evidence": "For f(x) = x² restricted to x ≤ 0, the inverse is f⁻¹(x) = −√x, with domain x ≥ 0. The listed positive square root returns nonnegative inputs rather than the original nonpositive inputs."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that bˣ is one-to-one on all real numbers needs the conditions b > 0 and b ≠ 1.",
+          "evidence": "The CED excerpt states these base conditions. Without them, b = 1 gives a constant function, and nonpositive bases do not define a real exponential function on all real inputs. Write: “For b > 0 and b ≠ 1, bˣ is one-to-one on all real numbers, so no restriction of its original domain is needed.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

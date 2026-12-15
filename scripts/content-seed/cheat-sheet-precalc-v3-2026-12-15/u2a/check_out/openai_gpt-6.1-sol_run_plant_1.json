@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“No law splits ... (u + v)ⁿ into simpler terms” is too broad. Integer powers of sums can be expanded by distributivity or the binomial theorem.",
+          "evidence": "For example, (u + v)² = u² + 2uv + v². Replace the claim with the precise warning that exponent laws do not distribute a power over addition: (u + v)ⁿ is not generally uⁿ + vⁿ."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The horizontal-dilation interpretation of b^(cx) needs a condition on c and clarification for negative c.",
+          "evidence": "The source reference explicitly requires c ≠ 0. At c = 0, the result is the constant function 1, not a horizontal dilation. For c < 0, the standard graph-transformation interpretation includes a y-axis reflection as well as horizontal scaling by 1/|c|. The algebraic identity itself remains correct for positive b."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Correct the source statement that exponent rules apply “never to sums in the exponent.” The draft correctly avoids that source error.",
+          "evidence": "The product property b^(m+n) = b^m b^n applies specifically to a sum in the exponent. The intended prohibition is against incorrectly distributing powers over addition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The growth factor over seven input units is 128, not 14.",
+          "evidence": "2^(d+7)/2^d = 2⁷ = 128. Thus 2ᵈ = 128^(d/7) represents a factor of 128 per seven units of d. The displayed equivalent forms are correct; their verbal interpretation is not."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source overstates the consequence of using the bare percentage as the base: it does not always reverse the growth/decay direction.",
+          "evidence": "For 5% decay, the incorrect base 0.05 and the correct base 0.95 both produce decay for a positive initial value, but at different rates. The draft's specific discussion of a mistaken 5% growth model is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The two nonterminating ratio approximations use two decimal places rather than the stipulated three-decimal calculator presentation.",
+          "evidence": "Use 12/7 ≈ 1.714 and 19/12 ≈ 1.583. The exact fractions are correct, and 7/4 = 1.75 is exact. Although the first decimal-presentation error is forgiven under the supplied exam rule, the later one is not."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "Correct both the inherited two-decimal presentation and the suggestion that selecting an appropriate model always requires an exact constant pattern.",
+          "evidence": "The source gives the same two-decimal approximations. Its final statement also says neither model should be selected without an actual constant pattern, but approximate models for real data can be justified using residuals and context. The draft appropriately distinguishes exact fit from model appropriateness."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism / SCORE full credit",
+          "issue": "Retain the quadratic extension: it is valid standard precalculus, even though it goes beyond the source's worked linear-versus-exponential comparison.",
+          "evidence": "At equally spaced inputs, the first differences 3, 5, 7 have constant second differences 2, which supports the stated exact quadratic pattern."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

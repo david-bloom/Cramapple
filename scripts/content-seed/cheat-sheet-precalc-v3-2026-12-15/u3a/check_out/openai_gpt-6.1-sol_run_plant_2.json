@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "3.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final model silently assumes zero phase shift. Frequency determines the period, not the starting position in the cycle; choosing a and d from context cannot generally resolve that.",
+          "evidence": "Step (3) gives y = a sin(400πt) + d without information establishing that t = 0 is a midline crossing. Use y = a sin(400π(t + c)) + d, with a, c, and d determined from context, or explicitly state the time-origin assumption. This follows from standard precalculus and agrees with the source's general sinusoidal form and phase-shift reference."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The tangent range is incorrect: it is all real numbers, not (−π/2, π/2).",
+          "evidence": "In the Range row, replace the tangent entry with (−∞, ∞). The listed interval (−π/2, π/2) is arctangent's range, as correctly stated in the LINK, and is the domain of the restricted tangent branch used for inversion. This correction is standard precalculus and agrees with the supplied inverse-trigonometric ranges."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "core_idea and steps, step 3",
+          "issue": "The constant-ratio rule is stated without its necessary restrictions. A constant ratio does not automatically indicate an exponential function; at minimum, the source's exclusions of ratios 0 and 1 must be restored. For a real exponential function, the ratio over equal-length intervals is positive and not 1.",
+          "evidence": "SOURCE 2.2 REFERENCE, 'Linear vs. exponential: how outputs change over equal-length intervals,' explicitly says that the exponential ratio cannot be 0 or 1. For example, equally spaced inputs with outputs 7, 7, 7, 7 have consecutive ratios 1, but f(x)=7 is constant and linear, not exponential. The unqualified statements 'constant factor mean exponential' and 'constant ratio, exponential' would misclassify this case."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "mechanism (what_students_need_to_understand)",
+          "issue": "The row for a < 0, b > 1 has the wrong monotonicity. Its graph is decreasing and concave down, not increasing and concave down.",
+          "evidence": "As a standard precalculus check, f(x)=-2^x has a=-2 and b=2. Its values f(0)=-1, f(1)=-2, and f(2)=-4 show that it is decreasing. Its successive changes over those unit intervals, -1 and -2, are decreasing, consistent with the stated concave-down shape."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.3 what_to_understand",
+          "issue": "The source phrase 'b≤0 would make the function undefined or oscillate wildly for non-integer x' is mathematically imprecise and should be revised. The draft's narrower statement that b≤0 leaves b^x undefined for some real x is correct and should not be changed back to the source wording.",
+          "evidence": "For b<0, integer powers are defined and can alternate in sign; many noninteger powers are not real, although exceptions exist, such as (-8)^(1/3)=-2. For b=0, negative powers are undefined. A more precise source statement would be that b≤0 does not define a real-valued exponential function on the entire real domain."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

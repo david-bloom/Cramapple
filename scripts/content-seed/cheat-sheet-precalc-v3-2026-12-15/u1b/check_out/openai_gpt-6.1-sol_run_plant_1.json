@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The division identity and stated remainder in parts (1) and (2) are incorrect and contradict part (3). The remainder is 4, not 2.",
+          "evidence": "(x − 1)(x + 1) + 2 = x² + 1, not x² + 3. Use x² + 3 = (x − 1)(x + 1) + 4, then identify 4 as the degree-0 remainder. Part (3) and the source worked answer already use the correct remainder."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The Pascal’s Triangle expansion rule needs its condition on the exponent.",
+          "evidence": "The finite binomial expansion using one row of Pascal’s Triangle applies when n is a nonnegative integer. As written, '(x + c)ⁿ expands with one row' also appears to cover negative or noninteger exponents. This condition follows from standard precalculus."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — REFERENCE entries: Binomial theorem uses a row of Pascal's Triangle",
+          "issue": "The source convention also omits the restriction on n.",
+          "evidence": "Specify that n is a nonnegative integer when describing a finite expansion using a single row of Pascal’s Triangle."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Both result cells in the f(x + h) row reverse the correct horizontal shift.",
+          "evidence": "To feed f the input c, solve x + h = c, giving x = c − h, not c + h. The graph therefore shifts by −h, not +h. This contradicts the source, the draft’s core card, and its worked answer."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps; LINK",
+          "issue": "The reciprocal horizontal-scaling formulas need the condition b ≠ 0.",
+          "evidence": "The point map x/b, horizontal factor 1/b, and sinusoidal period 2π/|b| are undefined at b = 0. In that case f(bx) = f(0), when defined, is constant rather than a horizontal dilation; the linked sinusoid is also constant and does not have the stated fundamental period. The transformation source explicitly requires b ≠ 0. The sinusoidal conclusion is standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (2) identifies the wrong model family.",
+          "evidence": "The ratios 50/100 = 25/50 = 12.5/25 = 0.5 support an exponential decay model, not a linear decay model. The consecutive differences are −50, −25, and −12.5, so they are not constant. Replace 'linear (decay)' with 'exponential decay.'"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The model-selection procedure is stated too universally: not every model choice requires an exactly constant pattern computed from equally spaced data.",
+          "evidence": "The source reference entries allow roughly constant rates or differences, contextual area/volume reasoning, symmetry, multiple extrema, and piecewise behavior. Qualify the procedure as applying when using equally spaced numerical data, and allow approximate patterns where appropriate. Preserve the valid warning that a regression statistic alone does not supply the required pattern-based justification."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Matching just two consecutive differences or ratios is not sufficient to classify a longer list. Require all available consecutive differences or ratios to agree; a finite list establishes a pattern only for the supplied terms unless continuation is stipulated.",
+          "evidence": "For 1, 2, 3, 5, the first two differences equal 1, but the third equals 2. Likewise, 1, 2, 4, 9 has two matching ratios followed by a different ratio."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.1 answer_move and practice_bridge",
+          "issue": "These source fields also use the potentially misleading 'at least two' shortcut. Qualify it by requiring agreement across all supplied consecutive terms.",
+          "evidence": "The answer_move says to classify as arithmetic if at least two computed differences match, without explicitly requiring the remaining supplied differences to match."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The constant-ratio classification omits necessary conditions. For a real-domain exponential model abˣ, outputs must be nonzero and the common output ratio over a positive input increment must be positive and different from 1.",
+          "evidence": "Constant outputs have ratio 1 but are not exponential under the supplied definition. Outputs 1, −2, 4, −8 have constant ratio −2 but cannot come from a real-domain exponential function. SOURCE 2.2's reference convention explicitly excludes ratios 0 and 1; positivity also follows from the standard exponential form."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "A ratio between outputs at equally spaced inputs is the model's base b only when the input spacing is 1.",
+          "evidence": "For input spacing h, the output ratio is bʰ, so a ratio of 2 gives b = 2^(1/h). For example, outputs doubling every two input units have base √2, not 2. This is a standard precalculus consequence of the exponential form."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, table row a < 0, b > 1",
+          "issue": "The graph is decreasing, not increasing. The concave-down classification is correct.",
+          "evidence": "For example, f(x) = −2ˣ takes values −1, −2, −4 at x = 0, 1, 2. More generally, multiplying the increasing positive function bˣ by a negative coefficient reverses its direction. This is standard precalculus reasoning."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

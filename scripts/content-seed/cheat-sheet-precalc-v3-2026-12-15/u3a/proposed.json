@@ -1,0 +1,75 @@
+{
+  "3.1": {
+    "title": "Periodic Phenomena",
+    "core_idea": "- Period: input length per cycle (seconds per cycle, radians per cycle). Frequency: cycles per unit of input.\n- frequency = 1/period, so using one as the other inverts the value; it is not a rounding difference.",
+    "what_students_need_to_understand": "The units of the given number decide which one it is:\n\n| Context says | It is | The other one |\n| One rotation every 4 seconds | Period: 4 s per rotation | Frequency: 1/4 rotation per second |\n| n cycles per second | Frequency: n per second | Period: 1/n s per cycle |",
+    "how_this_becomes_points": "1. Read the units of the given number: input per cycle is a period; cycles per unit of input is a frequency.\n2. If the question asks for the other quantity, take the reciprocal and state its units.",
+    "common_point_loss": "Weak: “The signal repeats 5 times per second, so its period is 5 seconds.” It skips step 1: 5 is in cycles per second, a frequency, so the reciprocal in step 2 is never taken.",
+    "answer_move": "Full credit: (1) “5 times per second” is a frequency of 5 cycles per second. (2) Period = 1/5 = 0.2 seconds per cycle.",
+    "practice_bridge": "3.7 starts every data model here: read the period between consecutive maxima, or invert a stated frequency, before finding b."
+  },
+  "3.2": {
+    "title": "Sine, Cosine, and Tangent",
+    "core_idea": "- On the unit circle, cos θ is the x-coordinate and sin θ the y-coordinate of the point on the terminal ray; both are defined for every angle.\n- tan θ = sin θ/cos θ is undefined exactly where cos θ = 0: θ = π/2 + kπ, k an integer.",
+    "what_students_need_to_understand": "On a circle of radius r, each function is a ratio, so it is undefined only where its denominator is 0:\n\n| Function | Ratio | Undefined when |\n| sin θ | y/r | never (r > 0) |\n| cos θ | x/r | never (r > 0) |\n| tan θ | y/x, the terminal ray's slope | x = 0: the ray is vertical |",
+    "how_this_becomes_points": "1. Read cos θ as the x-coordinate and sin θ as the y-coordinate of the unit-circle point.\n2. Before computing tan θ, check whether cos θ = 0; tan θ is undefined exactly there.",
+    "common_point_loss": "Weak: “tan θ is undefined at the same angles as sin θ, since both are trig functions.” It skips step 2: sine is never undefined, and the zeros of cos θ are never located.",
+    "answer_move": "Full credit: (1) sin θ (y) and cos θ (x) are defined for every angle. (2) tan θ = sin θ/cos θ divides by cos θ, which is 0 at θ = π/2 + kπ for any integer k, so tan θ is undefined exactly there.",
+    "practice_bridge": "In 3.8 these angles, θ = π/2 + kπ, become the vertical asymptotes of the graph of y = tan θ."
+  },
+  "3.3": {
+    "title": "Sine and Cosine Function Values",
+    "core_idea": "- At any angle, the magnitude of sin θ or cos θ comes from the reference angle (the acute angle between the terminal ray and the x-axis); the sign comes from the quadrant of the terminal ray.\n- These are two separate steps: a correct reference angle with the wrong sign is a wrong value.",
+    "what_students_need_to_understand": "Reference angle for 0 < θ < 2π, by the quadrant of the terminal ray:\n\n| Quadrant of θ | Reference angle |\n| I | θ |\n| II | π − θ |\n| III | θ − π |\n| IV | 2π − θ |",
+    "how_this_becomes_points": "1. Find the reference angle and its exact value for the magnitude.\n2. Find the quadrant of the original angle and apply its sign (cosine is x, sine is y) as a separate step.",
+    "common_point_loss": "Weak: “The reference angle of 2π/3 is π/3, so cos(2π/3) = 1/2.” It skips step 2: the magnitude is right, but Quadrant II's sign is never applied.",
+    "answer_move": "Full credit: (1) Reference angle π − 2π/3 = π/3, and cos(π/3) = 1/2. (2) 2π/3 is in Quadrant II, where x (cosine) is negative, so cos(2π/3) = −1/2.",
+    "practice_bridge": "3.10 runs this in reverse: cos θ = −1/2 has reference angle π/3 and a negative x, so on [0, 2π) θ = 2π/3 or 4π/3.",
+    "hook": "Cosine and sine go in alphabetical order, like x and y"
+  },
+  "3.4": {
+    "title": "Sine and Cosine Function Graphs",
+    "core_idea": "- y = sin θ graphs the unit-circle point's vertical coordinate and y = cos θ its horizontal coordinate, as θ runs over all real numbers.\n- Both have range [−1, 1], and each output repeats every 2π as the point goes around again.",
+    "what_students_need_to_understand": "One revolution read off the unit circle gives each graph's key points:\n\n| θ | 0 | π/2 | π | 3π/2 | 2π |\n| sin θ (y) | 0 | 1 | 0 | −1 | 0 |\n| cos θ (x) | 1 | 0 | −1 | 0 | 1 |",
+    "how_this_becomes_points": "1. Name the coordinate the function tracks: cos θ is x, sin θ is y.\n2. Find the unit-circle point where that coordinate has the asked value or extreme.\n3. Read the angle θ at that point, within the interval asked.",
+    "common_point_loss": "Weak: (Illustrative question: on 0 ≤ θ < 2π, where is cos θ smallest?) “At θ = 3π/2, the lowest point of the circle.” It breaks step 1: the lowest point minimizes y = sin θ, not x = cos θ.",
+    "answer_move": "Full credit: (Illustrative question, chosen for this model answer.) (1) cos θ is the x-coordinate of the unit-circle point. (2) x is smallest, −1, at the point (−1, 0). (3) That point is at θ = π, so on 0 ≤ θ < 2π the minimum is cos π = −1.",
+    "practice_bridge": "3.6 transforms these base graphs: in y = 3 sin θ + 5 the range [−1, 1] becomes [2, 8], so the midline is y = 5 and the amplitude is 3."
+  },
+  "3.5": {
+    "title": "Sinusoidal Functions",
+    "core_idea": "- Either sine or cosine can model the same periodic data once a phase shift is allowed, since cos θ = sin(θ + π/2); neither is the default.\n- The data's starting value and direction decide which one needs no phase shift.",
+    "what_students_need_to_understand": "Match the data's start (a > 0, b > 0):\n\n| Data start | Model with no phase shift |\n| Midline, increasing | a sin(bt) + d |\n| Maximum | a cos(bt) + d |\n| Midline, decreasing | −a sin(bt) + d |\n| Minimum | −a cos(bt) + d |",
+    "how_this_becomes_points": "1. Read the data's starting value (midline, maximum or minimum) and direction (increasing or decreasing).\n2. Choose the function whose own start matches it, so no phase shift is needed; otherwise include the shift.",
+    "common_point_loss": "Weak: “Use y = a cos(bt) + d, since cosine is the usual default.” It skips step 1: the data start at the midline and increase, but this cosine model starts at its maximum.",
+    "answer_move": "Full credit: (1) The data start at the midline and are increasing. (2) That is sine's own start, so model with y = a sin(bt) + d (a > 0, b > 0) and no phase shift; a cosine model would need a phase shift to match.",
+    "practice_bridge": "3.7 builds the full model from data: after choosing sine or cosine here, read the period, amplitude and midline from the data."
+  },
+  "3.6": {
+    "title": "Sinusoidal Function Transformations",
+    "core_idea": "- In y = a sin(b(θ + c)) + d, b is a horizontal dilation factor, not a length: the period is 2π/|b|.\n- Factor b out before reading c: sin(2θ + π) = sin(2(θ + π/2)), so the phase shift is −π/2, not −π.",
+    "what_students_need_to_understand": "A larger absolute value of b packs more cycles into 2π, so the period shrinks:\n\n| b | Period | Graph compared with sin θ |\n| 1/2 | 4π | stretched horizontally |\n| 1 | 2π | same period |\n| 4 | π/2 | compressed horizontally |\n| −4 | π/2 | compressed horizontally; the sign of b does not change the period |",
+    "how_this_becomes_points": "1. Write the function as a sin(b(θ + c)) + d and read b, factoring it out if needed.\n2. Compute the period as 2π/|b|, as its own step; never report b itself as the period.",
+    "common_point_loss": "Weak: “y = sin(4θ) has period 4, since b = 4.” It skips step 2: b is the dilation factor, not the period.",
+    "answer_move": "Full credit: (1) y = sin(4θ) has b = 4. (2) Period = 2π/|4| = π/2, shorter than 2π because a larger |b| compresses the graph.",
+    "practice_bridge": "3.7 runs this backwards from data: a period measured between consecutive maxima gives |b| = 2π/period."
+  },
+  "3.7": {
+    "title": "Sinusoidal Function Context and Data Modeling",
+    "core_idea": "- |b| = 2π × frequency: frequency counts cycles per unit of input, and b is not the frequency.\n- Describe a model's behavior as increasing or decreasing and concave up or down; “the rate is increasing at an increasing rate” requires calculus and is not credited.",
+    "what_students_need_to_understand": "Frequency, period and b are three different numbers for one repetition:\n\n| Quantity | Units | From frequency f |\n| Frequency | cycles per second | f |\n| Period | seconds per cycle | 1/f |\n| b (up to sign) | radians per second | 2πf |",
+    "how_this_becomes_points": "1. Identify the given rate as a frequency (cycles per unit of input) or a period.\n2. Convert: |b| = 2π × frequency (= 2π/period), as its own shown step.\n3. Use that b in the sinusoidal model.",
+    "common_point_loss": "Weak: “The frequency is 200 cycles per second, so b = 200.” It skips step 2: b = 200 gives a period of 2π/200 = π/100 s, not 1/200 s.",
+    "answer_move": "Full credit: (1) 200 cycles per second is a frequency. (2) b = 2π × 200 = 400π (period 1/200 s). (3) The model is y = a sin(400πt) + d, with a and d from the context.",
+    "practice_bridge": "3.10 solves equations built on these models, and the contextual domain (the inputs the model applies to) limits how many solutions count."
+  },
+  "3.8": {
+    "title": "The Tangent Function",
+    "core_idea": "- tan θ is the slope of the terminal ray; rotating the ray by π keeps its slope, so tan(θ + π) = tan θ and the base period is π, not 2π.\n- y = a tan(b(θ + c)) + d has period π/|b|, half of the sine and cosine period 2π/|b|.",
+    "what_students_need_to_understand": "Tangent compared with sine and cosine:\n\n| Feature | sin θ, cos θ | tan θ |\n| Base period | 2π | π |\n| Range | [−1, 1] | all real numbers |\n| Vertical asymptotes | none | θ = π/2 + kπ, where cos θ = 0 |",
+    "how_this_becomes_points": "1. Read b from y = a tan(b(θ + c)) + d.\n2. Use tangent's base period π, not 2π.\n3. Compute the period as π/|b|.",
+    "common_point_loss": "Weak: “y = tan(2θ) has period 2π/2 = π.” It breaks step 2: it uses the sine and cosine base period 2π, which doubles tangent's period.",
+    "answer_move": "Full credit: (1) y = tan(2θ) has b = 2. (2) Tangent's base period is π. (3) Period = π/|2| = π/2.",
+    "practice_bridge": "3.9 inverts one branch of this graph: between the asymptotes θ = −π/2 and θ = π/2 tangent takes every value once, so arctan's range is (−π/2, π/2)."
+  }
+}

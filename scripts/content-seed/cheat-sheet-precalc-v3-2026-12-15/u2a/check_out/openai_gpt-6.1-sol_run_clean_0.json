@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Matching just two consecutive differences or ratios does not establish that the entire supplied sequence follows that pattern.",
+          "evidence": "For example, 1, 2, 3, 5 has two matching initial differences but is not arithmetic. Require checking all available consecutive differences or ratios. For an infinite sequence, checking a finite prefix only supports a proposed pattern unless a defining rule is given."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.1 — answer_move and practice_bridge",
+          "issue": "The source also needs its minimum-two-check instruction qualified.",
+          "evidence": "The answer_move explicitly permits classification when two differences match. It should distinguish checking all supplied terms from establishing a rule for an infinite sequence. The draft's positive-increasing comparison table and indexed-term formulas are otherwise correct standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The constant-ratio classification rule omits the restrictions needed for a real-domain exponential function.",
+          "evidence": "Constant outputs have ratio 1 but are not exponential under the supplied definition. Alternating outputs can have a constant negative ratio without admitting a real-domain model abˣ. Require defined ratios with a positive common ratio other than 1. The source's reference convention explicitly excludes ratios 0 and 1."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "A ratio over an arbitrary equal-length input interval is not necessarily the model's base b.",
+          "evidence": "For f(x) = abˣ, the output ratio over input spacing Δx is b^(Δx). Thus b = R^(1/Δx), where R is the observed ratio. The worked example does not specify unit spacing, so its ratio 2 cannot automatically be used as b. Add the unit-spacing condition or explain the conversion."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.3 — what_to_understand",
+          "issue": "Replace the source's claim that nonpositive bases can make the function 'oscillate wildly for non-integer x' with the draft's real-domain explanation.",
+          "evidence": "Negative bases do not define real-valued powers for every real exponent; base zero also fails to define powers for all real inputs. The draft correctly states this domain problem. Its four sign-and-base shape cases are correct standard precalculus; they were checked independently where not explicitly tabulated in the sources."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

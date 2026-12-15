@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numerical slope and intercept are reversed.",
+          "evidence": "For log y = log 5 + x·log 2, the slope is log 2 ≈ 0.301 and the intercept is log 5 ≈ 0.699, not the other way around."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "State the positivity conditions for the logarithmic linearization. Exponential functions with negative outputs cannot be plotted on a real logarithmic y-axis.",
+          "evidence": "For y = abˣ, the displayed identity requires a > 0 and b > 0 (with b ≠ 1 for a nonconstant exponential model), as well as a valid logarithm base. The source's general exponential form allows a < 0, so the unqualified claim that exponential data appear linear is too broad. These conditions follow from standard precalculus logarithm domains."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; WORKED point-attaining answer",
+          "issue": "Distinguish the stipulated semi-log plotting convention from the algebraic validity of logarithmic linearization.",
+          "evidence": "The source says the linearization 'only holds' for n > 1 and calls n = 1/2 invalid for the linearization. Algebraically, the identity also holds for 0 < n < 1 when a > 0 and b > 0. The draft correctly distinguishes that fact from the supplied CED convention n > 1; retain that correction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

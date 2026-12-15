@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 restricts the pattern check to consecutive differences or ratios. That is too narrow for a general model-selection procedure: quadratic and higher-degree polynomial models may require successive differences or another structural check.",
+          "evidence": "The source steps explicitly allow a constant difference, constant ratio, “or other” defining pattern. The reference entries include roughly constant nonzero nth differences. Revise step 1 to allow successive differences and other appropriate structural checks."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The quadratic row needs a condition on the additional point. A point fixes a only if its input differs from the vertex input h.",
+          "evidence": "Standard precalculus: substituting (x₁, y₁) into y = a(x − h)² + k gives a = (y₁ − k)/(x₁ − h)² only when x₁ ≠ h. Repeating the vertex gives no information about a; a different output at x = h is inconsistent. Change the cell to “one more point with x ≠ h fixes a.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

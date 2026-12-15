@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "2.14",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 permits three-decimal answers without conditioning that option on calculator use. No-calculator answers must remain exact.",
+          "evidence": "“Report them exactly, or to three decimal places” should distinguish the task types: retain exact logarithms for no-calculator work; give requested calculator approximations to three decimal places. The Full-credit approximations themselves are correctly rounded."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; common_point_loss; WORKED point-attaining answer",
+          "issue": "Correct the source's conflation of the AP semi-log plotting convention with the algebraic conditions for linearization. The draft correctly distinguishes them and should not be marked wrong for that correction.",
+          "evidence": "By standard precalculus logarithm properties, log_n(y) = (log_n b)x + log_n a holds for a > 0, b > 0, and any n > 0 with n ≠ 1. Thus n = 1/2 is algebraically valid and gives slope −1 for y = 5·2^x. The supplied CED convention nevertheless specifies n > 1 for semi-log plots."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

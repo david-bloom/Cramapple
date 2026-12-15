@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "3.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Frequency, period, and b are distinct quantities, but their numerical values are not necessarily all different. Replace “three different numbers” with “three related quantities.”",
+          "evidence": "For frequency f = 1 cycle per second, the period is 1 second per cycle. Frequency and period therefore have the same numerical value, although their units and meanings differ."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Label the table as the case where the input is time measured in seconds, or use units based on a generic input unit.",
+          "evidence": "The table's seconds-based units are correct for the worked signal example. The preceding core idea more generally allows cycles per unit of input, which need not be seconds. This is a standard precalculus dimensional clarification."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "State a ≠ 0 and b ≠ 0 when giving the transformed tangent period formula.",
+          "evidence": "The assertion that y = a tan(b(θ + c)) + d has fundamental period π/|b| requires a nonconstant tangent transformation. If b = 0, the formula divides by zero and the function is constant; if a = 0, the usual tangent-period conclusion also does not apply. These are standard precalculus conditions, even though SOURCE 3.8's general-form reference also omits them."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.8 — REFERENCE entries: General tangent function form and period",
+          "issue": "Add the nonzero-parameter conditions to the source formula as well.",
+          "evidence": "The reference states period = π/|b| without specifying a ≠ 0 and b ≠ 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

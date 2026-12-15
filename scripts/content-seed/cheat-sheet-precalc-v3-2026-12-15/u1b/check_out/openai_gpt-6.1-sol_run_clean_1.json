@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The Pascal’s Triangle expansion rule needs the condition that n is a nonnegative integer.",
+          "evidence": "“(x + c)ⁿ expands with one row of Pascal's Triangle” is not true for arbitrary exponents. For example, (x + c)^(1/2) does not have a finite binomial expansion using one row."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — REFERENCE entries, Hole condition",
+          "issue": "The source should explicitly require c to be a zero of the denominator.",
+          "evidence": "A numerator zero with multiplicity greater than or equal to its denominator multiplicity does not by itself establish a hole. The denominator must vanish at c, and its factors must cancel completely."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — REFERENCE entries, Rational end behavior: compare leading terms",
+          "issue": "Distinguish the leading-term comparison from the polynomial quotient that gives an asymptote.",
+          "evidence": "For (x² + 3)/(x − 1), the quotient of leading terms is x, but the slant asymptote is y = x + 1. The draft correctly obtains the asymptote using polynomial division."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "State b ≠ 0 wherever the horizontal mapping or reciprocal dilation rule is introduced.",
+          "evidence": "The formulas x/b and c/b and the factor 1/b are undefined at b = 0. In contrast, f(0x) may define a constant function when f(0) exists, but it is not obtained by this reciprocal mapping. The source explicitly restricts b ≠ 0."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The model-selection rule is too restrictive: computed differences or ratios over equal input steps are not the only valid basis for selecting a model.",
+          "evidence": "The sources also allow contextual or structural evidence, including roughly symmetric data with a unique extremum, area or volume contexts, multiple zeros or extrema, and different behavior on different intervals. Revise the rule to allow computed patterns or appropriate structural/contextual evidence, while retaining the warning that a regression statistic alone is insufficient."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Allow approximately constant patterns when selecting models for real data.",
+          "evidence": "Step 2 refers only to “the constant pattern.” The reference explicitly uses roughly constant rates and roughly constant nonzero nth differences. Exact constancy is appropriate for the worked example but is not a general requirement for model selection."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

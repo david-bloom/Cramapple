@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“No law splits ... (u + v)ⁿ into simpler terms” is too absolute. Integer powers of sums can be expanded using the binomial theorem; what fails is distributing the exponent over addition.",
+          "evidence": "For example, (u + v)² = u² + 2uv + v². Replace the claim with a warning that generally (u + v)ⁿ ≠ uⁿ + vⁿ and bˣ + bᵏ ≠ b^(x+k)."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The horizontal-dilation interpretation needs a restriction on c.",
+          "evidence": "The identity b^(cx) = (bᶜ)ˣ holds at c = 0, but then the result is the constant function 1, not a horizontal dilation. State c ≠ 0; the horizontal scale factor is 1/|c|, with a y-axis reflection when c < 0. These are standard precalculus transformation facts."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.4 — what_to_understand; answer_move; practice_bridge",
+          "issue": "Correct the source's exponent-law and verification language. The draft appropriately corrects the latter.",
+          "evidence": "The statement that exponent rules apply “never to sums in the exponent” conflicts with b^(m+n) = bᵐbⁿ. Also, agreement at one test input checks that input only; it does not establish equivalence, as the draft correctly explains."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.5 — core_idea",
+          "issue": "Qualify the claim that using the raw percentage as the base necessarily reverses the direction of change.",
+          "evidence": "For 200% growth, the incorrect base 2 and correct base 3 both produce growth for a positive initial value. The draft correctly restricts its opposite-direction example to 5% growth."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The constant-ratio criterion needs the conditions for a real exponential function.",
+          "evidence": "A constant negative ratio, such as in outputs 1, −2, 4, −8, does not give a real-domain exponential function abˣ. Specify a constant positive ratio other than 1. This follows from the standard precalculus requirement b > 0, b ≠ 1."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The procedure tests only first differences and ratios, then says “no exact fit,” even though quadratic models are included in the table and worked answer.",
+          "evidence": "The worked outputs have nonconstant first differences and ratios but constant second differences, so they fit a quadratic exactly. Add a second-difference test, or explicitly limit “no exact fit” to the linear and exponential candidates. This also makes step 2 align with Full credit (2)."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The decimal presentations do not follow the supplied three-decimal calculator-answer rule.",
+          "evidence": "Use 7/4 = 1.750, 12/7 ≈ 1.714, and 19/12 ≈ 1.583, or retain exact fractions. Even allowing the first decimal-presentation error, the later two-decimal presentations remain inconsistent with the rule."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The semi-log claim omits the positive-output condition.",
+          "evidence": "An ordinary real semi-log plot using log(y) requires y > 0. General exponential functions permit a < 0, whose outputs cannot be logged directly. Say that positive-output exponential data lie on a line on a semi-log plot, approximately so for an approximate model. This condition follows from standard precalculus logarithm domains."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.6 — WORKED point-attaining answer",
+          "issue": "Revise the source's rounding and its requirement of an exact constant pattern before selecting a model.",
+          "evidence": "Item 3 supplies two-decimal approximations rather than the required three-decimal presentations. Item 4 says neither model should be selected without an actual constant pattern, but approximate models can be selected using residuals and context even when neither pattern is exact. The draft appropriately introduces that distinction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

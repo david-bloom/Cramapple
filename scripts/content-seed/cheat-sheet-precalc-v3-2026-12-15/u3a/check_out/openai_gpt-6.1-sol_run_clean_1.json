@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Restrict the modeling claim to sinusoidal data. Periodicity alone does not make data representable by a single sine or cosine function.",
+          "evidence": "“Either sine or cosine can model the same periodic data once a phase shift is allowed” is overgeneralized. By standard precalculus, periodic functions such as triangular waves are not sinusoidal. Replace “periodic data” with “sinusoidal data.” The identity cos θ = sin(θ + π/2) is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.5 — what_to_understand",
+          "issue": "Correct the same overgeneralization in the source.",
+          "evidence": "The source says either function can model “any given periodic data.” It should say sinusoidal data; a phase shift does not turn an arbitrary periodic pattern into a sinusoid."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE weak explanation",
+          "issue": "The horizontal dilation factor is 1/|b|, not b. Call b the parameter controlling horizontal scaling or the period.",
+          "evidence": "The draft twice calls b the dilation factor. SOURCE 3.6, reference entry “Reading a, b, c, d in a sinusoidal function,” explicitly gives horizontal dilation by a factor of 1/|b|. For sin(4θ), the horizontal dilation factor is 1/4, while the period is π/2."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "State a ≠ 0 and b ≠ 0 when introducing the general sinusoidal form and its period formula.",
+          "evidence": "The draft gives period = 2π/|b| without these restrictions. If b = 0, the expression is undefined; if a = 0, the function is constant and has no smallest positive period. SOURCE 3.6 explicitly includes both restrictions in its general-form reference entry."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

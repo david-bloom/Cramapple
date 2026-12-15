@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source overstates n > 1 as an algebraic requirement for the linearization identity. The draft correctly separates the identity's valid log-base conditions from the CED semi-log requirement.",
+          "evidence": "Where the real logarithms are defined, log_n(ab^x) = (log_n b)x + log_n a for any logarithm base n > 0 with n ≠ 1. The CED semi-log plot requires n > 1, but choosing n = 1/2 does not invalidate the algebra. For y = 5·2^x, the draft's derived slope log_(1/2)(2) = −1 and falling-line description are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE CED excerpt — Key formulas confirmed",
+          "issue": "The left-hand side of the stated semi-log linear form contains a typo.",
+          "evidence": "For y = ab^x, the linear form should be log_n y = (log_n b)x + log_n a, not y = (log_n b)x + log_n a. The draft and the reference formula entry use the correct form."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}
