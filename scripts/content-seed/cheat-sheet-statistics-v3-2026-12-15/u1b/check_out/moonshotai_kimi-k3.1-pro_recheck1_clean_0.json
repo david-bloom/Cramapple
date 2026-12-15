@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The Weak answer is misdiagnosed as skipping step 2. Its actual error is step 3: drawing the whisker to a known outlier instead of stopping at the most extreme non-outlier and plotting 52 separately. The claim that 52 \"was never checked against the cutoffs\" is not established by the answer and conflicts with the worked setup.",
+          "evidence": "The source WORKED EXAMPLE question explicitly states that 52 is already flagged as an outlier by the 1.5 × IQR rule. Step 2 concerns flagging outliers; the quoted Weak answer violates the whisker-construction requirement in step 3."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The second bullet of source 1.8 core_idea incorrectly says that the mean-versus-median position rule follows from whichever outlier rule built the five-number summary.",
+          "evidence": "The five-number summary is minimum, Q1, median, Q3, and maximum; it is not built by an outlier rule. Outlier rules determine modified-boxplot whisker ends and separate outlier plotting, while the mean-median rule concerns skew and tail behavior. The draft appropriately keeps these ideas separate."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

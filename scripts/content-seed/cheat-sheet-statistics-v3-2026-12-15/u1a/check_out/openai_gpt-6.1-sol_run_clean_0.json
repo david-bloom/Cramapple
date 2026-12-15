@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea, what_to_understand, and steps",
+          "issue": "The source's categorical claims that Topic 1.1 earns no points and is never tested in isolation are not established by the supplied CED excerpt. The draft appropriately avoids repeating those claims.",
+          "evidence": "The CED excerpt identifies vocabulary content for Topics 1.1–1.2 and states that there are no explicit exclusion statements. Consider presenting contextual interpretation as a useful habit without asserting an unverified testing exclusion."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table's assertion that dividing by the number of categories produces something that is 'Not a proportion' is too absolute. It generally does not produce the required relative frequency, but it can coincide with it when the number of observations equals the number of categories.",
+          "evidence": "As a standard-statistics counterexample, counts of 2, 1, 1, and 0 across four categories have a grand total of four. Dividing by the number of categories then gives the correct proportions: 0.50, 0.25, 0.25, and 0. Replace the cell with 'Not generally the category's relative frequency; it can exceed 1.' The worked pizza example and its arithmetic are correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

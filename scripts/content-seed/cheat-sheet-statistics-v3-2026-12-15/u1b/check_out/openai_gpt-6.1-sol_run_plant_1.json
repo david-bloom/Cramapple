@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "1.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Random selection does not prevent nonresponse. Change the nonresponse row's final cell from \"Yes\" to \"No.\"",
+          "evidence": "The source's REFERENCE entry defines nonresponse as failure to obtain responses from chosen individuals. Randomly selected individuals can still fail to respond; random selection controls selection, not participation."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table presents voluntary response and nonresponse as necessarily producing bias rather than as risks of bias. Qualify these labels or explain when the missing or self-selected responses cause systematic distortion.",
+          "evidence": "The source says voluntary response bias \"may occur\" with an entirely volunteer sample and notes that nonrespondents \"may differ significantly\" from respondents. Volunteering or failing to respond alone does not establish that the statistic is systematically distorted."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Random assignment tends to balance extraneous variables; it does not guarantee balance in the realized treatment groups. Replace \"balances\" with \"tends to balance\" or \"balances on average.\"",
+          "evidence": "The source's purpose-of-random-assignment entry describes groups as \"as similar as possible\" and distributions as \"approximately the same.\" The draft removes that qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The Volunteers × Random assignment cell incorrectly permits cause-and-effect conclusions for the entire population. It should limit applicability to individuals similar to the volunteers.",
+          "evidence": "The source's scope-of-conclusions entry explicitly says that random assignment permits causal conclusions, but with volunteers those conclusions apply only to a population of units similar to the participants. Random assignment does not substitute for random selection."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

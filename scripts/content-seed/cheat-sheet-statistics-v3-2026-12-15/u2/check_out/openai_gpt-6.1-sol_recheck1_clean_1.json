@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The displayed equality involving both directions of conditioning also requires P(A) > 0. Only P(B) > 0 is stated.",
+          "evidence": "If P(A) = 0 and P(B) > 0, P(A | B) is defined but P(B | A) is undefined. State that both conditioning events must have positive probability when displaying P(B)P(A | B) = P(A)P(B | A). This is a standard-statistics domain condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The draft conflates independence with constant probabilities across trials. Stating that trials are independent does not establish that they have the same success probability.",
+          "evidence": "The core says a stated “independent” keeps each probability constant, and step 2 tells students to multiply “the constant probabilities” whenever earlier selections cannot affect later probabilities. Independent trials can have different probabilities—for example, independent flips of two coins with different biases. Say to multiply the individual probabilities under independence; use a common constant probability only when the setup also establishes it."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The draft entirely drops the union rule and the source's instruction for “or” questions, losing a substantive part of this topic.",
+          "evidence": "SOURCE 2.7 steps explicitly require adding the event probabilities and subtracting their overlap for an “or” question. Its answer_move, reference entries, and the CED also include P(A ∪ B) = P(A) + P(B) − P(A ∩ B). No draft card teaches or applies this rule. Add a separate union instruction without disrupting the existing two-step worked example."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.7 — what_to_understand, answer_move, practice_bridge",
+          "issue": "The source itself overstates when probabilities can change across selections; do not restore those absolute claims when revising the draft.",
+          "evidence": "“Only sampling without replacement” changes probabilities, and “if it does not, keep the probability constant” are not valid general rules. Probabilities can vary because trial conditions or populations differ, even with independent trials. The draft's statement that sampling without replacement generally changes probabilities is appropriately hedged."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "A modified boxplot does not draw only the five-number summary and outliers: its whisker endpoints can be additional values not included in the five-number summary.",
+          "evidence": "When an extreme value is an outlier, the corresponding whisker ends at the most extreme non-outlier. That value is generally neither a quartile nor the minimum or maximum. Say that a boxplot displays quartiles, non-outlier extremes, and individually marked outliers."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that each quarter of the plot contains about 25% of the values needs qualification when outliers are plotted separately.",
+          "evidence": "The intervals from the minimum to Q1, Q1 to the median, the median to Q3, and Q3 to the maximum each contain approximately one quarter of the observations, subject to ties and quartile conventions. A whisker ending at a non-outlier excludes the outliers beyond it, so that whisker segment need not contain approximately 25%. Include the separately plotted outliers in the corresponding outer quarter."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "Checking only the minimum, maximum, and values 'near them' does not reliably identify every outlier.",
+          "evidence": "An outlier can be far from the minimum or maximum yet still lie outside a fence. The source answer_move requires checking every value against the rule. Replace this step with checking all values, or working inward from each extreme until reaching a non-outlier."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.8 core_idea",
+          "issue": "The source incorrectly connects the mean–median relationship and five-number summary to the choice of outlier rule.",
+          "evidence": "The statement that the mean–median position rule 'follows from whichever 1.7 outlier rule built the five-number summary' is incorrect. The five-number summary is computed independently of an outlier rule, and the usual mean–median relationship concerns distributional shape, not the rule used to flag outliers. The draft appropriately does not repeat this claim."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "A larger absolute z-score always means farther from the mean in standard-deviation units, but does not unconditionally mean a more unusual value.",
+          "evidence": "For skewed or multimodal distributions, distance from the mean need not rank rarity; across differently shaped distributions, z-scores also need not rank tail probabilities. The sources establish standardized relative position, not an unconditional rarity ranking. Replace 'more unusual' with 'farther from its own distribution’s mean in standard-deviation units,' or qualify the unusualness claim. This distinction is standard statistical reasoning beyond the supplied source statements."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.10",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

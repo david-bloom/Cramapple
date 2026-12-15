@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "4.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The large-sample/normality condition is stated as an independent per-group rule, “n ≥ 30 or no strong skewness or outliers.” This can incorrectly waive the shape check for a larger sample when the other sample has n < 30, and it omits the approximately-normal-populations route.",
+          "evidence": "CED 4.6–4.8 states the condition jointly: both sample sizes must be at least 30, or both populations must be approximately normal; if either sample size is below 30, both samples must be free of strong skewness/outliers. The general condition-checking template applies to the two-sample test as well. For example, the draft's rule could accept n₁ = 40 with a strongly skewed first sample and n₂ = 20 with a clean second sample, although the CED requires both samples to pass the shape check in that situation."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.10",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+ "subject": "ap_statistics",
+ "unit": 4,
+ "ex": [
+  {
+   "t": "4.1",
+   "unit": 4,
+   "title": "Sampling Distributions for Sample Means",
+   "core": "- x-bar is a random variable with its own distribution across samples, not a fixed number.\n- Center mu-x-bar = mu and spread sigma-x-bar = sigma/sqrt(n) hold regardless of shape.\n- Only the shape claim depends on whether the population is normal or n is large.",
+   "wsu": "- The Central Limit Theorem is a claim about shape only, and it is conditional on n, not automatic.\n- A skewed population needs a larger n before x-bar's sampling distribution looks normal; a normal population needs no minimum n at all.",
+   "hp": "1. State the center.\n2. State the spread.\n3. Justify the shape as its own claim, tied to n or to the population's known shape.\n4. Three separate statements, not one blended sentence.",
+   "am": "Separate the three claims: center (mu-x-bar = mu), spread (sigma-x-bar = sigma/sqrt(n)), and shape (normal population -> exact; else n >= 30 -> approximate).",
+   "cpl": "Treating 'n is large' as making the population itself normal, rather than making the sampling distribution of x-bar approximately normal.",
+   "pb": "Practice a few problems that give you a population shape and a sample size, and force yourself to write center, spread, and shape as three separate lines before you calculate anything.",
+   "qt": "The answer move: Separate three claims: center (mu-x-bar = mu), spread (sigma/sqrt(n)), and shape (normal population is exact, else n of 30 or more is approximate).\nHow points are lost: Treating a large n as making the population normal, rather than the sampling distribution of x-bar approximately normal.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "d7cb75860d77390b3cbb52c10b9f7781"
+  },
+  {
+   "t": "4.2",
+   "unit": 4,
+   "title": "Constructing a Confidence Interval for a Population Mean or Mean Difference",
+   "core": "- The t-interval has the same structure as a z-interval (statistic +/- critical value times standard error).\n- It swaps in the t-distribution because s replaces the unknown sigma, adding extra uncertainty that the wider, flatter t-curve accounts for.",
+   "wsu": "- Matched-pairs data is not two-sample data.\n- Subtracting each pair down to one list of differences gives a one-sample t-interval on mu-d, with its condition check applied to the differences, not to the original two columns.",
+   "hp": "1. Use the correct symbol (t, not z).\n2. State df = n - 1 explicitly.\n3. Check all three conditions in the fixed order.\n4. Compute the interval with the right standard error (s/sqrt(n)).",
+   "am": "Decide one-sample, matched-pairs, or two-sample first, in one sentence. For matched pairs, reduce to a single list of differences before applying the one-sample t formula.",
+   "cpl": "Running a two-sample procedure on matched-pairs data instead of first reducing it to one column of differences and using the one-sample t-interval on those differences.",
+   "pb": "Before you touch a formula, decide in one sentence whether your data is one sample, matched pairs (reduce to differences), or two independent samples -- that sentence decides which of Unit 4's five formulas you need.",
+   "qt": "The answer move: Decide one-sample, matched-pairs or two-sample first; reduce matched pairs to one list of differences before the one-sample t formula.\nHow points are lost: Running a two-sample procedure on matched-pairs data instead of first reducing it to differences.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "6e0117b93a14b5fd45c77ffc6fee1da7"
+  },
+  {
+   "t": "4.3",
+   "unit": 4,
+   "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Mean Difference",
+   "core": "- A confidence interval already contains every decision you need.\n- Justifying a claim from it is a reading exercise, not a new computation; scoring rewards that reading being explicit and stated in context.",
+   "wsu": "- 'Justify' means point to the interval's endpoints and compare, then translate that comparison into a sentence about the population parameter.\n- Skipping straight to yes or no without showing the comparison loses the justification point even if the calculation was right.",
+   "hp": "1. Build the interval correctly (scored separately).\n2. Justify the claim from the interval, in a non-definitive, context-specific sentence.\n3. Writing that the claim is simply true loses the second point even with correct arithmetic.",
+   "am": "Compare the claimed value to the interval's two endpoints first, then write one sentence naming the parameter and population using convincing evidence language, never proof language.",
+   "cpl": "Recomputing a new statistic or running a hidden hypothesis test instead of simply checking whether the claimed value lies inside the already-built interval.",
+   "pb": "Practice interpreting intervals you're handed, without recomputing anything, and force every conclusion sentence to include the word evidence rather than proof.",
+   "qt": "The answer move: Compare the claimed value to the interval's endpoints, then write one sentence naming the parameter and population, with \"convincing evidence\" language.\nHow points are lost: Recomputing a statistic or running a hidden test instead of checking whether the claimed value lies inside the interval.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "f3d208b9dc58689ef14990515e0baccb"
+  },
+  {
+   "t": "4.4",
+   "unit": 4,
+   "title": "Setting Up a Test for a Population Mean or Mean Difference",
+   "core": "- Setup is where a test lives or dies: hypotheses must be about the unknown parameter, not the known sample statistic.\n- The procedure choice (t here, always) must be justified by sigma being unknown rather than assumed.",
+   "wsu": "- Ha's direction comes from the research question's wording (greater than, less than, different from) and must be decided before seeing the data.\n- Choosing direction after calculating the test statistic is exactly the kind of reasoning error the rubric checks for.",
+   "hp": "1. Hypotheses in correct parameter notation.\n2. Procedure identification with justification.\n3. Conditions checked in order.\n4. Each is scored separately: one can be lost even with a perfect final numeric answer.",
+   "am": "Write hypotheses in parameter notation first, decide direction from the research question's wording before seeing any data, then name and justify the procedure.",
+   "cpl": "Stating hypotheses about the sample mean x-bar instead of the population parameter mu, or choosing z instead of t because sigma was never actually given.",
+   "pb": "Before calculating anything, write your hypotheses in parameter notation and state your procedure with its justification -- treat this as a checkpoint you cannot skip on the way to the arithmetic.",
+   "qt": "The answer move: Write hypotheses in parameter notation, decide direction from the research question before seeing data, then name and justify the procedure.\nHow points are lost: Stating hypotheses about x-bar instead of mu, or choosing z over t though sigma was never given.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "83dc478dc5d25148801f7e25255eb558"
+  },
+  {
+   "t": "4.5",
+   "unit": 4,
+   "title": "Carrying Out a Test for a Population Mean or Mean Difference",
+   "core": "- The test statistic and p-value are only half the work.\n- The other half is translating a reject or fail-to-reject decision into a sentence about the real-world parameter that never overstates what a p-value can prove.",
+   "wsu": "- A small p-value means the observed data would be unusual if H0 were true; it does not mean H0 is false with certainty.\n- That is why the conclusion must use hedged, evidence-based language rather than definitive claims.",
+   "hp": "1. The calculation is checked.\n2. The comparison direction is correct (p-value versus alpha, not the reverse).\n3. The conclusion ties back to the specific parameter and population named in the hypotheses; generic conclusions lose this point even when the math is right.",
+   "am": "Compute the statistic and df, compare p-value to alpha in that order, then write one hedged sentence naming the parameter and population -- never accept, prove, or a bare is.",
+   "cpl": "Concluding we have proven or stating the parameter is a certain value, instead of phrasing the conclusion as convincing evidence in the direction of Ha.",
+   "pb": "After every calculation, write your conclusion as one sentence with convincing evidence or not convincing evidence -- never prove, accept, or a bare is statement -- and check it against the original hypotheses.",
+   "qt": "The answer move: Compute the statistic and df, compare p-value to alpha, then write one hedged sentence naming the parameter and population.\nHow points are lost: Concluding \"we have proven\" or a parameter equals a value, instead of convincing evidence in the direction of Ha.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "54494682bc7b9434d1bacca90d410674"
+  },
+  {
+   "t": "4.6",
+   "unit": 4,
+   "title": "Sampling Distributions for the Difference Between Two Sample Means",
+   "core": "- x-bar-1 minus x-bar-2 is itself a random variable with a predictable center and spread built from both original samples.\n- Its shape claim requires both samples to satisfy the normality condition, not just the larger or more convenient one.",
+   "wsu": "- Variances add under subtraction because the two samples are independent, so the spread formula uses a sum inside the square root even though the statistic is a difference.\n- This is a common source of sign confusion.",
+   "hp": "1. Name both sample sizes or both population shapes explicitly in the shape justification.\n2. Naming only one and asserting the difference is approximately normal is an incomplete justification.",
+   "am": "Write two separate shape justifications, one per sample, before combining them into one conclusion about the difference's shape.",
+   "cpl": "Checking the shape condition for only one of the two samples and treating that as sufficient for the whole difference's sampling distribution.",
+   "pb": "When two samples are involved, write two separate shape justifications, one per sample, before combining them into a conclusion about the difference.",
+   "qt": "The answer move: Write two separate shape justifications, one per sample, before combining them into a conclusion about the difference.\nHow points are lost: Checking the shape condition for only one of the two samples and treating that as sufficient.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "3381ffb8e87c221b874f391ab1db1677"
+  },
+  {
+   "t": "4.7",
+   "unit": 4,
+   "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+   "core": "- The interval's structure mirrors every other t-interval in this unit: statistic plus or minus critical value times standard error.\n- Both the standard error and the df calculation are specific to two independent samples and do not simplify to the pooled formula from other statistics courses.",
+   "wsu": "- This course deliberately does not use the pooled two-sample df = n1 + n2 - 2.\n- The correct df is calculated by technology and falls between n1 + n2 - 2 and the smaller of n1 - 1 and n2 - 1; citing the pooled formula by name is a scoring risk even if the final interval happens to be close.",
+   "hp": "1. Standard error formula.\n2. Correct non-pooled df sourcing.\n3. Both samples' conditions.\n4. Each earns separate credit: a numerically reasonable interval can still lose the df-specific point.",
+   "am": "State the standard error formula, then explicitly say df comes from technology, not the pooled n1 + n2 - 2 formula, before checking both samples' conditions.",
+   "cpl": "Defaulting to the pooled df = n1 + n2 - 2 formula from other courses instead of this course's non-pooled, technology-based df rule.",
+   "pb": "Every time you see two independent samples and a difference of means, write df by technology, not n1+n2-2 before you touch a calculator, so the habit sticks before the exam.",
+   "qt": "The answer move: State the standard error formula, say df comes from technology rather than n1 + n2 - 2, then check both samples' conditions.\nHow points are lost: Defaulting to the pooled df = n1 + n2 - 2 instead of the technology-based df rule.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "ba43caf39fd30248550cc495a0763a47"
+  },
+  {
+   "t": "4.8",
+   "unit": 4,
+   "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+   "core": "- Whether zero is inside or outside a difference interval is the entire justification; no new hypothesis test is needed.\n- The interval's sign, not just its exclusion of zero, tells you which population has the larger mean.",
+   "wsu": "- Unequal sample means are expected from random sampling even when the true population means are identical.\n- The confidence interval, not the raw difference in x-bar's, is what tells you whether that difference is convincing.",
+   "hp": "1. State the zero-check explicitly.\n2. Conclude in context, naming both populations.\n3. When zero is excluded, name the direction of the difference, not just a yes or no about whether the means differ.",
+   "am": "State explicitly whether the interval contains zero, and if it does not, state which population's mean the sign points to as larger.",
+   "cpl": "Concluding the means are different just because x-bar-1 does not equal x-bar-2, without checking whether zero actually falls outside the confidence interval.",
+   "pb": "Every difference-interval conclusion should state explicitly whether zero is inside or outside, and if outside, which group's mean is larger -- make that two-part structure automatic.",
+   "qt": "The answer move: State explicitly whether the interval contains zero, and if not, which population's mean the sign shows as larger.\nHow points are lost: Concluding the means differ just because x-bar-1 does not equal x-bar-2, without checking whether zero is outside the interval.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "7273f1e75bfb8db315192d85e5d635ca"
+  },
+  {
+   "t": "4.9",
+   "unit": 4,
+   "title": "Setting Up a Test for the Difference Between Two Population Means",
+   "core": "- Setup mirrors the one-sample setup: parameter-based hypotheses, a named and justified procedure, and conditions checked before arithmetic.\n- Every condition now has to be verified twice, once per sample.",
+   "wsu": "- The two samples are independent, so satisfying a condition for one says nothing about the other.\n- Skipping the second sample's check is treated the same as not checking conditions at all.",
+   "hp": "1. Hypotheses in correct notation.\n2. Procedure identification with justification.\n3. Conditions checked for both groups.\n4. Missing any one costs a distinct point even with a correct final test statistic.",
+   "am": "Write parameter-based hypotheses for the difference, name the two-sample t-test, then check both samples' conditions separately, never assuming one check covers both.",
+   "cpl": "Writing hypotheses about x-bar-1 minus x-bar-2 instead of mu-1 minus mu-2, or checking conditions for only one of the two independent samples.",
+   "pb": "State your two-sample hypotheses in parameter notation and name your procedure before you check a single condition -- treat this as the same non-negotiable checkpoint as the one-sample setup.",
+   "qt": "The answer move: Write parameter-based hypotheses for the difference, name the two-sample t-test, then check both samples' conditions separately.\nHow points are lost: Writing hypotheses about x-bar-1 minus x-bar-2 instead of mu-1 minus mu-2, or checking only one sample's conditions.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "eadf84d862e725353083c20b8a74b450"
+  },
+  {
+   "t": "4.10",
+   "unit": 4,
+   "title": "Carrying Out a Test for the Difference Between Two Population Means",
+   "core": "- The final step of the unit ties the two-sample calculation to the same evidence-based conclusion language required everywhere else in Unit 4.\n- A correct test statistic with an overclaiming conclusion still loses the conclusion point.",
+   "wsu": "- A significant result compares two samples, not two populations directly.\n- The conclusion must translate 'the observed gap is unusual if the true means were equal' into a hedged statement about the two population means, never a flat claim that one group is better.",
+   "hp": "1. Test statistic and df sourcing.\n2. p-value-to-alpha comparison direction.\n3. A final sentence naming both populations and using convincing-evidence language.\n4. A technically correct t and p-value with a definitive conclusion still loses a point.",
+   "am": "Compute the two-sample statistic and cite df from technology, compare p-value to alpha, then write one hedged sentence naming both populations.",
+   "cpl": "Stating the conclusion as if the test proved which population mean is truly larger, instead of framing it as convincing evidence in the direction of Ha.",
+   "pb": "Finish every two-sample test the same way you finish a one-sample test: p-value versus alpha, then one hedged sentence naming both populations -- make that final sentence a fixed habit across the whole unit.",
+   "qt": "The answer move: Compute the statistic, cite the technology-supplied df, compare p-value to alpha, then write one hedged sentence naming both populations.\nHow points are lost: Stating the conclusion as proof that one population mean is larger, instead of convincing evidence in the direction of Ha.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "1f2c064f52b25ea8418d65a3306cae63"
+  }
+ ],
+ "w": [
+  {
+   "t": "4.1",
+   "q": "A shipping company's package weights are strongly right-skewed with mu = 8 lb. A sample of n = 25 packages is weighed. Is it valid to treat x-bar as approximately normal?",
+   "weak": "Yes, because n is a decent-sized sample so the average should be normal.",
+   "strong": "No. The population is strongly skewed and n = 25 is below the n >= 30 guideline used for skewed populations.\n\nSo the sampling distribution of x-bar cannot be assumed approximately normal here; a larger sample would be needed."
+  },
+  {
+   "t": "4.2",
+   "q": "Ten runners' resting heart rates were measured before and after eight weeks of training. A researcher wants a 95% interval for the mean change. What procedure applies, and why?",
+   "weak": "A two-sample t-interval, since there are two measurements per runner.",
+   "strong": "A one-sample t-interval on the ten before/after differences, because each pair comes from the same runner (matched pairs).\n\nReduce to one list of differences and find x-bar-d +/- t*(s-d/sqrt(10)) with df = 9, not comparing the two original samples independently."
+  },
+  {
+   "t": "4.3",
+   "q": "A 95% confidence interval for the mean caffeine content of a coffee brand is (78, 94) mg. A quality claim states the mean is 85 mg. Is this claim supported?",
+   "weak": "Yes, the claim is proven true because 85 is a reasonable number.",
+   "strong": "85 mg falls inside the interval (78, 94), so the interval is consistent with, not proof of, the claimed mean.\n\nThere is no evidence against a true mean caffeine content of 85 mg for this brand."
+  },
+  {
+   "t": "4.4",
+   "q": "A cereal box is labeled as containing 350 g. A quality inspector suspects boxes are underfilled on average. Set up the hypotheses and identify the correct test.",
+   "weak": "H0: x-bar = 350, Ha: x-bar < 350, using a z-test.",
+   "strong": "H0: mu = 350, Ha: mu < 350, where mu is the true mean fill weight of all boxes.\n\nA one-sample t-test applies because the population standard deviation is unknown and must be estimated from the sample."
+  },
+  {
+   "t": "4.5",
+   "q": "A sample of 40 batteries has a mean life of 502 hours (s = 18) against a claimed mean of 500 hours, tested at alpha = 0.05. The resulting p-value is 0.31. State the conclusion.",
+   "weak": "Since p > 0.05, we accept H0 and prove the mean is 500 hours.",
+   "strong": "Since p = 0.31 > alpha = 0.05, we fail to reject H0.\n\nThere is not convincing evidence that the true mean battery life differs from 500 hours."
+  },
+  {
+   "t": "4.6",
+   "q": "Sample A has n1 = 15 from a population known to be normal. Sample B has n2 = 45 from a population of unknown shape. Is x-bar-1 minus x-bar-2 approximately normal?",
+   "weak": "Yes, because sample B is large enough (n = 45 >= 30).",
+   "strong": "Yes, but the justification needs both samples.\n\n| Sample | Basis for approximate normality |\n| A (n1 = 15) | population known normal (any n1 works) |\n| B (n2 = 45) | n2 = 45 >= 30 |\n\nBoth conditions together justify the difference being approximately normal."
+  },
+  {
+   "t": "4.7",
+   "q": "Two independent samples of plant heights are collected: n1 = 20, x-bar-1 = 34 cm, s1 = 4; n2 = 25, x-bar-2 = 31 cm, s2 = 5. Describe how to find the 95% confidence interval for mu-1 minus mu-2.",
+   "weak": "Use df = n1 + n2 - 2 = 43 and plug into the pooled two-sample formula.",
+   "strong": "Use SE = sqrt(4-squared/20 + 5-squared/25).\n\nFind t* from technology using the df calculated for unequal variances (not the pooled df = 43), then compute (34 - 31) +/- t* times SE."
+  },
+  {
+   "t": "4.8",
+   "q": "A 90% confidence interval for mu-1 minus mu-2 (Method A minus Method B) is (2.1, 8.4) minutes. What can be concluded about the two methods?",
+   "weak": "The methods are different because 2.1 and 8.4 aren't zero.",
+   "strong": "Because the interval (2.1, 8.4) does not contain zero, there is convincing evidence that the true mean time for Method A is greater than for Method B.\n\nThe difference is somewhere between 2.1 and 8.4 minutes."
+  },
+  {
+   "t": "4.9",
+   "q": "A researcher compares mean study hours between two independent groups of students (tutored vs. not tutored) to see if tutoring increases study time. Set up the hypotheses and name the test.",
+   "weak": "H0: x-bar-1 = x-bar-2, Ha: x-bar-1 > x-bar-2, two-sample t-test.",
+   "strong": "H0: mu-1 minus mu-2 = 0, Ha: mu-1 minus mu-2 > 0, where mu-1 and mu-2 are the true mean study hours for tutored and non-tutored students.\n\nA two-sample t-test applies since both population standard deviations are unknown and the samples are independent."
+  },
+  {
+   "t": "4.10",
+   "q": "Two independent samples of commute times give t = 2.41, df from technology, and a resulting p-value of 0.018 at alpha = 0.05. State the conclusion in context.",
+   "weak": "Since p < 0.05, Group 1's commute time is definitely longer than Group 2's.",
+   "strong": "Since p = 0.018 < alpha = 0.05, we reject H0.\n\nThere is convincing evidence that the true mean commute time differs between the two groups, with Group 1's sample mean suggesting it is the longer of the two."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

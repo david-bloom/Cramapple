@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The variance rule is reversed. For independent samples, the variance of the difference is the sum of the individual variances, not their difference.",
+          "evidence": "The draft says “difference ... never their sum.” Source what_to_understand explicitly says “SUM ... never a difference,” consistent with the draft's correct SD formula in SCORE step 1."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer skips step 2, so it does not demonstrate all the listed steps despite being labeled Full credit.",
+          "evidence": "The answer labels only (1) and (3). Step 2 requires randomization and applicable 10% checks for both samples. The supplied example does not establish sampling methods or population sizes; acknowledge that these conditions cannot be verified from the information given rather than silently omitting them."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps and SCORE full credit",
+          "issue": "The construction procedure checks only large counts, omitting randomization/independence and the applicable 10% conditions. This misleadingly presents large counts as sufficient to validate the interval.",
+          "evidence": "Source steps require verifying conditions for both samples, and the reference lists two independent random samples or a randomized experiment, plus both 10% checks when sampling without replacement. Add these requirements to the steps. In the worked answer, note that sampling design and population sizes are not supplied, so the remaining conditions cannot be verified."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table incorrectly permits claiming “convincing evidence of no difference” when the interval contains 0. Failure to establish a difference is not evidence establishing equality.",
+          "evidence": "The source core_idea, reference convention, and the draft's own Full-credit answer all say that an interval containing 0 provides insufficient evidence of a difference. Replace the permitted statement with “insufficient convincing evidence of a difference between the population proportions.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

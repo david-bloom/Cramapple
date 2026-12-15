@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps; SCORE full credit",
+          "issue": "The law of large numbers is stated without its independence condition, and the improvement language can imply that adding trials guarantees a closer estimate. Relative frequency can move farther from the true probability when more trials are added.",
+          "evidence": "The draft says the relative frequency “gets closer ... as trials increase,” that more trials “would improve” the estimate, and that many more trials “would bring it closer.” The reference entry explicitly specifies independent trials. Revise to: “For independent repetitions of the same random process, relative frequency approaches the true probability in the long run. More trials generally improve accuracy, but do not guarantee a closer estimate in a particular run.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Never the exact value” incorrectly rules out a finite simulation estimate coincidentally equaling the true probability. A finite simulation does not establish an exact probability, but its numerical estimate can equal it.",
+          "evidence": "The draft says “any finite run gives an estimate, never the exact value.” As a standard-statistics counterexample, one head in two fair-coin tosses gives an estimate of 1/2, equal to the true probability. Replace with “a finite run gives an estimate, not a guarantee of the exact probability.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.3: common_point_loss; WORKED point-attaining answer",
+          "issue": "The source also needs more careful language about improvement with additional trials.",
+          "evidence": "The source describes an estimate “that gets closer to the truth as trials increase” and says many more trials “would let it settle closer.” Clarify that convergence is a long-run property under independent repetitions, not a guarantee that a particular longer run produces a closer estimate."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

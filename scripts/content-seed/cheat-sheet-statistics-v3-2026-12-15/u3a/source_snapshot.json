@@ -1,0 +1,649 @@
+{
+ "subject": "ap_statistics",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.1",
+   "unit": 3,
+   "title": "Estimators",
+   "core": "- phat is the point estimator of p. Unbiasedness is a property of the sampling distribution of phat across every possible sample of size n, not of any single sample's result.\n- An unbiased estimator's sampling distribution has mean exactly p (mu_phat = p, formalized in 3.2), even though almost every individual phat lands above or below p by chance.",
+   "wsu": "- Bias describes long-run behavior over repeated sampling, so one sample landing far from p is consistent with phat being unbiased.\n- Bias comes from a method that systematically pulls results one direction (e.g., a convenience sample over-representing one group), not ordinary sample-to-sample variability.",
+   "hp": "1. Name phat as the estimator of the population parameter p.\n2. Explain unbiasedness as average behavior across repeated sampling, not any one sample's result.\n3. Do not mistake sampling variability (a result differing from p) for bias (a systematic direction).",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then identify the statistic as an estimator of a population parameter and explain unbiasedness as no systematic over- or underestimation before doing arithmetic or writing the final sentence.",
+   "cpl": "Calling one sample result biased just because it is not exactly equal to the parameter",
+   "pb": "Open practice and, for any biased-vs-unbiased question, ask whether the described issue is about one sample's distance from p (not bias) or the sampling method's systematic direction (bias).",
+   "qt": "The answer move: Identify the statistic as an estimator of a population parameter, and explain unbiasedness as no systematic over- or underestimation.\nHow points are lost: Calling one sample result biased just because it is not exactly equal to the parameter.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "33567ca082f5faec74dba54ab140a1fd"
+  },
+  {
+   "t": "3.2",
+   "unit": 3,
+   "title": "Sampling Distributions for Sample Proportions",
+   "core": "- The sampling distribution of phat has mean mu_phat=p and standard deviation sigma_phat=sqrt(p(1-p)/n) (formula sheet).\n- Its large-counts condition for approximate normality, np>=10 and n(1-p)>=10, uses the true p, not the observed phat.\n- Later procedures substitute phat (intervals) or p0 (tests) only because the real p is unknown.",
+   "wsu": "- Three conditions must hold before treating phat's sampling distribution as approximately normal: randomization, the 10% condition (if sampling without replacement), and large counts.\n- Mixing up which value (true p, phat, or p0) goes in the large-counts check is one of the most common setup errors in every proportion procedure that follows.",
+   "hp": "1. State mu_phat=p and sigma_phat=sqrt(p(1-p)/n) correctly.\n2. Check randomization and the 10% condition.\n3. Check large counts with the correct p for the situation; using an observed phat when the question is about the theoretical shape is a documented setup error.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then state the mean and standard deviation of p-hat and check randomization, 10 percent, and large-counts conditions before doing arithmetic or writing the final sentence.",
+   "cpl": "Checking large counts with observed p-hat when the sampling distribution is built from the true p",
+   "pb": "Head into practice and, before checking large counts on any sampling-distribution question, confirm whether the problem gives you a claimed/true p to use, rather than defaulting to a sample's phat.",
+   "qt": "The answer move: State the mean and standard deviation of p-hat, and check randomization, 10 percent and large-counts conditions.\nHow points are lost: Checking large counts with observed p-hat when the sampling distribution is built from the true p.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "1f3288ae5f2d2c79331dee88efdb8243"
+  },
+  {
+   "t": "3.3",
+   "unit": 3,
+   "title": "Constructing a Confidence Interval for a Population Proportion",
+   "core": "- The interval phat ± z*·SE uses SE=sqrt(phat(1-phat)/n), substituting phat for the unknown p; this differs from 3.2's theoretical sigma_phat=sqrt(p(1-p)/n).\n- It always uses a z critical value, never t: proportions have no t-based procedure in this course; t applies only to mean procedures, where sigma is unknown.",
+   "wsu": "- Margin of error (z*·SE) is added to and subtracted from phat to build the interval.\n- Required sample size n=(z*)^2·phat(1-phat)/MOE^2 uses phat=0.5 as a worst-case placeholder when no prior estimate exists, because phat(1-phat) is largest, and so needs the biggest sample, at phat=0.5.",
+   "hp": "1. Compute phat=x/n.\n2. Use SE=sqrt(phat(1-phat)/n) with the correct z* for the stated confidence level.\n3. Verify randomization, 10%, and large counts (using phat) before interpreting.\n4. Do not substitute a t critical value from a means procedure.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then compute a one-proportion z interval with p-hat in the standard error and verify conditions before interpreting before doing arithmetic or writing the final sentence.",
+   "cpl": "Using p0 from a test in the confidence-interval standard error",
+   "pb": "Go to practice and, before choosing a critical value on any interval question, confirm whether the procedure is for a proportion (always z) or a mean (always t in this course).",
+   "qt": "The answer move: Compute a one-proportion z interval with p-hat in the standard error, and verify conditions before interpreting.\nHow points are lost: Using p0 from a test in the confidence-interval standard error.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "2b69e4a8f4d3b1053135730039822aa1"
+  },
+  {
+   "t": "3.4",
+   "unit": 3,
+   "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+   "core": "- The confidence level is the long-run capture rate of the interval-construction method across repeated sampling (EK 3.4.A.2): about C% of the resulting intervals would contain the true p.\n- It is not a probability statement about this one computed interval: p is a fixed number that either is or isn't inside it.",
+   "wsu": "- Judging whether a claimed p is plausible only requires checking whether it lies inside the already-built interval; no new calculation is needed.\n- Phrase it around the interval as a range of plausible values, never as a probability statement about the fixed parameter.",
+   "hp": "1. Check whether the claimed value lies inside the constructed interval.\n2. State a plausibility conclusion tied to that check, not a probability that p is in the interval.\n3. To interpret the confidence level, use repeated-sampling capture-rate language.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then decide whether a claimed parameter value is plausible by checking whether it lies inside the interval before doing arithmetic or writing the final sentence.",
+   "cpl": "Saying there is a certain probability the fixed parameter is inside this already-computed interval",
+   "pb": "Return to practice and, on any confidence-level interpretation question, rewrite your answer around 'repeated sampling would capture p in about C% of intervals' instead of a probability about this one interval.",
+   "qt": "The answer move: Decide whether a claimed parameter value is plausible by checking whether it lies inside the interval.\nHow points are lost: Saying there is a certain probability the fixed parameter is inside an already-computed interval.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "5a5fbadb236f4f62975912f7172481f6"
+  },
+  {
+   "t": "3.5",
+   "unit": 3,
+   "title": "Setting Up a Test for a Population Proportion",
+   "core": "- A documented AP scoring pattern: hypotheses written in nonstandard notation such as H0: x=0.22 or H0: phat=0.22.\n- The required form is H0: p=0.22, about the fixed population proportion p, never a sample count x or statistic phat, which are random and vary from sample to sample.",
+   "wsu": "- Match Ha's direction to the wording: 'more than,' 'greater than,' 'increased' give Ha: p>p0; 'less than,' 'decreased' give Ha: p<p0; 'different from,' 'changed,' or no directional wording give two-sided Ha: p≠p0.\n- Guessing the direction without matching the wording is a setup error even if every other part of the test is correct.",
+   "hp": "1. Define p in words with full population context.\n2. Write H0: p=p0 and Ha in correct notation (never x or phat).\n3. Select a one- or two-sided Ha matching the direction implied by the wording.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then define p in context, write H0 and Ha with p, and choose the correct one- or two-sided alternative before doing arithmetic or writing the final sentence.",
+   "cpl": "Writing hypotheses about x, p-hat, or sample counts instead of the population proportion p",
+   "pb": "Head to practice and, before writing any hypothesis, underline the directional word in the question (more, less, different) and match it to Ha before writing a single symbol.",
+   "qt": "The answer move: Define p in context, write H0 and Ha with p, and choose the correct one- or two-sided alternative.\nHow points are lost: Writing hypotheses about x, p-hat or sample counts instead of the population proportion p.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "44db749303d742724c5ffda634c30e59"
+  },
+  {
+   "t": "3.6",
+   "unit": 3,
+   "title": "p-Values",
+   "core": "- A p-value is the probability, computed assuming H0 is true, of a sample result at least as extreme as the one observed.\n- It is not the probability that H0 is true: H0 is a fixed claim about the population, not a random event.\n- A small p-value means the result would be unusual if H0 were true: evidence against H0.",
+   "wsu": "- Decision rule: reject H0 if the p-value is less than alpha; otherwise fail to reject H0.\n- Getting the comparison backwards, or treating a small p-value as proof H0 is false rather than evidence against it, costs points even when the p-value is computed correctly.",
+   "hp": "1. Compute the p-value correctly from the test statistic.\n2. Interpret it in context as a conditional probability assuming H0 is true, never as the probability H0 is true.\n3. Compare it correctly to alpha to decide about H0.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then interpret the p-value as the chance of a result at least as extreme, assuming the null hypothesis is true before doing arithmetic or writing the final sentence.",
+   "cpl": "Interpreting the p-value as the probability that the null hypothesis is true",
+   "pb": "Back to practice: on every p-value interpretation, start the sentence with 'assuming H0 is true...' -- if that phrase is missing, the interpretation is incomplete.",
+   "qt": "The answer move: Interpret the p-value as the chance of a result at least as extreme, assuming the null hypothesis is true.\nHow points are lost: Interpreting the p-value as the probability that the null hypothesis is true.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "3de1f2539d4daf1f160a1e315029c695"
+  },
+  {
+   "t": "3.7",
+   "unit": 3,
+   "title": "Carrying Out a Test for a Population Proportion",
+   "core": "- The one-proportion test statistic puts the null value p0 under the radical, not phat: z=(phat-p0)/sqrt(p0(1-p0)/n).\n- Its large-counts condition likewise uses p0 (np0>=10 and n(1-p0)>=10), unlike 3.3's confidence-interval condition, which uses phat because no p0 exists there.",
+   "wsu": "- z measures how far phat is from p0 in units of the standard error the sampling distribution WOULD have if H0 were exactly true: that is why p0 belongs under the radical.\n- Substituting phat answers a subtly different question and can produce a materially different z.",
+   "hp": "1. Check conditions using p0 (not phat).\n2. Compute z=(phat-p0)/sqrt(p0(1-p0)/n) with p0 under the radical.\n3. Find the p-value.\n4. Conclude in context using non-definitive language ('convincing evidence,' never 'proves').",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then check conditions with p0, compute the z statistic using p0 in the standard error, and make a contextual conclusion before doing arithmetic or writing the final sentence.",
+   "cpl": "Putting p-hat under the radical in a one-proportion test statistic",
+   "pb": "Return to practice and, on every test-statistic calculation, circle p0 in the problem before computing -- p0 belongs under the radical for a test, phat never does.",
+   "qt": "The answer move: Check conditions with p0, compute z using p0 in the standard error, and conclude in context.\nHow points are lost: Putting p-hat under the radical in a one-proportion test statistic.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "fbfa690549f90d22a0a87931a0640ed5"
+  },
+  {
+   "t": "3.8",
+   "unit": 3,
+   "title": "Potential Errors When Performing Tests",
+   "core": "- Type I error: H0 is actually true AND the test incorrectly rejects it; its probability equals alpha exactly, not merely 'small.'\n- Type II error, the mirror: H0 is actually false AND the test fails to reject it; its probability is 1 minus power.\n- Power increases with larger sample size, a bigger true-vs-null gap, or a larger alpha.",
+   "wsu": "- Dropping the conditional framing (stating only 'H0 is true' without what the test concludes, or vice versa) is a documented, frequently penalized incompleteness.\n- Confusing which error is which (defining Type I using Type II's logic) is an equally common, exam-tested mistake.",
+   "hp": "1. Define Type I and Type II errors with both the true state of H0 and the test's incorrect conclusion, in context.\n2. Relate alpha correctly to the Type I error rate.\n3. Describe correctly how power changes with sample size, effect size, or alpha.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then define Type I and Type II errors with conditional framing and relate significance level to Type I error rate before doing arithmetic or writing the final sentence.",
+   "cpl": "Describing a Type I error without the phrase or idea that the null hypothesis is actually true",
+   "pb": "Go to practice and, for every Type I/II error question, write out both halves of the definition explicitly -- the true state of H0, and what the test incorrectly concludes -- before choosing which error type applies.",
+   "qt": "The answer move: Define Type I and Type II errors conditionally, and relate the significance level to the Type I error rate.\nHow points are lost: Describing a Type I error without saying the null hypothesis is actually true.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "ae9eb766f01b344b96bf3b33a53dce5a"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.1",
+   "q": "A citywide poll of n=50 randomly selected voters finds phat=0.58 support for a ballot measure. The true (but unknown to the pollster) population support is later revealed to be p=0.52. A student is asked whether this poll's estimator was biased.",
+   "weak": "Since the poll's result of 0.58 doesn't match the true value of 0.52, the estimator phat must be biased.",
+   "strong": "phat is an unbiased estimator of p regardless of this one result: unbiasedness describes the mean of phat's sampling distribution across every possible random sample of size 50, which equals p=0.52 (mu_phat=p).\n\nThis sample's phat=0.58 differs from p=0.52 by 0.06, which is ordinary sampling variability, not bias; bias would require the sampling method itself to systematically favor one outcome."
+  },
+  {
+   "t": "3.2",
+   "q": "A factory claims its defect rate is p=0.05. A quality inspector plans to sample n=150 items. A test sample turns up 15 defective items (phat=0.10). A student checks the large-counts condition using n(phat)=15 and n(1-phat)=135, both at least 10, and concludes the sampling distribution of phat is approximately normal.",
+   "weak": "n(phat)=150(0.10)=15 and n(1-phat)=135, both at least 10, so the large-counts condition is satisfied and phat's sampling distribution is approximately normal.",
+   "strong": "The large-counts condition for the sampling distribution of phat uses the claimed/true p=0.05, not an observed phat.\n\n| Value used | Calculation | Result |\n| p=0.05 | n(p)=150(0.05) | 7.5, less than 10: fails |\n| phat=0.10 | n(phat) | 15: would wrongly appear to pass |\n\nThe theoretical shape depends on the population value p, not on any one sample's estimate of it."
+  },
+  {
+   "t": "3.3",
+   "q": "A survey of n=200 randomly selected customers finds 124 who would recommend the product (phat=0.62). A student is asked to construct and interpret a 95% confidence interval for the true proportion p.",
+   "weak": "Since SE was computed from sample data with 199 degrees of freedom, use a t* critical value: with t*≈1.972 and SE=sqrt(0.62×0.38/200)≈0.0343, the interval is 0.62 ± 1.972(0.0343) ≈ (0.552, 0.688).",
+   "strong": "One-sample proportion procedures always use z*, never t*: t applies only to mean procedures in this course, regardless of whether the SE is estimated from sample data.\n\nz*=1.96, phat=0.62, SE=sqrt(0.62×0.38/200)≈0.0343, so the interval is 0.62 ± 1.96(0.0343) ≈ (0.553, 0.687).\n\nWe are 95% confident the true proportion of customers who would recommend the product is between 0.553 and 0.687."
+  },
+  {
+   "t": "3.4",
+   "q": "A 90% confidence interval for the true proportion of defective items is (0.41, 0.53). A company claims its true defect proportion is 0.60. A student is asked to evaluate the claim and interpret the confidence level.",
+   "weak": "Since there is a 90% probability the true proportion is between 0.41 and 0.53, and 0.60 falls outside that range, the company's claimed defect proportion of 0.60 is essentially impossible.",
+   "strong": "0.60 falls outside the interval (0.41, 0.53), so the interval gives convincing evidence against the claimed value; this rests on 0.60 lying outside a range of plausible values, not on a probability about this interval.\n\nThe 90% confidence level means that if this process were repeated many times, about 90% of the resulting intervals would capture the true (fixed) population proportion; it does not mean there is a 90% probability that this specific, already-computed interval contains p."
+  },
+  {
+   "t": "3.5",
+   "q": "A researcher believes more than 30% of a company's customers prefer a newly redesigned product (historical rate p0=0.30). A student is asked to set up the hypotheses for a test.",
+   "weak": "H0: x=0.30, Ha: x>0.30, since the sample count of customers who prefer the new design should be compared to 30%.",
+   "strong": "Let p = the true proportion of all the company's customers who prefer the redesigned product.\n\nH0: p=0.30. The researcher's belief is that MORE than 30% prefer it, so the alternative is one-sided: Ha: p>0.30.\n\nWriting hypotheses in terms of x (a sample count) or phat (a sample proportion) instead of the fixed population parameter p is a documented, frequently penalized notation error, even when the rest of the test is set up correctly."
+  },
+  {
+   "t": "3.6",
+   "q": "A one-proportion z-test comparing a sample result to a hypothesized p0=0.5 produces a p-value of 0.03, and the significance level was set at alpha=0.05.",
+   "weak": "A p-value of 0.03 means there is a 3% chance the null hypothesis is true, so the null hypothesis is probably false.",
+   "strong": "A p-value of 0.03 means: if H0 is actually true, there is a 3% chance of getting a sample result at least as extreme as the one observed, purely from sampling variability. It says nothing about the probability that H0 itself is true or false.\n\nSince 0.03 is less than alpha=0.05, the result is statistically significant at the 5% level, giving convincing evidence against H0."
+  },
+  {
+   "t": "3.7",
+   "q": "A claim states p0=0.5. A random sample of n=100 finds 58 successes (phat=0.58). A student computes the test statistic for H0: p=0.5 vs Ha: p≠0.5.",
+   "weak": "z = (phat-p0)/sqrt(phat(1-phat)/n) = 0.08/sqrt(0.58×0.42/100) ≈ 0.08/0.0494 ≈ 1.62.",
+   "strong": "The standard error must use the null value p0=0.5, not phat: sqrt(0.5×0.5/100)=0.05, giving z=(0.58-0.5)/0.05=1.6.\n\nThis is a genuinely different value from using phat (1.62 vs. 1.6), because the statistic measures phat's distance from p0 in units of the standard error the sampling distribution would have under H0, not the one estimated from this sample.\n\nWith this z, there is not strong evidence against H0 at typical significance levels: the data don't give convincing evidence that p differs from 0.5."
+  },
+  {
+   "t": "3.8",
+   "q": "A hypothesis test evaluates whether a new drug is more effective than a placebo (H0: the drug has no effect beyond placebo). The test rejects H0 and concludes the drug works.",
+   "weak": "A Type I error here would be if the drug actually doesn't work.",
+   "strong": "| Error | H0 is actually | Test concludes | Probability |\n| Type I | true (drug has no effect beyond placebo) | rejects H0 (drug works when it really doesn't) | alpha |\n| Type II | false (drug really works) | fails to reject H0 (misses the effect) | 1 minus power |\n\nBoth the true state and the wrong conclusion have to be stated together. alpha is the significance level chosen before the test, and power would improve with a larger sample size."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "vocabulary",
+   "title": "Point estimator",
+   "body": "A sample statistic is a point estimator of the corresponding population parameter; for example, the sample proportion \\hat{p} is a point estimator for the population proportion p.",
+   "items": [],
+   "codes": [
+    "3.1",
+    "3.3",
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Unbiased estimator",
+   "body": "An estimator is unbiased if, on average, its value does not underestimate or overestimate the population parameter.",
+   "items": [],
+   "codes": [
+    "3.1"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for the sampling distribution of \\hat{p}",
+   "body": "Conditions for using the sampling distribution of a sample proportion: randomization, 10%, and a large enough sample size.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "The data should be collected using a random sample."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "When sampling without replacement, the population size must be at least 10 times the sample size: n \\le 10%N."
+    },
+    {
+     "label": "Large sample size",
+     "meaning": "np \\ge 10 and n(1-p) \\ge 10, the expected numbers of successes and failures."
+    }
+   ],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpret sampling distribution results in context",
+   "body": "The mean, standard deviation, and probabilities for a sampling distribution of a sample proportion should be interpreted in the context of a specific population.",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Mean of the sampling distribution of a sample proportion",
+   "body": "\\mu_{\\hat{p}} = p",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Standard deviation of the sampling distribution of a sample proportion",
+   "body": "\\sigma_{\\hat{p}} = \\sqrt{\\frac{p(1-p)}{n}}",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for a one-sample z-interval for p",
+   "body": "A one-sample z-interval for a population proportion requires three conditions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "The data should be collected using a random sample."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "When sampling without replacement, n \\le 10%N."
+    },
+    {
+     "label": "Normality",
+     "meaning": "The observed numbers of successes n\\hat{p} and failures n(1-\\hat{p}) are each at least 10."
+    }
+   ],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Confidence interval",
+   "body": "A confidence interval is an interval estimate for a population parameter, calculated from a sample, so it may or may not contain the parameter's value.",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Critical value z*",
+   "body": "The critical value z* is such that -z* and z* bound the middle C% of the standard normal distribution, where C% is the confidence level.",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Identify the procedure and parameter for one proportion",
+   "body": "The procedure for a confidence interval for one population proportion is a one-sample z-interval, and the parameter must name the proportion, the response variable, and the population in context.",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Margin of error for a proportion",
+   "body": "MOE = z^{*}\\cdot SE_{\\hat{p}} = z^{*}\\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Minimum sample size for a given margin of error",
+   "body": "n = \\left(\\frac{z^{*}}{MOE}\\right)^{2}\\hat{p}(1-\\hat{p})",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "One-sample z-interval for a population proportion",
+   "body": "\\hat{p} \\pm z^{*}\\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Standard error of a sample proportion",
+   "body": "SE_{\\hat{p}} = \\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Effect of increasing the confidence level (same sample)",
+   "body": "For a given sample, raising the confidence level changes three quantities, all in the same direction.",
+   "items": [
+    {
+     "label": "Critical value",
+     "meaning": "Increases."
+    },
+    {
+     "label": "Margin of error",
+     "meaning": "Increases."
+    },
+    {
+     "label": "Interval width",
+     "meaning": "Increases."
+    }
+   ],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting a C% confidence interval",
+   "body": "Say \"We are C% confident that the interval (a, b) contains the true value of the parameter,\" naming the parameter and population in context.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting the confidence level",
+   "body": "A C% confidence level means that in repeated random sampling with the same sample size, approximately C% of the confidence intervals calculated will capture the population proportion.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Justify a claim from a confidence interval",
+   "body": "A confidence interval for a population proportion gives a range of plausible values, and it can serve as convincing evidence for a claim about the population proportion.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Sample size and interval width",
+   "body": "Increasing the sample size decreases the standard error, so with everything else unchanged the interval width tends to decrease, and it is approximately proportional to 1/\\sqrt{n}.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for a one-sample z-test for p",
+   "body": "A one-sample z-test for a population proportion requires three conditions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "The data should be collected using a random sample."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "When sampling without replacement, n \\le 10%N."
+    },
+    {
+     "label": "Normality",
+     "meaning": "The expected numbers of successes np_0 and failures n(1-p_0) are each at least 10."
+    }
+   ],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Hypotheses for a one-sample z-test for p",
+   "body": "H_0: p = p_0 with Ha one-sided (p < p_0 or p > p_0) or two-sided (p \\ne p_0); the test is run at the boundary of equality and the parameter is described in context.",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Null and alternative hypotheses",
+   "body": "The null hypothesis H0 is the status quo statement about a parameter, assumed correct unless there is convincing evidence otherwise; the alternative Ha is the claim for which evidence is being collected.",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.7",
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting a p-value",
+   "body": "An interpretation must state that the p-value is computed assuming the null hypothesis is true, in context.",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "p-value",
+   "body": "The p-value is the probability of obtaining a test statistic as extreme or more extreme (in the direction of Ha) than the one observed, given that the null hypothesis is true.",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "p-value by direction of the alternative (z-test)",
+   "body": "The p-value is found in the tail(s) of the null distribution indicated by Ha.",
+   "items": [
+    {
+     "label": "Ha: >",
+     "meaning": "P(z \\ge x), the probability at or above the observed test statistic."
+    },
+    {
+     "label": "Ha: <",
+     "meaning": "P(z \\le x), the probability at or below the observed test statistic."
+    },
+    {
+     "label": "Ha: \\ne",
+     "meaning": "P(z \\le -|x|) + P(z \\ge |x|), both tails."
+    }
+   ],
+   "codes": [
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Simulated p-value",
+   "body": "If the test statistic's distribution is simulated, the p-value is the proportion of simulated values in the null distribution as extreme or more extreme than the observed value, in the direction of Ha.",
+   "items": [],
+   "codes": [
+    "3.6"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Small versus not-small p-values",
+   "body": "A small p-value means the observed statistic would be unusual if H0 were true and provides evidence for Ha; a p-value that is not small gives no convincing evidence for Ha and is not evidence that H0 is true.",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Conclusion wording for a hypothesis test",
+   "body": "State the conclusion in context, consistent with and in terms of the alternative hypothesis, using non-definitive language. A one-proportion test conclusion refers to the parameter and the population (3.7.B.6); a two-proportion test conclusion refers to the parameters and the populations (3.13.C.3); a chi-square test conclusion refers to the population(s) (3.15.D.3).",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Decision rule comparing p-value to \\alpha",
+   "body": "If the p-value \\le \\alpha, reject H0; if the p-value > \\alpha, fail to reject H0.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Significance level",
+   "body": "The significance level \\alpha is the predetermined probability of rejecting the null hypothesis given that it is true.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.8",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Test statistic for a one-sample z-test for p",
+   "body": "z = \\frac{\\hat{p} - p_0}{\\sqrt{\\frac{p_0(1-p_0)}{n}}}",
+   "items": [],
+   "codes": [
+    "3.7"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Consequences of errors guide design choices",
+   "body": "The consequences of a Type I error influence the choice of \\alpha, and the consequences of a Type II error influence how large the sample size should be.",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Factors that decrease P(Type II) and increase power",
+   "body": "Each of these increases power (others held fixed).",
+   "items": [
+    {
+     "label": "Sample size",
+     "meaning": "Sample size(s) increase."
+    },
+    {
+     "label": "Standard error",
+     "meaning": "Standard error decreases."
+    },
+    {
+     "label": "True parameter",
+     "meaning": "True parameter value is farther from the null value."
+    },
+    {
+     "label": "Significance level",
+     "meaning": "\\alpha of the test increases."
+    }
+   ],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Power of a test",
+   "body": "The power of a hypothesis test is the probability that it correctly rejects a false null hypothesis.",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Probabilities of Type I and Type II errors",
+   "body": "P(\\text{Type I error}) = \\alpha, \\qquad P(\\text{Type II error}) = 1 - \\text{power}",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Type I error",
+   "body": "A Type I error occurs when there is convincing evidence that Ha is true (small p-value) but it is not, i.e., rejecting a true H0.",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Type II error",
+   "body": "A Type II error occurs when there is not convincing evidence that Ha is true (large p-value) but it is true, i.e., failing to reject a false H0.",
+   "items": [],
+   "codes": [
+    "3.8"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": []
+}

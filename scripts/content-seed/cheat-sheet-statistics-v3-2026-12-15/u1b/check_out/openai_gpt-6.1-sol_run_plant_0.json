@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The right-skewed row reverses the usual mean–median relationship.",
+          "evidence": "The table says “Mean usually smaller” for right skew. It should say “Mean usually larger” than the median, as stated in the source convention."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Each quarter of the plot holds about 25%” needs qualification for a boxplot with separately plotted outliers.",
+          "evidence": "The four intervals defined by the minimum, Q1, median, Q3 and maximum contain about 25% each, allowing for ties and quartile conventions. A whisker segment ending at a non-outlier extreme excludes any outliers in that outer quarter, so that segment need not contain about 25%. State that the outer quarters include their separately plotted outliers."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.8 — REFERENCE entries, diagram: Boxplot",
+          "issue": "The reference's claim that whiskers represent 25% each needs the same outlier qualification.",
+          "evidence": "Its “Whiskers” entry describes extensions to the minimum and maximum and says each represents 25%, while the next entry correctly stops whiskers at non-outlier extremes when outliers exist."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.8 — core_idea",
+          "issue": "The source incorrectly connects the mean–median relationship and construction of the five-number summary to the chosen outlier rule.",
+          "evidence": "The statement that the position rule “follows from whichever 1.7 outlier rule built the five-number summary” is misleading. The five-number summary is computed independently of an outlier rule; the usual mean–median relationship concerns distributional shape, not which outlier rule is used."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Josh's calculated z-score is incorrect and contradicts the subsequent interpretation and comparison.",
+          "evidence": "(580 − 500) ÷ 100 = 80 ÷ 100 = 0.8, not 0.08. Replace 0.08 with 0.8; the interpretation and final comparison already use the correct value."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "A larger absolute z-score does not universally mean a rarer or more unusual observation across different distributions.",
+          "evidence": "As a standard-statistics qualification beyond the supplied source, |z| measures distance from the mean in standard-deviation units, not percentile or tail probability for arbitrary distribution shapes. Replace the claim with “A larger |z| means farther from its own mean in SD units”; interpreting that as greater rarity requires distributional assumptions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.10",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

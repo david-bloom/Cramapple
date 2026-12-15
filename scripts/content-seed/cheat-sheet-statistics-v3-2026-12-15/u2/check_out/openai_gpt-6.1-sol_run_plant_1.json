@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The complement rule does not require equally likely outcomes. The second bullet is false and contradicts the worked answer.",
+          "evidence": "The source what_to_understand explicitly says P(not E) = 1 − P(E) always holds, equally likely or not. Replace the bullet with that unconditional rule. The spinner calculation correctly applies it to unequal sectors."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source's description of probability 0 as 'possible in principle but never happens' is misleading. Do not restore this wording to the draft.",
+          "evidence": "Probability 0 does not generally mean logical impossibility: in a continuous model, an individual possible outcome can have probability 0. The safe course-level statement is simply 0 ≤ P(E) ≤ 1."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The count-based denominator table and step 2 are presented as general conditional-probability rules. Counting outcomes works for equally likely outcomes or for empirical probabilities based on observed cases, but not for arbitrary unequal-probability outcomes.",
+          "evidence": "The general rule is P(A | B) = P(A ∩ B)/P(B), not necessarily the number of shared outcomes divided by the number of outcomes in B. Label the count procedure as applying to frequency tables or equally likely outcomes, and give the probability-ratio rule for general use. The commuting-day calculation is valid; its added joint-probability check is also a correct standard derivation: (40/200)(35/40) = 35/200 = 0.175."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; LINK",
+          "issue": "The conditional-probability statements omit the requirement that the conditioning event have positive probability.",
+          "evidence": "P(A | B), including the independence comparison in the Link, requires P(B) > 0. The displayed chain using both P(A | B) and P(B | A) requires both P(B) > 0 and P(A) > 0. State these conditions so students do not apply the formulas with zero denominators."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE answer_move",
+          "issue": "The source overstates how reliably reversing a conditional changes its numerical value. The draft correctly softens this to 'generally differ.'",
+          "evidence": "The source says the conditionals are 'almost never equal' and that reversing them 'changes the answer even with identical data.' They can be equal—for example, when P(A) = P(B) > 0. Reversing the condition changes the question, but need not change the numerical answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

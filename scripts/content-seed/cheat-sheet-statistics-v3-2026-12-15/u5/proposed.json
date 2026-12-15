@@ -1,0 +1,47 @@
+{
+ "5.1": {
+  "title": "Graphical Representations Between Two Quantitative Variables",
+  "core_idea": "- Scatterplot: explanatory variable on the x-axis, response variable on the y-axis.\n- A full description names all four: form, direction, strength, unusual features. A description that leaves one out is incomplete, even when what it names is accurate.",
+  "what_students_need_to_understand": "| Component | What it answers |\n| Form | Linear or non-linear? |\n| Direction | Positive or negative: does y tend to rise or fall as x increases? |\n| Strength | Strong, moderate or weak: how tightly points cluster around the pattern (not how many points, not how large the values) |\n| Unusual features | Clusters, or points off the general pattern |",
+  "how_this_becomes_points": "1. Name the form and the direction, in context.\n2. Name the strength from the scatter around the pattern.\n3. Name any unusual features, or say there are none.",
+  "common_point_loss": "Weak: “There's a strong positive relationship.” It breaks step 1 (no form named) and skips step 3: the point far above the pattern is never mentioned.",
+  "answer_move": "Full credit: (1) The relationship between study hours and test score is linear and positive. (2) It is strong: the points cluster tightly along the line. (3) One unusual point: a student scored far higher than the pattern would predict for that number of study hours.",
+  "practice_bridge": "Topic 5.2 puts a number on direction and strength, but only for a linear form, so name the form first."
+ },
+ "5.2": {
+  "title": "Correlation",
+  "core_idea": "- Correlation r is unit-free, with −1 ≤ r ≤ 1, so it compares relationships measured in different units.\n- Sign of r: direction. |r| closer to 1: a stronger linear association.\n- r is calculated using technology; cite the reported value, no hand formula is expected.",
+  "what_students_need_to_understand": "| Question | Can r alone answer it? |\n| How strong is the linear association? | Yes: the magnitude of r |\n| Is a linear model appropriate? | No: r near ±1 does not guarantee it; check a residual plot |\n| Does x cause y? | No: correlation does not imply causation |",
+  "how_this_becomes_points": "1. Read the sign of r as direction and |r| as the strength of the linear association, in context.\n2. Say what r cannot show: that one variable causes the other, or that a linear model fits.\n3. Give the alternative explanation, such as a third variable that drives both.",
+  "common_point_loss": "Weak: “The conclusion is correct, since r = 0.91 is a very strong correlation.” It breaks step 2: a strong correlation is taken as proof of cause.",
+  "answer_move": "Full credit: (1) r = 0.91 shows a strong positive linear association between ice cream sales and drowning incidents across the cities. (2) A strong correlation does not show that one variable causes the other, so the conclusion is not supported. (3) A third variable, such as hot weather driving both ice cream sales and swimming, likely explains the pattern.",
+  "practice_bridge": "Topic 5.4's residual plot is the check that helps assess what r cannot: whether a linear model is appropriate."
+ },
+ "5.3": {
+  "title": "Linear Regression Models",
+  "core_idea": "- ŷ = a + bx: a is the y-intercept, b the slope, ŷ a predicted (not observed) y.\n- Interpolation: predicting at an x inside the x-range used to fit the model.\n- Extrapolation: predicting at an x outside that range; less reliable, more so the further out.",
+  "what_students_need_to_understand": "Where x sits decides the name, not r or r², and a strong fit does not rescue an extrapolation.\n\n| Requested x | Name | Prediction |\n| Inside the data's x-range | Interpolation | Generally reliable, if the linear model is appropriate |\n| Outside, model fits well | Extrapolation | Still less reliable |\n| Far outside | Extrapolation | Even less reliable |",
+  "how_this_becomes_points": "1. Compare the requested x-value with the x-range of the data used to build the model.\n2. Name the prediction interpolation or extrapolation.\n3. Treat an extrapolation as less reliable, however well the model fits the original data.",
+  "common_point_loss": "Weak: “The prediction is valid since we can plug $200,000 into the equation.” It skips steps 1 and 2: $200,000 is never compared with the data's range.",
+  "answer_move": "Full credit: (1) The model was built from advertising spends of $10,000 to $50,000, and $200,000 falls far outside that range. (2) So the prediction is an extrapolation. (3) It is unreliable, regardless of how well the model fits the original data.",
+  "practice_bridge": "Topic 5.5 meets the same problem at x = 0: an intercept outside the data's x-range is an extrapolation and should not be interpreted."
+ },
+ "5.4": {
+  "title": "Residuals",
+  "core_idea": "- Residual = y − ŷ (observed − predicted).\n- Positive residual: actual above predicted, the model underpredicted. Negative: the model overpredicted.\n- Residual plot: residuals against predicted values (or against x-values).",
+  "what_students_need_to_understand": "The residual plot, not r, decides whether a straight line is the right shape:\n\n| Residual plot shows | Conclusion |\n| Apparent random scatter around 0 | Supports a linear model |\n| Clear curvature | A linear model is not appropriate, however large r is |",
+  "how_this_becomes_points": "1. Compute observed minus predicted, keeping the sign.\n2. From that sign, name underprediction or overprediction in context before writing the conclusion.",
+  "common_point_loss": "Weak: “The residual is −15,000, so the model underpredicted the house's value.” The number is right, but it breaks step 2: a negative residual means the model overpredicted.",
+  "answer_move": "Full credit: (1) Residual = 295,000 − 310,000 = −$15,000. (2) Negative: the house sold for $15,000 less than predicted, so the model overpredicted its price.",
+  "practice_bridge": "Topic 5.5's least-squares line is the one line that makes the sum of these squared residuals as small as possible."
+ },
+ "5.5": {
+  "title": "Least-Squares Regression",
+  "core_idea": "- The least-squares line minimizes the sum of squared residuals, Σ(y − ŷ)², and passes through (x̄, ȳ).\n- Slope b and intercept a are calculated using technology.\n- r² (coefficient of determination): the proportion of variation in y explained by the linear relationship with x.",
+  "what_students_need_to_understand": "| Quantity | Interpret as |\n| Slope b | Predicted increase (or decrease) in y for a one-unit increase in x, in context |\n| r² | A proportion of variation explained: not r itself, not the share of points on the line |\n| Intercept a | Predicted y at x = 0, only when x = 0 is within the data's x-range and the predicted y is realistic |",
+  "how_this_becomes_points": "1. Check whether x = 0 falls inside the data's x-range and gives a realistic predicted y.\n2. If either check fails, state that the intercept should not be interpreted, and why; otherwise interpret it in context.",
+  "common_point_loss": "Weak: “Yes, a 45 cm intercept means a newborn at age 0 is predicted to be 45 cm tall.” It skips step 1: age 0 lies outside the 24 to 60 month range.",
+  "answer_move": "Full credit: (1) The model was built from ages 24 to 60 months, so age 0 is far outside the data. (2) The 45 cm intercept should not be interpreted: doing so would be extrapolation far beyond the data.",
+  "practice_bridge": "Before interpreting b or r², use the Topic 5.4 residual plot to confirm a linear model is appropriate at all."
+ }
+}

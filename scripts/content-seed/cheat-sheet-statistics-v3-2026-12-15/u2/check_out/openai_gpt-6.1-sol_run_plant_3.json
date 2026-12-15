@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "2.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final probability has a decimal-place error.",
+          "evidence": "15 × 0.04 × 0.4096 = 0.24576 ≈ 0.246, not 0.0246. The source's worked answer gives the correct result."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The one-tail percentage for the 2-SD row is incorrect.",
+          "evidence": "The approximate 5% outside ±2 SD splits equally into 2.5% per tail, not 5%. The draft's Full-credit answer correctly uses 2.5%."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's examples of factor-of-100 errors; the draft appropriately does not repeat them.",
+          "evidence": "Changing 0.025 to 0.25 is a factor-of-10 error. Converting 2.5% to the proportion 0.025 is correct, not an error. An unambiguous factor-of-100 error is reporting the proportion as 2.5 instead of 0.025."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "Clarify the direction of the source's factor-of-100 error description.",
+          "evidence": "Reporting 2.5 instead of the proportion 0.025 makes the answer 100 times too large. The draft states this correctly; the source's phrase 'drops a factor of 100' is misleading."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.12",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

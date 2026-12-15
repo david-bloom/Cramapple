@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) incorrectly labels the prediction as underprediction. The model overpredicted the house's price by $15,000. This repeats the error identified in the Weak answer and contradicts the draft's sign rule.",
+          "evidence": "295,000 − 310,000 = −15,000. The observed price is below the predicted price, so the model overpredicted, as stated in SOURCE 5.4's worked point-attaining answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The least-squares line minimizes the sum of squared residuals, not the sum of residuals. Replace Σ(y − ŷ) with Σ(y − ŷ)² and add 'squared' to the description.",
+          "evidence": "SOURCE 5.5 core_idea and the CED specify minimizing the sum of squared residuals. As a standard statistics fact, the sum of unsquared residuals does not define the least-squares minimization criterion."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

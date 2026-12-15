@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Clarify the source's assertion that only shape needs a condition. The standard-deviation formula requires independent observations, or an appropriate approximation when sampling without replacement.",
+          "evidence": "SOURCE 4.1 core_idea and what_to_understand make the same unconditional claim as the draft. As standard statistics, σ/√n assumes independent observations; sampling without replacement requires a finite-population correction unless the sampling fraction is sufficiently small. The CED's general conditions include the 10% check. Suggested wording: 'Under the independence/10% condition, center and spread hold regardless of population shape; normal approximation requires an additional shape/sample-size condition.'"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer does not fulfill its own step 2: it addresses only the distributional condition, omitting randomization and the 10% condition.",
+          "evidence": "SCORE steps requires checking 'random, 10%, and' the normality condition. Full-credit component (2) mentions only the plot of the differences. Neither the source question nor the worked answer establishes random sampling or random assignment. State that randomization must be established and that the 10% condition must be checked when sampling without replacement; do not imply that the plot alone establishes all conditions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link makes 0 sound like the required comparison value for every confidence interval for a difference of means.",
+          "evidence": "A difference-of-means interval can assess any claimed population mean difference. Zero is the value checked specifically for a claim of no population mean difference. Revise to: '4.8 uses the same reading for a difference of two means, checking 0 when the claim is no difference.' This qualification follows standard statistics and the CED's distinction between the general difference parameter and the no-difference null value."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

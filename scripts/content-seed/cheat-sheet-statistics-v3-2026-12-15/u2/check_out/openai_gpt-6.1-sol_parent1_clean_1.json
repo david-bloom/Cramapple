@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's description of probability zero. Impossible events have probability zero; in continuous models, possible outcomes can also have probability zero. Thus, 'possible in principle but never happens' is not a sound general definition.",
+          "evidence": "The source says 'exactly 0 is possible in principle but never happens.' The draft does not repeat this error. Its probability rules, spinner calculation, and binomial-complement link are correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and answer_move",
+          "issue": "Replace 'almost never equal' and the unconditional claim that reversing conditioning 'changes the answer' with language saying the two conditional probabilities need not be equal. The draft's 'generally differ' appropriately corrects the source.",
+          "evidence": "For example, when P(A) = P(B) > 0, P(A | B) = P(B | A). The draft's positive-probability conditions and multiplication identities are correct. Its added joint-probability check is a valid derivation from the supplied data: (40/200)(35/40) = 35/200 = 0.175."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

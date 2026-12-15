@@ -1,0 +1,1051 @@
+{
+ "subject": "ap_statistics",
+ "unit": 1,
+ "ex": [
+  {
+   "t": "1.8",
+   "unit": 1,
+   "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+   "core": "- A boxplot's whisker stops at the most extreme non-outlier value; outliers are plotted as separate points beyond it.\n- The mean-versus-median position rule (mean pulled toward the longer tail under skew) follows from whichever 1.7 outlier rule built the five-number summary.",
+   "wsu": "- Boxplots are the standard tool for comparing multiple groups' distributions side by side.\n- A whisker drawn out to an outlier misrepresents that distribution's spread and any group comparison built on it.",
+   "hp": "1. Compute the five-number summary first.\n2. Identify outliers and plot them separately, not absorbed into the whisker.\n3. Apply the mean-median position rule to the skew direction shown.",
+   "am": "When constructing a boxplot, first check every value against the outlier rule and plot outliers as separate points -- stop the whisker at the most extreme non-outlier value instead of stretching it all the way to an outlier.",
+   "cpl": "Drawing the whisker all the way out to an outlier value instead of stopping it at the last non-outlier point and marking the outlier separately.",
+   "pb": "Return to practice and, before drawing any whisker, check the outlier rule against every extreme value first.",
+   "qt": "The answer move: Check every value against the outlier rule, plot outliers as separate points, and stop the whisker at the last non-outlier.\nHow points are lost: Drawing the whisker all the way out to an outlier instead of marking the outlier separately.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "a2b5a85c7573c0e6d54bccd6c28d4b40"
+  },
+  {
+   "t": "1.9",
+   "unit": 1,
+   "title": "Comparisons of the Distributions for One Quantitative Variable",
+   "core": "- The z-score formula z=(x-mean)/SD is the same whether you have population parameters (mu, sigma) or sample statistics (x-bar, s).\n- The CED gives no separate notation for the sample version, so the same formula and interpretation apply either way.",
+   "wsu": "- z-scores put individuals from different distributions, like two tests with different means and spreads, onto one comparable scale.\n- The same computation reappears later inside probability and inference formulas.",
+   "hp": "1. Compute z using that individual's own group's mean and standard deviation.\n2. Interpret the sign and magnitude in context.\n3. Never leave it as a bare unlabeled number.",
+   "am": "When comparing two individuals from two different distributions, compute a separate z-score for each person using that person's own group's mean and standard deviation, then compare the z-scores directly rather than comparing the raw values.",
+   "cpl": "Comparing raw scores directly across two different distributions instead of converting each to a z-score first using its own group's mean and standard deviation.",
+   "pb": "Go to practice and, whenever comparing two people across two different tests or distributions, compute both z-scores before drawing any conclusion.",
+   "qt": "The answer move: Compute a separate z-score for each individual using that individual's own group's mean and standard deviation, then compare the z-scores.\nHow points are lost: Comparing raw scores across two different distributions instead of converting each to a z-score first.\nRemember it: z = (value − mean) ÷ standard deviation",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "9d04543a9417394fef2cfc2d89c09a04"
+  },
+  {
+   "t": "1.10",
+   "unit": 1,
+   "title": "The Investigative Question Revisited and Data Collection",
+   "core": "- Observational vs experimental turns on one test: did the researcher impose a treatment?\n- Tracking or measuring subjects over time, even repeatedly, is still observational unless a treatment was actively assigned.\n- Observational studies split further into prospective (forward-looking) and retrospective (looking back at existing records).",
+   "wsu": "- This classification decides whether a causal claim is ever justified: only a well-designed experiment (1.13) can support cause-and-effect.\n- Naming a study observational also signals that no causal conclusion can be drawn from it.",
+   "hp": "1. Classify first, based on whether a treatment was imposed.\n2. Only for observational studies, then name prospective or retrospective.\n3. Base that on the direction data collection moves in time.",
+   "am": "When classifying a study, ask first whether the researcher imposed a treatment (experiment) or just measured/recorded existing conditions (observational); only if it's observational, then ask whether data collection moves forward from now (prospective) or looks back at existing records (retrospective).",
+   "cpl": "Calling a study an experiment just because researchers measured or tracked subjects over time, without checking whether a treatment was actually imposed.",
+   "pb": "Back to practice: before classifying any described study, ask specifically whether a treatment was imposed by the researcher, not just whether subjects were tracked over time.",
+   "qt": "The answer move: Ask first whether a treatment was imposed (experiment) or existing conditions were recorded; if observational, forward collection is prospective, existing records retrospective.\nHow points are lost: Calling a study an experiment just because subjects were tracked over time, without checking that a treatment was imposed.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "1f93bffa2a4365e41d98ebb024945961"
+  },
+  {
+   "t": "1.11",
+   "unit": 1,
+   "title": "Random Sampling",
+   "core": "- Cluster and stratified sampling are near-opposites that get confused often.\n- Stratified: a separate random sample from within every stratum.\n- Cluster: randomly select a few whole clusters, then sample every unit in only those, leaving the other clusters entirely unsampled.",
+   "wsu": "- Naming the wrong bias type after spotting a flawed sampling method is a documented, exam-worthy error.\n- Undercoverage, voluntary response, nonresponse, and response/question-wording bias are each a distinct, precisely defined failure mode, not interchangeable labels.",
+   "hp": "1. Identify the sampling method (SRS, stratified, cluster, or systematic) by its specific mechanism, not just that randomness was involved.\n2. Name the one specific bias type that matches the described flaw.",
+   "am": "When identifying bias in a described sampling procedure, name the single most precise bias term that fits the described flaw (undercoverage, voluntary response, nonresponse, or response bias) rather than a vague or unrelated term like confounding or small sample size.",
+   "cpl": "Correctly noticing a sampling method is biased but naming the wrong specific type, such as calling undercoverage confounding or blaming sample size.",
+   "pb": "Return to practice and, when a sampling method skips most of the population's groups entirely after a first random selection, check for cluster sampling before assuming stratified.",
+   "qt": "The answer move: Name the single most precise bias term that fits the flaw: undercoverage, voluntary response, nonresponse or response bias.\nHow points are lost: Spotting a biased method but naming the wrong type, such as calling undercoverage confounding or blaming sample size.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "b9578a76389d56bf5cd31e465faf280f"
+  },
+  {
+   "t": "1.12",
+   "unit": 1,
+   "title": "Potential Problems with Sampling",
+   "core": "- Describing the procedure as \"generate random numbers\" is incomplete for full credit.\n- An exam-worthy response specifies the exact number range, what happens when a number repeats (skip it), and precisely how each number maps to one individual on a labeled list.",
+   "wsu": "- 1.11 asks what a random sample is; this topic asks you to describe, step by step, how to generate one from a real population list.\n- A correct-sounding method with a missing implementation detail is still incomplete.",
+   "hp": "1. Give the exact range of random numbers, matched to how individuals are labeled.\n2. State how a repeated number is handled.\n3. State the exact rule that maps a number back to an individual.",
+   "am": "When asked to describe a sampling procedure, write out the concrete implementation details as a numbered process: label every individual, state the exact number range you'll generate from, state what happens on a repeat number, and state exactly how a number selects a specific individual -- not just use a random number generator.",
+   "cpl": "Describing a sampling procedure as just generate random numbers without specifying the number range, how repeats are handled, or how numbers map to individuals.",
+   "pb": "Head back to practice and, for any describe-the-sampling-procedure item, check that your answer states the label range, the repeat rule, and the mapping rule explicitly.",
+   "qt": "The answer move: Describe sampling as a numbered process: label every individual, state the number range, say what happens on a repeat, and how a number picks someone.\nHow points are lost: Writing just \"generate random numbers\" without the range, repeat handling or mapping to individuals.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "a9cc5199702f5e66a0f5bb0767037238"
+  },
+  {
+   "t": "1.13",
+   "unit": 1,
+   "title": "Experimental Design",
+   "core": "- The CED defines the placebo effect precisely: the measured difference between a placebo group's average response and a true no-treatment group's average response.\n- That is sharper than \"fake treatment with no effect\", and it requires an actual no-treatment comparison group to be defined at all.",
+   "wsu": "- This is the only topic in the unit that supports a cause-and-effect conclusion.\n- Its four requirements (comparison of treatment groups, random assignment, replication, direct control of extraneous variables) are the checklist for whether any later causal claim is valid.",
+   "hp": "1. Name every applicable required element when critiquing or designing an experiment.\n2. Distinguish single- from double-blind correctly.\n3. When the placebo effect comes up, define it as the measured outcome difference against a genuine no-treatment group, not just subjects' belief.",
+   "am": "When defining or invoking the placebo effect, state it as the difference in average response between a placebo group and a true no-treatment group, not merely as subjects believe they got treated -- the placebo effect is that measured difference, not the belief itself.",
+   "cpl": "Defining the placebo effect as just a fake treatment with no effect instead of the actual measured difference between a placebo group and a no-treatment group.",
+   "pb": "Return to practice and, whenever a question invokes the placebo effect, state it as a measured difference between two groups' averages, not as a description of what subjects believe.",
+   "qt": "The answer move: Define the placebo effect as the measured difference in average response between a placebo group and a no-treatment group.\nHow points are lost: Defining the placebo effect as just a fake treatment with no effect, not as a measured difference.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "b971b3b970b1dc21eeafef4cb35fe650"
+  }
+ ],
+ "w": [
+  {
+   "t": "1.8",
+   "q": "A dataset's five-number summary is min=2, Q1=10, median=15, Q3=20, max=52, with 52 flagged as an outlier by the 1.5xIQR rule. A student draws the right whisker extending all the way to 52.",
+   "weak": "The right whisker should extend to the maximum value, 52.",
+   "strong": "Since 52 is flagged as an outlier by the 1.5xIQR rule, the right whisker stops at the most extreme non-outlier value below 52, and 52 is plotted as a separate point beyond the whisker.\n\nStretching the whisker to an outlier misrepresents the boxplot's middle-50%-and-spread structure."
+  },
+  {
+   "t": "1.9",
+   "q": "On Test A (mean 70, SD 5), Maria scores 80. On Test B (mean 500, SD 100), Josh scores 580. A student concludes Josh performed better since 580 is a bigger raw improvement over the mean than Maria's 10-point gap.",
+   "weak": "Josh did better because his score is 80 points above his test's mean, compared to Maria's 10 points above hers.",
+   "strong": "Comparing raw point gaps across two different distributions is invalid; convert to z-scores first.\n\n| Student | Calculation | z-score |\n| Maria | (80-70)/5 | 2.0 |\n| Josh | (580-500)/100 | 0.8 |\n\nMaria performed better relative to her own test's distribution: 2 standard deviations above the mean, compared with Josh's 0.8."
+  },
+  {
+   "t": "1.10",
+   "q": "Researchers track a group of runners' knee health by recording their training logs over the next five years as the runners train however they choose. A student classifies this as an experiment since the runners were tracked over time.",
+   "weak": "This is an experiment because the researchers followed the runners' knee health over five years.",
+   "strong": "This is an observational study, not an experiment, because the researchers never imposed a treatment: the runners trained however they chose and the researchers only recorded outcomes.\n\nData collection moves forward from now, so it is specifically a prospective observational study."
+  },
+  {
+   "t": "1.11",
+   "q": "A researcher randomly selects 8 apartment buildings from a city of 200 buildings, then surveys every household in only those 8 buildings. A student calls this a stratified random sample.",
+   "weak": "This is a stratified random sample because buildings were randomly chosen and then surveyed.",
+   "strong": "This is a cluster sample, not a stratified sample: the researcher randomly selected whole clusters (the 8 buildings) and then sampled every household within only those.\n\nA stratified sample would instead take a separate random sample of households from within every one of the 200 buildings, not skip most of them entirely."
+  },
+  {
+   "t": "1.12",
+   "q": "A class of 30 students is numbered 1-30. A student describes the sampling procedure as use a random number generator to pick 10 students.",
+   "weak": "Use a random number generator to pick 10 students from the class.",
+   "strong": "1. Label the 30 students 01 through 30.\n2. Generate random two-digit numbers from 01 to 30, skipping any that repeat or fall outside 01-30, until 10 distinct numbers are generated.\n3. Select the students whose labels match those numbers.\n\nThe exact label range, the repeat-handling rule and the number-to-individual mapping make this a complete implementation, not just naming a random number generator."
+  },
+  {
+   "t": "1.13",
+   "q": "A study gives one group a sugar pill and compares their reported pain relief to a second group given nothing at all. A student defines the placebo effect as when the pill group just imagines they feel better because they think they got real medicine.",
+   "weak": "The placebo effect is when the pill group imagines feeling better because they believe they received real medicine.",
+   "strong": "The placebo effect is specifically the measured difference between the placebo group's average reported pain relief and the no-treatment group's average reported pain relief.\n\nDefining it only as subjects' belief, without the comparison to a genuine no-treatment group's average response, misses the precise, measurable definition this course requires."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "\"In context\" means tying results to the real-world setting",
+   "body": "Identifying each statistical component or result with its corresponding real-world contextual component (variable, units, population) is what is meant by \"in context.\"",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.6",
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Population (N) and sample (n)",
+   "body": "A population is all items or individuals of interest, with size N; a sample is the subset of the population from which data are obtained, with size n.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.2",
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Rules for a valid investigative question",
+   "body": "An investigative question needs a defined purpose, must not be changed after seeing the data analysis or results, and must be posed so the required data can be collected and analyzed.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Statistical study",
+   "body": "A study in which data are collected from a sample to answer an investigative question about a larger population.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Census",
+   "body": "A census consists of recording information from all items or individuals in a population.",
+   "items": [],
+   "codes": [
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Confounding variable (observational study)",
+   "body": "A confounding variable in an observational study provides an alternative explanation for the observed relationship between the explanatory and response variables and must be associated with both of them.",
+   "items": [],
+   "codes": [
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Experiment",
+   "body": "An experiment is a study in which a researcher assigns conditions, or treatments, to experimental units to explore an investigative question of interest about the population.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Experimental unit",
+   "body": "The observational unit to which the treatment is assigned; when people, also called subjects or participants.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Explanatory variable (factor) and treatments",
+   "body": "A variable whose categories (levels) are imposed on the experimental units; the levels are the treatments, or with several explanatory variables, the combinations of levels.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Observational study",
+   "body": "A study in which treatments are not imposed; the researcher records values of the variables of interest.",
+   "items": [],
+   "codes": [
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Prospective, retrospective, and survey",
+   "body": "Types of observational study distinguished by when and how data are gathered.",
+   "items": [
+    {
+     "label": "Prospective study",
+     "meaning": "units selected at a point in time, with data gathered then and into the future"
+    },
+    {
+     "label": "Retrospective study",
+     "meaning": "units selected at a point in time, with data from the past gathered"
+    },
+    {
+     "label": "Survey",
+     "meaning": "an observational study collecting data from humans using a standard set of questions"
+    }
+   ],
+   "codes": [
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Random sample",
+   "body": "A sample in which all units are selected from the population using a random mechanism, such as a random number generator.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Response variable",
+   "body": "An outcome measured on each experimental unit after the treatment has been administered.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Three components of an investigative question",
+   "body": "An investigative question has three components: one guiding data collection, one guiding the analysis choice, and one indicating the type of conclusion.",
+   "items": [
+    {
+     "label": "First component",
+     "meaning": "Guides data collection and is phrased in terms of the variable(s) of interest"
+    },
+    {
+     "label": "Second component",
+     "meaning": "Guides the data analysis choice: for a hypothesis test, make clear the parameter and the direction of the alternative; for a confidence interval, make clear the parameter and the goal of estimating it within a range of values"
+    },
+    {
+     "label": "Third component",
+     "meaning": "Indicates the type(s) of conclusion applicable: the population to which conclusions apply and, for an experiment with random assignment, a cause-and-effect conclusion"
+    }
+   ],
+   "codes": [
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "When generalization to a population is appropriate",
+   "body": "If units are randomly selected from a population, generalize to that entire population; if they are not randomly selected (deliberately chosen or volunteers), generalize only to a population of individuals similar to those in the study.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Cluster random sample",
+   "body": "The population is divided into clusters, each ideally mirroring the population's heterogeneity; an SRS of clusters is selected and data are collected from all units in each selected cluster.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Random sampling methods named in the CED",
+   "body": "The four random sampling designs students must identify and justify.",
+   "items": [
+    {
+     "label": "Simple random sample",
+     "meaning": "every sample of size n equally likely"
+    },
+    {
+     "label": "Stratified random sample",
+     "meaning": "SRS within each of the non-overlapping strata"
+    },
+    {
+     "label": "Cluster random sample",
+     "meaning": "SRS of clusters, then all units in chosen clusters"
+    },
+    {
+     "label": "Systematic random sample",
+     "meaning": "random start, then fixed periodic interval"
+    }
+   ],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Sampling with replacement",
+   "body": "A strategy in which a unit is returned to the population before later selections, so it can be selected more than once.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Sampling without replacement",
+   "body": "A strategy in which a unit can be selected only once, because it is not returned to the population before later selections.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Simple random sample (SRS)",
+   "body": "In a simple random sample of size n, every sample of size n has the same chance of being selected.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Stratified random sample",
+   "body": "The population is divided into non-overlapping homogeneous groups (strata), an SRS is taken within each stratum, and the selected individuals are combined into one sample.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Systematic random sample",
+   "body": "Members are selected using a random starting point and a fixed, periodic interval between successive sampling units.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Bias in sampling",
+   "body": "Bias in a sampling method is a systematic error in the sampling procedure that results in a statistic being consistently larger or consistently smaller than the parameter it estimates.",
+   "items": [],
+   "codes": [
+    "1.12"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Nonrandom sampling introduces potential bias",
+   "body": "Nonrandom sampling methods, such as convenience or voluntary response samples, introduce potential bias because they do not use random chance to select individuals.",
+   "items": [],
+   "codes": [
+    "1.12"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Types of sampling bias",
+   "body": "Voluntary response, undercoverage, nonresponse, and response bias.",
+   "items": [
+    {
+     "label": "Voluntary response bias",
+     "meaning": "may occur when a sample consists entirely of volunteers"
+    },
+    {
+     "label": "Undercoverage bias",
+     "meaning": "sampling method fails to include part of the population or makes part less likely to be selected"
+    },
+    {
+     "label": "Nonresponse bias",
+     "meaning": "failure to obtain responses from some chosen individuals, who may differ significantly from respondents in important ways"
+    },
+    {
+     "label": "Response bias",
+     "meaning": "responses or measurements tend to differ from the true value in one direction, e.g., confusing or leading questions (question wording bias) or self-reported responses"
+    }
+   ],
+   "codes": [
+    "1.12"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Completely randomized design",
+   "body": "Treatments are assigned to experimental units completely at random; group sizes are often, but need not be, equal.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Confounding variable (experiment)",
+   "body": "A variable related to the explanatory variable in such a way that it is difficult to tell which one is influencing the response; well-designed experiments reduce this potential.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Control group",
+   "body": "A collection of experimental units created for comparison, which may receive a different treatment (e.g., a placebo) to determine whether the treatment of interest has an effect.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Elements of a well-designed experiment",
+   "body": "A well-designed experiment includes comparison of treatment groups, random assignment, replication, and direct control of extraneous variation.",
+   "items": [
+    {
+     "label": "Comparisons",
+     "meaning": "Comparisons of at least two treatment groups, one of which could be a control group"
+    },
+    {
+     "label": "Random assignment",
+     "meaning": "Random assignment of treatments to experimental units"
+    },
+    {
+     "label": "Replication",
+     "meaning": "More than one experimental unit is assigned to each treatment"
+    },
+    {
+     "label": "Direct control",
+     "meaning": "Direct control of potential extraneous sources of variation in the response, keeping their settings the same from unit to unit"
+    }
+   ],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Extraneous source of variation",
+   "body": "A variable known or believed to affect the response but that is not an explanatory variable being studied.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Matched pairs design",
+   "body": "A randomized block design with only two treatments: units are paired by matching on extraneous variables and treatments are randomly assigned within each pair, or each unit gets both treatments in a randomized order.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Placebo effect",
+   "body": "The difference between the average response to a placebo and the average response to no treatment.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Purpose of random assignment",
+   "body": "Random assignment creates treatment groups as similar as possible with respect to extraneous sources of variation, so each extraneous variable's distribution is approximately the same across treatment groups.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Randomized block design",
+   "body": "Experimental units are first grouped into blocks that are homogeneous on a blocking variable, then treatments are randomly assigned within each block so all treatments occur in every block.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Scope of conclusions from an experiment",
+   "body": "Random assignment of treatments allows cause-and-effect conclusions between the explanatory and response variables, but if the units are volunteers rather than randomly selected, the conclusions apply only to the population of units similar to those who participated.",
+   "items": [],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Single-blind vs. double-blind",
+   "body": "Blinding is defined by who knows which treatment each participant receives.",
+   "items": [
+    {
+     "label": "Single-blind (single-masked)",
+     "meaning": "participants do not know their treatment but the research team members who interact with them do, or vice versa"
+    },
+    {
+     "label": "Double-blind (double-masked)",
+     "meaning": "neither participants nor the research team members who interact with them know the treatment"
+    }
+   ],
+   "codes": [
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Observational unit",
+   "body": "An item or individual from which a datum is collected.",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Parameter",
+   "body": "A numerical attribute or summary of the variable of interest for a population.",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.12"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Statistic",
+   "body": "A numerical attribute or summary of the variable of interest for a sample; it is often not equal to the unknown population parameter but can be the basis for inference about it.",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.12"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "diagram",
+   "title": "Dotplot",
+   "body": "Each observation is a dot placed above (or beside) its value on the axis, with nearly identical values stacked.",
+   "items": [
+    {
+     "label": "Dot",
+     "meaning": "one observation of the quantitative variable"
+    },
+    {
+     "label": "Axis position",
+     "meaning": "the value of that observation"
+    },
+    {
+     "label": "Stacking",
+     "meaning": "nearly identical values are stacked on top of each other"
+    }
+   ],
+   "codes": [
+    "1.5",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "diagram",
+   "title": "Histogram",
+   "body": "Ordered bins of the quantitative variable lie along the horizontal axis, and each bar's height is the frequency or relative frequency in that bin.",
+   "items": [
+    {
+     "label": "Bins (intervals)",
+     "meaning": "ordered intervals of values along the horizontal axis (or vertical axis in a horizontal histogram)"
+    },
+    {
+     "label": "Bar height",
+     "meaning": "frequency or relative frequency of observations in the bin"
+    },
+    {
+     "label": "Bin width",
+     "meaning": "changing it can change the histogram's appearance"
+    }
+   ],
+   "codes": [
+    "1.5",
+    "1.6",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "diagram",
+   "title": "Stem-and-leaf plot",
+   "body": "Each value is split into a stem (first digit or digits) and a leaf (usually the single digit after the stem), with both ordered smallest to largest.",
+   "items": [
+    {
+     "label": "Stem",
+     "meaning": "first digit or digits of the value"
+    },
+    {
+     "label": "Leaf",
+     "meaning": "usually the single digit after the stem digit(s)"
+    },
+    {
+     "label": "Ordering",
+     "meaning": "stems and leaves both ordered smallest to largest"
+    }
+   ],
+   "codes": [
+    "1.5",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Cluster",
+   "body": "A concentration of values, usually separated from other values by gaps.",
+   "items": [],
+   "codes": [
+    "1.6",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Elements of a description of a quantitative distribution",
+   "body": "A complete description addresses shape, center, variability, and unusual features (outliers, gaps, clusters), all in context.",
+   "items": [
+    {
+     "label": "Shape",
+     "meaning": "skewed right/left, approximately symmetric; unimodal, bimodal, or uniform"
+    },
+    {
+     "label": "Center",
+     "meaning": "typical value, e.g., mean or median"
+    },
+    {
+     "label": "Variability (spread)",
+     "meaning": "e.g., range, IQR, or standard deviation"
+    },
+    {
+     "label": "Unusual features",
+     "meaning": "outliers, gaps, or clusters"
+    }
+   ],
+   "codes": [
+    "1.6",
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Gap",
+   "body": "A region in a distribution between two values in which there are no observed data.",
+   "items": [],
+   "codes": [
+    "1.6",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Modality: unimodal, bimodal, uniform",
+   "body": "Unimodal has one main peak, bimodal has two prominent peaks, and approximately uniform has about equal frequencies with no prominent peaks.",
+   "items": [
+    {
+     "label": "Unimodal",
+     "meaning": "one main peak"
+    },
+    {
+     "label": "Bimodal",
+     "meaning": "two prominent peaks"
+    },
+    {
+     "label": "Approximately uniform",
+     "meaning": "each frequency or relative frequency about the same, no prominent peaks"
+    }
+   ],
+   "codes": [
+    "1.6",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Outlier (descriptive)",
+   "body": "A data point that is unusually small or large relative to the rest of the data.",
+   "items": [],
+   "codes": [
+    "1.6",
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Skew direction is named by the longer tail",
+   "body": "A distribution is skewed right (positively skewed) if the right tail toward larger values is longer, skewed left (negatively skewed) if the left tail toward smaller values is longer, and approximately symmetric if the left half mirrors the right half.",
+   "items": [],
+   "codes": [
+    "1.6",
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Comparing summary statistics across samples",
+   "body": "Summary statistics can compare center, variability, shape, and outliers of two or more independent samples.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Finding the median",
+   "body": "The median is the middle value of the ordered data; with an even number of values use the mean of the two middle values, and with an odd number use the middle value.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Interquartile range (IQR)",
+   "body": "\\text{IQR}=Q_3-Q_1",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Minimum and maximum",
+   "body": "In an ordered data set, the smallest value is the minimum and the largest is the maximum.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Outlier rule: 1.5 × IQR fences",
+   "body": "x<Q_1-1.5\\,\\text{IQR}\\quad\\text{or}\\quad x>Q_3+1.5\\,\\text{IQR}",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Percentile",
+   "body": "The pth percentile is the value with p% of the data less than or equal to it; Q1 and Q3 are the 25th and 75th percentiles.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Quartiles Q1, Q2, Q3",
+   "body": "Q1 is the median of the lower half of the ordered data, Q3 is the median of the upper half, and Q2 is the median; Q1 and Q3 bound the middle 50% of values.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Range",
+   "body": "\\text{Range}=\\text{maximum}-\\text{minimum}",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Resistant vs. nonresistant measures",
+   "body": "Median and IQR are resistant to outliers; mean, range, and standard deviation are nonresistant because outliers can affect them greatly.",
+   "items": [
+    {
+     "label": "Resistant (robust)",
+     "meaning": "median (center), IQR (variability)"
+    },
+    {
+     "label": "Nonresistant (non-robust)",
+     "meaning": "mean (center), range and standard deviation (variability)"
+    }
+   ],
+   "codes": [
+    "1.7",
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Sample mean",
+   "body": "\\bar{x}=\\frac{1}{n}\\sum_{i=1}^{n}x_i",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Sample standard deviation",
+   "body": "s=\\sqrt{\\frac{1}{n-1}\\sum_{i=1}^{n}(x_i-\\bar{x})^2}",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "diagram",
+   "title": "Boxplot",
+   "body": "A boxplot is a graph of the five-number summary, with a box spanning Q1 to Q3, a line at the median, whiskers to the extreme non-outlier values, and outliers marked separately.",
+   "items": [
+    {
+     "label": "Box",
+     "meaning": "Represents the middle 50% of the data, with ends at Q1 and Q3"
+    },
+    {
+     "label": "Median line",
+     "meaning": "Line inside the box at the median"
+    },
+    {
+     "label": "Whiskers",
+     "meaning": "Lines representing 25% of the data each, extending from Q1 to the minimum and from Q3 to the maximum"
+    },
+    {
+     "label": "Whisker ends when outliers exist",
+     "meaning": "The whiskers extend to the most extreme data values that are not outliers"
+    },
+    {
+     "label": "Outliers",
+     "meaning": "Usually denoted with an asterisk or other symbol"
+    }
+   ],
+   "codes": [
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Five-number summary",
+   "body": "Minimum, first quartile, median, third quartile, maximum.",
+   "items": [
+    {
+     "label": "Minimum",
+     "meaning": "smallest data value"
+    },
+    {
+     "label": "Q1",
+     "meaning": "first quartile"
+    },
+    {
+     "label": "Median",
+     "meaning": "middle value (Q2)"
+    },
+    {
+     "label": "Q3",
+     "meaning": "third quartile"
+    },
+    {
+     "label": "Maximum",
+     "meaning": "largest data value"
+    }
+   ],
+   "codes": [
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Mean vs. median under skew",
+   "body": "If a distribution is relatively symmetric the mean and median are close, if it is skewed right the mean is usually larger than the median, and if it is skewed left the mean is usually smaller than the median.",
+   "items": [],
+   "codes": [
+    "1.8",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting a z-score",
+   "body": "A z-score is the number of standard deviations a value lies above (positive) or below (negative) the mean, and can compare relative positions within or between distributions.",
+   "items": [],
+   "codes": [
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Which graphs compare which features",
+   "body": "Histograms, back-to-back stem-and-leaf plots, and dotplots compare center, variability, shape, outliers, clusters, and gaps; boxplots compare center, variability, outliers, and skewness (or symmetry).",
+   "items": [],
+   "codes": [
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "z-score",
+   "body": "z=\\frac{x_i-\\mu}{\\sigma}",
+   "items": [],
+   "codes": [
+    "1.9"
+   ],
+   "unit": 1
+  }
+ ],
+ "hooks": [
+  {
+   "hook": "SOCS",
+   "codes": [
+    "1.6",
+    "1.7",
+    "1.9"
+   ],
+   "unit": 1
+  },
+  {
+   "hook": "z = (value − mean) ÷ standard deviation",
+   "codes": [
+    "1.9"
+   ],
+   "unit": 1
+  }
+ ]
+}

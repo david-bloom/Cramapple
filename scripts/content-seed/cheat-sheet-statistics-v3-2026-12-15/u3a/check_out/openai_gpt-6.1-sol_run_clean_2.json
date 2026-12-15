@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "3.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (1) omits the 10% condition, so it does not complete step 1. Random sampling alone does not establish independence when sampling without replacement.",
+          "evidence": "Step 1 requires checking randomization, 10%, and large counts. For n = 100, the population must contain at least 1,000 individuals when sampling without replacement. The supplied example does not establish that population size; state the needed assumption or add it to the setup."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion does not identify the population whose proportion is being tested, despite the stated contextual-conclusion requirement.",
+          "evidence": "“The true proportion differs from 0.5” gives the parameter comparison but no population reference. The source question also lacks a substantive population context; add that context to the setup and refer to it in the conclusion, or explicitly identify the population from which the sample was drawn."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Clarify the source's power rule for one-sided tests: the true parameter must move farther from the null value in the direction of the alternative. Absolute distance alone is not sufficient.",
+          "evidence": "SOURCE 3.8 core_idea and REFERENCE entries, “Factors that decrease P(Type II) and increase power,” use an unqualified true-versus-null gap, which the draft faithfully repeats. For Ha: p > p₀, moving the true p farther below p₀ does not increase power. Qualify the source and draft with “farther in the direction of Ha.”"
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

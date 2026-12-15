@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "3.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The expected-counts condition is incorrectly stated in terms of observed counts. The following clause also contradicts itself by contrasting observed counts with observed counts.",
+          "evidence": "The draft says “every observed count at least 5” and “on observed counts, not observed ones.” The required condition is that every expected count is greater than 5, not greater than or equal to 5."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The relationship between the chi-square statistic and the p-value needs a fixed-degrees-of-freedom qualification.",
+          "evidence": "“A larger χ² gives a smaller p-value” is correct for the same chi-square distribution, holding df fixed, but not necessarily across tests with different df. This is a standard-statistics qualification to a claim added by the draft."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The proportions row does not identify which counts must meet the threshold, potentially suggesting that observed successes and failures suffice for every z procedure.",
+          "evidence": "For intervals, use each sample’s own p-hat; for a one-proportion test, use p0; for a two-proportion test, use the pooled p-hat. The corresponding success and failure counts must all be at least 10. Replace “each count” with a distinction identifying these procedure-specific counts."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked unit does not demonstrate step 3: it ends with the p-value without comparing it with α or giving a conclusion.",
+          "evidence": "Step 3 requires comparison with α and a contextual conclusion in terms of Ha. The Full-credit answer contains only numbered parts (1) and (2). The supplied example lacks α and substantive population context, so either supply those details and complete step 3 or explicitly limit the worked unit to the condition check and computation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE WORKED point-attaining answer",
+          "issue": "Correct the source’s claim that mean procedures have a large-counts threshold of 10. The draft appropriately avoids repeating this error.",
+          "evidence": "Both source fields describe 10 as a threshold for “proportion and mean procedures.” Mean procedures instead use a normality/large-sample shape condition, not a success/failure-count threshold of 10."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

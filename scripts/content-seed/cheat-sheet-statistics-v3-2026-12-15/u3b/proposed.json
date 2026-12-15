@@ -1,0 +1,65 @@
+{
+ "3.9": {
+  "title": "Sampling Distributions for the Difference Between Sample Proportions",
+  "core_idea": "- p̂₁ − p̂₂ is centered on p₁ − p₂.\n- Independent samples: its variance is the sum of the two samples' variances, never their difference.\n- Approximately normal only when both samples pass large counts, each checked on its own.",
+  "what_students_need_to_understand": "Every condition is checked once per sample:\n\n| Condition | Sample 1 | Sample 2 |\n| Random | random sample or random assignment | the same, independent of sample 1 |\n| 10% (without replacement) | n₁ ≤ 10% of N₁ | n₂ ≤ 10% of N₂ |\n| Large counts | n₁p₁ ≥ 10 and n₁(1 − p₁) ≥ 10 | n₂p₂ ≥ 10 and n₂(1 − p₂) ≥ 10 |",
+  "how_this_becomes_points": "1. State the center p₁ − p₂ and the SD √(p₁(1 − p₁)/n₁ + p₂(1 − p₂)/n₂).\n2. Check random, and 10% when sampling without replacement, for each sample.\n3. Compute all four large-counts values; call the shape approximately normal only if every one is at least 10.",
+  "common_point_loss": "Weak: “n₁p₁ = 20 and n₁(1 − p₁) = 30 are both at least 10, so the large-counts condition is satisfied.” It breaks step 3: sample 2's two values were never computed.",
+  "answer_move": "Full credit: (1) Center 0.40 − 0.15 = 0.25; SD = √(0.40(0.60)/50 + 0.15(0.85)/40) ≈ 0.089. (2) The question gives no design or population sizes, so random sampling and the 10% condition must be stated as assumptions for each sample. (3) n₁p₁ = 50(0.40) = 20, n₁(1 − p₁) = 30, n₂p₂ = 40(0.15) = 6, n₂(1 − p₂) = 34. Since 6 < 10, the condition fails: the sampling distribution of p̂₁ − p̂₂ cannot be treated as approximately normal.",
+  "practice_bridge": "3.10 turns this SD into the interval's SE by putting each sample's own p̂ in place of p; 3.13's test uses the pooled p̂c instead."
+ },
+ "3.10": {
+  "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+  "core_idea": "- The interval's SE and its large-counts check both use each sample's own p̂, never a pooled proportion.\n- Pooling assumes p₁ = p₂, the claim a significance test evaluates; a confidence interval makes no such assumption.",
+  "what_students_need_to_understand": "Which proportion goes where:\n\n| Piece | Interval (3.10) | Test (3.12 to 3.13) |\n| Assumes p₁ = p₂? | No | Yes, under H₀ |\n| SE built from | p̂₁ and p̂₂ separately | the pooled p̂c |\n| Large counts uses | n₁p̂₁, n₁(1 − p̂₁), n₂p̂₂, n₂(1 − p̂₂) | n₁p̂c, n₁(1 − p̂c), n₂p̂c, n₂(1 − p̂c) |",
+  "how_this_becomes_points": "1. Check random and 10% (if sampling without replacement) for both samples, then check large counts and compute SE = √(p̂₁(1 − p̂₁)/n₁ + p̂₂(1 − p̂₂)/n₂), each with its own p̂.\n2. Compute (p̂₁ − p̂₂) ± z*·SE.\n3. Interpret: C% confident the interval captures p₁ − p₂, naming both populations in context.",
+  "common_point_loss": "Weak: “Pool first: p̂c = (36 + 30)/180 ≈ 0.367, then use p̂c in the SE.” It breaks step 1: the pooled SE belongs to the test; the interval uses each sample's own p̂.",
+  "answer_move": "Full credit: (1) Assuming independent random samples, each under 10% of its population: counts 80(0.45) = 36, 80(0.55) = 44, 100(0.30) = 30, 100(0.70) = 70, all ≥ 10; SE = √(0.45(0.55)/80 + 0.30(0.70)/100) ≈ 0.072. (2) (0.45 − 0.30) ± 1.96(0.072) ≈ 0.15 ± 0.141, or (0.009, 0.291). (3) We are 95% confident the interval from 0.009 to 0.291 captures p₁ − p₂ (the question gives no context; a real answer names both populations and the response here).",
+  "practice_bridge": "3.11 decides a claim of difference from whether this interval contains 0."
+ },
+ "3.11": {
+  "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+  "core_idea": "- The claim rests on one check: is 0 (p₁ = p₂) inside the interval for p₁ − p₂?\n- How much of the interval lies on one side of 0 does not matter: a plausible 0 blocks a claim of difference.",
+  "what_students_need_to_understand": "What each outcome lets you write:\n\n| 0 is | You may write | You may not write |\n| Outside the interval | convincing evidence of a difference between the population proportions | the difference is proven |\n| Inside the interval | not convincing evidence of a difference | there is no difference; or one group is higher |",
+  "how_this_becomes_points": "1. Check whether 0 lies inside the interval.\n2. State whether there is convincing evidence of a difference, tied to that check, with both populations in context.\n3. Make no directional claim while 0 is inside.",
+  "common_point_loss": "Weak: “The interval (−0.05, 0.18) is mostly positive, so the new treatment has a higher success rate.” It breaks steps 1 and 3: 0 is inside, so no directional claim is supported.",
+  "answer_move": "Full credit: (1) 0 lies inside (−0.05, 0.18), the interval for treatment minus control. (2) This is not convincing evidence of a difference between the treatment and control success rates: 0 remains a plausible value for p₁ − p₂. (3) So no claim that the treatment works better, even though most of the interval is positive.",
+  "practice_bridge": "4.8 applies the same 0-inside check to an interval for μ₁ − μ₂."
+ },
+ "3.12": {
+  "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+  "core_idea": "- Define p₁ and p₂ in words, each with its population, before writing any symbols.\n- H₀: p₁ = p₂ (p₁ − p₂ = 0); Hₐ's direction matches the research question.\n- Under H₀ there is one common p, so the test's SE uses a pooled p̂c from both samples combined.",
+  "what_students_need_to_understand": "Hₐ follows from the question and the definitions:\n\n| Research question | Hₐ |\n| Is population 1's proportion higher? | p₁ > p₂ (p₁ − p₂ > 0) |\n| Is population 1's proportion lower? | p₁ < p₂ (p₁ − p₂ < 0) |\n| Do they differ (no direction)? | p₁ ≠ p₂ |\n\nSwap which population is p₁ and the same question flips Hₐ's sign.",
+  "how_this_becomes_points": "1. Define p₁ and p₂ in words, each with its population.\n2. Write H₀: p₁ = p₂ and an Hₐ whose direction matches the research question.\n3. Identify the null model's pooled p̂c = (n₁p̂₁ + n₂p̂₂)/(n₁ + n₂).",
+  "common_point_loss": "Weak: “H₀: p₁ = p₂, Hₐ: p₁ ≠ p₂.” It skips step 1: p₁ and p₂ are never defined, so the hypotheses name no populations.",
+  "answer_move": "Full credit: (1) p₁ = the true proportion of all grade 9 students at this school who use the study app; p₂ = the true proportion of all grade 12 students at this school who use it. (2) H₀: p₁ = p₂; Hₐ: p₁ ≠ p₂, two-sided since no direction was specified. (3) H₀ assumes one common proportion, so the test's SE uses the pooled p̂c from both samples.",
+  "practice_bridge": "3.13 carries out this test: p̂c in the large-counts check and the SE, then z, a p-value and a conclusion in terms of this Hₐ."
+ },
+ "3.13": {
+  "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+  "core_idea": "- p̂c goes in two places: the large-counts check (n₁p̂c, n₁(1 − p̂c), n₂p̂c, n₂(1 − p̂c), each ≥ 10) and the SE under the radical.\n- With success counts given, p̂c = (total successes)/(n₁ + n₂).\n- The interval's unpooled SE gives a different, generally incorrect z.",
+  "what_students_need_to_understand": "The p-value follows Hₐ's direction (Z standard normal):\n\n| Hₐ | p-value |\n| p₁ > p₂ | P(Z ≥ z) |\n| p₁ < p₂ | P(Z ≤ z) |\n| p₁ ≠ p₂ | 2·P(Z ≥ z) if z ≥ 0; 2·P(Z ≤ z) if z < 0 |",
+  "how_this_becomes_points": "1. Compute the pooled p̂c.\n2. Check random, 10% (if sampling without replacement) and large counts with p̂c; SE = √(p̂c(1 − p̂c)(1/n₁ + 1/n₂)), z = (p̂₁ − p̂₂ − 0)/SE.\n3. Compare the p-value with α; conclude in context about p₁ and p₂, in terms of Hₐ, non-definitively.",
+  "common_point_loss": "Weak: “SE = √(0.50(0.50)/60 + 0.30(0.70)/50) ≈ 0.0915, so z ≈ 2.19.” It breaks step 2: that is the interval's unpooled SE; the test's SE uses p̂c.",
+  "answer_move": "Full credit: (Illustrative α = 0.05, chosen for this model answer.) (1) p̂c = (30 + 15)/110 ≈ 0.409. (2) Assuming independent random samples, each under 10% of its population: pooled counts ≈ 24.5, 35.5, 20.5, 29.5, all ≥ 10; SE = √(0.409(0.591)(1/60 + 1/50)) ≈ 0.0941; z = (0.50 − 0.30)/SE ≈ 2.12 (unrounded SE). (3) p-value = 2·P(Z ≥ 2.12) ≈ 0.034 ≤ 0.05: reject H₀. There is convincing evidence that the two population proportions differ (with context, name both populations and the response).",
+  "practice_bridge": "4.10 carries out the same kind of test for μ₁ − μ₂, with a t statistic and df from technology."
+ },
+ "3.14": {
+  "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+  "core_idea": "- Name the test from the study design, not the table's shape: separate samples or randomized treatment groups point to homogeneity; one sample classified on two variables points to independence.\n- Both use the same statistic, expected-count formula and df.\n- Not tested: chi-square goodness-of-fit (removed from the course).",
+  "what_students_need_to_understand": "| Feature | Homogeneity | Independence |\n| Design | 2 or more independent random samples, or a randomized experiment | one random sample, classified on two variables |\n| H₀ | no difference in the variable's distribution across the populations or treatments | no association between the two variables in the population |\n| Hₐ | a difference | an association |",
+  "how_this_becomes_points": "1. Name the test from the design: separate samples or treatment groups, or one sample?\n2. Write H₀ and Hₐ in that test's wording, in context.\n3. Compute each expected count as (row total)(column total)/(table total) and set df = (rows − 1)(columns − 1).",
+  "common_point_loss": "Weak: “Set up a chi-square goodness-of-fit test to check whether genre preference differs across the three schools.” It breaks step 1: three separate samples compared on one variable is homogeneity, and goodness-of-fit is not in the course.",
+  "answer_move": "Full credit: (1) Three independent samples (one per school), one categorical variable (favorite genre): chi-square test for homogeneity. (2) H₀: the distribution of favorite genre is the same for students at all three schools; Hₐ: the distributions are not all the same. (3) Expected count per cell = (row total)(column total)/(table total); df = (rows − 1)(columns − 1).",
+  "practice_bridge": "3.15 checks these expected counts against 5, computes χ² and its p-value, and concludes in terms of this Hₐ."
+ },
+ "3.15": {
+  "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+  "core_idea": "- Expected-counts condition: every expected count greater than 5; the check is on expected counts, not observed ones.\n- Each cell adds (observed − expected)²/expected ≥ 0 to χ²; for a given df, a larger χ² gives a smaller p-value.\n- Conclude in context about the population(s), in terms of Hₐ, in non-definitive language.",
+  "what_students_need_to_understand": "The count threshold depends on the procedure:\n\n| Procedure | Check | Passes when |\n| One- or two-proportion z | large counts (with p̂, p₀ or pooled p̂c) | each success and failure count is at least 10 |\n| Chi-square (homogeneity or independence) | expected counts | each expected count is greater than 5 |",
+  "how_this_becomes_points": "1. Check random, 10% (if sampling without replacement), and that every expected count is greater than 5.\n2. Sum (observed − expected)²/expected over all cells; df = (rows − 1)(columns − 1); find the p-value.\n3. Compare the p-value with α and conclude in context, in terms of Hₐ, about the population(s).",
+  "common_point_loss": "Weak: “The smallest expected count is 6, less than 10, so the condition fails and no chi-square test should be run.” It breaks step 1: the chi-square threshold is 5, and 6 > 5.",
+  "answer_move": "Full credit: (Illustrative: α = 0.05, and the table treated as one random sample, under 10% of its population, classified on two variables; chosen for this model answer.) (1) Expected counts 6, 24, 14, 56 are all greater than 5. (2) χ² = (8 − 6)²/6 + (22 − 24)²/24 + (12 − 14)²/14 + (58 − 56)²/56 ≈ 0.667 + 0.167 + 0.286 + 0.071 ≈ 1.19, df = (2 − 1)(2 − 1) = 1, p-value ≈ 0.28. (3) 0.28 > 0.05: fail to reject H₀. There is not convincing evidence of an association between the two variables in the population.",
+  "practice_bridge": "Unit 4's mean procedures check no success or failure counts: their shape condition is a normal population, n ≥ 30, or no strong skewness or outliers in the sample."
+ }
+}

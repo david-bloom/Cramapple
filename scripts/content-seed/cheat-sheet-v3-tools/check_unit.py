@@ -41,6 +41,8 @@ if suffix == "report": report(); sys.exit(0)
 
 def key():
     env = ROOT / "scripts/vercel-gateway-check/.env.local"
+    if not env.exists() and os.environ.get("AI_GATEWAY_API_KEY"):  # cloud sessions: key comes from the environment, never written to disk
+        return os.environ["AI_GATEWAY_API_KEY"]
     return [l.split("=", 1)[1].strip().strip("\"'") for l in env.read_text().splitlines() if l.startswith("AI_GATEWAY_API_KEY=")][0]
 P = json.load(open(D / "proposed.json"))
 unit = int(SRC.get("unit") or next(iter(P)).split(".")[0])

@@ -1,0 +1,527 @@
+{
+ "subject": "ap_statistics",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.9",
+   "unit": 3,
+   "title": "Sampling Distributions for the Difference Between Sample Proportions",
+   "core": "- The sampling distribution of phat1-phat2 has mean p1-p2 and standard deviation sqrt(p1(1-p1)/n1 + p2(1-p2)/n2) (formula sheet).\n- Large counts requires checking all four values n1p1, n1(1-p1), n2p2, n2(1-p2) individually, each at least 10.\n- Passing one sample's two values says nothing about the other sample's.",
+   "wsu": "- The samples are independent, so the variance of the difference is the SUM of each sample's variance, never a difference of variances.\n- Check all four large-counts values: a small second sample can fail even when the first passes easily.",
+   "hp": "1. State the center (p1-p2) and standard deviation correctly.\n2. Check randomization and the 10% condition for BOTH samples.\n3. Check all four large-counts values, not just one sample's pair, before treating the distribution as approximately normal.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then state the center and standard deviation of p-hat1 minus p-hat2 and check conditions for both samples before doing arithmetic or writing the final sentence.",
+   "cpl": "Checking only one sample's large-counts condition in a two-proportion setting",
+   "pb": "Head into practice and, on every two-proportion large-counts check, write out all four values before concluding anything -- two samples means four numbers to check, not two.",
+   "qt": "The answer move: State the center and standard deviation of p-hat1 minus p-hat2, and check conditions for both samples.\nHow points are lost: Checking only one sample's large-counts condition in a two-proportion setting.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "13d5f118beff7e8d6e81d8bb27c38239"
+  },
+  {
+   "t": "3.10",
+   "unit": 3,
+   "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+   "core": "- The interval (phat1-phat2) ± z*·SE uses SE=sqrt(phat1(1-phat1)/n1 + phat2(1-phat2)/n2), built from each sample's OWN phat separately, never a pooled proportion.\n- Pooling assumes p1=p2, exactly the claim a significance test evaluates; a confidence interval makes no such assumption.",
+   "wsu": "- Each sample keeps its own phat here, so the large-counts condition also uses each sample's own unpooled phat_i (as in 3.9), unlike the pooled version in the test (3.12-3.13).\n- Mixing up which proportion belongs in which procedure is the single most common error connecting these topics.",
+   "hp": "1. Compute each sample's phat separately.\n2. Use the unpooled standard error formula.\n3. Verify conditions for both samples.\n4. Interpret the interval as a range of plausible values for p1-p2.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then build an unpooled two-proportion z interval and interpret it as an interval for p1 minus p2 before doing arithmetic or writing the final sentence.",
+   "cpl": "Pooling the sample proportions in a confidence interval, which is only for the corresponding test",
+   "pb": "Go to practice and, before computing any two-proportion interval's standard error, confirm you used each sample's own phat separately -- if you pooled first, that's the significance-test formula, not this one.",
+   "qt": "The answer move: Build an unpooled two-proportion z interval and interpret it as an interval for p1 minus p2.\nHow points are lost: Pooling the sample proportions in a confidence interval, which is only for the corresponding test.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "c0de933101fcc29e6e3f2eb70ed226bf"
+  },
+  {
+   "t": "3.11",
+   "unit": 3,
+   "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+   "core": "- If the interval for p1-p2 excludes 0, that is convincing evidence of a real difference between the two population proportions.\n- If it contains 0, the evidence is insufficient: 0 (p1=p2, no difference) remains a plausible value, even when most of the interval sits on one side of 0.",
+   "wsu": "- An interval that is mostly positive but still contains 0 does not support a directional claim.\n- The conclusion is about whether 0 is inside or outside the interval, not which side has more area: a plausible value of exactly 0 is enough to block a claim of difference.",
+   "hp": "1. Check whether 0 lies inside the constructed interval.\n2. State a conclusion about the existence (not necessarily the direction) of a difference tied to that check.\n3. Avoid a directional claim when the interval still contains 0.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then use whether zero is inside the interval to support or reject a claim of difference before doing arithmetic or writing the final sentence.",
+   "cpl": "Concluding one group is larger when the interval includes zero",
+   "pb": "Return to practice and, on every two-proportion interval question, check only one thing first -- is 0 inside or outside the interval -- before considering how the interval is split between positive and negative values.",
+   "qt": "The answer move: Use whether zero is inside the interval to support or reject a claim of difference.\nHow points are lost: Concluding one group is larger when the interval includes zero.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "4737b9a16e97744e4f38477aaa84c6b7"
+  },
+  {
+   "t": "3.12",
+   "unit": 3,
+   "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+   "core": "- H0 assumes p1=p2, so the test statistic's SE uses one pooled estimate phat_c=(n1phat1+n2phat2)/(n1+n2), built from both samples combined.\n- Under H0 there is really only a single common p to estimate; 3.10's confidence interval never pools because it makes no such assumption.",
+   "wsu": "- Define exactly which population is p1 and which is p2 in words, before writing any symbols.\n- Ha: p1>p2 and Ha: p2>p1 are opposite claims; without stated definitions a grader cannot tell which direction the alternative claims.",
+   "hp": "1. Define both p1 and p2 in words with population context.\n2. Write H0: p1=p2 (or p1-p2=0).\n3. Choose Ha's direction to match the research question.\n4. Identify that the test's SE uses the pooled phat_c, not each sample's own phat_i.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then define both population proportions, write hypotheses for p1 minus p2, and identify the pooled proportion for the null model before doing arithmetic or writing the final sentence.",
+   "cpl": "Forgetting to define which population is p1 and which is p2, making the sign of the alternative unclear",
+   "pb": "Head to practice and, before writing any two-proportion hypotheses, write one full sentence defining p1 and one full sentence defining p2 -- the sign of Ha only makes sense once both are pinned down.",
+   "qt": "The answer move: Define both population proportions, write hypotheses for p1 minus p2, and identify the pooled proportion for the null model.\nHow points are lost: Forgetting to define which population is p1 and which is p2, which leaves the sign of the alternative unclear.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "4b1102a02ca1120a6c54e15d8f10bc50"
+  },
+  {
+   "t": "3.13",
+   "unit": 3,
+   "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+   "core": "- The pooled statistic z=[(phat1-phat2)-0]/sqrt(phat_c(1-phat_c)(1/n1+1/n2)) uses phat_c under the radical.\n- Its large-counts condition likewise uses pooled counts (n1phat_c, n1(1-phat_c), n2phat_c, n2(1-phat_c), all at least 10), genuinely different from 3.10's unpooled interval condition.",
+   "wsu": "- Using the interval's unpooled SE formula in a significance test gives a numerically different, generally incorrect z.\n- The formulas look similar but aren't interchangeable: the test's pooled formula reflects the H0 assumption that p1=p2, which the interval never assumes.",
+   "hp": "1. Compute the pooled proportion phat_c correctly.\n2. Use it (not each phat_i) in both the large-counts check and the test's SE.\n3. Compute z correctly.\n4. Conclude in context using non-definitive language.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then check two-sample conditions with the pooled proportion, compute z, and conclude in context before doing arithmetic or writing the final sentence.",
+   "cpl": "Using the unpooled confidence-interval standard error in a two-proportion significance test",
+   "pb": "Go to practice and, before computing any two-proportion test statistic, compute phat_c first -- if your standard-error formula never uses phat_c, you've built the confidence-interval formula instead of the test's.",
+   "qt": "The answer move: Check conditions with the pooled proportion, compute z, and conclude in context.\nHow points are lost: Using the unpooled confidence-interval standard error in a two-proportion significance test.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "9c3c63d856d78667e2e89cd61aac2985"
+  },
+  {
+   "t": "3.14",
+   "unit": 3,
+   "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+   "core": "- Homogeneity (one variable across several populations or groups) and independence (two variables in one population) are a naming distinction only; both use the same chi-square statistic and expected count = (row total)(column total)/table total.\n- Goodness-of-fit (one sample vs. a fixed claimed distribution) was removed from the course and is not tested.",
+   "wsu": "- Tell them apart by the study design, not the table's shape: multiple separate samples (one per population or treatment group) point to homogeneity; one single sample cross-classified by two categorical variables points to independence.\n- Both then use df=(rows-1)(columns-1).",
+   "hp": "1. Identify homogeneity vs. independence from the study design.\n2. Compute expected counts as (row total)(column total)/table total.\n3. Set df=(rows-1)(columns-1).\n4. Do not default to goodness-of-fit, which is outside the course's current scope.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then choose homogeneity or independence from the study design, compute expected counts, and set df from the table dimensions before doing arithmetic or writing the final sentence.",
+   "cpl": "Using a goodness-of-fit test when the current Unit 3 scope only includes homogeneity and independence",
+   "pb": "Return to practice and, before naming any chi-square procedure, ask how many separate samples were drawn -- one sample with two variables is independence, multiple samples is homogeneity, and neither is goodness-of-fit.",
+   "qt": "The answer move: Choose homogeneity or independence from the study design, compute expected counts, and set df from the table dimensions.\nHow points are lost: Using a goodness-of-fit test when Unit 3 scope covers only homogeneity and independence.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "295e9da069ac2f799f243147ead5208b"
+  },
+  {
+   "t": "3.15",
+   "unit": 3,
+   "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+   "core": "- The chi-square statistic sums (observed-expected)^2/expected across every cell.\n- Its expected-counts condition requires every expected count to exceed 5, a lower threshold than the 10 in the large-counts conditions for proportion and mean procedures.\n- Applying the 10-threshold here is a documented cross-topic confusion.",
+   "wsu": "- A chi-square test can still be valid even when some expected counts sit between 5 and 10.\n- Checking against the wrong (10) threshold could wrongly disqualify a usable table, so get the threshold (5) right before any chi-square value is computed.",
+   "hp": "1. Check the expected-counts condition against 5, not 10.\n2. Compute chi-square = sum((observed-expected)^2/expected) across all cells.\n3. Set df=(rows-1)(columns-1).\n4. Interpret the p-value for the association or homogeneity question in context.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then calculate chi-square contributions from observed and expected counts and interpret the p-value for the categorical association question before doing arithmetic or writing the final sentence.",
+   "cpl": "Checking expected counts against 10 instead of the chi-square threshold that all expected counts exceed 5",
+   "pb": "Head back to practice and, on every chi-square expected-counts check, compare against 5, not 10 -- that mix-up is one of the most common cross-topic errors in this unit.",
+   "qt": "The answer move: Calculate chi-square contributions from observed and expected counts, and interpret the p-value for the association question.\nHow points are lost: Checking expected counts against 10 instead of the threshold that all expected counts exceed 5.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "d80016328a49430bc5c9c12ba1aeea80"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.9",
+   "q": "Sample 1: n1=50 with claimed p1=0.4. Sample 2: n2=40 with claimed p2=0.15. A student checks the large-counts condition using only sample 1: n1p1=20 and n1(1-p1)=30, both at least 10, and concludes the condition is satisfied.",
+   "weak": "n1p1=20 and n1(1-p1)=30 are both at least 10, so the large-counts condition for the difference in proportions is satisfied.",
+   "strong": "The large-counts condition for a difference of two proportions requires checking all four values separately.\n\n| Value | Calculation | At least 10? |\n| n1p1 | 20 | yes |\n| n1(1-p1) | 30 | yes |\n| n2p2 | 40(0.15)=6 | no |\n| n2(1-p2) | 34 | yes |\n\nSince n2p2=6 is less than 10, the condition fails overall. Checking only sample 1's two values and ignoring sample 2's is incomplete, even though sample 1 alone would pass."
+  },
+  {
+   "t": "3.10",
+   "q": "Sample 1: n1=80, phat1=0.45. Sample 2: n2=100, phat2=0.30. A student is asked to construct a 95% confidence interval for the difference p1-p2, and pools the two proportions first.",
+   "weak": "Pool the two sample proportions first: phat_c=(80×0.45+100×0.30)/180=(36+30)/180≈0.367, then use phat_c in the standard error for the interval.",
+   "strong": "Each sample's own proportion goes in the SE separately: SE=sqrt(0.45×0.55/80 + 0.30×0.70/100)≈0.072.\n\nThe interval is (0.45-0.30) ± 1.96(0.072) ≈ 0.15 ± 0.141, or (0.009, 0.291).\n\nPooling assumes p1=p2, which is the claim a significance test evaluates, not an assumption a confidence interval makes; pooling belongs only in the corresponding test's SE (3.12-3.13), never here."
+  },
+  {
+   "t": "3.11",
+   "q": "A 95% confidence interval for the difference in success rates between a new treatment and a control (treatment minus control) is (-0.05, 0.18).",
+   "weak": "Since the interval is mostly positive, running from -0.05 to 0.18, the new treatment has a higher success rate than the control.",
+   "strong": "Because the interval (-0.05, 0.18) contains 0, this is not convincing evidence of a difference between the treatment and control success rates: 0 (no difference) remains a plausible value for p1-p2.\n\nThe interval being mostly positive doesn't override this. As long as 0 falls inside the interval, the data don't rule out p1=p2, so no directional claim that the treatment is more effective can be made."
+  },
+  {
+   "t": "3.12",
+   "q": "A study compares the proportion of grade 9 students (p1) and grade 12 students (p2) who report using a specific study app. A student writes hypotheses without defining p1 and p2 in words.",
+   "weak": "H0: p1=p2, Ha: p1≠p2.",
+   "strong": "Let p1 = the true proportion of all grade 9 students at this school who use the study app, and p2 = the true proportion of all grade 12 students who use it.\n\nH0: p1=p2 (equivalently, p1-p2=0); Ha: p1≠p2, two-sided since no direction was specified.\n\nH0 assumes equal proportions, so the test's SE uses one pooled estimate phat_c=(n1phat1+n2phat2)/(n1+n2) from both samples combined, unlike the interval in 3.10, which never pools because it doesn't assume p1=p2."
+  },
+  {
+   "t": "3.13",
+   "q": "Sample 1: n1=60, phat1=0.50 (30 successes). Sample 2: n2=50, phat2=0.30 (15 successes). A student tests H0: p1=p2 vs Ha: p1≠p2 using the unpooled standard error.",
+   "weak": "SE = sqrt(phat1(1-phat1)/n1 + phat2(1-phat2)/n2) = sqrt(0.50×0.50/60 + 0.30×0.70/50) ≈ 0.0915, so z=(0.50-0.30)/0.0915 ≈ 2.19.",
+   "strong": "H0 assumes p1=p2, so the SE uses the pooled proportion: phat_c=(30+15)/110≈0.409.\n\nSE=sqrt(0.409×0.591×(1/60+1/50))≈0.0942, giving z=(0.50-0.30)/0.0942≈2.12.\n\n| SE used | z |\n| Pooled (correct for a test) | 2.12 |\n| Each sample's own unpooled phat_i (interval formula) | 2.19 |\n\nThe unpooled SE is the wrong one for a test and gives a different, inflated z-value here."
+  },
+  {
+   "t": "3.14",
+   "q": "A study samples students separately from three different high schools (three independent samples) and records each student's favorite music genre, to compare whether the distribution of favorite genres differs across the three schools.",
+   "weak": "Set up a chi-square goodness-of-fit test to check whether genre preference differs across the three schools.",
+   "strong": "This is a chi-square test for homogeneity, not goodness-of-fit: goodness-of-fit compares one sample to a fixed claimed distribution and was removed from the current course.\n\nHere, three separate samples (one per school) are compared on the same categorical variable (genre preference), which is exactly the homogeneity setup.\n\nExpected count for each cell = (row total)(column total)/table total, and df=(rows-1)(columns-1) based on the table's dimensions."
+  },
+  {
+   "t": "3.15",
+   "q": "A 2×2 table has row totals 30 and 70, column totals 20 and 80, and observed counts 8, 22, 12, and 58 filling the four cells (matching those totals). A student computes expected counts of 6, 24, 14, and 56, and checks the expected-counts condition.",
+   "weak": "The smallest expected count is 6, which is less than 10, so the expected-counts condition fails and a chi-square test should not be run on this table.",
+   "strong": "The expected-counts condition requires all expected counts to exceed 5, not 10; the 10-count threshold is the large-counts condition for proportions and means, a different procedure.\n\nAll four expected counts (6, 24, 14, 56) exceed 5, so the condition is satisfied and the test may proceed.\n\nchi-square = (8-6)^2/6 + (22-24)^2/24 + (12-14)^2/14 + (58-56)^2/56 ≈ 1.19, with df=(2-1)(2-1)=1."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "vocabulary",
+   "title": "Point estimator",
+   "body": "A sample statistic is a point estimator of the corresponding population parameter; for example, the sample proportion \\hat{p} is a point estimator for the population proportion p.",
+   "items": [],
+   "codes": [
+    "3.1",
+    "3.3",
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for a two-sample z-interval for p1 − p2",
+   "body": "A two-sample z-interval for a difference between proportions requires three conditions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "Two independent random samples or a randomized experiment."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "n_1 \\le 10%N_1 and n_2 \\le 10%N_2 when sampling without replacement; unnecessary for a randomized experiment."
+    },
+    {
+     "label": "Normality",
+     "meaning": "Observed successes and failures in both samples, n_1\\hat{p}_1, n_1(1-\\hat{p}_1), n_2\\hat{p}_2, n_2(1-\\hat{p}_2), are all at least 10."
+    }
+   ],
+   "codes": [
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Identify the procedure and parameter for a difference of proportions",
+   "body": "The procedure is a two-sample z-interval for a difference between population proportions, and the parameter names the difference in proportions, the response variable, and the populations in context.",
+   "items": [],
+   "codes": [
+    "3.10",
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Margin of error for a difference of proportions",
+   "body": "MOE = z^{*}\\cdot SE_{\\hat{p}_1-\\hat{p}_2}",
+   "items": [],
+   "codes": [
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Standard error of \\hat{p}_1 - \\hat{p}_2",
+   "body": "SE_{\\hat{p}_1-\\hat{p}_2} = \\sqrt{\\frac{\\hat{p}_1(1-\\hat{p}_1)}{n_1}+\\frac{\\hat{p}_2(1-\\hat{p}_2)}{n_2}}",
+   "items": [],
+   "codes": [
+    "3.10"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Two-sample z-interval for a difference of proportions",
+   "body": "(\\hat{p}_1 - \\hat{p}_2) \\pm z^{*}\\sqrt{\\frac{\\hat{p}_1(1-\\hat{p}_1)}{n_1} + \\frac{\\hat{p}_2(1-\\hat{p}_2)}{n_2}}",
+   "items": [],
+   "codes": [
+    "3.10",
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Claim about a difference from an interval and 0",
+   "body": "If the interval contains 0 there is insufficient evidence of a difference between the population proportions; if it does not contain 0 there is sufficient evidence of a difference.",
+   "items": [],
+   "codes": [
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting a confidence interval for p1 − p2",
+   "body": "Say \"We are C% confident that the interval (a, b) contains the difference between the population proportions,\" naming the parameter and both populations in context.",
+   "items": [],
+   "codes": [
+    "3.11"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Combined (pooled) proportion",
+   "body": "\\hat{p}_c = \\frac{n_1\\hat{p}_1 + n_2\\hat{p}_2}{n_1 + n_2}",
+   "items": [],
+   "codes": [
+    "3.12",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for a two-sample z-test for p1 − p2",
+   "body": "A two-sample z-test for a difference between proportions requires three conditions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "Two independent random samples or a randomized experiment."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "n_1 \\le 10%N_1 and n_2 \\le 10%N_2 when sampling without replacement; unnecessary for a randomized experiment."
+    },
+    {
+     "label": "Normality",
+     "meaning": "n_1\\hat{p}_c, n_1(1-\\hat{p}_c), n_2\\hat{p}_c, n_2(1-\\hat{p}_c) are all at least 10."
+    }
+   ],
+   "codes": [
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Hypotheses for a two-sample z-test for p1 − p2",
+   "body": "H_0: p_1 = p_2 (or p_1 - p_2 = 0) with Ha p_1 > p_2, p_1 < p_2, or p_1 \\ne p_2 (equivalently, difference >, <, \\ne 0); parameters are named with populations in context.",
+   "items": [],
+   "codes": [
+    "3.12",
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Test statistic for a two-sample z-test for p1 − p2",
+   "body": "z = \\frac{(\\hat{p}_1 - \\hat{p}_2) - 0}{\\sqrt{\\hat{p}_c(1-\\hat{p}_c)\\left(\\frac{1}{n_1}+\\frac{1}{n_2}\\right)}}",
+   "items": [],
+   "codes": [
+    "3.13"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Chi-square statistic",
+   "body": "The chi-square statistic measures the distance between observed and expected counts relative to expected counts.",
+   "items": [],
+   "codes": [
+    "3.14",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for a chi-square test",
+   "body": "A chi-square test for homogeneity or independence requires three conditions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "Independence: a random sample. Homogeneity: independent random samples or a randomized experiment."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "When sampling without replacement, n \\le 10%N; unnecessary for a randomized experiment."
+    },
+    {
+     "label": "Expected counts",
+     "meaning": "All expected counts should be greater than 5."
+    }
+   ],
+   "codes": [
+    "3.14"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Homogeneity versus independence",
+   "body": "Use a chi-square test for homogeneity to compare the distributions of one categorical variable across two or more populations or treatments; use a test for independence to ask whether two categorical variables are associated in a single population.",
+   "items": [],
+   "codes": [
+    "3.14",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Hypotheses for chi-square tests",
+   "body": "Homogeneity: H0 is no difference in the distributions of the categorical variable across populations or treatments, Ha is a difference. Independence: H0 is no association (independent) between the two categorical variables in the population, Ha is an association.",
+   "items": [],
+   "codes": [
+    "3.14",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Shape of chi-square distributions",
+   "body": "Chi-square distributions take only positive values and are skewed right, with the skew less pronounced as degrees of freedom increase.",
+   "items": [],
+   "codes": [
+    "3.14",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Chi-square conclusion",
+   "body": "Reject H0 if the p-value \\le \\alpha and fail to reject if the p-value > \\alpha, stating the conclusion in context in terms of Ha with non-definitive language and a reference to the population(s).",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Chi-square test statistic",
+   "body": "\\chi^{2} = \\sum \\frac{(\\text{Observed} - \\text{Expected})^{2}}{\\text{Expected}}",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Degrees of freedom for a chi-square test",
+   "body": "df = (\\text{number of rows} - 1)(\\text{number of columns} - 1)",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Expected count in a two-way table",
+   "body": "\\text{expected count} = \\frac{(\\text{row total})(\\text{column total})}{\\text{table total}}",
+   "items": [],
+   "codes": [
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Null and alternative hypotheses",
+   "body": "The null hypothesis H0 is the status quo statement about a parameter, assumed correct unless there is convincing evidence otherwise; the alternative Ha is the claim for which evidence is being collected.",
+   "items": [],
+   "codes": [
+    "3.5",
+    "3.7",
+    "3.12"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Interpreting a p-value",
+   "body": "An interpretation must state that the p-value is computed assuming the null hypothesis is true, in context.",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "p-value",
+   "body": "The p-value is the probability of obtaining a test statistic as extreme or more extreme (in the direction of Ha) than the one observed, given that the null hypothesis is true.",
+   "items": [],
+   "codes": [
+    "3.6",
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Conclusion wording for a hypothesis test",
+   "body": "State the conclusion in context, consistent with and in terms of the alternative hypothesis, using non-definitive language. A one-proportion test conclusion refers to the parameter and the population (3.7.B.6); a two-proportion test conclusion refers to the parameters and the populations (3.13.C.3); a chi-square test conclusion refers to the population(s) (3.15.D.3).",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Decision rule comparing p-value to \\alpha",
+   "body": "If the p-value \\le \\alpha, reject H0; if the p-value > \\alpha, fail to reject H0.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Significance level",
+   "body": "The significance level \\alpha is the predetermined probability of rejecting the null hypothesis given that it is true.",
+   "items": [],
+   "codes": [
+    "3.7",
+    "3.8",
+    "3.13",
+    "3.15"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Conditions for the sampling distribution of \\hat{p}_1 - \\hat{p}_2",
+   "body": "Conditions for an approximately normal sampling distribution of a difference in sample proportions.",
+   "items": [
+    {
+     "label": "Randomization",
+     "meaning": "Two independent random samples; for an experiment, treatments randomly assigned to experimental units."
+    },
+    {
+     "label": "10% condition",
+     "meaning": "n_1 \\le 10%N_1 and n_2 \\le 10%N_2 when sampling without replacement."
+    },
+    {
+     "label": "Large samples",
+     "meaning": "n_1p_1, n_1(1-p_1), n_2p_2, n_2(1-p_2) are all at least 10."
+    }
+   ],
+   "codes": [
+    "3.9"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Mean of the sampling distribution of \\hat{p}_1 - \\hat{p}_2",
+   "body": "\\mu_{\\hat{p}_1-\\hat{p}_2} = p_1 - p_2",
+   "items": [],
+   "codes": [
+    "3.9"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Standard deviation of the sampling distribution of \\hat{p}_1 - \\hat{p}_2",
+   "body": "\\sigma_{\\hat{p}_1-\\hat{p}_2} = \\sqrt{\\frac{p_1(1-p_1)}{n_1}+\\frac{p_2(1-p_2)}{n_2}}",
+   "items": [],
+   "codes": [
+    "3.9"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": []
+}

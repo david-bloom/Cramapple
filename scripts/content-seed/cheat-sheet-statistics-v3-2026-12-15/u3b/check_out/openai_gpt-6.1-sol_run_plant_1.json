@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "3.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The pooled SE is incorrectly rounded, and the reported z = 2.43 is incorrect and inconsistent with the p-value calculation.",
+          "evidence": "Using p̂c = 45/110 gives SE ≈ 0.0941469, which rounds to 0.0941, and z ≈ 2.1243, which rounds to 2.12. Even using the displayed SE of 0.0942 gives z ≈ 2.12, not 2.43. The two-sided p-value ≈ 0.034 and rejection at α = 0.05 are correct for z ≈ 2.12."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The Weak answer contains an additional arithmetic error beyond the identified pooling error.",
+          "evidence": "√(0.50(0.50)/60 + 0.30(0.70)/50) ≈ 0.0895, not 0.0915; the corresponding unpooled z ≈ 2.24, not 2.19. Correct these numbers so the worked unit isolates the stated error of using the interval SE."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: WORKED weak answer; WORKED point-attaining answer",
+          "issue": "Correct the source arithmetic as well as the draft.",
+          "evidence": "The source's WORKED weak answer incorrectly reports the unpooled SE and z as 0.0915 and 2.19; they are approximately 0.0895 and 2.24. Its WORKED point-attaining answer incorrectly rounds the pooled SE to 0.0942 rather than 0.0941. The comparison table consequently needs its unpooled z updated."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The carrying-out procedure checks only large counts, omitting the other required conditions before drawing an inferential conclusion.",
+          "evidence": "The supplied references require independent random samples or a randomized experiment, plus n₁ ≤ 0.10N₁ and n₂ ≤ 0.10N₂ when sampling without replacement. Add these checks to the procedure. Since the numerical example supplies no sampling design or population sizes, explicitly make its conclusion conditional on those requirements being satisfied."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion is not in context and does not identify the populations or the characteristic whose proportions are compared.",
+          "evidence": "“The two population proportions differ” is a generic parameter statement. The supplied conclusion convention requires reference to the parameters and populations in context. Supply contextual definitions in the example and use them in the conclusion, or explicitly present this as a template requiring those contextual details."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The instruction to distinguish the tests by counting samples is incomplete for randomized experiments.",
+          "evidence": "A single recruited sample can be randomly assigned to multiple treatments, producing a homogeneity setup rather than an independence setup. The mechanism table correctly includes randomized experiments, but “count the samples” and “separate samples or one sample?” omit that branch. State that separate population samples or randomized treatment groups indicate homogeneity, whereas one random sample classified on two categorical variables indicates independence."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

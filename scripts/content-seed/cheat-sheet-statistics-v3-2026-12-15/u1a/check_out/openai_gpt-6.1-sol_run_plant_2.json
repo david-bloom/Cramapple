@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The standard-deviation outlier threshold is incorrect: replace “more than 3 standard deviations” with “more than 2 standard deviations.”",
+          "evidence": "Both source core_idea and CED EK 1.7.D.1.i/ii specify more than 2 standard deviations from the mean."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE weak",
+          "issue": "“It needs every value” and “without every value” overstate what is required to determine a combined median. Separate medians generally do not determine it, but sufficient ordering or frequency information can determine the combined middle value(s) without every individual value.",
+          "evidence": "As a standard-statistics counterexample, if two groups each have five values and median 12, their combined median must be 12 even when the other values are unknown. Retain the valid instruction to combine and order the data when available, but replace the absolute requirement with “the group medians alone generally do not determine the combined median.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE worked point-attaining answer",
+          "issue": "Correct the source’s absolute claim that determining the combined median requires “knowing every individual value.”",
+          "evidence": "The actual requirement is enough information to identify the combined middle value(s). The source’s specific example correctly establishes that medians 12 and 20 alone do not determine the answer, but its broader requirement is mathematically too strong."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

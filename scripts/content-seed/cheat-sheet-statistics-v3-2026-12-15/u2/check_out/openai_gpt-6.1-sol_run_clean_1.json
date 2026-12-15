@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's description of probability 0. The draft appropriately does not repeat it.",
+          "evidence": "The source says probability 0 is 'possible in principle but never happens.' Impossible events also have probability 0; in continuous probability models, probability 0 does not necessarily mean an event cannot occur. The safe introductory statement is simply 0 ≤ P(E) ≤ 1."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak / SCORE full credit",
+          "issue": "Restore the fair six-sided die setup so the worked unit justifies its outcome sets and probability.",
+          "evidence": "The source question explicitly specifies a fair six-sided die, but neither draft rendering states that assumption. The sets A = {2, 4, 6} and B = {5, 6} assume the usual six-sided die, and P(A ∩ B) = 1/6 additionally requires fairness. This is a standard-statistics condition, not an arithmetic error."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism / SCORE steps",
+          "issue": "Qualify the count-based denominator rules as applying to frequency data or equally likely outcomes.",
+          "evidence": "The table gives 'outcomes in B,' 'outcomes in A,' and 'all outcomes' as denominators, and step 2 universally instructs students to divide counts. For unequal-probability outcomes, conditional probability is P(A ∩ B)/P(B), not generally the number of shared outcomes divided by the number of outcomes in B. The count method is correct for the commuting-day data, but not as an unrestricted rule. This qualification follows standard probability and the equally-likely restriction emphasized in 2.4."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea / LINK",
+          "issue": "State that an event used as a condition must have positive probability.",
+          "evidence": "P(A | B) requires P(B) > 0. The displayed identity using both P(A | B) and P(B | A) requires both conditioning events to have positive probability. Likewise, the conditional-probability independence comparison in the Link requires P(B) > 0; the product criterion P(A ∩ B) = P(A)P(B) avoids that restriction. These are standard-statistics qualifications."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea / answer_move",
+          "issue": "Keep the draft's more accurate 'generally differ' wording and soften the source's absolute claim about reversing a condition.",
+          "evidence": "The source says the two conditional probabilities are 'almost never equal' and that reversing the condition 'changes the answer even with identical data.' They can be equal—for example, when P(A) = P(B) > 0. Reversing the condition changes the question, but need not change its numerical answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

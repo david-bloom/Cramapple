@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "4.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The conditions list makes the 10% condition unconditional, even though the draft includes independent experimental groups.",
+          "evidence": "The draft says conditions for each sample are “random, 10%, and ….” The CED general conventions explicitly waive the 10% condition for randomized experiments. Qualify this condition as applying to sampling without replacement."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (3) does not address the 10% condition for either sample, so it does not complete the condition-checking step it claims to demonstrate.",
+          "evidence": "The example involves two samples of plants, but the answer checks only randomness and sample shape. It should also require the respective populations to contain at least 200 and 250 plants if sampling without replacement, or state that the available information does not verify this condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The entirely-below-zero row reverses the direction of the population-mean difference.",
+          "evidence": "For an interval for μ₁ − μ₂ entirely below 0, the conclusion is convincing evidence that μ₁ < μ₂, not μ₁ > μ₂. This contradicts the source's requirement to use the interval's sign to identify the larger population mean."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked unit omits step 3 entirely: it never checks or discusses conditions for both groups.",
+          "evidence": "The draft supplies only numbered parts (1) and (2), although SCORE steps requires a separate condition check for each sample and the source identifies this as a distinct component. Independence and unknown population standard deviations do not establish randomization, the applicable 10% conditions, or the sample-data conditions. Because the example supplies insufficient information, the answer should identify the conditions that still need verification rather than imply that the complete setup has been demonstrated."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

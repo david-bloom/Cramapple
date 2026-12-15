@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The model answer does not satisfy the stated contextual interpretation and conclusion requirements. It never identifies the population or what p measures, and its conclusion gives evidence against H₀ without stating the claim supported in terms of Hₐ.",
+          "evidence": "Step 2 requires an interpretation “in context,” and the exam-wide convention requires conclusions about the parameter and population in terms of Hₐ. “Assuming H₀: p = 0.5” and “giving convincing evidence against H₀” do not supply these components. Add a contextualized setup and alternative, then carry them into the interpretation and conclusion."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.6 — WORKED EXAMPLE question and WORKED point-attaining answer",
+          "issue": "The source example itself supplies neither population context nor the alternative hypothesis, so it cannot support a fully contextualized model answer under the supplied scoring convention.",
+          "evidence": "The question specifies only a one-proportion z-test, p₀ = 0.5, p-value = 0.03, and α = 0.05. Specify what population proportion is being tested and the direction of Hₐ."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.6 — what_to_understand",
+          "issue": "Correct the source's equality-boundary decision rule; the draft's use of ≤ α is standard statistics and should not be marked wrong.",
+          "evidence": "The source says to reject only when the p-value is “less than alpha” and otherwise fail to reject. The standard decision rule rejects when p-value ≤ α, as the draft's mechanism table correctly states."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "Clarify that step 1 can identify an already-given p-value, and label that action (1) in the worked answer.",
+          "evidence": "The worked question supplies p-value = 0.03, so no calculation is needed. The full-credit answer currently begins with (2); adding “(1) The given p-value is 0.03” would make the step-to-example correspondence explicit."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
