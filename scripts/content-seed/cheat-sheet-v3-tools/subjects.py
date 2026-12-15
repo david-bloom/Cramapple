@@ -40,6 +40,10 @@ def _sections(lines):
             cur[2].append(l)
     if cur: yield cur
 
+def _exam_wide(heading):
+    """'General exam-wide conventions (apply to every FRQ, not just Units 1-3)', '(apply beyond Units 1-3)': not unit-limited."""
+    return bool(re.search(r"exam-wide|not just|beyond|every", heading, re.I))
+
 def _range_covers(heading, unit):
     m = re.search(r"Units? (\d+)\s*[-–]\s*(\d+)", heading)
     return bool(m) and int(m.group(1)) <= unit <= int(m.group(2))
@@ -54,15 +58,17 @@ def ced_excerpt(subject_key, unit, cap=16000):
     for lvl, head, body in _sections(lines):
         if unit_re.search(head) and not head.lower().startswith("units"):
             parts.append(f"## {head}\n" + "\n".join(body).strip())
-        elif re.search(r"convention|boundar", head, re.I) and (not re.search(r"Units? \d", head) or _range_covers(head, unit)):
+        elif re.search(r"convention|boundar", head, re.I) and (_exam_wide(head) or not re.search(r"Units? \d", head) or _range_covers(head, unit)):
             conv.append(f"## {head}\n" + "\n".join(body).strip())
     bullets, on = [], False  # Chemistry-style per-topic bullets: "- **3.1 ..."
     for l in lines:
         if re.match(rf"- \*\*{unit}\.\d", l): on = True
         elif re.match(r"- \*\*\d+\.\d", l) or l.startswith("#") or l.startswith("**Documented"): on = False
         if on: bullets.append(l)
-    if bullets: parts.append("\n".join(bullets))
-    out = "\n\n".join(parts + conv)
+    seen = set("\n".join(parts).splitlines())
+    bullets = [l for l in bullets if l not in seen]  # Chemistry's unit section already holds most of them
+    # Budget order: unit sections, then conventions/boundaries (exam rules), then any remaining topic bullets.
+    out = "\n\n".join(parts + conv + (["\n".join(bullets)] if bullets else []))
     return out[:cap] if out else "(no CED excerpt found for this unit)"
 
 if __name__ == "__main__":
