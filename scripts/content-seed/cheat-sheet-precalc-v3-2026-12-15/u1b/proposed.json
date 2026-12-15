@@ -32,14 +32,14 @@
   "what_students_need_to_understand": "- Because deg r < deg g, r(x)/g(x) → 0 as x → ±∞, so the graph approaches y = q(x) at both ends; a linear q gives a slant asymptote.\n- A remainder with deg r ≥ deg g does not shrink to 0, so the quotient so far is not yet the end behavior.",
   "how_this_becomes_points": "1. Divide to get the quotient q and remainder r with f = g·q + r.\n2. Check deg r < deg g; if not, keep dividing.\n3. Write f/g = q + r/g and read y = q(x) as the large-|x| behavior.",
   "common_point_loss": "Weak: “x² + 3 = (x − 1)·x + (x + 3) is a valid final result.” It skips step 2: the remainder x + 3 has degree 1, not less than the divisor's degree 1, so the division is not finished.",
-  "answer_move": "Full credit: (1) x² + 3 = (x − 1)(x + 1) + 4. (2) The remainder 4 has degree 0 < 1, so the division is complete. (3) f(x) = x + 1 + 4/(x − 1); as x → ±∞, 4/(x − 1) → 0, so y = x + 1 is a slant asymptote.",
+  "answer_move": "Full credit: (1) x² + 3 = (x − 1)(x + 1) + 4. (2) The remainder 4 has degree 0 < 1, so the division is complete. (3) (x² + 3)/(x − 1) = x + 1 + 4/(x − 1); as x → ±∞, 4/(x − 1) → 0, so y = x + 1 is a slant asymptote.",
   "practice_bridge": "2.4 rewrites exponentials the same way: b^(x+k) = bᵏ·bˣ is the same function, now showing the initial value bᵏ."
  },
  "1.12": {
   "title": "Transformations of Functions",
   "core_idea": "- A point (x, y) on the graph of f maps to: (x, y + k) for f(x) + k; (x − h, y) for f(x + h); (x, a·y) for a·f(x); (x/b, y) for f(bx), b ≠ 0.\n- Outside changes act on outputs as written; inside changes act on inputs in reverse (subtract h, divide by b).",
-  "what_students_need_to_understand": "Why inside changes reverse: g must feed f the same input c to get the output f(c).\n\n| g(x) | g(x) = f(c) when | So the graph |\n| f(x + h) | x = c − h | shifts by −h |\n| f(bx), b ≠ 0 | x = c/b | is dilated horizontally by a factor of 1/b |",
-  "how_this_becomes_points": "1. Mark each change as inside (acts on x) or outside (acts on y).\n2. Apply outside changes as written; apply inside changes in reverse: shift by −h, dilate by 1/b.\n3. Check one image point: it must satisfy y = g(x).",
+  "what_students_need_to_understand": "Why inside changes reverse: g must feed f the same input c to get the output f(c).\n\n| g(x) | g(x) = f(c) when | So the graph |\n| f(x + h) | x = c − h | shifts by −h |\n| f(bx), b ≠ 0 | x = c/b | is dilated horizontally by a factor of 1/b; b < 0 adds a reflection over the y-axis |",
+  "how_this_becomes_points": "1. Mark each change as inside (acts on x) or outside (acts on y).\n2. Apply outside changes as written; apply inside changes in reverse: shift by −h, dilate by 1/b (reflecting over the y-axis if b < 0).\n3. Check one image point: it must satisfy y = g(x).",
   "common_point_loss": "Weak: “f(x + 3) is f shifted 3 units right, since +3 means the positive direction.” It breaks step 2: +3 is inside the function, so the shift is by −3, which is left.",
   "answer_move": "Full credit: (1) In g(x) = f(x + 3), the +3 is inside, so it acts on x. (2) Reverse it: the graph of f shifts 3 units left, not right (a right shift would be f(x − 3)). (3) Check: (c, f(c)) moves to (c − 3, f(c)), and g(c − 3) = f(c − 3 + 3) = f(c).",
   "practice_bridge": "3.6 reads sinusoids the same way: in a·sin(b(θ + c)) + d the inside c gives a phase shift of −c and b gives the period 2π/|b| (with a ≠ 0, b ≠ 0)."
