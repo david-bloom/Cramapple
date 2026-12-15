@@ -1,0 +1,71 @@
+"""Per-subject configuration for the Cheat Sheet v3 tools, and the CED excerpt builder.
+
+A unit folder's source_snapshot.json carries "subject" (a subject_key from app.topic_explainers).
+Folders made before this file existed (AP Chemistry, 2026-11-21) have no "subject" and default to ap_chemistry.
+"""
+import pathlib, re
+
+ROOT = pathlib.Path(__file__).resolve().parents[3]
+
+SUBJECTS = {
+    "ap_chemistry": dict(name="AP Chemistry", discipline="chemistry", pack="docs/product/AP_CHEMISTRY_CED_FACT_PACK.md"),
+    "ap_biology": dict(name="AP Biology", discipline="biology", pack="docs/product/AP_BIOLOGY_CED_FACT_PACK.md"),
+    "ap_calculus_ab": dict(name="AP Calculus AB", discipline="calculus", pack="docs/product/AP_CALCULUS_AB_BC_CED_FACT_PACK.md",
+                           note="AB covers Units 1-8 only; Units 9-10 and Topics 6.12, 6.13 and 8.13 are BC-only. Notation matters: f′ and f″ are different (a lost prime is a defect)."),
+    "ap_calculus_bc": dict(name="AP Calculus BC", discipline="calculus", pack="docs/product/AP_CALCULUS_AB_BC_CED_FACT_PACK.md",
+                           note="Notation matters: f′ and f″ are different (a lost prime is a defect)."),
+    "ap_precalculus": dict(name="AP Precalculus", discipline="precalculus", pack="docs/product/AP_PRECALCULUS_CED_FACT_PACK.md"),
+    "ap_statistics": dict(name="AP Statistics", discipline="statistics", pack="docs/product/AP_STATISTICS_2027_CED_FACT_PACK.md"),
+    "ap_physics_1": dict(name="AP Physics 1", discipline="physics", pack="docs/product/AP_PHYSICS_1_CED_FACT_PACK.md"),
+    "ap_physics_2": dict(name="AP Physics 2", discipline="physics", pack="docs/product/AP_PHYSICS_2_CED_FACT_PACK.md"),
+    "ap_physics_c_mechanics": dict(name="AP Physics C: Mechanics", discipline="physics", pack="docs/product/AP_PHYSICS_C_MECHANICS_CED_FACT_PACK.md"),
+    "ap_physics_c_em": dict(name="AP Physics C: E&M", discipline="physics", pack="docs/product/AP_PHYSICS_C_EM_CED_FACT_PACK.md"),
+}
+
+def subject(snapshot):
+    key = snapshot.get("subject", "ap_chemistry")
+    if key not in SUBJECTS:
+        raise SystemExit(f"unknown subject {key!r}; add it to subjects.py")
+    return key, SUBJECTS[key]
+
+def _sections(lines):
+    """Yield (level, heading, body_lines) for every markdown heading."""
+    cur = None
+    for l in lines:
+        m = re.match(r"(#{1,6}) (.*)", l)
+        if m:
+            if cur: yield cur
+            cur = (len(m.group(1)), m.group(2), [])
+        elif cur:
+            cur[2].append(l)
+    if cur: yield cur
+
+def _range_covers(heading, unit):
+    m = re.search(r"Units? (\d+)\s*[-–]\s*(\d+)", heading)
+    return bool(m) and int(m.group(1)) <= unit <= int(m.group(2))
+
+def ced_excerpt(subject_key, unit, cap=16000):
+    """CED fact-pack text for one unit: unit sections first, then topic bullets (Chemistry layout),
+    then cross-unit scoring conventions and authoring boundaries that cover the unit."""
+    text = (ROOT / SUBJECTS[subject_key]["pack"]).read_text()
+    lines = text.splitlines()
+    unit_re = re.compile(rf"\bUnit {unit}(?!\d)")
+    parts, conv = [], []
+    for lvl, head, body in _sections(lines):
+        if unit_re.search(head) and not head.lower().startswith("units"):
+            parts.append(f"## {head}\n" + "\n".join(body).strip())
+        elif re.search(r"convention|boundar", head, re.I) and (not re.search(r"Units? \d", head) or _range_covers(head, unit)):
+            conv.append(f"## {head}\n" + "\n".join(body).strip())
+    bullets, on = [], False  # Chemistry-style per-topic bullets: "- **3.1 ..."
+    for l in lines:
+        if re.match(rf"- \*\*{unit}\.\d", l): on = True
+        elif re.match(r"- \*\*\d+\.\d", l) or l.startswith("#") or l.startswith("**Documented"): on = False
+        if on: bullets.append(l)
+    if bullets: parts.append("\n".join(bullets))
+    out = "\n\n".join(parts + conv)
+    return out[:cap] if out else "(no CED excerpt found for this unit)"
+
+if __name__ == "__main__":
+    import sys
+    s = ced_excerpt(sys.argv[1], int(sys.argv[2]))
+    print(len(s)); print(s[:int(sys.argv[3]) if len(sys.argv) > 3 else 3000])
