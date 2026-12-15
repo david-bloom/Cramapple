@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The interpretation treats statistical evidence as certainty. A significant result supports rejecting the null hypothesis; it does not establish with certainty that a condition was violated or that the population frequencies changed. Likewise, 0.68 is the new sample's B-allele frequency, not a known population frequency.",
+          "evidence": "The mechanism says, “A significant departure means at least one condition is not met,” and the worked answer concludes, “the population has departed from these frequencies” and “p(B) is now ... 0.68.” The arithmetic is correct: χ² = 8.6944… rounds to 8.69, the stated fixed-baseline test has df = 2, and the sample allele frequency is 136/200 = 0.68. As a standard statistical interpretation beyond the supplied topic sources, revise to: “A significant departure provides evidence that at least one model condition is not met.” In the example, say: “Reject the null hypothesis of unchanged baseline frequencies; the data support a departure from those frequencies. The sample B-allele frequency is 0.68.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
