@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 111 published AP Calculus BC topics drafted and two-family checked (drafts only, nothing written to Development or Production); 81 shared topics reuse AB Learn text. Summary: `scripts/content-seed/cheat-sheet-calc-bc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 43 published AP Physics 1 topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-physics-1-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 55 published AP Statistics topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
@@ -386,6 +387,37 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Calculus BC drafted, reusing AB (drafts only; no approval needed)
+
+David asked for Calculus BC after Physics 1, with cheat sheets reused wherever a topic is the same in both subjects and read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 111 explainer md5s and all match. BC has 0 published Reference entries and 0 hooks.
+
+**How the AB drafts were reused.**
+- 81 BC topics share their code and title with AB. Every one of their published fields and worked examples differs from AB.
+- Those topics keep the AB v3 Learn text where it is true for BC. 6.10 and 6.14 were adapted for parts and partial fractions, and "Reference" pointers were removed.
+- Weak and Full credit were rebuilt from BC's own worked examples. This drops AB's illustrative Units 6-8 examples.
+- The 30 BC-only topics were drafted from scratch.
+
+**Checks.**
+- Nine subagents did the drafting.
+- Plants: gpt caught 48 of 48; Kimi caught 47 (it missed 10.10 twice). The parent read 10.10 and it is correct.
+- A parent gpt-6.1-sol pass over all 111 topics found 9 more defects (3.5, 5.11, 7.4, 8.3, 10.6, 10.7, 10.13, 10.15), all fixed and rechecked on both models.
+- Placeholders: 0. Words went from 22,114 to 25,773 (+17%); Unit 10's stub fields nearly doubled.
+- Gateway spend was about $16, or $0.15 a topic.
+
+**Source defects in BC worked examples.**
+- The 8.10 "disc" example is a washer.
+- The 4.4 and 4.5 points are not on their curves.
+- The 6.10 antiderivative is missing a minus sign.
+- The 6.12 question is outside the CED scope.
+- The 2.6 derivative is wrong.
+- Every 10.2-10.15 `practice_bridge` copies its `cpl`.
+
+**AB follow-up.** The AB 1.12 draft has a piecewise-row defect found during reuse. It is not fixed in the AB folder.
+
+Nothing was applied, rendered or human-read. Decisions for David are in the summary.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Physics 1 drafted (drafts only; no approval needed)
 
