@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table incorrectly says that r alone establishes whether a linear model is appropriate when r is near ±1.",
+          "evidence": "The row answers “Yes, when r is near ±1.” Both SOURCE 5.2 and CED EK 5.2.A.3 explicitly reject this conclusion and require a residual-plot check. Replace the answer with “No; check the residual plot.” This also resolves the contradiction with SCORE step 2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — table",
+          "issue": "The inside-range row incorrectly labels the prediction as extrapolation.",
+          "evidence": "“Inside the data’s x-range | Extrapolation | Reliable” must label the prediction “Interpolation,” consistent with SOURCE 5.3, the CED, and the draft’s own core definitions."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism and SCORE steps",
+          "issue": "The draft confuses what determines the interpolation/extrapolation classification with what determines prediction reliability.",
+          "evidence": "“Where x sits decides reliability, not r or r²” and step 3’s “not from how well the model fits” wrongly make reliability depend exclusively on location. SOURCE 5.3 says that the classification depends entirely on location, not that reliability does. By standard regression principles, an inside-range prediction can still be unreliable if the model fits poorly. Likewise, extrapolation is generally less reliable, not automatically unreliable at every distance outside the range. Qualify the table’s reliability labels and have step 3 consider model adequacy as well as extrapolation risk. The worked conclusion for $200,000, far outside $10,000–$50,000, can remain."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: CED EXCERPT, 5.3",
+          "issue": "The parenthetical description of interpolation as simply “reliable” needs a model-adequacy qualification.",
+          "evidence": "Being within the observed x-range avoids extrapolation but does not itself establish that a regression prediction is reliable. A safer formulation is “generally more reliable than extrapolation, provided the model is appropriate.” This is a standard-statistics qualification to the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

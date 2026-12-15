@@ -1,0 +1,57 @@
+{
+ "1.8": {
+  "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+  "core_idea": "- A boxplot draws only the five-number summary and any outliers: modality, gaps and clusters cannot be read from it.\n- Each quarter of the plot holds about 25% of the values; a longer quarter means more spread, not more values.",
+  "what_students_need_to_understand": "Read skew from the box and whiskers, then place the mean:\n\n| Longer side (box half and whisker) | Shape | Mean vs median |\n| Neither: about equal | Roughly symmetric | Close |\n| Right | Skewed right | Mean usually larger |\n| Left | Skewed left | Mean usually smaller |",
+  "how_this_becomes_points": "1. Find the cutoffs of the outlier rule in use; for 1.5 × IQR: Q₁ − 1.5·IQR and Q₃ + 1.5·IQR.\n2. Check the minimum and maximum (and any value near them) against the cutoffs.\n3. End each whisker at the most extreme non-outlier and plot each outlier as its own point.",
+  "common_point_loss": "Weak: “The right whisker should extend to the maximum value, 52.” It skips step 2: 52 was never checked against the cutoffs, so an outlier is drawn as part of the whisker.",
+  "answer_move": "Full credit: (1) IQR = 20 − 10 = 10, so the cutoffs are 10 − 15 = −5 and 20 + 15 = 35. (2) 52 > 35, so 52 is an outlier; the minimum, 2, is above −5, so it is not. (3) The right whisker stops at the largest value at or below 35 and 52 is plotted as a separate point; the left whisker runs to 2.",
+  "practice_bridge": "Unit 4's inference for a mean with a small sample (n < 30) checks the sample for strong skewness or outliers, and a boxplot drawn this way shows both."
+ },
+ "1.9": {
+  "title": "Comparisons of the Distributions for One Quantitative Variable",
+  "core_idea": "- z = (value − mean) ÷ SD uses x̄ and s when μ and σ are unknown: same formula, same meaning; the CED gives no separate sample notation.\n- z has no units, so it compares positions across different scales.\n- Comparing distributions: cover center, variability, shape and unusual features, with explicit comparison words (\"greater than\", \"similar to\").",
+  "what_students_need_to_understand": "- z divides a gap by its own group's SD: the same 10-point gap is 2 SDs on a test with SD 5 but only 0.1 SD on one with SD 100.\n- The sign gives the side of the mean; a larger |z| means a more unusual value within its own distribution.",
+  "how_this_becomes_points": "1. Compute each individual's z with that individual's own group's mean and SD.\n2. Interpret each z in context: how many SDs above or below its own group's mean.\n3. Compare the z-scores, not the raw values or raw gaps, and state who stands higher relative to their group.",
+  "common_point_loss": "Weak: “Josh did better because his score is 80 points above his test's mean, compared to Maria's 10 points above hers.” It skips step 1: raw gaps on tests with SDs of 5 and 100 are not on one scale.",
+  "answer_move": "Full credit: (1) Maria: z = (80 − 70) ÷ 5 = 2.0; Josh: z = (580 − 500) ÷ 100 = 0.8. (2) Maria scored 2.0 SDs above Test A's mean; Josh scored 0.8 SD above Test B's mean. (3) 2.0 > 0.8, so Maria performed better relative to her own test's distribution.",
+  "practice_bridge": "Every standardized test statistic in Units 3 and 4 has this same shape: (statistic − parameter) ÷ standard error.",
+  "hook": "z = (value − mean) ÷ standard deviation"
+ },
+ "1.10": {
+  "title": "The Investigative Question Revisited and Data Collection",
+  "core_idea": "- Tracking or measuring subjects over time, even repeatedly, is still observational unless the researcher assigned a treatment.\n- An observational study shows association only: a confounding variable, associated with both the explanatory and response variables, may explain the link.",
+  "what_students_need_to_understand": "Classify by what the researcher did:\n\n| Researcher | Study type |\n| Assigns treatments to units | Experiment |\n| Records only; units selected now, data gathered into the future | Prospective observational |\n| Records only; data from the past gathered | Retrospective observational |\n| Asks people a standard set of questions | Survey (observational) |",
+  "how_this_becomes_points": "1. Ask whether the researcher imposed a treatment: yes is an experiment, no is an observational study.\n2. Only if observational, name the direction in time: data gathered forward from now is prospective; data from the past is retrospective.",
+  "common_point_loss": "Weak: “This is an experiment because the researchers followed the runners' knee health over five years.” It skips step 1: following subjects over time is not imposing a treatment.",
+  "answer_move": "Full credit: (1) The runners trained however they chose and the researchers only recorded outcomes, so no treatment was imposed: this is an observational study. (2) Data are gathered forward from now over five years, so it is a prospective observational study.",
+  "practice_bridge": "1.13 sets out what an experiment needs (comparison, random assignment, replication, direct control) before its cause-and-effect conclusion holds."
+ },
+ "1.11": {
+  "title": "Random Sampling",
+  "core_idea": "- Name the method from how units were selected; \"randomness was used\" fits SRS, stratified, cluster and systematic sampling alike.\n- \"Every unit in the chosen groups\" signals cluster; \"a random sample from within each group\" signals stratified.",
+  "what_students_need_to_understand": "Stratified and cluster sampling are near-opposites:\n\n| Feature | Stratified | Cluster |\n| Groups are ideally | Alike inside (homogeneous strata) | Each like the whole population |\n| Random step picks | Units within every stratum | A few whole clusters |\n| Groups left unsampled | None | All clusters not chosen |",
+  "how_this_becomes_points": "1. Say what the random step picks (individual units or whole groups) and which groups end up in the sample.\n2. Name the matching method and contrast it with the one it is confused with.",
+  "common_point_loss": "Weak: “This is a stratified random sample because buildings were randomly chosen and then surveyed.” It skips step 1: it notices randomness but not that whole buildings were picked and most were never sampled.",
+  "answer_move": "Full credit: (1) The random step picks 8 whole buildings of the 200, and every household in only those 8 is surveyed; the other 192 buildings contribute no households. (2) This is a cluster sample with buildings as clusters; a stratified sample would take a random sample of households from within every one of the 200 buildings.",
+  "practice_bridge": "Every inference procedure in Units 3 and 4 starts by checking that the data come from a random sample or random assignment."
+ },
+ "1.12": {
+  "title": "Potential Problems with Sampling",
+  "core_idea": "- Bias: a systematic error that makes a statistic consistently larger or consistently smaller than the parameter; a larger sample does not remove it.\n- Name the one bias type that fits the flaw described; confounding and small sample size are not sampling-bias types.",
+  "what_students_need_to_understand": "Random selection removes some biases, not all:\n\n| Flaw | Bias | Prevented by random selection? |\n| Sample is all volunteers | Voluntary response | Yes |\n| Part of the population left out or less likely chosen | Undercoverage | Not if the list omits them |\n| Chosen people do not respond | Nonresponse | No |\n| Wording or self-report shifts answers | Response | No |",
+  "how_this_becomes_points": "1. Label every individual, using labels of equal length.\n2. State the range of random numbers and what happens to repeats and numbers outside the range.\n3. State how a number selects an individual, and when to stop.",
+  "common_point_loss": "Weak: “Use a random number generator to pick 10 students from the class.” It skips steps 2 and 3: no number range, no rule for repeats and no mapping from a number to a student.",
+  "answer_move": "Full credit: (1) Label the 30 students 01 to 30. (2) Generate random two-digit numbers; skip 00, 31 to 99 and any repeat. (3) Each kept number selects the student with that label; stop when 10 different students are selected.",
+  "practice_bridge": "1.13's random assignment uses the same label, range, repeat and mapping steps to assign units to treatments."
+ },
+ "1.13": {
+  "title": "Experimental Design",
+  "core_idea": "- Random assignment balances extraneous variables across treatment groups; that is what lets a well-designed experiment support cause and effect.\n- A placebo is a treatment; the placebo effect is a measured difference, so it needs a placebo group and a no-treatment group.",
+  "what_students_need_to_understand": "Two separate random steps decide two separate conclusions:\n\n| Units were | Random assignment | No random assignment |\n| Randomly selected | Cause and effect, for the population | Association, for the population |\n| Volunteers | Cause and effect, only for units like these | Association, only for units like these |",
+  "how_this_becomes_points": "1. Identify the two groups needed: one given a placebo and one given no treatment.\n2. Define the placebo effect as the difference between their average responses, naming the response in context.",
+  "common_point_loss": "Weak: “The placebo effect is when the pill group imagines feeling better because they believe they received real medicine.” It skips both steps: it describes a belief, never uses the no-treatment group and never compares averages.",
+  "answer_move": "Full credit: (1) Groups: the sugar-pill group and the group given nothing. (2) The placebo effect is the difference between the sugar-pill group's average reported pain relief and the no-treatment group's average reported pain relief.",
+  "practice_bridge": "Unit 4's inference for means analyzes these designs: two-sample procedures for completely randomized designs, paired procedures on the differences for matched pairs."
+ }
+}

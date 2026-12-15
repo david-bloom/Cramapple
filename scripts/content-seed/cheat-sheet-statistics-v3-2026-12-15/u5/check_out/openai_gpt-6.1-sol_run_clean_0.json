@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The automatic credit-loss claim matches the source, but actual scoring depends on the particular question and rubric. Keep the four-part checklist without promising that every omitted component always costs credit.",
+          "evidence": "SOURCE 5.1 core_idea says the checklist is fixed and omissions leave points unclaimed. That source field overgeneralizes scoring; the supplied exam-wide scoring convention instead describes question-specific component thresholds."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The draft incorrectly turns the rule for classifying a prediction into the sole rule for judging its reliability. Being inside the observed x-range does not ensure a reliable prediction: model appropriateness and scatter still matter. Replace the mechanism's opening with a statement about classification, and revise step 3 to say that extrapolation reduces trust even when the original fit is strong.",
+          "evidence": "SOURCE 5.3 what_to_understand says that whether a prediction is interpolation or extrapolation depends entirely on x's location, not r or r². The draft changes this to 'Where x sits decides reliability, not r or r²' and 'Judge its reliability from step 2, not from how well the model fits.' As standard statistics, a poorly fitting model can give imprecise predictions even within the observed range."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism — prediction table",
+          "issue": "Qualify the interpolation row as 'Generally more trustworthy than extrapolation, provided the model is appropriate' rather than simply 'Reliable.' This absolute wording is inherited from the supplied materials.",
+          "evidence": "The CED EXCERPT 5.3 labels interpolation 'reliable,' and SOURCE 5.3 core_idea also risks suggesting that being within range is sufficient. Those source statements need qualification: interpolation avoids extrapolation risk but does not itself establish predictive reliability."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
