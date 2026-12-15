@@ -4,9 +4,9 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
 - 2026-12-14: Cheat Sheet v3 tools generalized to any subject; all 81 published AP Calculus AB topics drafted and two-family checked (drafts only, nothing written to Development or Production). Units 6-8 sources are placeholders. Summary: `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md`.
 - 2026-12-14: Cheat Sheet v3 session closed. Draft guidelines and drafts for all 91 published AP Chemistry topics merged (PRs 673-676, 704); nothing written to Development or Production, no render, no human read. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_14_CHEAT_SHEET_V3_GUIDELINES_AND_CHEM_DRAFTS.md`.
-- 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
 - 2026-12-14: Coaching switched on in Production for all ten subjects and both question types (`APPROVAL-0293`, supersedes `DECISION-0141` slice scope). The first smoke test delivered no text. After the server-side quote fix (PR #707) and a redeploy, `coach-attempt` v3 coached 2 of 3 test misses. The app draft is published with `VITE_COACHING=on`, so students now see coaching. The roughly 2 s model budget still drops some coaching.
 - 2026-12-14: Coaching backend in Production, switched off (`APPROVAL-0292`): two migrations applied, `coach-attempt` v1 deployed from `main` `f994a278`; no slice active, app draft not published.
 - 2026-12-13: Parent-pays email rework drafted (documentation only; no approval needed): templates 21 to 24 revise 04/20, 11-payer, 06 and 05 for parent orders, as new Loops templates; wording not approved; nothing imported or sent. Instructions: `docs/email/transactional/PARENT_PAYS_EMAIL_REWORK.md`.
