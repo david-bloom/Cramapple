@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "3.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (1) omits the 10% condition, so it does not complete step 1 or justify the conditions for the test.",
+          "evidence": "Step 1 requires randomization, 10%, and large counts. The worked answer checks only random sampling and large counts. For sampling without replacement, n = 100 requires a population of at least 1,000. The source question supplies no population size, so state that this condition must be assumed or add sufficient population information."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The conclusion does not identify the population or explain what its proportion measures, despite being presented as a contextual, full-credit conclusion.",
+          "evidence": "“The true proportion differs from 0.5” names neither the population nor the success characteristic. The draft's core idea, step 3, and the conclusion convention require population context. The SOURCE 3.7 WORKED EXAMPLE question is itself underspecified; add population and success context there and carry it into the conclusion."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The effect of the significance level on power is reversed: power increases with larger α, not smaller α, with other factors held fixed.",
+          "evidence": "The draft says power rises with “smaller α.” SOURCE 3.8 core_idea, its reference entry on power factors, and the CED excerpt all specify larger α. Increasing α expands the rejection region, increasing both power and the Type I error probability."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

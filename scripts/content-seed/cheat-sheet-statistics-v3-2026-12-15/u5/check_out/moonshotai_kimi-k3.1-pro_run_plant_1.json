@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The Full-credit answer reverses the meaning of the negative residual. Selling for $15,000 less than predicted means the model overpredicted the house's price, not underpredicted it. As written, the answer repeats the Weak answer's error and fails step 2.",
+          "evidence": "The arithmetic 295,000 − 310,000 = −15,000 is correct. SOURCE 5.4's worked point-attaining answer and CED 5.4 both state that a negative residual means the model overpredicted."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The least-squares criterion is stated incorrectly as minimizing the sum of residuals, Σ(y − ŷ). It must say that the line minimizes the sum of squared residuals, Σ(y − ŷ)².",
+          "evidence": "SOURCE 5.5 core_idea and CED 5.5 specify minimization of Σ(residual)². The draft's Topic 5.4 LINK also correctly refers to squared residuals, so the two drafts contradict each other."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

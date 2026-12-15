@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The significance-test row incorrectly uses p̂ for the large-counts check. A one-proportion significance test uses the null-hypothesized p₀.",
+          "evidence": "The row for H₀: p = p₀ lists p̂. The supplied CED requires np₀ ≥ 10 and n(1 − p₀) ≥ 10. This also contradicts the draft's core-idea card."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The Full-credit answer omits step 2 entirely, including the conditions needed to justify the stated standard deviation.",
+          "evidence": "The answer labels only (1) and (3), without checking random sampling or the 10% condition. The source example does not establish random sampling or population size. State that these conditions are not provided, or make the standard-deviation calculation explicitly conditional on random sampling and the 10% condition when sampling without replacement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The calculation uses a 90% critical value, but the requested interval and interpretation are 95%. The calculated interval and interpreted interval consequently disagree.",
+          "evidence": "For 95% confidence, z* ≈ 1.96, not 1.645. Using SE ≈ 0.0343 gives 0.62 ± 1.96(0.0343) ≈ (0.553, 0.687), matching the source and the draft's interpretation. Replace the critical value and interval in step (2). The displayed interval (0.564, 0.676) is correctly calculated for approximately 90% confidence, not 95%."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

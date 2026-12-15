@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The p-value definition omits the essential condition that the probability is computed assuming H₀ is true. Although later cards supply this condition, the definition itself is incomplete and could reinforce the misconception being tested.",
+          "evidence": "Source core_idea and the p-value vocabulary entry explicitly include this condition. Revise to: “Assuming H₀ is true, the p-value is the probability of a result at least as extreme as the one observed, in the direction of Hₐ.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The conclusion instruction and model conclusion stop at a decision about H₀ rather than requiring and demonstrating a contextual conclusion about the population parameter in terms of Hₐ.",
+          "evidence": "Step 3 only requires deciding about H₀, and the worked conclusion ends with “convincing evidence against H₀.” The supplied exam-wide convention requires reference to the parameter and population, phrased in terms of Hₐ. The source worked question supplies neither a population context nor an alternative direction; add those to the example so a complete conclusion can be demonstrated."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; SOURCE 3.6 what_to_understand",
+          "issue": "Align the source's boundary convention with the draft's conventional inclusive rejection rule; the draft should not be marked wrong for using p-value ≤ α.",
+          "evidence": "The draft rejects when p-value ≤ α, whereas source what_to_understand says “less than alpha; otherwise fail to reject.” Standard statistical practice supports the draft's inclusive rule. Revise or clarify the source at equality."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
