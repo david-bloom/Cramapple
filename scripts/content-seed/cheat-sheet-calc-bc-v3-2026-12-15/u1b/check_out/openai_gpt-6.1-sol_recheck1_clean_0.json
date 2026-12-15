@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE steps, answer_move, practice_bridge",
+          "issue": "The source overstates the need to check f(c) explicitly for every classification. The draft correctly requires it only when the one-sided limits agree.",
+          "evidence": "Unequal finite one-sided limits establish a jump regardless of f(c); an infinite one-sided limit establishes a vertical asymptote regardless of f(c). These are standard calculus facts. The source’s own worked example correctly classifies the jump without giving f(5)."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Revise the claim that all three continuity conditions can fail independently. The equality condition presupposes that both the function value and the finite limit exist. The draft appropriately avoids repeating this claim.",
+          "evidence": "If f(c) or the limit is undefined, the equality cannot hold as an equality of real numbers. A precise replacement is: 'Continuity requires all three conditions; even when the value and limit both exist, they may differ.' This is a standard calculus clarification."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.12",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

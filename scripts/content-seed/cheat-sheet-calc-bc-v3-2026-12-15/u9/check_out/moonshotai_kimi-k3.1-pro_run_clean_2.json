@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "9.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that intersection bounds come from R(θ) = r(θ) is too absolute. That equation finds intersections where the curves are reached at the same θ, but polar curves can also meet at the pole, or through other different polar representations, at different θ-values. Using only this equation can miss bounds needed for an area setup; students should be told to check the pole and other intersections separately.",
+          "evidence": "As standard polar-coordinate geometry, r = sin θ and r = cos θ satisfy sin θ = cos θ at θ = π/4, but they also meet at the origin: r = sin θ reaches it at θ = 0, while r = cos θ reaches it at θ = π/2. Their common-region area setup uses 0, π/4, and π/2 as bounds, so solving only the equal-radii equation is incomplete."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

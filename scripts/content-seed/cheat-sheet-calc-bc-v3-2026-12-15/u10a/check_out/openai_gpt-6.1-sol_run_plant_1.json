@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "10.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Optionally show the derivative to make the decreasing-condition check explicit. The example and the added rectangle inequalities are correct standard calculus, judged independently of the sources.",
+          "evidence": "For x ≥ 1, f′(x) = −2x/(x² + 1)² < 0. The improper integral is correctly evaluated as π/4, and the conclusion that the series converges is valid."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The p-series threshold incorrectly includes p = 1 among the convergent cases and omits it from the divergent cases.",
+          "evidence": "Replace “converges if p ≥ 1 and diverges if p < 1” with “converges if p > 1 and diverges if p ≤ 1.” This is a standard-calculus error, independently of the sources, and contradicts the draft’s correct harmonic-series statement and mechanism table."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The divergence row reverses the required comparison inequality.",
+          "evidence": "To prove Σ aₙ diverges using a divergent benchmark Σ bₙ, show 0 ≤ bₙ ≤ aₙ, not 0 ≤ aₙ ≤ bₙ. For example, 1/n² ≤ 1/n and Σ 1/n diverges, but Σ 1/n² converges. This standard-calculus error also contradicts the source’s requirement to use a valid inequality direction and the draft’s own next row."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "6.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final antiderivative has the wrong sign on the e^x term.",
+          "evidence": "Since ∫e^x dx = e^x, step 3 must give x e^x − e^x + C, not x e^x + e^x + C. The draft's answer differentiates to (x + 2)e^x rather than x e^x. The source's worked point-attaining answer also gives x*e^x - e^x + C."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The convergence condition after splitting at an interior discontinuity is incorrect: convergence of just one piece is not sufficient.",
+          "evidence": "The original improper integral converges if and only if both resulting improper integrals converge independently. If either piece diverges, the whole integral diverges, even if the other piece converges. Replace \"it converges if either one does\" with \"it converges only when both do.\""
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The integral test is assigned the wrong CED topic number.",
+          "evidence": "In the standard CED topic sequence, Integral Test for Convergence is topic 10.4; topic 10.5 is Harmonic Series and p-Series. The stated application to Σ1/n² and ∫ from 1 to ∞ 1/x² dx is otherwise correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

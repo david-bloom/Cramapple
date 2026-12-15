@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "10.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The first bullet omits the decreasing-magnitude condition and therefore states a false convergence rule. The following bullet's reference to “both conditions” does not repair the missing hypothesis.",
+          "evidence": "The source's what_to_understand explicitly requires the decreasing condition. As a standard-calculus counterexample, aₙ = (2 + (−1)ⁿ)/n is positive and tends to zero, but Σ(−1)ⁿaₙ = 2Σ(−1)ⁿ/n + Σ1/n diverges. State that the magnitudes must also be nonincreasing, at least eventually."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“L = 1 exactly at the endpoints” is overgeneralized. A power series need not have a usable ratio limit, and its radius can be zero or infinite, so this is not a universal explanation of endpoint testing.",
+          "evidence": "The CED requires endpoint testing but does not assert this universal ratio-limit claim. By standard calculus, when the ratio test produces L = |x − c|/R with 0 < R < ∞, L = 1 at the two endpoints and is inconclusive there. Qualify the link with that condition rather than applying it to every power series."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

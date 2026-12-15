@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Slopes approaching zero as y approaches 5 from below do not establish that solutions starting below 5 approach 5 as x increases. The field must also establish motion toward 5 and the relevant long-term behavior.",
+          "evidence": "As a standard-calculus counterexample, dy/dx = y − 5 has slopes approaching zero as y approaches 5 from below, but every solution starting below 5 has the form y = 5 − Ae^x, A > 0, and moves away from 5 as x increases. Specify sufficient field information rather than concluding convergence from flattening alone."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 7.4 — WORKED EXAMPLE question and WORKED point-attaining answer",
+          "issue": "The source itself licenses the unsupported convergence inference reproduced in the draft.",
+          "evidence": "The question supplies only flattening as y approaches 5 from below; the point-attaining answer concludes that solutions approach 5 as their limiting behavior. Revise the source to establish that solutions move toward 5 as x increases and remain below it, with sufficient regularity to justify the limiting conclusion."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Consider making the original differential equation's domain restriction explicit alongside the final formula.",
+          "evidence": "By standard calculus, y = ∛(3x²/2 + K) represents solutions only on intervals where y ≠ 0, because x/y² is undefined at y = 0. The draft does not claim an unrestricted domain, so this is a clarification rather than a defect."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 7.7 — WORKED point-attaining answer",
+          "issue": "Correct the source's closed interval to the open interval used in the draft. The draft correctly repairs the source.",
+          "evidence": "The source states −2 ≤ x ≤ 2. Although √(4 − x²) is defined at the endpoints, dy/dx = −x/y is undefined there because y = 0. The differential-equation solution through (0, 2) has maximal interval −2 < x < 2."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

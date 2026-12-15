@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and practice_bridge",
+          "issue": "The source overstates the requirement to use intersection points as bounds. Explicitly prescribed endpoints can be the correct bounds for area between curves on a stated interval. The draft appropriately narrows its worked example to the region enclosed by the curves.",
+          "evidence": "For these functions, the enclosed region has bounds 0 and 2, but the area between the curves on [0,3] would use the entire stated interval, split at x = 2. This distinction follows from standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The diagnosis does not establish a violation of step 1: both supplied boundaries are already written as x in terms of y. It also misleadingly treats vertical slicing as invalid merely because the full parabola is not one function of x. Vertical slicing is valid after identifying its upper and lower branches.",
+          "evidence": "By standard calculus, the same area is ∫₀⁴(√x − (−√x)) dx = 32/3. No splitting of the integration interval is needed. The weak response is incomplete because it never identifies these branches or supplies bounds—not because a dx setup is inherently invalid."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED weak answer and WORKED point-attaining answer",
+          "issue": "Clarify that horizontal slicing is more natural here, rather than implying that a correctly constructed vertical-slice integral is mathematically invalid.",
+          "evidence": "The source correctly notes that vertical slicing requires expressing the parabola as two branches. Those branches nevertheless give a valid single top-minus-bottom integral over [0,4]."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

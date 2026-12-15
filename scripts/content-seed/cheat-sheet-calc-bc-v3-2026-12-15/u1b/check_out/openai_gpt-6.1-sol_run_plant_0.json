@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.9",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE steps, answer_move, practice_bridge",
+          "issue": "The source unnecessarily requires checking f(c) explicitly for every discontinuity classification. The draft correctly makes this conditional.",
+          "evidence": "Unequal finite one-sided limits establish a jump discontinuity regardless of f(c); an infinite one-sided limit establishes an infinite discontinuity regardless of f(c). This is standard calculus reasoning. The source's own worked answer also correctly classifies the jump without knowing f(5)."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Clarify what “the answer is no” rejects, since the source question is not reproduced in the draft worked unit.",
+          "evidence": "The source asks whether the information is enough to conclude continuity, not whether the function is continuous. Replace the final sentence with “This information is not enough to conclude continuity at x = 4; the limit must still be shown to exist and equal 7.” This preserves the source's intended conclusion and avoids suggesting that missing verification proves discontinuity."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

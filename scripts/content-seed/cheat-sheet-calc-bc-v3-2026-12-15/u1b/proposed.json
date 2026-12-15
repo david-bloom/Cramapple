@@ -1,0 +1,74 @@
+{
+ "1.9": {
+  "title": "Connecting Multiple Representations of Limits",
+  "core_idea": "- Notation (lim x→c f(x) = L), a table, a graph and a sentence can all state one fact: as x approaches c, f(x) approaches L.\n- The limit is about values near c, from both sides; f(c) may differ from L or be undefined.",
+  "what_students_need_to_understand": "Where the limit lim x→2 f(x) = 4 shows up in each form:\n\n| Form | Evidence for the limit | Not evidence |\n| Table (suggests it) | f(x) values near 4 for x near 2, both sides | the row x = 2 alone |\n| Graph | curve heads to height 4 from both sides of x = 2 | the dot at x = 2 |\n| Notation | lim x→2 f(x) = 4 | f(2) = 4 alone |",
+  "how_this_becomes_points": "1. Read each given form as one sentence: as x → c, f(x) → L, using values on both sides of c.\n2. Compare the c and L of the forms (or write them in the form asked), keeping the value at c separate from the limit.",
+  "common_point_loss": "Weak: “No: the table shows a limit and the graph shows a hole.” It breaks step 2: it compares the hole, which is about f(2), with the table's limit instead of comparing the two limits.",
+  "answer_move": "Full credit: (1) Table: as x → 2, f(x) appears to approach 4. Graph: the curve approaches height 4 from both sides of x = 2. (2) Same c = 2 and L = 4, so they agree: lim x→2 f(x) = 4. The hole says only that f(2) is undefined or not 4, a separate fact.",
+  "practice_bridge": "1.11 uses this split between the limit and f(c): continuity is exactly the case where they are equal."
+ },
+ "1.10": {
+  "title": "Exploring Types of Discontinuities",
+  "core_idea": "- f is discontinuous at x = c when continuity fails there; the type depends on what fails.\n- Classify from three readings at c: the left-hand limit, the right-hand limit and f(c). A type with no limit evidence is not a full answer.",
+  "what_students_need_to_understand": "The three named types (an oscillation, like sin(1/x) at 0, fits no row):\n\n| One-sided limits at c | Type |\n| Finite and equal (limit exists), but f(c) undefined or ≠ limit | Removable |\n| Finite but not equal | Jump |\n| At least one one-sided limit is ∞ or −∞ | Vertical asymptote (infinite) |",
+  "how_this_becomes_points": "1. Find the left-hand and right-hand limits at c, and f(c) when the two limits agree.\n2. Match them to a row of the table, name the type, and cite the limit values as the evidence.",
+  "common_point_loss": "Weak: “Removable, since the graph has a break there.” It skips step 1, so step 2 picks the wrong row: removable needs equal one-sided limits, and here they are 3 and 7.",
+  "answer_move": "Full credit: (1) At x = 5 the left-hand limit is 3 and the right-hand limit is 7. (2) Both are finite but not equal, so the two-sided limit does not exist: a jump discontinuity.",
+  "practice_bridge": "1.13 removes discontinuities, which works only for the removable row, where the two-sided limit exists."
+ },
+ "1.11": {
+  "title": "Defining Continuity at a Point",
+  "core_idea": "- f is continuous at x = c when f(c) exists, lim x→c f(x) exists, and lim x→c f(x) = f(c).\n- One failed condition is enough: f is not continuous at c.\n- A connected-looking graph, or the limit alone, or f(c) alone, does not decide it.",
+  "what_students_need_to_understand": "What each failed condition looks like at x = c:\n\n| Condition that fails | Typical picture |\n| f(c) exists | hole, no point at x = c |\n| lim x→c f(x) exists | one-sided limits differ, or f is unbounded |\n| limit = f(c) | hole, with the point at a different height |",
+  "how_this_becomes_points": "1. Show f(c) exists and give its value.\n2. Show lim x→c f(x) exists (both one-sided limits agree) and give its value.\n3. Compare them: equal means continuous at c; unequal, or a failed step, means not continuous.",
+  "common_point_loss": "Weak: “Yes, since the graph looks connected there.” It skips steps 2 and 3: a picture stands in for the limit at x = 4 and its comparison with f(4).",
+  "answer_move": "Full credit: (1) f(4) = 7, so f(4) exists. (2) Not yet shown: that lim x→4 f(x) exists (left- and right-hand limits agree). (3) Not yet shown: that this limit equals 7. So no: these facts do not establish continuity at x = 4 (nor rule it out); a connected-looking graph is not that evidence.",
+  "practice_bridge": "1.12 extends this to a whole interval (known continuity rules cover ordinary points, this check the special ones), and 2.4 shows f must pass it at c to be differentiable there."
+ },
+ "1.12": {
+  "title": "Confirming Continuity over an Interval",
+  "core_idea": "- Polynomial, rational, power, exponential, logarithmic and trig functions are continuous on their domains.\n- That settles an interval only if every point of the interval is in the domain: scan it for domain restrictions, holes, jumps, asymptotes and the endpoints before concluding.",
+  "what_students_need_to_understand": "What to check at each special point in the interval:\n\n| Special point | Check or result |\n| Not in the domain (e.g., denominator 0) | f is not continuous on the interval |\n| Interior piecewise boundary | left-hand limit = right-hand limit = f(c) |\n| Closed endpoint | the one-sided limit from inside equals f(endpoint) |",
+  "how_this_becomes_points": "1. Name the interval and the function type, and list its special points.\n2. Check each special point that lies in the interval; conclude continuous on the interval only if every one passes.",
+  "common_point_loss": "Weak: “Yes: 1/(x − 3) is rational, and rational functions are continuous.” It skips step 2: x = 3 is not in the domain, and it lies in [1, 5].",
+  "answer_move": "Full credit: (1) f(x) = 1/(x − 3) on [1, 5] is rational, so continuous on its domain; special point x = 3 (denominator 0). (2) x = 3 is in [1, 5] and f(3) is undefined, so f is not continuous on [1, 5]; it is continuous at every other point of [1, 5].",
+  "practice_bridge": "1.16 cannot apply the IVT until this check shows f is continuous on the whole closed interval."
+ },
+ "1.13": {
+  "title": "Removing Discontinuities",
+  "core_idea": "- Only a discontinuity where the two-sided limit exists (one finite value) is removable; a jump or a vertical asymptote is not.\n- The limit comes first; the new f(c) or the parameter is then set from it.",
+  "what_students_need_to_understand": "The equation to solve in each case:\n\n| Situation at x = c | Equation |\n| lim x→c f(x) = L, but f(c) undefined or ≠ L | define f(c) = L |\n| Piecewise f with a parameter k at boundary c | left-hand limit = right-hand limit = f(c), solve for k |",
+  "how_this_becomes_points": "1. Find lim x→c f(x) from both sides (for a piecewise function, the one-sided limit of each piece at the boundary).\n2. Set f(c), or the parameter expression, equal to that limit and solve.\n3. State that f(c) now equals the limit, so f is continuous at c.",
+  "common_point_loss": "Weak: “k = 2, since that matches the x-value of the discontinuity.” It skips step 1: no limit is found, so k is set from the input 2 instead of the limit.",
+  "answer_move": "Full credit: (1) For x ≠ 2, (x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2, so lim x→2 f(x) = 2 + 2 = 4. (2) Set k = 4. (3) Now f(2) = 4 equals the limit, so f is continuous at x = 2.",
+  "practice_bridge": "2.4 often starts piecewise differentiability questions with this same boundary equation, since f must be continuous at c to be differentiable there."
+ },
+ "1.14": {
+  "title": "Connecting Infinite Limits and Vertical Asymptotes",
+  "core_idea": "- lim x→c⁺ f(x) = ∞ means f(x) grows without bound as x approaches c from the right; ∞ describes behavior, it is not a real-number limit.\n- If either one-sided limit at c is ∞ or −∞, the line x = c is a vertical asymptote.",
+  "what_students_need_to_understand": "Notation and the graph near x = c:\n\n| Notation | Graph near x = c |\n| lim x→c⁻ f(x) = ∞ | rises without bound just left of c |\n| lim x→c⁺ f(x) = −∞ | falls without bound just right of c |\n| lim x→c⁻ f(x) = lim x→c⁺ f(x) = ∞ | rises on both sides; written lim x→c f(x) = ∞ |",
+  "how_this_becomes_points": "1. Check the side or sides of c that are given or asked about, and write each one-sided limit with its side and sign (∞ or −∞).\n2. If either side is infinite, state the vertical asymptote x = c.",
+  "common_point_loss": "Weak: “The limit as x approaches 2 does not exist.” It breaks step 1: “does not exist” drops the sides and the sign (∞ on both sides), so the step 2 asymptote never follows.",
+  "answer_move": "Full credit: (1) As x → 2 from either side, (x − 2)² → 0 through positive values, so f(x) = 1/(x − 2)² grows without bound: lim x→2⁻ f(x) = lim x→2⁺ f(x) = ∞, written lim x→2 f(x) = ∞. (2) x = 2 is a vertical asymptote.",
+  "practice_bridge": "1.15 is the mirror image: x grows without bound, and a finite limit gives a horizontal asymptote y = L."
+ },
+ "1.15": {
+  "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+  "core_idea": "- lim x→∞ f(x) = L (L finite) means y = L is a horizontal asymptote to the right; x → −∞ gives the left.\n- Each end is checked on its own; the two limits need not match.\n- End behavior means x → ∞ or x → −∞, not x → 0.",
+  "what_students_need_to_understand": "Vertical and horizontal asymptotes side by side:\n\n| | Vertical asymptote | Horizontal asymptote |\n| Written as | x = c | y = L |\n| Limit | x → c⁻ or x → c⁺, f(x) → ±∞ | x → ±∞, f(x) → L |\n| Describes | behavior near a finite input | long-run output |",
+  "how_this_becomes_points": "1. Turn the wording into an end: “long run” or “as t increases without bound” means t → ∞ (−∞ for the left end).\n2. Write the limit with that end; if it is a finite L, state the horizontal asymptote y = L on that end.",
+  "common_point_loss": "Weak: “Correct, since it evaluates a limit of A(t).” It breaks step 1: t → 0 describes A near t = 0, not as time increases without bound.",
+  "answer_move": "Full credit: (1) “Long-run behavior as time increases without bound” means t → ∞, so lim t→0 A(t) answers a different question. (2) The correct expression is lim t→∞ A(t); if it equals a finite L, then y = L is a horizontal asymptote of A.",
+  "practice_bridge": "4.7 evaluates limits at infinity of the indeterminate form ∞/∞ with L’Hospital’s Rule."
+ },
+ "1.16": {
+  "title": "Working with the Intermediate Value Theorem",
+  "core_idea": "- The IVT proves existence only: at least one c in (a, b) with f(c) = d; it does not find c or count how many.\n- Without continuity on the closed interval [a, b] there is no IVT: a jump or asymptote inside can skip d.\n- Typical target: d = 0, when f(a) and f(b) have opposite signs, so f has a zero in (a, b).",
+  "what_students_need_to_understand": "The continuity check must say why, not just assert it:\n\n| What you know | Reason to write |\n| Problem states f is continuous on [a, b] | given |\n| f is differentiable for all x | differentiable, therefore continuous |\n| f is a type continuous on its domain (1.12) | [a, b] lies in its domain |",
+  "how_this_becomes_points": "1. State that f is continuous on [a, b], and why.\n2. Show with the actual numbers that d is strictly between f(a) and f(b).\n3. Conclude: by the IVT, there is at least one c in (a, b) with f(c) = d.",
+  "common_point_loss": "Weak: “Correct; the Mean Value Theorem guarantees the value exists.” It breaks step 3: the MVT concludes something about g′(c), not g(c) = 0, and it also skips steps 1 and 2.",
+  "answer_move": "Full credit: (1) g is continuous on [0, 6] (given). (2) g(0) = −3 < 0 < 9 = g(6), so 0 is strictly between g(0) and g(6). (3) By the Intermediate Value Theorem, there is at least one c in (0, 6) with g(c) = 0. The MVT is the wrong theorem: it matches a rate, not a value.",
+  "practice_bridge": "5.1’s Mean Value Theorem is a different theorem: continuous on [a, b] and differentiable on (a, b), with a conclusion about f′(c), not f(c)."
+ }
+}

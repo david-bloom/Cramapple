@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand and WORKED point-attaining answer",
+          "issue": "The source calls f(8) − f(6) a difference quotient, but it is only a difference of function values; a difference quotient requires a denominator. The draft correctly avoids this terminology.",
+          "evidence": "The draft says “f(8) − f(6) is a difference of f-values,” which is accurate. Its additional FTC and chain-rule formulas are standard calculus and are correct under the stated continuity assumption."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source incorrectly infers f′(x) < 0 everywhere from f being decreasing. A decreasing function can have derivative zero at some points or fail to be differentiable. The draft correctly justifies concavity using F′ = f decreasing instead.",
+          "evidence": "For example, f(x) = 10 − (x − 3)^3 is positive and strictly decreasing on (2, 5), but f′(3) = 0. The draft’s monotonicity-based concavity reasoning and its other added derivative-analysis rules are standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source says two different properties were needed, but only reversal is needed to obtain the requested integral from the given integral on [1, 4]. Additivity merely explains what the student's irrelevant subtraction computes. The draft correctly makes reversal the solution method.",
+          "evidence": "∫₄¹ f(x) dx = −∫₁⁴ f(x) dx = −3. The draft also correctly identifies 8 − 3 = 5 as ∫₄⁶ f(x) dx. Its additional integral identities and signed-area rules are standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

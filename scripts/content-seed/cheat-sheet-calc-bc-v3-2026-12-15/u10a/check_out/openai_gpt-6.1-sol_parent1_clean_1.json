@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "10.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The mixed-sign instruction needs a qualification: applying comparison to absolute values tests absolute convergence, and divergence of the absolute-value series does not determine whether the original series converges. As written, steps 1–3 can misleadingly suggest that either comparison conclusion transfers back to the signed series.",
+          "evidence": "Step 1 says, “for mixed signs, apply the test to |aₙ|,” followed by step 3's unrestricted “state the conclusion.” The source's what_to_understand field explicitly qualifies this approach with “if testing absolute convergence.” Standard calculus supplies the distinction: Σ(−1)ⁿ⁺¹/n converges although Σ1/n diverges. Add: “If Σ|aₙ| converges, the original series converges absolutely; if Σ|aₙ| diverges, use another appropriate test to determine the original series' behavior.” The worked example correctly establishes absolute convergence."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -12,8 +12,8 @@
   "title": "Connecting Position, Velocity, and Acceleration Using Integrals",
   "core_idea": "- Displacement on [a, b] = ∫ from a to b v(t) dt; change in velocity = ∫ from a to b a(t) dt.\n- Total distance traveled = ∫ from a to b |v(t)| dt, the integral of speed.\n- Position at b = x(a) + ∫ from a to b v(t) dt.",
   "what_students_need_to_understand": "Distance equals |displacement| unless v changes sign (the particle changes direction):\n\n| Sign of v on [a, b] | Distance vs displacement |\n| v ≥ 0 throughout | distance = displacement |\n| v ≤ 0 throughout | distance = −displacement |\n| v changes sign | distance exceeds the size of the displacement; split at each sign change of v |",
-  "how_this_becomes_points": "1. Decide what is asked: displacement (or change in velocity), total distance, or a position.\n2. Antidifferentiate v (|v| for distance, split where v changes sign); differentiate back to check every constant.\n3. For a position, add the initial position.",
-  "common_point_loss": "Weak: v(t) = 3t², “s(t) = 2t³ + s₀; only one constant is off, so the final answer is still fine.” It breaks step 2: d/dt(2t³) = 6t² ≠ 3t², and a wrong leading constant makes the final position ineligible for credit, however clean the later arithmetic.",
+  "how_this_becomes_points": "1. Decide what is asked: displacement, change in velocity, total distance, or a position.\n2. Integrate v for displacement, a for change in velocity, |v| for distance (split where v changes sign); differentiate back to check leading constants.\n3. For a position, add the initial position.",
+  "common_point_loss": "Weak: v(t) = 3t², “s(t) = 2t³ + s₀; only one constant is off, so the final answer is still fine.” It breaks step 2: d/dt(2t³) = 6t² ≠ 3t², and a wrong leading constant can make the final position ineligible for credit, however clean the later arithmetic.",
   "answer_move": "Full credit: v(t) = 3t², position asked. (1) A position: antidifferentiate v, then add the starting position. (2) An antiderivative of 3t² is t³; check: d/dt(t³) = 3t². (3) s(t) = t³ + s₀, where s₀ = s(0).",
   "practice_bridge": "8.3 uses the same start-plus-accumulated-change structure for volume, population, temperature and cost."
  },
@@ -21,9 +21,9 @@
   "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
   "core_idea": "- ∫ from a to b r(t) dt = the net change, from t = a to t = b, in the quantity whose rate of change is r(t).\n- Its units are the accumulated quantity's: (gallons per hour) × hours = gallons, not the rate's units.",
   "what_students_need_to_understand": "Match the integral to what the question asks:\n\n| Question asks for | Write |\n| Change over [a, b] | ∫ from a to b r(t) dt |\n| Amount at time b, given the amount at a | amount at a + ∫ from a to b r(t) dt |\n| Net change with rate in R(t), rate out D(t) | ∫ from a to b (R(t) − D(t)) dt |",
-  "how_this_becomes_points": "1. Write amount at b = amount at a + ∫ from a to b r(t) dt, in the amount's units.\n2. In a later part, use the earlier part's value exactly as found, even if it may be wrong.",
-  "common_point_loss": "Weak: Part (b) gave an accumulated change of 12 (correct: 15); part (c) wrote 20 + 12 = 32. “Part (c) is wrong, since 32 is not the correct amount.” It misses step 2: part (c) is scored on using part (b)'s value consistently, and 20 + 12 does that.",
-  "answer_move": "Full credit: Part (c), initial amount 20, part (b)'s accumulated change 12 (a slip; correct: 15). (1) Amount = initial amount + accumulated change. (2) With part (b)'s value: 20 + 12 = 32. This can earn full credit in (c); the slip is not charged again there.",
+  "how_this_becomes_points": "1. Write amount at b = amount at a + ∫ from a to b r(t) dt, in the amount's units.\n2. In a later part, use the earlier part's value exactly as found: where the rubric allows follow-through, consistent use earns the later point.",
+  "common_point_loss": "Weak: Part (b) gave an accumulated change of 12 (correct: 15); part (c) wrote 20 + 12 = 32. “Part (c) is wrong, since 32 is not the correct amount.” It misses step 2: where follow-through is allowed, part (c) is scored on using part (b)'s value consistently, and 20 + 12 does that.",
+  "answer_move": "Full credit: Part (c), initial amount 20, part (b)'s accumulated change 12 (a slip; correct: 15). (1) Amount = initial amount + accumulated change. (2) With part (b)'s value: 20 + 12 = 32. Where the rubric allows follow-through, this earns the credit in (c): the slip is not charged again there.",
   "practice_bridge": "8.4 to 8.12 use the same idea, summing slices across an interval, to get areas and volumes."
  },
  "8.4": {
@@ -40,7 +40,7 @@
   "core_idea": "- Area = ∫ from c to d (right − left) dy, using horizontal slices; c and d are y-values.\n- Each boundary must be written as x = (an expression in y).",
   "what_students_need_to_understand": "Choose the slice that crosses the region with the same two boundaries:\n\n| Across the whole region | Slice | Integrate |\n| Same top curve and same bottom curve | vertical | (top − bottom) dx, x-bounds |\n| Same right curve and same left curve | horizontal | (right − left) dy, y-bounds |",
   "how_this_becomes_points": "1. Write each curve as x in terms of y and solve for the y-bounds where they meet.\n2. Test a y between the bounds to find the right and left curves.\n3. Integrate (right − left) dy from c to d.",
-  "common_point_loss": "Weak: Region bounded by x = y² and x = 4: “∫ (top − bottom) dx, reusing 8.4's setup; same region, equally valid.” It skips step 1: x = y² is not one function of x (it is y = ±√x), so the curves were never written as x in terms of y.",
+  "common_point_loss": "Weak: Region bounded by x = y² and x = 4: “∫ (top − bottom) dx, reusing 8.4's setup; same region, equally valid.” It skips step 1: no y-bounds, no right − left in y; a dx setup works only after splitting x = y² into y = √x and y = −√x, which the reused setup never does.",
   "answer_move": "Full credit: Region bounded by x = y² and x = 4. (1) Both are already x in terms of y; y² = 4 gives y = −2 and y = 2. (2) At y = 0, 4 > 0², so x = 4 is on the right. (3) Area = ∫ from −2 to 2 (4 − y²) dy = 16/3 − (−16/3) = 32/3.",
   "practice_bridge": "8.9 to 8.12 need the same x-in-terms-of-y curves and y-bounds when a region revolves about a vertical line."
  },

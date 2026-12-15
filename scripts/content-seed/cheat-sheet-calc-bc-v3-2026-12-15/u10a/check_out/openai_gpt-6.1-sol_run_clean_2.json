@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "10.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that L = 1 exactly at the endpoints needs conditions: it holds when the ratio test produces a finite, positive radius of convergence. A power series need not have two finite endpoints, and its ratio limit need not exist.",
+          "evidence": "Standard calculus, beyond the supplied source: Σ x^n/n! has L = 0 for every real x and no finite endpoints. Other power series have a finite positive radius even though their ratio limit does not exist. Revise to: “When the ratio test gives a finite positive radius in 10.13, L = 1 at both endpoints, so test each endpoint separately using another assessed test.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

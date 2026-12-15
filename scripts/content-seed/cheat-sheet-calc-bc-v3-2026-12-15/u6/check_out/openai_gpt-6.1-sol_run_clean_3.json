@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "6.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — WORKED point-attaining answer",
+          "issue": "The source's second bullet appears to drop the negative sign from the arctangent term. The draft correctly retains it.",
+          "evidence": "After the decomposition 1 − 3/(x² + 4), the second term integrates to −(3/2) arctan(x/2), not +(3/2) arctan(x/2). The draft's final answer is correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every later integral ... starts with this classification” overgeneralizes the role of symbolic antidifferentiation. Later applications may require only setting up an integral or evaluating it numerically, without choosing an antidifferentiation technique.",
+          "evidence": "Standard calculus, beyond the supplied topic sources: area, volume, and arc-length integrals can be evaluated numerically, and some lack elementary antiderivatives. Replace the opening with “When a later integral requires symbolic antidifferentiation, start with this classification.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

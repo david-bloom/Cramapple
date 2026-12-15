@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.9",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE steps / answer_move / practice_bridge",
+          "issue": "The source unnecessarily requires checking f(c) explicitly in every classification. The draft correctly checks it only when the one-sided limits are finite and equal. This is a standard-calculus refinement, not a draft defect.",
+          "evidence": "Unequal finite one-sided limits establish a jump discontinuity regardless of f(c); an infinite one-sided limit establishes an infinite discontinuity regardless of f(c). The source's own worked answer classifies the jump without giving f(5)."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Revise the statement that all three continuity conditions can fail independently. They are a useful checklist, but the equality condition depends on the value and finite limit existing. The draft appropriately does not repeat this claim.",
+          "evidence": "If f(c) is undefined or the finite limit does not exist, the equality lim x→c f(x) = f(c) cannot hold as an equality of real numbers. Suggested wording: 'Continuity requires all three checks; existence of the value and limit alone does not guarantee that they are equal.'"
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

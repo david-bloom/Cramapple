@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "Consider explicitly covering an undefined second derivative: the Second Derivative Test cannot be applied, so use another method, such as the First Derivative Test.",
+          "evidence": "The source's answer_move and practice_bridge explicitly cover both f″(c) = 0 and undefined f″(c); the draft explicitly discusses only zero. This is a completeness suggestion, not an incorrect stated rule. The added test criteria, mechanism, and illustrative polynomial example are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE worked point-attaining answer",
+          "issue": "The source should state a continuity condition before concluding that the derivative sign change gives a local maximum at x = 2. The draft correctly supplies that condition in its Full-credit answer.",
+          "evidence": "The source gives only f′ > 0 to the left and f′ < 0 to the right. These conditions alone do not control f(2). For example, f(x) = −|x − 2| for x ≠ 2 with f(2) = −1 satisfies those derivative signs but has a local minimum at 2. The draft's parenthetical 'f continuous there' repairs this gap. Its added concavity table and use of increasing/decreasing f′ as concavity evidence are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

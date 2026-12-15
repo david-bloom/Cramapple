@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "10.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Not equal to it” incorrectly rules out equality with the bound. An upper bound can equal the actual error.",
+          "evidence": "The source WORKED point-attaining answer correctly says “not necessarily the exact error.” As a standard-calculus counterexample, f(x) = x³ and its degree-2 Maclaurin polynomial give error |x|³, exactly equal to the Lagrange bound with M = 6. Replace “not equal to it” with “not necessarily equal to it.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The draft confuses the coefficients aₙ with the full series terms when writing the ratio-test expression.",
+          "evidence": "The core card defines aₙ as the coefficient in Σaₙ(x − c)ⁿ. Thus the ratio-test limit is lim |aₙ₊₁(x − c)ⁿ⁺¹/[aₙ(x − c)ⁿ]|, not simply lim |aₙ₊₁/aₙ|. In the worked example, aₙ = 1/(n·3ⁿ), so |aₙ₊₁/aₙ| = n/[3(n + 1)], without |x − 4|. Define uₙ(x) as the full summand and use |uₙ₊₁/uₙ| throughout. This is a standard-calculus notation error."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The requirement to test both endpoints is stated without restricting it to a finite, positive radius, even though the mechanism card explicitly includes R = 0 and R = ∞.",
+          "evidence": "For R = ∞, the interval is all real numbers and there are no finite endpoints to test. For R = 0, convergence is only at the center, where the series is evaluated directly. Qualify the endpoint procedure with “when 0 < R < ∞.” These qualifications follow from standard calculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The transformation rule omits the convergence restrictions on term-by-term differentiation and integration.",
+          "evidence": "The source answer_move qualifies these operations with “as allowed.” Standard power-series calculus guarantees term-by-term differentiation and integration inside the radius of convergence; endpoint behavior must be checked separately. Add that condition so students do not assume these operations preserve endpoint validity. For example, integrating the geometric series produces a series that converges at x = −1 even though the original geometric series does not."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

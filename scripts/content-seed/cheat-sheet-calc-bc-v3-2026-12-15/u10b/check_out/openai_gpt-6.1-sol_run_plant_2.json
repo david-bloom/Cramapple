@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "10.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The claim that multiplying by a constant leaves the radius unchanged needs the condition that the constant is nonzero.",
+          "evidence": "Standard power-series fact, judged as calculus: multiplying Σxⁿ by 0 produces the zero series, whose radius is infinite rather than 1. Revise to 'Multiply by a nonzero constant or by xᵏ (k a nonnegative integer): unchanged.'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The alternating-series error bound bounds the error; it does not generally give the actual error.",
+          "evidence": "At x = 0.1, the series sums to 10/13. Using the partial sum 1, the actual absolute error is 3/13, whereas the first omitted term has magnitude 0.3. The hypotheses are satisfied, but the bound is not an equality. Replace 'gives the error' with 'bounds the absolute error by the magnitude of the first omitted term.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The solved derivative has the wrong sign. The tangent locations remain correct, but the displayed derivative is incorrect and conflicts with the numerator used elsewhere in the worked unit.",
+          "evidence": "From 2y·dy/dx = 4 − 2x, division gives dy/dx = (2 − x)/y, not (x − 2)/y. The Weak explanation and step (3) correctly refer to the numerator 2 − x."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The general procedure omits checking the other part of the fraction is nonzero and explicitly selecting points that satisfy any stated domain restriction.",
+          "evidence": "Step 3 ends after substitution into the original equation. The KNOW card correctly requires the other part to be nonzero, and SOURCE 3.2 steps and answer_move explicitly require selecting the root satisfying the problem's domain restriction. Add both checks to the procedure; the unrestricted worked example itself correctly retains both points."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The parenthetical 'they coincide only when f(a) = a' misleadingly suggests that f′(b) and f′(a) can agree only at a fixed point. Distinguish equality of the inputs from equality of the derivative values.",
+          "evidence": "As a standard-calculus counterexample, f(x) = 2x has f′(a) = f′(b) = 2 for all inputs, even when f(a) ≠ a. The correct input statement is: 'b = a exactly when f(a) = a.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

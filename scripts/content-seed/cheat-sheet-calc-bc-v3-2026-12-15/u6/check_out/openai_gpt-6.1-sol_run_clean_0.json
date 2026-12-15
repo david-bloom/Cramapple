@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The limit notation omits what approaches what. Specify max Δxᵢ → 0, as the core card and worked answer do, or use an explicitly defined equal-width sum with n → ∞.",
+          "evidence": "The step writes “∫ from a to b of f(x) dx = lim Σ f(xᵢ*)Δxᵢ.” The supplied CED definition explicitly includes max Δxᵢ → 0; that condition is essential to the limit-of-sums statement."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit, step 3",
+          "issue": "“g(7) − g(2) is not that number” asserts guaranteed inequality, whereas the actual error is that this endpoint difference is not justified by the given notation. Replace it with “g(7) − g(2) is not generally the integral; the FTC gives G(7) − G(2) when G′ = g.”",
+          "evidence": "Standard calculus counterexample, independent of the sources: if g(x) = eˣ, then ∫₂⁷ g(x) dx = e⁷ − e² = g(7) − g(2). The source's worked point-attaining answer appropriately focuses on the missing antiderivative relationship rather than asserting that the two values must differ."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

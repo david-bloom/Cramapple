@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The sign relationship is reversed when dx/dt < 0. Dividing d/dt(dy/dx) by a negative dx/dt makes d²y/dx² have the opposite sign, not the same sign. The signs agree when dx/dt > 0.",
+          "evidence": "d²y/dx² = [d/dt(dy/dx)]/(dx/dt). For example, if d/dt(dy/dx) = 6 and dx/dt = -2, then d²y/dx² = -3, opposite the numerator's positive sign."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The decimal approximation of the arc length is incorrect, although the exact expression is correct.",
+          "evidence": "On [0,1], the integral is ∫₀¹ t√(4+9t²) dt = (13√13−8)/27 ≈ 1.439709873, which rounds to 1.440, not 1.540."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

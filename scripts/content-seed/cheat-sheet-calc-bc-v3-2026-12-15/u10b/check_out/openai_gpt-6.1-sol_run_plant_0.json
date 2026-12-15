@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "10.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Calculus-only verification",
+          "issue": "No correction needed. The added classification table, illustrative alternating-harmonic example, and endpoint link are correct standard calculus.",
+          "evidence": "The harmonic series diverges, the alternating harmonic series converges by the alternating series test, and a conditionally convergent endpoint is included in the interval of convergence. The rearrangement statement also matches the CED."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The procedure checks alternation but omits checking that the magnitudes decrease to zero. Alternation alone does not justify the first-omitted-term bound. Expand step 1 to check all the hypotheses.",
+          "evidence": "The KNOW card correctly states the missing conditions, and the Full-credit answer checks them. For a counterexample to the abbreviated procedure, the alternating series 1 − 0.1 + 0.5 − 0.01 + 0.005 − 0.001 + … converges, but its error after the first term exceeds 0.1, the magnitude of the first omitted term."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Specify that the Taylor series represents the function at the chosen x. Alternation and decreasing magnitudes tending to zero bound the error relative to the series sum, not automatically relative to the function value.",
+          "evidence": "This is a standard-calculus condition beyond the supplied topic source: a function's Taylor series can converge without converging to that function. Suggested wording: “When the Taylor series represents f at the chosen x and its terms alternate with magnitudes decreasing to zero, this bound can replace the Lagrange bound.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Best near a” is too absolute. Say that Taylor polynomials are intended for local approximation and are generally most useful near the center; accuracy need not improve monotonically as x approaches the center.",
+          "evidence": "This is a standard-calculus qualification, not a contradiction of the source's local-approximation statement. For example, f(x) = x²(x − 1) has P₁(x) = 0 centered at 0. That approximation is exact at x = 1 but not at nearby nonzero points around 0. The displayed coefficient formula, derivative matching, and worked arithmetic P₃(2.1) = 2.922 are otherwise correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

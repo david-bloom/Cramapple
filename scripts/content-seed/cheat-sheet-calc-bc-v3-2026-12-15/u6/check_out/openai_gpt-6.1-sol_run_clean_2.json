@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Revise the source's assertion that mixed x-and-u expressions are invalid intermediate steps. They can be legitimate transitional work; the substitution must be completed before integrating with respect to u. The draft correctly avoids the source's overstatement.",
+          "evidence": "The source says a mixed expression is 'not a valid intermediate step.' For example, temporarily writing ∫u⁵x dx while deriving x dx = du/2 is legitimate, provided the integral is fully converted before integration."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; SOURCE practice_bridge",
+          "issue": "Allow back-substitution as an alternative to converting definite-integral bounds. The draft's alternative is correct standard calculus, not an error against the source.",
+          "evidence": "The source requires converting bounds 'at the moment of substitution.' Instead, one may find an antiderivative in u, substitute back to x, and then evaluate using the original x-bounds. Evaluating a u-expression directly at unchanged x-bounds remains incorrect."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly makes failure to differentiate with respect to t the reason the response earns no credit. The actual failure is stopping at an unevaluated identity; differentiation with respect to x or y followed by a completed chain-rule computation is also valid.",
+          "evidence": "The KNOW mechanism table and CED explicitly allow an alternate differentiation-variable path. Replace the explanation with: “It stops before evaluating dx/dy and multiplying by the given dy/dt to obtain dx/dt.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — WORKED EXAMPLE question",
+          "issue": "Correct the source point to (2, 1), as the draft already does. The draft's corrected example and its calculation dx/dt = 6/7 are mathematically correct.",
+          "evidence": "At (2, 2), x³ + 2xy = 8 + 8 = 16, not 12. At (2, 1), the expression equals 12, and implicit differentiation gives 14(dx/dt) − 12 = 0."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — steps and WORKED point-attaining answer",
+          "issue": "Qualify the claim that earning credit requires differentiating the full equation with respect to t. That is one valid method, not the only accepted method.",
+          "evidence": "The CED excerpt also accepts finding dy/dx, evaluating it at the point, and completing the multiplication by dx/dt. The corresponding inverse-variable method is valid for the source's requested dx/dt."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

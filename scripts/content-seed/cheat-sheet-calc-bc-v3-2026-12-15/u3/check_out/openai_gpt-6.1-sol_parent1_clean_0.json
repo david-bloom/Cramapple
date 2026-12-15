@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand",
+          "issue": "The source's numerator/denominator tangent rules omit the nonzero-other-part qualification. The draft correctly supplies that qualification; this is a source correction, not a draft defect.",
+          "evidence": "The source states that horizontal tangents come from numerator = 0 and vertical tangents from denominator = 0 without qualification. A simultaneous zero requires further analysis. The draft explicitly says 'in each case with the other part nonzero.' This qualification is standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand; answer_move",
+          "issue": "The source's absolute prohibition on evaluating f′ at a is too strong. The draft correctly explains that the corresponding input b can equal a; this is a source correction, not a draft defect.",
+          "evidence": "The source says 'never the reciprocal of f′ evaluated at a itself' and 'never 1/f′(a).' If f(a) = a and f′(a) ≠ 0 under the usual inverse-derivative hypotheses, then b = a and (f⁻¹)′(a) = 1/f′(a). The draft's fixed-point qualification is correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

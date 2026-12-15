@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (3) incorrectly concludes that the two-sided limit is 2, contradicting the correctly stated one-sided limits and the required comparison step. Replace that conclusion with: “Since 2 ≠ 6, lim x→5 f(x) does not exist.”",
+          "evidence": "Parts (1) and (2) give left-hand limit 2 and right-hand limit 6. Unequal one-sided limits imply that the two-sided limit does not exist; the open circle cannot override this."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.3: core_idea and WORKED point-attaining answer",
+          "issue": "Correct the source's descriptions of open circles. The draft appropriately corrects these source errors and should not be penalized for doing so.",
+          "evidence": "The source core_idea says a plotted point, “filled or open, tells you f(c),” and the worked answer suggests the open circle could describe f(5) if the function were defined there. By standard graph notation, an open circle excludes that point; a filled dot identifies the function value. An open circle alone does not determine f(c)."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

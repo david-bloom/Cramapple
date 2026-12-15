@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quotient property's condition is incorrect: the denominator's limit must be nonzero, not the numerator's limit. Replace “provided A ≠ 0” with “provided B ≠ 0.”",
+          "evidence": "Here lim f = A and lim g = B. The source explicitly requires the denominator's limit to be nonzero. The draft's mechanism table and Score steps correctly use that condition, contradicting this bullet."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.5 — WORKED point-attaining answer",
+          "issue": "The source's statement that more information is needed “before any conclusion can be drawn” is too broad. The draft correctly strengthens this to say that no finite limit exists, while the infinite-limit behavior remains undetermined.",
+          "evidence": "Standard calculus, beyond the source's stated conclusion: when f(x) approaches 5 and g(x) approaches 0, f(x)/g(x) cannot approach a finite real number. More information is needed to distinguish +∞, −∞, or neither."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.6 — core_idea",
+          "issue": "The source overgeneralizes by saying that rewriting a 0/0 expression and substituting then reveals a real limiting value. Such a limit need not be finite or exist. The draft correctly adds a continuity check and otherwise requires further analysis.",
+          "evidence": "Standard calculus counterexample: x/x² gives 0/0 on direct substitution at 0 and simplifies to 1/x for x ≠ 0, but its two-sided limit at 0 does not exist."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

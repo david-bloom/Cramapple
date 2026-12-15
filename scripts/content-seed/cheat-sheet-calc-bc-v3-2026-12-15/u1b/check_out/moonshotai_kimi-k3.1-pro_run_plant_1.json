@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked answer sets k = 2 instead of k = 4, then inconsistently claims that f(2) = 4. With f(2) = k, k = 2 would give f(2) = 2, so the discontinuity would not be removed. Step (2) should set k = 4.",
+          "evidence": "The draft correctly computes lim x→2 f(x) = 4 in step (1). The source worked example likewise concludes: 'Setting k = 4 removes the discontinuity, since that matches the computed limit.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that both one-sided limits must be infinite for x = c to be a vertical asymptote is too restrictive. One infinite one-sided limit is sufficient; the condition should use 'if either one-sided limit', not 'only if both'.",
+          "evidence": "As standard calculus beyond the explicit source wording, x = c is a vertical asymptote if at least one one-sided limit there is ∞ or −∞. For example, lim x→0⁺ ln(x) = −∞ makes x = 0 a vertical asymptote even though there is no left-side graph. The draft's own SCORE step 2 correctly says, 'If either side is infinite, state the vertical asymptote x = c.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

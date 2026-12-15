@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "8.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The arc-length formula for y = f(x) is missing the square on the derivative.",
+          "evidence": "The draft gives √(1 + f′(x)); it must be √(1 + (f′(x))²). The source's what_to_understand field explicitly requires the derivative squared."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) incorrectly simplifies (2x)² to 2x², making the displayed integrals unequal.",
+          "evidence": "The correct simplification is L = ∫₀² √(1 + 4x²) dx. The stated answer 4.647 is correctly rounded for this correct integral, not for the displayed integral ∫₀² √(1 + 2x²) dx. The simplification and numerical evaluation are checked as standard calculus and arithmetic."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

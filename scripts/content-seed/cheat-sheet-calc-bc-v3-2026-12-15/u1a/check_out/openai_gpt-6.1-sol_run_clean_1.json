@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — WORKED point-attaining answer",
+          "issue": "Correct the source's assertion that no conclusion can be drawn. The draft correctly distinguishes an undetermined infinite-limit behavior from the definite conclusion that no finite limit exists.",
+          "evidence": "Given lim f(x) = 5 and lim g(x) = 0, f(x)/g(x) cannot have a finite limit, assuming the quotient is defined on a domain accumulating at 2. Additional information is needed to distinguish +∞, −∞, or neither. This is a valid standard-calculus addition, not a draft defect."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — core_idea and answer_move",
+          "issue": "Qualify the suggestion that rewriting a 0/0 expression necessarily makes substitution reveal a real limiting value. The draft correctly adds a continuity check and allows further analysis.",
+          "evidence": "An initial 0/0 form does not guarantee a finite limit or a rewrite that permits direct substitution. For example, x/x² gives 0/0 at 0 but simplifies to 1/x, whose two-sided limit does not exist. The draft's condition 'Substitute if the rewritten form is continuous at c; otherwise keep analyzing' is standard calculus and correctly repairs the source's overstatement."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

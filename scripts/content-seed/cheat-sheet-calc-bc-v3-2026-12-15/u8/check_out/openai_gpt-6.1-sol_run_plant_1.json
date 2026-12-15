@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; practice_bridge",
+          "issue": "The source overgeneralizes the requirement to use intersection points as bounds. That requirement applies to a region enclosed solely by the two curves, not to every area-between-curves problem on a specified interval. The draft's explicit enclosed-region wording appropriately narrows the rule.",
+          "evidence": "For area between x² and 2x on the entire interval [0,3], the correct setup uses the stated endpoints and splits at x=2. For the region enclosed solely by those curves, the bounds are 0 and 2. This distinction follows from standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The diagnosis incorrectly rejects a valid vertical-slice approach and misidentifies what was omitted. Both boundaries are already written as x in terms of y. The fact that the parabola has two y-branches does not make a top-minus-bottom dx setup invalid.",
+          "evidence": "A valid vertical setup is ∫ from 0 to 4 (√x − (−√x)) dx = 32/3. It uses two branches in one integral. The weak response could instead be criticized for failing to specify those branches and the bounds, or replaced with a genuinely incorrect variable-swapping setup. This is a standard-calculus correction."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED weak answer; WORKED point-attaining answer",
+          "issue": "Clarify that horizontal slicing is more natural here, but vertical slicing is also valid when the two branches and x-bounds are supplied. The source's contrast risks treating an inconvenient method as mathematically invalid.",
+          "evidence": "The source correctly notes that vertical slicing requires writing y=√x and y=−√x, but these branches give a valid single top-minus-bottom integral on [0,4]."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

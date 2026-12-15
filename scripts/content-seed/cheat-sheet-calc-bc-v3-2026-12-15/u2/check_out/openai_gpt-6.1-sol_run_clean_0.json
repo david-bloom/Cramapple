@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE full credit",
+          "issue": "“Not the exact derivative” incorrectly rules out an estimate coinciding with the exact derivative. Say instead that the table alone does not establish the exact derivative.",
+          "evidence": "The standard-calculus counterexample f(x) = (3/4)x² + 5/4 matches all four source table values and has f′(5) = 7.5 exactly. The computation 30/4 = 7.5 is correct, and ≈ appropriately communicates what the table supports, but the final assertion that this is not the exact derivative is unjustified."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source's assertion that distant points produce a worse estimate is too absolute. The draft appropriately softens the related comparison to “generally better.”",
+          "evidence": "For a quadratic, symmetric secant slopes equal the derivative at the midpoint regardless of the interval width. More generally, proximity alone does not guarantee a strictly smaller estimation error. Revise the source to describe nearby surrounding points as the usual estimation choice, not a guaranteed improvement."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "Correct the source's claim that ruling out corners, cusps, and vertical tangents guarantees differentiability. These are common failure modes, not an exhaustive list. The draft correctly replaces that claim with the equal-and-finite one-sided difference-quotient criterion.",
+          "evidence": "For example, f(x) = x sin(1/x) for x ≠ 0, with f(0) = 0, is continuous at 0 but its difference quotient oscillates without a limit. The draft's derivative criterion and Mean Value Theorem link are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand",
+          "issue": "Revise the source's assertion that the power rule cannot apply unless a radical or reciprocal is first explicitly rewritten. Rewriting is a useful instructional step, not a mathematical prerequisite. The draft appropriately presents it as a reliable method rather than a restriction on valid differentiation.",
+          "evidence": "A student can correctly differentiate 1/x² directly as −2/x³ without displaying x⁻². The draft's additional fractional-power examples and chain-rule link are correct standard calculus, with the displayed derivative formulas applying where defined."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "Correct the source's erroneous first derivative term so its worked question isolates the intended grouping error. The draft correctly repairs this arithmetic rather than reproducing it.",
+          "evidence": "The source question uses 2t − 4 where differentiating 2t² − 4t gives 4t − 4. The draft consistently uses 4t − 4 and correctly obtains g′(t) = (4t − 4)eᵗ + (2t² − 4t)eᵗ. Its added graph interpretations of the constant, constant-multiple, and sum rules are also correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Source core_idea and practice_bridge",
+          "issue": "Qualify the source's rule that integration bounds must be intersection values. This applies to a region enclosed solely by the two curves, not universally to area between curves over a specified interval. The draft appropriately distinguishes these situations by explicitly asking for the enclosed region.",
+          "evidence": "For area between x² and 2x over the entire stated interval [0,3], the bounds would be 0 and 3, with a split at 2. For the region enclosed solely by those curves, the bounds are 0 and 2. The draft's added calculation, 4 − 8/3 = 4/3, is correct by standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Source core_idea and what_to_understand",
+          "issue": "Distinguish intersections from crossings in the source's claims about necessary changes of subtraction order. Curves can intersect tangentially without exchanging top and bottom. The draft correctly uses 'cross' for its swap rule and 'can swap' in the worked unit.",
+          "evidence": "For example, y = x² and y = 0 intersect at x = 0 without swapping order. Splitting at every intersection remains a valid procedure, but it is not always necessary. The draft's absolute-value area formula is correct by standard calculus, independently of the source."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

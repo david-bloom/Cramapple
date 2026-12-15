@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Calling geometric series the “one family where lim Sₙ has a formula” is false. Other series, including telescoping series, can have explicit partial-sum formulas.",
+          "evidence": "Judged as standard calculus: for aₙ = 1/[n(n+1)], Sₙ = 1 − 1/(n+1), so lim Sₙ = 1. Replace the exclusivity claim with “10.2 gives an explicit partial-sum formula for geometric series.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 drops the nonzero-first-term condition correctly stated in the Know card. When a = 0, the series converges to 0 even if |r| ≥ 1.",
+          "evidence": "Judged as standard calculus: Σ from n = 0 to ∞ of 0·2ⁿ is the zero series, not divergent. State “if |r| ≥ 1 and a ≠ 0, the series diverges.” The worked example itself is correct because a = 5."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "Defining or identifying r by dividing any term by its predecessor requires a nonzero predecessor. The stated rule fails for zero terms, including geometric series with r = 0.",
+          "evidence": "Judged as standard calculus: 5 + 0 + 0 + ⋯ is geometric with r = 0, but later consecutive-term quotients are 0/0. Define r as the constant multiplier and qualify the quotient method with “when the preceding term is nonzero.” The mechanism table's t₂ ÷ t₁ also requires t₁ ≠ 0."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 10.2 answer_move",
+          "issue": "The source's instruction to declare divergence whenever |r| is not less than 1 needs the same a ≠ 0 qualification.",
+          "evidence": "The source field says, “If not, state that the infinite series diverges.” The draft's Know card correctly supplies the missing condition; retain that correction and apply it consistently to the steps."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

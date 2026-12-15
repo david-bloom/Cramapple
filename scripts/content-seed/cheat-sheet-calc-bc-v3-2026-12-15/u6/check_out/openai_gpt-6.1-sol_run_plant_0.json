@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The displayed limit omits the limiting process. Include “max Δxᵢ → 0,” as in the core idea and Full-credit answer.",
+          "evidence": "“∫ from a to b of f(x) dx = lim Σ f(xᵢ*)Δxᵢ” does not specify what approaches what. The source and CED explicitly specify max Δxᵢ → 0."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit, step 3",
+          "issue": "The conclusion is too absolute: g(7) − g(2) is not generally a valid evaluation formula, but it can equal the integral. Also, evaluation does not necessarily require finding an antiderivative.",
+          "evidence": "The draft says “g(7) − g(2) is not that number; evaluating needs G(7) − G(2) with G′ = g.” As a standard-calculus counterexample, g(x) = eˣ makes g(7) − g(2) exactly the integral. Geometric evaluation and evaluation by limits are also valid, as the draft's own step 3 recognizes. Replace with: “The notation alone does not justify g(7) − g(2). If evaluating by the FTC, use G(7) − G(2), where G′ = g.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

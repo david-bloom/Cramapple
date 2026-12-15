@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that an exponential is its own derivative only when its exponent is exactly x is too restrictive.",
+          "evidence": "For example, d/dx[e^(x+1)] = e^(x+1). The standard calculus condition is that the exponent's derivative equals 1, not that the exponent is literally x. Replace the sentence with: “For e^(g(x)), retain the exponential and multiply by g′(x).”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.7 core_idea",
+          "issue": "Clarify the source's corresponding restriction so it does not encourage the same overstatement.",
+          "evidence": "The source says “only when x itself is the variable” and contrasts x alone with other exponents. An exponent such as x + C also yields an exponential equal to its own derivative. State the general chain-rule formula instead."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.8 core_idea",
+          "issue": "Correct the source's statement that the product rule's two terms are scored as two separate points. The draft appropriately uses setup versus value instead.",
+          "evidence": "The first source bullet assigns separate points to the two terms, whereas the source's remaining explanation and the supplied CED excerpt distinguish the complete structural setup from the final value. Those are different scoring claims. The draft's worked arithmetic and its added standard-calculus example and implicit-differentiation link are correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

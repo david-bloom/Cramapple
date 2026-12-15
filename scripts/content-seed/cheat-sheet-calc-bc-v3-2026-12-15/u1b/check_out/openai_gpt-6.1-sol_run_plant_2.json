@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The horizontal-asymptote limit incorrectly uses x → 0. Replace it with x → ∞ or x → −∞, with L finite.",
+          "evidence": "The table’s Horizontal asymptote / Limit cell says “x → 0, f(x) → L.” A horizontal asymptote describes a finite limiting output as the input approaches positive or negative infinity, not zero. This contradicts both the source and the draft’s core idea."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.16",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 compares the target output d with the input endpoints a and b. It must require showing that d is strictly between f(a) and f(b).",
+          "evidence": "The draft says “Show with the actual numbers that d is strictly between a and b.” The source requires the target to be between the endpoint values. The Full-credit answer correctly checks g(0) = −3 < 0 < 9 = g(6), so it does not follow step 2 as currently written."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

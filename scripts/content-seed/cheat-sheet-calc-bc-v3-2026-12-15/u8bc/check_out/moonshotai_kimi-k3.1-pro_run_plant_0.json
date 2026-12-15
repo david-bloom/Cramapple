@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "8.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The arc-length formula for y = f(x) omits the square on the derivative.",
+          "evidence": "The draft gives L = ∫ from a to b √(1 + f′(x)) dx. It should give L = ∫ from a to b √(1 + (f′(x))²) dx. The source's what_to_understand and answer_move fields also explicitly require the derivative to be squared."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) simplifies (2x)² incorrectly, making the worked integral chain inconsistent.",
+          "evidence": "(2x)² = 4x², so the second integral should be ∫ from 0 to 2 √(1 + 4x²) dx, not ∫ from 0 to 2 √(1 + 2x²) dx. The stated L ≈ 4.647 is correctly rounded for the intended curve (L = 4.646783762...), but it does not follow from the erroneous √(1 + 2x²) integral."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

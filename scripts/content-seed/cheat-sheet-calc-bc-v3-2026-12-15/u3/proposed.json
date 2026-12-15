@@ -1,0 +1,56 @@
+{
+ "3.1": {
+  "title": "The Chain Rule",
+  "core_idea": "- A composite needs two separate factors: the outer function's derivative, evaluated at the untouched inner expression, times the inner expression's derivative.\n- Every layer of nesting adds its own factor: sin²x, tan(2x − 1) and e^(x²) all need the chain rule.",
+  "what_students_need_to_understand": "Split each composite into its two factors:\n\n| Expression | Outer derivative at the inner | × inner derivative |\n| e^(x²) | e^(x²) | 2x |\n| sin²x = (sin x)² | 2 sin x | cos x |\n| tan(2x − 1) | sec²(2x − 1) | 2 |",
+  "how_this_becomes_points": "1. Name the inner expression u and the outer function.\n2. Differentiate the outer function, leaving u untouched inside it.\n3. Multiply by u′ as a separate, visible factor.",
+  "common_point_loss": "Weak: “f′(x) = 2 sin x.” It skips step 3: the outer derivative is right, but the inner derivative cos x is never multiplied in.",
+  "answer_move": "Full credit: (1) For f(x) = sin²x = (sin x)²: inner u = sin x, outer function squaring. (2) The outer derivative is 2u, kept as 2 sin x. (3) f′(x) = 2 sin x·cos x.",
+  "practice_bridge": "3.2 applies the same rule to y itself: y depends on x, so differentiating any expression in y, such as y³, gives a dy/dx factor."
+ },
+ "3.2": {
+  "title": "Implicit Differentiation",
+  "core_idea": "- Apply d/dx to both sides; y depends on x, so each derivative of y gives a dy/dx factor (product rule for x·y).\n- A constant side differentiates to 0: keep the “= 0”.\n- dy/dx is the derivative, d/dx the operator; dy alone is not dy/dx.\n- Horizontal tangent: numerator of dy/dx = 0; vertical tangent: denominator = 0 (in each case with the other part nonzero).",
+  "what_students_need_to_understand": "Which terms pick up dy/dx:\n\n| Term | d/dx of it |\n| x·y | y + x·dy/dx (product rule) |\n| y³ | 3y²·dy/dx |\n| sin y | cos y·dy/dx |\n| A constant | 0 |",
+  "how_this_becomes_points": "1. Differentiate both sides term by term; each derivative of y gives a dy/dx factor.\n2. Solve for dy/dx as one fraction, factoring dy/dx out with its whole coefficient in parentheses.\n3. Set the part the tangent needs to 0, solve with the curve's equation, and state which points meet any stated restriction.",
+  "common_point_loss": "Weak: “Set the numerator of dy/dx equal to zero and solve.” It breaks step 3: the numerator 2 − x = 0 locates horizontal tangents; a vertical tangent needs the denominator = 0.",
+  "answer_move": "Full credit: (1) For x² + y² − 4x = 0: 2x + 2y·dy/dx − 4 = 0. (2) 2y·dy/dx = 4 − 2x, so dy/dx = (2 − x)/y. (3) Vertical tangent: denominator y = 0, so x² − 4x = 0 and x = 0 or x = 4; the numerator 2 − x is nonzero there, giving (0, 0) and (4, 0).",
+  "practice_bridge": "4.4 and 4.5 (related rates) differentiate the same way with respect to t, so each variable picks up its own rate, such as dx/dt or dy/dt."
+ },
+ "3.3": {
+  "title": "Differentiating Inverse Functions",
+  "core_idea": "- To find (f⁻¹)′(a), work at b = f⁻¹(a), the x-value of f with f(b) = a; evaluate f′ at b, not automatically at a (the inputs b and a coincide only when f(a) = a).\n- f⁻¹ means the inverse function, not 1/f.",
+  "what_students_need_to_understand": "The graphs of f and f⁻¹ swap coordinates, so their slopes are reciprocals:\n\n| Graph | Point | Slope there |\n| f | (b, a) | f′(b) |\n| f⁻¹ | (a, b) | 1/f′(b), when f′(b) ≠ 0 |",
+  "how_this_becomes_points": "1. Find b with f(b) = a (solve, or read it from a given value or table).\n2. Find f′(b), from a given value or by differentiating f.\n3. Take the reciprocal: (f⁻¹)′(a) = 1/f′(b).",
+  "common_point_loss": "Weak: “g′(7) = 1/f′(7).” It skips step 1: it evaluates f′ at the inverse's input 7 instead of at b = 3, where f(3) = 7.",
+  "answer_move": "Full credit: (1) g = f⁻¹ and f(3) = 7, so b = 3 and g(7) = 3. (2) f′(3) = 5 is given. (3) g′(7) = 1/f′(3) = 1/5.",
+  "practice_bridge": "3.4 uses the same inverse-function idea: each inverse trig derivative is a fixed template that comes from it."
+ },
+ "3.4": {
+  "title": "Differentiating Inverse Trigonometric Functions",
+  "core_idea": "- Derivative of an inverse trig function of u = its template, with u in place of x, × u′.\n- arcsec u has its own form: u′/(|u|√(u² − 1)).",
+  "what_students_need_to_understand": "Tell the templates apart by denominator and sign:\n\n| Function | Denominator | Sign |\n| arcsin u | √(1 − u²) | + |\n| arccos u | √(1 − u²) | − |\n| arctan u | 1 + u², no root | + |",
+  "how_this_becomes_points": "1. Name the inverse trig function and write its template with u in place of x.\n2. Multiply by u′ when the argument u is not simply x.",
+  "common_point_loss": "Weak: “f′(x) = sec²(3x)·3.” It breaks step 1: sec² is the derivative of tan, not the arctan template; only the chain factor 3 from step 2 is right.",
+  "answer_move": "Full credit: (1) f(x) = arctan(3x): template 1/(1 + u²) with u = 3x. (2) u′ = 3, so f′(x) = 3/(1 + (3x)²) = 3/(1 + 9x²).",
+  "practice_bridge": "6.8 runs these templates backward: 1/(1 + x²) has antiderivative arctan x + C."
+ },
+ "3.5": {
+  "title": "Selecting Procedures for Calculating Derivatives",
+  "core_idea": "- Rules nest: a product can contain a composite factor, a quotient can contain a product, and so on; the outer rule alone does not finish the derivative.\n- Answers need not be simplified: an unsimplified but correct derivative is acceptable unless the prompt asks for a simplified form.",
+  "what_students_need_to_understand": "The outer structure picks the first rule:\n\n| Outer structure | Rule to start with |\n| Sum or difference | Term by term |\n| Product f·g of separate factors | Product rule |\n| Quotient f/g | Quotient rule |\n| Composition f(g(x)), incl. a power of an expression | Chain rule |\n| Implicit relation in x and y (y not isolated) | Implicit differentiation |",
+  "how_this_becomes_points": "1. Name the outer structure and apply its rule.\n2. Check each factor or term for its own nested structure and apply that rule too (for example, a chain factor).",
+  "common_point_loss": "Weak: “Use the product rule, treating (3x + 1) and its 4th power as two factors.” It misses step 1: the outer structure of (3x + 1)⁵ is a power of one expression, so its rule is the chain rule. A product split can work, but only if (3x + 1)⁴ is then differentiated by the chain rule; this answer stops with no derivative.",
+  "answer_move": "Full credit: (1) h(x) = (3x + 1)⁵ is a composite: outer u⁵, inner u = 3x + 1, so h′(x) = 5(3x + 1)⁴·u′. (2) The inner 3x + 1 is a sum: u′ = 3, so h′(x) = 5(3x + 1)⁴·3 = 15(3x + 1)⁴.",
+  "practice_bridge": "3.6 differentiates results like this again, so the product and chain rules often reappear one order higher."
+ },
+ "3.6": {
+  "title": "Calculating Higher-Order Derivatives",
+  "core_idea": "- Each order differentiates the previous result: f″ = (f′)′, then f‴ = (f″)′.\n- Quick check: each order lowers a nonconstant polynomial's degree by one, so f″ of a degree-4 polynomial has degree 2.",
+  "what_students_need_to_understand": "Why the order of work matters for a value such as f″(c):\n\n| Order of work | Result |\n| Differentiate to f″, then substitute c | f″(c), correct |\n| Substitute c into f′, then differentiate | 0, the derivative of a constant: wrong |",
+  "how_this_becomes_points": "1. Match the quantity asked for to its order: for position s, velocity is s′ and acceleration s″.\n2. Differentiate one order at a time, labelling each result.\n3. Substitute the value only at that order, and say what the number means.",
+  "common_point_loss": "Weak: “s′(2) = 3·2² − 12·2 + 9 = −3, so the acceleration is −3.” It breaks step 1: s′ is velocity, so it stops one derivative short of acceleration.",
+  "answer_move": "Full credit: (1) For s(t) = t³ − 6t² + 9t, acceleration is s″(t). (2) s′(t) = 3t² − 12t + 9, then s″(t) = 6t − 12. (3) s″(2) = 6·2 − 12 = 0: the acceleration at t = 2 is 0 (s′(2) = −3 is the velocity).",
+  "practice_bridge": "5.6 reads the sign of f″ as concavity; for parametric curves (9.2), d²y/dx² is the t-derivative of dy/dx divided by dx/dt (where dx/dt ≠ 0)."
+ }
+}

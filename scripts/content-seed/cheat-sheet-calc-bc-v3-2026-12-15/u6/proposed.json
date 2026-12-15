@@ -21,9 +21,9 @@
   "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
   "core_idea": "- ∫ from a to b of f(x) dx = lim (max Δxᵢ → 0) Σ f(xᵢ*)Δxᵢ; either form can be rewritten as the other.\n- With n equal widths: Δx = (b − a)/n and right endpoints xᵢ = a + iΔx.\n- A definite integral is a number (an accumulation), not a family of antiderivatives.",
   "what_students_need_to_understand": "Match each piece of a right-endpoint sum to the integral:\n\n| In the sum | In the integral |\n| Δx = (b − a)/n | dx, and the interval length b − a |\n| xᵢ = a + iΔx | x, starting at the lower limit a |\n| f(xᵢ) | The integrand f(x) |\n| lim n → ∞ of Σ | ∫ from a to b |",
-  "how_this_becomes_points": "1. Match the pieces: integrand f(x) to f(xᵢ), variable x, limits a and b to the start a and Δx = (b − a)/n.\n2. Write the other form: ∫ from a to b of f(x) dx = lim Σ f(xᵢ*)Δxᵢ, a single number.\n3. Evaluate only by a justified route: areas, the limit, or F(b) − F(a) with F′ = f.",
+  "how_this_becomes_points": "1. Match the pieces: integrand f(x) to f(xᵢ), variable x, limits a and b to the start a and Δx = (b − a)/n.\n2. Write the other form: ∫ from a to b of f(x) dx = lim (max Δxᵢ → 0) Σ f(xᵢ*)Δxᵢ, a single number.\n3. Evaluate only by a justified route: areas, the limit, or F(b) − F(a) with F′ = f.",
   "common_point_loss": "Weak: “∫ from 2 to 7 of g(x) dx asks for g(7) − g(2).” It skips step 2 and breaks step 3: g(7) − g(2) uses g itself, not an antiderivative of g, and the notation's claim (a limit of sums of g over [2, 7]) is never stated.",
-  "answer_move": "Full credit: ∫ from 2 to 7 of g(x) dx. (1) Integrand g(x), variable x, limits a = 2 and b = 7. (2) It equals lim (max Δxᵢ → 0) Σ g(xᵢ*)Δxᵢ over [2, 7]: the accumulation of g, a number. (3) g(7) − g(2) is not that number; evaluating needs G(7) − G(2) with G′ = g.",
+  "answer_move": "Full credit: ∫ from 2 to 7 of g(x) dx. (1) Integrand g(x), variable x, limits a = 2 and b = 7. (2) It equals lim (max Δxᵢ → 0) Σ g(xᵢ*)Δxᵢ over [2, 7]: the accumulation of g, a number. (3) g(7) − g(2) is not generally that number; the justified route is G(7) − G(2) with G′ = g.",
   "practice_bridge": "6.7 evaluates the integral written here exactly, turning a limit of sums into F(b) − F(a)."
  },
  "6.4": {
@@ -50,7 +50,7 @@
   "what_students_need_to_understand": "From a graph made of known shapes, with a < b:\n\n| You need | Rewrite it as |\n| ∫ from b to a of f, from areas on [a, b] | −(area above − area below) |\n| ∫ across a sign change of f | Area above − area below |\n| ∫ from a to b of (3f(x) + 2) dx | 3∫ from a to b of f + 2(b − a) |",
   "how_this_becomes_points": "1. Write the requested integral in terms of the given integrals or areas, naming the property used (additivity, reversal, constant multiple).\n2. Give each piece its sign: for a < b, area below the axis counts as negative; reversing the limits flips the sign.\n3. Combine the pieces into one value.",
   "common_point_loss": "Weak: “∫ from 4 to 1 of f(x) dx = 8 − 3 = 5.” It breaks step 1: 8 − 3 is ∫ from 4 to 6 of f by additivity, not the integral asked for; the reversal property is never used.",
-  "answer_move": "Full credit: ∫ from 1 to 6 of f(x) dx = 8 and ∫ from 1 to 4 of f(x) dx = 3; find ∫ from 4 to 1 of f(x) dx. (1) By reversal, ∫ from 4 to 1 of f = −∫ from 1 to 4 of f. (2) The given piece is 3, so the reversed integral takes −3. (3) ∫ from 4 to 1 of f(x) dx = −3.",
+  "answer_move": "Full credit: ∫ from 1 to 6 of f(x) dx = 8 and ∫ from 1 to 4 of f(x) dx = 3; find ∫ from 4 to 1 of f(x) dx. (1) By reversal, ∫ from 4 to 1 of f = −∫ from 1 to 4 of f. (2) Reversing the limits flips the sign of the given value 3. (3) ∫ from 4 to 1 of f(x) dx = −3.",
   "practice_bridge": "An accumulation function F(x) = ∫ from a to x of f(t) dt from a graph (6.4, 6.5) is evaluated this way, including at x < a."
  },
  "6.7": {
@@ -64,7 +64,7 @@
  },
  "6.8": {
   "title": "Finding Antiderivatives and Indefinite Integrals",
-  "core_idea": "- ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1; ∫ x⁻¹ dx = ln|x| + C.\n- ∫ eˣ dx = eˣ + C; ∫ cos x dx = sin x + C; ∫ sin x dx = −cos x + C; ∫ sec²x dx = tan x + C.\n- An indefinite integral is a family of functions: always write + C.",
+  "core_idea": "- ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1; ∫ x⁻¹ dx = ln|x| + C.\n- ∫ eˣ dx = eˣ + C; ∫ cos x dx = sin x + C; ∫ sin x dx = −cos x + C; ∫ sec²x dx = tan x + C.\n- An indefinite integral is a family of functions that differ by a constant.",
   "what_students_need_to_understand": "Rewrite as powers before using the power rule:\n\n| Integrand | Rewrite | Antiderivative |\n| √x | x^(1/2) | (2/3)x^(3/2) + C |\n| 1/x³ | x⁻³ | −1/(2x²) + C |\n| (x³ + 1)/x² | x + x⁻² | x²/2 − x⁻¹ + C |",
   "how_this_becomes_points": "1. Rewrite the integrand as basic forms if needed (powers, eˣ, sin, cos, sec²) and reverse each derivative rule term by term.\n2. Check by differentiating: the result must give back the integrand.\n3. With no limits given, add + C for the whole family.",
   "common_point_loss": "Weak: “∫ 6x² dx = 2x³, since d/dx(2x³) = 6x².” It breaks step 3: with no + C it names one antiderivative, not the family.",
@@ -92,10 +92,10 @@
  "6.14": {
   "title": "Selecting Techniques for Antidifferentiation",
   "core_idea": "- Techniques: basic reverse rules (6.8), substitution (6.9), long division or completing the square (6.10), integration by parts (6.11), linear partial fractions (6.12).\n- Partial fractions are tested only for linear, nonrepeating factors: not repeated linear factors or irreducible quadratic factors.",
-  "what_students_need_to_understand": "| Structure | Technique |\n| Sum of powers, eˣ, sin, cos, sec² | Basic rules |\n| f(g(x)) times a constant multiple of g′(x) | Substitution |\n| Fraction, numerator degree ≥ denominator degree | Divide first |\n| Constant over a quadratic with no real roots | Complete the square |\n| Proper fraction, distinct linear factors below | Partial fractions |\n| Polynomial times eˣ, sin or cos | Parts, u = polynomial |",
+  "what_students_need_to_understand": "| Integrand | Technique |\n| Powers, eˣ, sin, cos, sec² | Basic rules |\n| f(g(x)) × a constant times g′(x) | Substitution |\n| Numerator degree ≥ denominator’s | Divide first |\n| Constant over quadratic, no real roots | Complete the square |\n| Proper fraction, distinct linear factors | Partial fractions |\n| Polynomial × eˣ, sin or cos | Parts, u = polynomial |",
   "how_this_becomes_points": "1. Classify the integrand by its structure.\n2. Apply that technique; if the result is still not a basic form, classify again.\n3. Check the antiderivative by differentiating it.",
   "common_point_loss": "Weak: For ∫ x cos x dx, “u = cos x, du = −sin x dx,” which does not match, so the attempt stalls and another technique is tried. It skips step 1: x cos x is a product of unrelated factors, not a composite, so it calls for parts from the start.",
   "answer_move": "Full credit: ∫ x cos x dx. (1) A polynomial times a trig function: integration by parts, u = x, dv = cos x dx. (2) du = dx, v = sin x: x sin x − ∫ sin x dx = x sin x + cos x + C. (3) Check: d/dx gives sin x + x cos x − sin x = x cos x.",
-  "practice_bridge": "Every later integral, from separable equations (7.6) and improper integrals (6.13) to area, volume and arc length (8.4 to 8.13), starts with this classification."
+  "practice_bridge": "When a later integral needs an antiderivative, from separable equations (7.6) and improper integrals (6.13) to area, volume and arc length (8.4 to 8.13), start with this classification."
  }
 }

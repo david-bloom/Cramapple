@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The piecewise values of |x|/x are reversed. They also contradict the correctly stated one-sided limits in the next sentence.",
+          "evidence": "For x < 0, |x| = −x, so |x|/x = −1. For x > 0, |x| = x, so |x|/x = 1. Replace the two piecewise values; retain the stated one-sided limits and DNE conclusion. This agrees with the source worked example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Multiplied through by any factor” omits the sign condition needed when multiplying inequalities and can lead to invalid squeeze bounds.",
+          "evidence": "By standard inequality algebra, multiplying by a negative factor reverses both inequality signs; a factor that changes sign requires sign handling. A universally valid formulation is −|a(x)| ≤ a(x)sin(u(x)) ≤ |a(x)|, with the analogous cosine bound. Alternatively, restrict unchanged-order multiplication to nonnegative factors. This added claim is judged by standard mathematics, not by a supplied source statement."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
