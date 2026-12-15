@@ -1,0 +1,90 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 7,
+ "ex": [
+  {
+   "t": "7.1",
+   "unit": 7,
+   "title": "Defining Simple Harmonic Motion (SHM)",
+   "core": "- SHM is not just repeated motion.\n- It is the special case where displacement from equilibrium creates a restoring force back toward equilibrium.\n- The restoring-force magnitude is proportional to how far the object is displaced.",
+   "wsu": "- A system can repeat without being SHM.\n- To justify SHM, the force or torque must pull toward equilibrium and scale with displacement.\n- For a spring, this leads to ma_x = -k delta x.\n- For a small-angle pendulum, the restoring torque is proportional to angular displacement.",
+   "hp": "1. Name equilibrium.\n2. Assign displacement from that equilibrium.\n3. Explain the restoring interaction with the correct direction and proportionality.\n\nThe negative sign means acceleration points opposite displacement, not merely that the object is moving left.",
+   "am": "Start by marking equilibrium, then state that the restoring force points opposite displacement and grows with distance from equilibrium.",
+   "cpl": "Calling any back-and-forth periodic motion SHM without showing a proportional restoring force.",
+   "pb": "Back in practice, write two checks before using SHM equations: direction toward equilibrium and magnitude proportional to displacement.",
+   "qt": "The answer move: Mark equilibrium first, then state that the restoring force points opposite displacement and grows with distance from equilibrium.\nHow points are lost: Calling any back-and-forth periodic motion SHM without showing a proportional restoring force.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "757abd8b433ddebbbaf47319cb891e71"
+  },
+  {
+   "t": "7.2",
+   "unit": 7,
+   "title": "Frequency and Period of SHM",
+   "core": "- Period and frequency are reciprocals: T = 1/f.\n- The period depends on the system model.\n- Spring-object oscillator: T_s = 2 pi sqrt(m/k).\n- Small-angle pendulum: T_p = 2 pi sqrt(L/g).",
+   "wsu": "- Choose the formula from the physical oscillator, not from whatever variables appear in the prompt.\n- A heavier spring-object oscillator has a longer period; a stiffer spring has a shorter period.\n- A longer small-angle pendulum has a longer period.\n- Amplitude is not part of either ideal SHM period formula.",
+   "hp": "1. Identify one full cycle.\n2. Convert between T and f.\n3. Use proportional reasoning from the correct period equation.\n\nIf the question asks what happens when a variable changes, the formula should drive the comparison.",
+   "am": "Identify the oscillator type first; use T_s = 2 pi sqrt(m/k) for a spring-object system and T_p = 2 pi sqrt(L/g) for a small-angle pendulum.",
+   "cpl": "Putting amplitude into the period formula or treating frequency and period as directly proportional.",
+   "pb": "In practice, circle the oscillator type before substituting. Then compare variables inside the square root carefully.",
+   "qt": "The answer move: Identify the oscillator type first; use T_s = 2 pi sqrt(m/k) for a spring-object system and T_p = 2 pi sqrt(L/g) for a small-angle pendulum.\nHow points are lost: Putting amplitude into the period formula, or treating frequency and period as directly proportional.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "e1a6c417b86b6d91ae4b168e16c07d6b"
+  },
+  {
+   "t": "7.3",
+   "unit": 7,
+   "title": "Representing and Analyzing SHM",
+   "core": "- SHM graphs carry position, timing, and force information at once.\n- Position varies sinusoidally; amplitude is maximum displacement from equilibrium; period is the time for one full repeat.\n- Velocity and acceleration have predictable zeros and extrema during the cycle.",
+   "wsu": "- Read the graph as motion, not as decoration.\n- At maximum displacement, velocity is zero and acceleration has maximum magnitude toward equilibrium.\n- At equilibrium, displacement is zero, acceleration is zero for ideal SHM, and speed is maximum.\n- Changing amplitude changes maximum displacement and speed/energy, not the period.",
+   "hp": "1. Identify amplitude and period from the graph.\n2. Map maxima/minima/zeros to physical states.\n3. Explain signs from displacement relative to equilibrium.\n\nMany wrong answers treat taller waves as slower waves instead of reading the horizontal cycle spacing.",
+   "am": "Use the position graph as the anchor: amplitude is maximum displacement, one cycle gives period, and velocity is greatest as the oscillator passes equilibrium.",
+   "cpl": "Reading a large amplitude as a longer period even though changing amplitude does not change period for SHM.",
+   "pb": "Back in practice, measure period horizontally and amplitude vertically. Mixing those two readings is the fastest way to lose the graph point.",
+   "qt": "The answer move: Anchor on the position graph: amplitude is maximum displacement, one cycle gives the period, and velocity is greatest passing equilibrium.\nHow points are lost: Reading a large amplitude as a longer period, though changing amplitude does not change the period for SHM.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "59bce1b520bd22657f480da8531117e4"
+  },
+  {
+   "t": "7.4",
+   "unit": 7,
+   "title": "Energy of Simple Harmonic Oscillators",
+   "core": "- Energy in ideal SHM is conserved while changing form.\n- At turning points the oscillator has maximum potential energy and zero kinetic energy.\n- At equilibrium, kinetic energy is maximum and spring potential energy is minimum.",
+   "wsu": "- Avoid treating momentary rest as energy loss; when speed is zero at a turning point, the energy is stored as potential energy.\n- For a spring-object oscillator, total energy equals 1/2 k A^2.\n- Changing amplitude changes total energy even though it does not change period.",
+   "hp": "1. Apply total-energy conservation to compare positions in the cycle.\n2. Identify where K and U are maximum or minimum.\n3. Use E_total = 1/2 k A^2 for spring-object amplitude comparisons.",
+   "am": "Mark turning points and equilibrium first; at turning points K = 0 and U is maximum, while at equilibrium spring PE is minimum and K is maximum.",
+   "cpl": "Saying energy is lost at the turning point because the oscillator momentarily stops.",
+   "pb": "In practice, pair each position with the energy form: turning point means K is zero and U is largest; equilibrium means speed and K are largest.",
+   "qt": "The answer move: Mark turning points and equilibrium first. At turning points K = 0 and U is maximum; at equilibrium spring PE is minimum and K is maximum.\nHow points are lost: Saying energy is lost at the turning point because the oscillator momentarily stops.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "3ce47e824a3c5daa94565a0f237fd2c5"
+  }
+ ],
+ "w": [
+  {
+   "t": "7.1",
+   "q": "A cart attached to a spring is pulled to the right of equilibrium and released. What must be true about the spring force for the motion to be modeled as SHM?",
+   "weak": "The spring force has to make the cart move back and forth, so any changing force works.",
+   "strong": "- The spring force must be a restoring force: when the cart is to the right of equilibrium, the force is to the left.\n- Its magnitude is proportional to the displacement from equilibrium. That is the SHM condition.\n- The back-and-forth motion alone is not enough; the force relationship is what makes the motion simple harmonic."
+  },
+  {
+   "t": "7.2",
+   "q": "A mass on a spring oscillates with period T. The mass is replaced by a mass four times as large, using the same spring. What happens to the period?",
+   "weak": "The period becomes four times as large because the mass is four times as large.",
+   "strong": "1. For a spring-object oscillator, T_s = 2 pi sqrt(m/k).\n2. If m becomes 4m and k is unchanged, the square-root factor becomes sqrt(4m/k) = 2 sqrt(m/k).\n3. The period doubles, not quadruples.\n\nThe square root in the period formula is the scoring detail."
+  },
+  {
+   "t": "7.3",
+   "q": "Two position-time graphs for the same spring-object system have the same horizontal spacing between peaks, but one has twice the amplitude. Which graph has the larger period?",
+   "weak": "The larger-amplitude graph has the larger period because the object travels farther.",
+   "strong": "- The periods are the same because the horizontal spacing between identical points in the cycle is the same.\n- For ideal SHM of the same spring-object system, changing amplitude does not change the period.\n- The larger-amplitude motion has greater total energy and can have greater maximum speed, but the cycle time is unchanged."
+  },
+  {
+   "t": "7.4",
+   "q": "A spring-object oscillator has amplitude A. If the amplitude is doubled while the same spring is used, what happens to the total mechanical energy?",
+   "weak": "The energy doubles because the object moves twice as far from equilibrium.",
+   "strong": "1. For a spring-object oscillator, E_total = 1/2 k A^2.\n2. If amplitude becomes 2A, the total energy becomes 1/2 k (2A)^2 = 4(1/2 k A^2).\n3. The energy quadruples.\n\nThe squared amplitude is the key point."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

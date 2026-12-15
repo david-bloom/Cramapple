@@ -1,0 +1,384 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.1",
+   "unit": 3,
+   "title": "Translational Kinetic Energy",
+   "core": "- K = (1/2)mv^2 is a scalar that is always non-negative, because it depends on v^2; velocity direction can never make it negative.\n- Kinetic energy is frame-dependent: observers in different frames can measure different speeds for the same object and compute different values of K.\n- No single frame is the \"correct\" one.",
+   "wsu": "- Identify which speed to plug in: the object's speed relative to the frame the problem specifies.\n- K itself never carries a sign, since squaring the speed erases any direction information.",
+   "hp": "1. Compute K = (1/2)mv^2 with the correct speed for the specified reference frame.\n2. Reason that K cannot be negative.\n3. Reason that its value can differ between two valid reference frames for the same object.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then compute kinetic energy from mass and speed and recognize that it depends on reference frame before doing arithmetic or writing the final sentence.",
+   "cpl": "Using velocity direction to make kinetic energy negative",
+   "pb": "Back to practice: before computing K, confirm which frame the speed is measured in -- the same object can have very different kinetic energy values depending on who's watching.",
+   "qt": "The answer move: Compute kinetic energy from mass and speed, and recognize that it depends on the reference frame.\nHow points are lost: Using velocity direction to make kinetic energy negative.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "44111252a498b5855976453706ddb442"
+  },
+  {
+   "t": "3.2",
+   "unit": 3,
+   "title": "Work",
+   "core": "- Work for a constant force is W = F_parallel d = Fd cos(theta) -- never treated as a dot product or with calculus notation in this course.\n- For a force that changes with position, work equals the area under a graph of F_parallel versus displacement.\n- The constant-force formula no longer applies directly there.",
+   "wsu": "- The most common way to lose points is using the full force magnitude instead of the component parallel to the displacement.\n- Work only comes from the piece of the force that's doing something in the direction of motion.",
+   "hp": "1. Isolate F_parallel (via Fcos(theta) or direct identification).\n2. Multiply by displacement with the correct sign.\n3. For a variable force, read area under an F_parallel-vs-displacement graph instead of forcing a single-formula calculation.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then find signed work from the force component parallel to displacement or from area under an F-parallel versus displacement graph before doing arithmetic or writing the final sentence.",
+   "cpl": "Using total force magnitude when only the parallel component does work",
+   "pb": "Return to practice and, before multiplying force by distance, ask whether the force is fully aligned with the displacement -- if it's at an angle, isolate the parallel component first.",
+   "qt": "The answer move: Find signed work from the force component parallel to displacement, or from the area under an F-parallel versus displacement graph.\nHow points are lost: Using total force magnitude when only the parallel component does work.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "b816e2b7d65751235d09d6fe5e52cbc9"
+  },
+  {
+   "t": "3.3",
+   "unit": 3,
+   "title": "Potential Energy",
+   "core": "- U = 0 is an observer's choice, not a fixed physical reference: place it anywhere convenient (the ground, a table, a spring's natural length), consistently within one problem.\n- deltaU_g = mg deltay approximates the general inverse-square gravitational form; it is not an independent law.\n- With more than two objects, total potential energy sums every pair.",
+   "wsu": "- Two students can pick different reference heights and both be correct, as long as they only report changes in U or are explicit about their reference.\n- The physics never depends on where you set U = 0.",
+   "hp": "1. Compute a change in potential energy (spring: (1/2)k(deltax)^2; near-surface gravitational: mg deltay).\n2. State or use a reference point explicitly, rather than treating U = 0 as a universal, physically fixed location.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then choose a system and calculate gravitational or spring potential-energy changes from configuration before doing arithmetic or writing the final sentence.",
+   "cpl": "Treating the zero of potential energy as physically fixed instead of chosen for convenience",
+   "pb": "Head to practice and, on every potential-energy item, state your zero-reference point explicitly before computing -- it's a choice you make, not a fact you look up.",
+   "qt": "The answer move: Choose a system, then calculate gravitational or spring potential-energy changes from the configuration.\nHow points are lost: Treating the zero of potential energy as physically fixed instead of chosen for convenience.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "3f2b972f5d1e8df71f309fdcaf1f62a8"
+  },
+  {
+   "t": "3.4",
+   "unit": 3,
+   "title": "Conservation of Energy",
+   "core": "- A single object modeled as a point mass can only possess kinetic energy; potential energy is never a property of one isolated object.\n- Potential energy requires a system with an internal conservative interaction (object-and-Earth, object-and-spring).\n- Only then does the system have both K and U to track through conservation of mechanical energy.",
+   "wsu": "- On a released FRQ, the single most common error was defaulting to a 50/50 split between kinetic and gravitational potential energy at an intermediate point, regardless of the actual height ratio.\n- This happened despite most students correctly understanding total-energy conservation itself.",
+   "hp": "1. Write energy conservation as initial energy equals final energy plus any transfer or dissipation term, for a correctly chosen system.\n2. Compute the actual K/U split at an intermediate point from the real height ratio given, not an even split.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then write an initial-energy equals final-energy plus transfer or dissipation equation for the chosen system before doing arithmetic or writing the final sentence.",
+   "cpl": "Putting potential energy on a single object instead of on an interacting system",
+   "pb": "Back to practice: on every energy-conservation item, compute the actual potential energy at the point in question from its real height first -- never assume kinetic and potential energy split evenly.",
+   "qt": "The answer move: For the chosen system, write initial energy equals final energy plus transfer or dissipation.\nHow points are lost: Putting potential energy on a single object instead of on an interacting system.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "2b7e3ad91124862e3a645ca02b8feb21"
+  },
+  {
+   "t": "3.5",
+   "unit": 3,
+   "title": "Power",
+   "core": "- Average power is P_avg = deltaE/deltat = W/deltat.\n- Instantaneous power for a constant force is P = F_parallel v = Fv cos(theta), a derived equation obtained from the rate of work, not an independent formula.\n- This algebra-based course gives no treatment of instantaneous power when force or velocity changes with time; no derivative notation is used.",
+   "wsu": "- Track the time interval correctly: a large amount of work over a long time can be less power than a smaller amount of work done quickly.\n- The point is the rate at which energy is transferred, not the energy transferred.",
+   "hp": "1. Average power: divide energy transferred (or work done) by the actual elapsed time.\n2. Instantaneous power: identify the force component parallel to velocity.\n3. Do not report work or force alone as if it were power.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then relate average power to energy transfer per time and instantaneous power to the parallel force component times speed before doing arithmetic or writing the final sentence.",
+   "cpl": "Confusing a large amount of work with large power without considering time",
+   "pb": "Return to practice and, whenever a problem gives you a force and asks for power, multiply by the relevant speed before reporting an answer -- force alone is never power.",
+   "qt": "The answer move: Relate average power to energy transfer per time, and instantaneous power to the parallel force component times speed.\nHow points are lost: Confusing a large amount of work with large power without considering time.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "52c4ee1ee0a895e3608ede0b9b5ac8fc"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.1",
+   "q": "A 2 kg ball moves at 6 m/s relative to the ground. Find its kinetic energy in the ground frame, and in the frame of an observer running alongside it at 4 m/s in the same direction.",
+   "weak": "The kinetic energy is (1/2)(2)(6)^2 = 36 J in the ground frame, and it's still 36 J for the moving observer too, since it's the same ball and the same speed.",
+   "strong": "1. Ground frame: K = (1/2)(2 kg)(6 m/s)^2 = 36 J.\n2. Observer running at 4 m/s in the same direction: the ball's speed is only 6 - 4 = 2 m/s, so K = (1/2)(2 kg)(2 m/s)^2 = 4 J.\n3. The values differ because kinetic energy depends on speed relative to the observer's frame, not on some single absolute speed."
+  },
+  {
+   "t": "3.2",
+   "q": "A worker pulls a box across the floor with a 50 N force directed 37 degrees above the horizontal (cos 37 degrees is approximately 0.8), moving the box 10 m horizontally. Find the work done by the worker's force.",
+   "weak": "Work is force times distance, so 50 N times 10 m equals 500 J.",
+   "strong": "- Only the horizontal component of the 50 N force does work on the box, since displacement is horizontal.\n- W = Fd cos(theta) = (50 N)(10 m)(0.8) = 400 J.\n- It is not 500 J, because the full 50 N isn't aligned with the direction of motion; part of it points upward and does no work on the horizontal displacement."
+  },
+  {
+   "t": "3.3",
+   "q": "A spring with spring constant k = 200 N/m is compressed 0.3 m from its natural length. Find the elastic potential energy stored, and state where you're setting the zero of potential energy.",
+   "weak": "The stored energy is 200 times 0.3, so 60 J, measured from the ground since that's where potential energy is normally zero.",
+   "strong": "1. U_s = (1/2)k(deltax)^2 = (1/2)(200 N/m)(0.3 m)^2 = (1/2)(200)(0.09) = 9 J.\n2. The zero of elastic potential energy is set at the spring's natural (uncompressed) length here -- a choice, not a universal rule.\n3. So U_s = 9 J is the energy relative to that chosen reference, not relative to the ground."
+  },
+  {
+   "t": "3.4",
+   "q": "A 2 kg block starts from rest at the top of a frictionless ramp, 5 m above the ground. Find its kinetic and potential energy when it has descended to a height of 2 m above the ground (use g = 10 m/s^2).",
+   "weak": "Since the block is partway down, kinetic and potential energy just split evenly: 50 J of kinetic energy and 50 J of potential energy.",
+   "strong": "1. Total mechanical energy at the top: E = mgh = (2 kg)(10 m/s^2)(5 m) = 100 J, all potential, since the block starts at rest.\n2. At height 2 m, U = mgh = (2)(10)(2) = 40 J, so by conservation K = 100 - 40 = 60 J.\n3. The split is 60/40, not 50/50 -- it depends on the actual height ratio (the block has descended 3 of the original 5 m)."
+  },
+  {
+   "t": "3.5",
+   "q": "A motor lifts a 50 kg crate straight up at a constant velocity of 2 m/s. Find the instantaneous power delivered by the lifting force (use g = 10 m/s^2).",
+   "weak": "The power is just the weight of the crate, 500 N, since that's the force doing the lifting.",
+   "strong": "1. Constant velocity means net force is zero, so the lifting force equals the weight: F = mg = (50 kg)(10 m/s^2) = 500 N, parallel to the velocity (theta = 0).\n2. P = Fv cos(theta) = (500 N)(2 m/s)(1) = 1000 W.\n3. The force alone (500 N) is not power; it must be multiplied by the speed at which it acts."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Kinetic energy is a scalar and depends on the observer's frame",
+   "body": "Translational kinetic energy is a scalar, and observers in different frames of reference may measure different values for the same object.",
+   "items": [],
+   "codes": [
+    "3.1"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Translational kinetic energy",
+   "body": "K=\\tfrac{1}{2}mv^{2}",
+   "items": [],
+   "codes": [
+    "3.1",
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "list_sequence",
+   "title": "CED examples of nonconservative forces",
+   "body": "The CED names two examples of nonconservative forces.",
+   "items": [
+    {
+     "label": "Friction",
+     "meaning": "nonconservative force"
+    },
+    {
+     "label": "Air resistance",
+     "meaning": "nonconservative force"
+    }
+   ],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Conservative force",
+   "body": "A conservative force does work that is path-independent, depends only on the initial and final configurations of the system, and is zero if the system returns to its initial configuration.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Energy dissipated by friction",
+   "body": "E_{\\text{dissipated}} = F_f\\, \\ell_{\\text{path}}",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Nonconservative force",
+   "body": "A nonconservative force does work that is path-dependent, and no potential energy is associated with it.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Sign of work: positive when done on the system",
+   "body": "Work done on a system is positive when it transfers energy into the system and negative when it transfers energy out of the system.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work done by a constant force",
+   "body": "W=F_{\\parallel}d=Fd\\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Work from a force-displacement graph",
+   "body": "Work equals the area under the curve of a graph of F (parallel component) as a function of displacement.",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work is a signed scalar; only the parallel component changes energy",
+   "body": "W = F_{\\parallel}\\, d = F d \\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4",
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work-energy theorem",
+   "body": "\\Delta K=\\sum_i W_i",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Change in gravitational PE near a planet's surface",
+   "body": "\\Delta U_g=mg\\,\\Delta y",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Elastic potential energy of an ideal spring",
+   "body": "U_s=\\tfrac{1}{2}k\\,(\\Delta x)^{2}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "General gravitational potential energy of two spherical masses",
+   "body": "U_g=-\\frac{G m_1 m_2}{r}",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Potential energy of a system",
+   "body": "A system composed of two or more objects has potential energy if the objects within that system only interact with each other through conservative forces. Potential energy is a scalar quantity associated with the position of objects within a system.",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Total potential energy of a multi-object system",
+   "body": "The total potential energy of a system with more than two objects is the sum of the potential energy of each pair of objects.",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Zero of potential energy is the observer's choice",
+   "body": "The definition of zero potential energy for a given system is a decision made by the observer to simplify or otherwise assist in analysis.",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Conservation of energy and system choice",
+   "body": "If the work done on the selected system is zero and there are no nonconservative interactions within it, mechanical energy is constant; if the work is nonzero, energy is transferred between the system and its environment, and the change in total energy equals the energy transferred in or out.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Energy changes within a system must balance",
+   "body": "Any change to one type of energy in a system must be balanced by an equivalent change in other types within the system or by a transfer between the system and its surroundings.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Mechanical energy",
+   "body": "E_{\\text{mech}}=K+U",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Nonconservative forces dissipate mechanical energy",
+   "body": "Nonconservative forces can dissipate mechanical energy as thermal energy or sound, though energy is conserved in all interactions.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Which energies a system can have",
+   "body": "A system of a single object can have only kinetic energy, while a system whose objects interact via conservative forces or that can change shape reversibly may have both kinetic and potential energies.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Average power from energy",
+   "body": "P_{\\text{avg}}=\\frac{\\Delta E}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Average power from work",
+   "body": "P_{\\text{avg}}=\\frac{W}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Instantaneous power of a constant force",
+   "body": "P=F_{\\parallel}v=Fv\\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": []
+}

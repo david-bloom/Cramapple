@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 43 published AP Physics 1 topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-physics-1-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 55 published AP Statistics topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
 - 2026-12-14: Cheat Sheet v3 tools generalized to any subject; all 81 published AP Calculus AB topics drafted and two-family checked (drafts only, nothing written to Development or Production). Units 6-8 sources are placeholders. Summary: `scripts/content-seed/cheat-sheet-calc-ab-v3-2026-12-14/SUMMARY.md`.
@@ -385,6 +386,38 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Physics 1 drafted (drafts only; no approval needed)
+
+David asked for Physics 1 after Statistics, with read-only SQL already approved.
+
+Production was read only, using per-unit SELECTs on `pcntajvbdfqhbeewmdry` through the Supabase connector. The parent recomputed every md5 and all match Production:
+- all 43 explainers;
+- all 43 worked examples;
+- the Units 1-3 Reference aggregates (31, 43 and 25 entries).
+
+The `ap_physics_1` subject note and an AGENT_BRIEF Physics 1 section add:
+- algebra-based physics with g = 10 m/s²;
+- the CED boundary statements;
+- labelling conventions;
+- no exam statistics.
+
+Eight subagents drafted one unit each. Both checker models caught all 32 plants. A parent gpt-6.1-sol pass over the final text found 2 more defects, in 4.4 and 5.4, and one suggestion was applied in 6.5. All three were fixed and rechecked clean by both models.
+
+Placeholders: 0. Words went from 9,201 to 10,189 (+11%), mostly conditions the published fields drop. Gateway spend was about $9.2, or $0.21 a topic.
+
+A shared-scratchpad collision made one agent run another's build script once. The Unit 6 agent reapplied its fixes and rechecked them. Agents now use private scratch subfolders.
+
+Source defects:
+- 2.8 and its Reference entry measure the spring from "equilibrium" instead of its relaxed length.
+- 6.5 makes the kinetic-energy split conditional on rolling without slipping.
+- 8.4's `cpl` contradicts its `hp`.
+- 3.3 confuses a change in potential energy with a value.
+- 4.1 is missing "at the same speed".
+- Several fields contain exam claims.
+- The 1.5 hook appears in three duplicate rows.
+
+Nothing was applied, rendered or human-read. Decisions for David are in the summary.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Statistics drafted (drafts only; no approval needed)
 

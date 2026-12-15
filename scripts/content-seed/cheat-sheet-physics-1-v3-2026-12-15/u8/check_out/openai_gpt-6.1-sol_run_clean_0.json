@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The contrast incorrectly confines 8.3 to fluids at rest and implies that force-based reasoning does not apply to flowing fluids. Newton's laws apply to moving fluids too; conservation-law methods complement rather than replace them.",
+          "evidence": "The draft says, “8.4 moves from fluids at rest to fluids in motion, where conservation of mass flow and of energy, not a force balance, relate speed, pressure and height.” Source 8.3 explicitly includes accelerating objects, and the CED states that Newton's laws describe the motion of particles within a fluid. As standard physics beyond the supplied topic sources, pressure differences also produce forces that accelerate flowing fluid. Replace with: “8.4 uses conservation of mass and energy to relate fluid speed, pressure and height in ideal-fluid flow.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (3) uses the distance descended as the height above the chosen zero of potential energy, reversing the kinetic/potential energy split.",
+          "evidence": "The source question asks for energies at 2 m above the ground, with U_g = 0 at ground level. Thus U_g = (2)(10)(2) = 40 J and K = 100 − 40 = 60 J. The draft instead substitutes 3 m and reports U_g = 60 J and K = 40 J. The correct K/U split is 60/40."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The instantaneous-power equation incorrectly uses sin θ instead of cos θ.",
+          "evidence": "For θ between force and velocity, F∥ = F cos θ, so P = F∥v = Fv cos θ, as stated in the source and CED excerpt. The draft's Fv sin θ would incorrectly give zero power for the parallel lifting force in its worked example, where θ = 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

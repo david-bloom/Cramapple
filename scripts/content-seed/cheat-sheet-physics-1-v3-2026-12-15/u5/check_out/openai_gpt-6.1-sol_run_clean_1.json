@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The torque expressions Fd₁ and Fd₂ require perpendicular lever arms, not merely distances from the pivot. No horizontal-bar or perpendicular-force condition is stated.",
+          "evidence": "The source specifies vertical forces but does not specify a horizontal bar. Standard physics gives torque magnitude rF sinθ. Define d₁ and d₂ as perpendicular distances to the forces' lines of action, or explicitly state that the bar is horizontal."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt, Documented misconceptions",
+          "issue": "The explanation about a horizontal hinge force being unable to balance torque about the hinge is misleading: no component of a force applied at the hinge produces torque about that hinge.",
+          "evidence": "The excerpt says, “Common failure: drawing the hinge force as a horizontal vector, which cannot balance torque about the hinge.” The hinge force's vertical component can be necessary for force balance, but it also has zero lever arm about the hinge. This is a source-explanation issue, not a draft defect."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Multiplying net torque by Δt gives angular impulse only when the net torque is constant, or when the torque used is the average net torque over that interval.",
+          "evidence": "This cross-topic addition is judged by standard physics. As written, it incorrectly generalizes ΔL = τ_net Δt to changing torque. Revise to: “6.3 multiplies a constant net torque—or the average net torque—by Δt to get the change in angular momentum (angular impulse).”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

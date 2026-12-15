@@ -1,0 +1,130 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 5,
+ "ex": [
+  {
+   "t": "5.1",
+   "unit": 5,
+   "title": "Rotational Kinematics",
+   "core": "- Rotational kinematics uses angular versions of familiar motion quantities.\n- Angular displacement, angular velocity, and angular acceleration follow the same constant-acceleration structure as linear kinematics once an axis and sign convention are chosen.",
+   "wsu": "- Treat rotation as motion about a specified axis.\n- A rigid object can be modeled as extended for one rotational question even if it was treated as a point object in a different motion context.\n- AP Physics 1 limits direction descriptions to clockwise and counterclockwise with respect to the chosen axis.",
+   "hp": "1. Choose CW or CCW positive.\n2. Keep radians in angular equations.\n3. Use omega = omega0 + alpha t or theta = theta0 + omega0 t + 1/2 alpha t^2 with signs that match the convention.",
+   "am": "Choose the axis and positive rotational direction first; then use theta, omega, and alpha the same way you use x, v, and a in linear kinematics.",
+   "cpl": "Mixing clockwise and counterclockwise signs after writing the angular kinematics equation.",
+   "pb": "Back in practice, write +CW or +CCW next to the axis before substituting any angular quantity.",
+   "qt": "The answer move: Choose the axis and positive rotational direction first, then use theta, omega and alpha the way you use x, v and a in linear kinematics.\nHow points are lost: Mixing clockwise and counterclockwise signs after writing the angular kinematics equation.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "349613d141a210791bb66b4b4250fba6"
+  },
+  {
+   "t": "5.2",
+   "unit": 5,
+   "title": "Connecting Linear and Rotational Motion",
+   "core": "- Rigid objects share angular motion, not identical linear motion at every point.\n- A point twice as far from the axis travels twice the arc length for the same angle.\n- It has twice the tangential speed for the same omega.",
+   "wsu": "- Identify which point on the object is being described.\n- Angular velocity and angular acceleration are common to all points in a rigid system.\n- s, v, and tangential acceleration depend on that point distance r from the axis.",
+   "hp": "1. Select the correct radius.\n2. Use s = r theta, v = r omega, and a_T = r alpha.\n3. Avoid claims about total acceleration when only tangential acceleration is represented by r alpha.",
+   "am": "Identify the point and its distance from the axis before using v = r omega or a_T = r alpha.",
+   "cpl": "Using the same linear speed for every point on a rotating rigid object because they share the same angular speed.",
+   "pb": "In practice, label omega as shared and v as point-specific. Then plug in each point radius separately.",
+   "qt": "The answer move: Identify the point and its distance from the axis before using v = r omega or a_T = r alpha.\nHow points are lost: Using the same linear speed for every point on a rotating rigid object because they share the same angular speed.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "d337994c6aa048a9deb9a960ec0e0df4"
+  },
+  {
+   "t": "5.3",
+   "unit": 5,
+   "title": "Torque",
+   "core": "- Torque depends on force, where the force is applied, and how much of the force is perpendicular to the radius from the axis.\n- A force through the axis creates no torque because its lever arm is zero.",
+   "wsu": "- Draw rotational force diagrams with both force vectors and application points.\n- AP Physics 1 expects torque magnitude and CW/CCW tendency.\n- Torque direction as a vector is beyond this course scope.",
+   "hp": "1. Choose the axis.\n2. Draw the line of action.\n3. Find the perpendicular lever arm or F_perp.\n4. Assign CW/CCW signs for a net-torque equation.",
+   "am": "Draw the line of action of the force, find the perpendicular lever arm from the axis, then compute tau magnitude and assign CW or CCW tendency.",
+   "cpl": "Multiplying force by the full distance to the axis when the force is not perpendicular.",
+   "pb": "Back in practice, draw the force line of action through the object. The lever arm is the perpendicular distance from the axis to that line, not always the object length.",
+   "qt": "The answer move: Draw the force's line of action, find the perpendicular lever arm from the axis, compute tau magnitude, then assign CW or CCW tendency.\nHow points are lost: Multiplying force by the full distance to the axis when the force is not perpendicular.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "f27ee2dddc3f8c8231e7ff997bfd67b3"
+  },
+  {
+   "t": "5.4",
+   "unit": 5,
+   "title": "Rotational Inertia",
+   "core": "- Rotational inertia depends on both mass and distance from the rotation axis.\n- For point masses, each contribution is m r^2, so moving mass farther from the axis can change I strongly.",
+   "wsu": "- Locate the axis before calculating.\n- AP Physics 1 asks quantitative rotational inertia for systems of five or fewer point objects in a plane.\n- Extended rigid-body formulas are supplied if needed, but qualitative mass-distribution reasoning is still expected.",
+   "hp": "1. Measure each radius from the actual axis.\n2. Square that radius.\n3. Sum m_i r_i^2.\n4. Use parallel-axis reasoning only when the provided or known center-of-mass inertia is being shifted.",
+   "am": "Locate the axis first, then compute each point mass contribution with its own radius before adding them.",
+   "cpl": "Using total mass times one average radius squared without checking each object distance from the axis.",
+   "pb": "In practice, make a mini table with one row per mass: m, r, and m r^2. Then add the last column.",
+   "qt": "The answer move: Locate the axis first, then compute each point mass's contribution using its own radius before adding them.\nHow points are lost: Using total mass times one average radius squared without checking each object's distance from the axis.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "0e21d41e0558b8c728bcfb47177355c8"
+  },
+  {
+   "t": "5.5",
+   "unit": 5,
+   "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "core": "- Rotational equilibrium is about torque balance, not force balance alone.\n- If net torque is zero, angular velocity is constant; if the object was not rotating, it stays not rotating.",
+   "wsu": "- Separate translational equilibrium from rotational equilibrium.\n- Net force zero controls center-of-mass acceleration.\n- Net torque zero controls angular acceleration.\n- A system can satisfy one condition without the other, depending on the forces and where they act.",
+   "hp": "1. Choose an axis.\n2. Sum torques with CW/CCW signs.\n3. Set sum tau = 0 for rotational equilibrium.\n4. Separately write sum F = 0 only if translational equilibrium is required.",
+   "am": "Write one torque-balance equation about a chosen axis; use signs for CW and CCW tendencies and do not assume force balance alone is enough.",
+   "cpl": "Saying an object is in rotational equilibrium just because the net force is zero.",
+   "pb": "Back in practice, write force balance and torque balance on separate lines. Do not let one equation silently stand in for the other.",
+   "qt": "The answer move: Write one torque-balance equation about a chosen axis, using signs for CW and CCW tendencies; force balance alone is not enough.\nHow points are lost: Calling an object rotationally balanced just because the net force is zero.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "09dbf3cea4248098d49f5a8dd72ec1f1"
+  },
+  {
+   "t": "5.6",
+   "unit": 5,
+   "title": "Newton's Second Law in Rotational Form",
+   "core": "- Net torque causes angular acceleration according to alpha = tau_net/I_sys.\n- A larger net torque increases angular acceleration.\n- A larger rotational inertia reduces it for the same torque.",
+   "wsu": "- Know when rotational analysis is independent from linear analysis.\n- A rigid body can require a free-body diagram for translation and a torque equation about an axis for rotation.\n- The same force may appear in both equations but with different roles.",
+   "hp": "1. Calculate net torque with signs.\n2. Use the rotational inertia about the same axis.\n3. Solve alpha = tau_net/I_sys.\n4. If linear acceleration is involved, connect it only through valid constraints such as a_T = r alpha.",
+   "am": "After drawing forces, write tau_net about the rotation axis, then divide by I_sys to get alpha.",
+   "cpl": "Using net force divided by mass for a rotating object when the question asks for angular acceleration.",
+   "pb": "In practice, check the requested acceleration type. Linear acceleration points to net force over mass; angular acceleration points to net torque over rotational inertia.",
+   "qt": "The answer move: After drawing forces, write tau_net about the rotation axis, then divide by I_sys to get alpha.\nHow points are lost: Using net force divided by mass for a rotating object when the question asks for angular acceleration.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "e4df005557229d3a7ccb1324c4bb4d19"
+  }
+ ],
+ "w": [
+  {
+   "t": "5.1",
+   "q": "A wheel starts from rest and rotates counterclockwise with constant angular acceleration. If counterclockwise is positive, what sign should omega have after it speeds up?",
+   "weak": "Omega should be negative because the wheel is rotating and rotation is usually negative.",
+   "strong": "- Omega should be positive because the chosen convention says counterclockwise is positive.\n- The sign comes from the stated axis and direction convention, not from a universal rule.\n- If clockwise had been chosen positive, the same motion would have negative omega."
+  },
+  {
+   "t": "5.2",
+   "q": "Two marks on a rotating disk are at radii R and 2R. The disk has angular speed omega. How do their tangential speeds compare?",
+   "weak": "They have the same speed because they are on the same rigid disk.",
+   "strong": "- They have the same angular speed, but not the same tangential speed.\n- Using v = r omega, the mark at 2R has speed 2R omega, twice the speed R omega of the inner mark.\n- Shared omega does not mean shared v."
+  },
+  {
+   "t": "5.3",
+   "q": "A force of magnitude F is applied at distance r from a hinge, but the force points directly along the rod toward the hinge. What torque does it exert about the hinge?",
+   "weak": "The torque is rF because the force is applied a distance r from the hinge.",
+   "strong": "- The torque is zero.\n- The force line of action passes through the hinge, so the perpendicular lever arm is zero.\n- Equivalently, the perpendicular component of the force relative to the radius is zero, so tau = rF_perp = 0."
+  },
+  {
+   "t": "5.4",
+   "q": "Two equal masses m are attached to a light rod. One is distance R from the axis and the other is distance 2R from the axis. What is the total rotational inertia?",
+   "weak": "The total is 2mR^2 because there are two masses and the radius is R.",
+   "strong": "1. The total is mR^2 + m(2R)^2 = 5mR^2.\n2. Each mass uses its own distance from the axis, and the distance is squared.\n3. The farther mass contributes four times as much as the mass at R."
+  },
+  {
+   "t": "5.5",
+   "q": "A rigid bar has two equal and opposite vertical forces applied at different distances from the pivot. The net force is zero. Must the bar be in rotational equilibrium?",
+   "weak": "Yes, because equal and opposite forces mean the forces balance.",
+   "strong": "- Not necessarily.\n- The net force can be zero while the net torque is not zero if the forces have different lever arms or create torques in the same rotational sense.\n- Rotational equilibrium requires sum tau = 0 about the axis, not just sum F = 0."
+  },
+  {
+   "t": "5.6",
+   "q": "A net clockwise torque of magnitude tau acts on a wheel with rotational inertia I. If clockwise is positive, what is alpha?",
+   "weak": "Alpha is tau divided by mass because torque is a force-like quantity.",
+   "strong": "- The angular acceleration is alpha = tau_net/I.\n- With clockwise chosen positive, alpha = +tau/I.\n- Mass alone is not the rotational resistance; the relevant quantity is rotational inertia about the axis."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The procedure is overgeneralized beyond distance and displacement. Adding leg lengths does not calculate every scalar, and final minus initial does not calculate every vector.",
+          "evidence": "Step 2 includes speed, velocity, and acceleration, but step 3 says, “Add leg lengths for a scalar; give a vector as a signed value, final minus initial.” Restrict this instruction to distance and displacement. Average speed requires total distance divided by elapsed time; average velocity and acceleration require their respective changes divided by elapsed time. These distinctions are standard physics and agree with Sources 1.1 and 1.2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, first bullet; KNOW mechanism, average row",
+          "issue": "The endpoint-only rule and change-over-time prescription must be restricted to average velocity and average acceleration, rather than averages generally.",
+          "evidence": "Source 1.2 specifically identifies averages of velocity and acceleration. Average speed, for example, depends on the distance traveled between the endpoints, not just the initial and final states. The draft instead says “An average uses only the initial and final states” and labels the table row simply “Average over an interval.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, second bullet; KNOW mechanism, instantaneous-value row; SCORE steps, step 3; SCORE full credit, part 3",
+          "issue": "A finite, very small interval generally gives an approximation to an instantaneous value, not an exact equality.",
+          "evidence": "The reference entry says an average over a very small interval is “very close to” the instantaneous value; the source and CED define the instantaneous value through the shrinking-interval limit. Replace claims of equality with approximation language, or describe the interval shrinking toward the instant without derivative notation."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, midpoint row; SCORE full credit, part 3",
+          "issue": "The table incorrectly guarantees midpoint equality without a condition, while the worked answer incorrectly makes constant velocity a necessary condition.",
+          "evidence": "The table says the instantaneous value “Equals the average when the instant is the interval's midpoint,” which is not generally true. Conversely, “only if the car moves at constant velocity throughout” is too restrictive. Standard physics gives another sufficient condition: under constant acceleration, midpoint velocity equals average velocity. For the worked example, velocity increasing uniformly from 3 m/s at t = 1 s to 7 m/s at t = 5 s gives the stated 20 m displacement and v(3 s) = 5 m/s despite nonconstant velocity. Say the supplied endpoints do not determine the instantaneous velocity; constant velocity would guarantee equality but is not necessary."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The average-velocity and average-acceleration ratios are represented by graph slopes, not graph areas.",
+          "evidence": "The link says Topic 1.3 reads “these same ratios” as both slopes and areas. Source 1.3 and the CED instead identify area under velocity versus time as displacement, and area under acceleration versus time as change in velocity. Distinguish slope relationships from area relationships."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, time-omitted equation",
+          "issue": "The velocity–displacement equation is missing a factor of 2.",
+          "evidence": "Replace v² = v₀² + a(x − x₀) with v² = v₀² + 2a(x − x₀). Both Source 1.3 and the CED give the latter equation. The draft's full-credit check also correctly uses 2a(x − x₀), contradicting its table."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

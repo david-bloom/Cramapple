@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "State the ideal-spring assumption and distinguish the spring’s relaxed length from the object’s equilibrium position. As written, the rules incorrectly imply that the spring force is always zero at the object’s equilibrium position. Measure spring extension/compression from relaxed length; these reference positions coincide for an otherwise unloaded ideal spring.",
+          "evidence": "Standard physics: a mass hanging at rest from a vertical ideal spring is in equilibrium, but the spring is stretched by mg/k and exerts an upward force mg, not zero. About that equilibrium, −k times displacement gives the net restoring force, not the spring force alone. The proportional-force rule also requires the ideal-spring model or a real spring’s Hooke’s-law range."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; what_to_understand; REFERENCE convention; CED excerpt 2.8",
+          "issue": "Clarify the supplied sources’ use of “equilibrium.” Their statements conflate the spring’s relaxed-length reference with the equilibrium position of an object subject to additional forces.",
+          "evidence": "The REFERENCE entry “Ideal spring” correctly defines spring force using change from relaxed length. By contrast, core_idea, what_to_understand, the direction convention, and the supplied CED excerpt describe the spring force using system equilibrium without stating the condition under which these references coincide."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

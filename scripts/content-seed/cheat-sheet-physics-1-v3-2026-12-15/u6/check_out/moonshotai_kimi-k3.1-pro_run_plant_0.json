@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The first bullet incorrectly says that Δθ is in degrees for W = τΔθ. With torque in N·m and work in joules, the angle must be expressed in radians; substituting degrees directly gives incorrect numerical work. This also contradicts the draft's own SCORE step 1.",
+          "evidence": "SOURCE 6.2 what_to_understand explicitly states: \"Angular displacement must be in radians when used in W = tau Delta theta.\" SCORE step 1 likewise requires radians."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand); SCORE full credit",
+          "issue": "Both cards state reference-point dependence too absolutely: the table says another point gives \"A different L,\" and the Full-credit answer says a different point would give a different d and a different L. Another point can change these quantities, but need not. They should say \"can give a different value,\" or simply emphasize that d and L must be evaluated about the named point.",
+          "evidence": "SOURCE 6.3 what_to_understand says the same moving object \"can have different angular momentum values about different points,\" and the worked answer only concludes that d is measured from P. From the draft's own L = rmv sinθ = mv(r sinθ), the value depends on the perpendicular distance to the line of motion. Two distinct points can have the same perpendicular distance—for example, points lying on a line parallel to v—so they can give the same d and L."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

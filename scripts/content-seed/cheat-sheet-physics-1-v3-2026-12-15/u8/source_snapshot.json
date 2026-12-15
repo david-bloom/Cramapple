@@ -1,0 +1,90 @@
+{
+ "subject": "ap_physics_1",
+ "unit": 8,
+ "ex": [
+  {
+   "t": "8.1",
+   "unit": 8,
+   "title": "Internal Structure and Density",
+   "core": "- Density links matter to volume.\n- The fluid model starts by deciding what shape and compressibility assumptions are allowed.\n- In AP Physics 1, an ideal fluid must be treated as both incompressible and nonviscous.",
+   "wsu": "- Distinguish a material property from an object size.\n- Density is mass divided by volume, so two samples of the same uniform material can have different masses and volumes but the same density.\n- Ideal-fluid assumptions let later pressure and flow equations ignore volume compression and viscous energy losses.",
+   "hp": "1. Write rho = m/V with correct units.\n2. Recognize that liquids and gases have no fixed shape.\n3. Explicitly name both ideal-fluid assumptions before using equations that depend on them.",
+   "am": "State rho = m/V with units, then decide whether the situation allows the ideal-fluid model: incompressible and no viscosity.",
+   "cpl": "Treating ideal fluid as only incompressible and forgetting the no-viscosity assumption.",
+   "pb": "Back in practice, write density as a ratio before comparing samples. Then list both ideal-fluid assumptions before using fluid-flow equations.",
+   "qt": "The answer move: State rho = m/V with units, then decide whether the situation allows the ideal-fluid model: incompressible and no viscosity.\nHow points are lost: Treating ideal fluid as only incompressible and forgetting the no-viscosity assumption.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "1f332f6d979703803c87d48a7cae009b"
+  },
+  {
+   "t": "8.2",
+   "unit": 8,
+   "title": "Pressure",
+   "core": "- Pressure is force spread over area, using only the force component perpendicular to the surface.\n- In a fluid at rest, pressure at a point depends on reference pressure plus rho gh below that reference level.\n- Gauge pressure reports only the rho gh part.",
+   "wsu": "- Treat pressure as a scalar even though it creates forces on surfaces.\n- Larger depth or larger fluid density increases hydrostatic pressure.\n- An incompressible fluid has constant volume and density even when pressure changes, so pressure change does not automatically mean density change.",
+   "hp": "1. Select F_perp.\n2. Use area in the denominator.\n3. Identify whether absolute or gauge pressure is requested.\n4. Measure depth vertically from the chosen reference level.",
+   "am": "Draw the surface area receiving the force, use the perpendicular component, and choose P = P0 + rho gh or P_gauge = rho gh based on what the prompt asks.",
+   "cpl": "Using total force direction or object volume instead of perpendicular force over contact area.",
+   "pb": "In practice, label whether you are using absolute pressure or gauge pressure before multiplying by area.",
+   "qt": "The answer move: Draw the surface area receiving the force and use the perpendicular component. Choose P = P0 + rho gh or P_gauge = rho gh as the prompt asks.\nHow points are lost: Using total force direction or object volume instead of perpendicular force over contact area.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "b5711cb4b686ed78b2eeb2ea98bc1af8"
+  },
+  {
+   "t": "8.3",
+   "unit": 8,
+   "title": "Fluids and Newton's Laws",
+   "core": "- Fluids exert forces that fit Newton's laws.\n- The buoyant force is an upward net force from pressure differences in the fluid.\n- Its magnitude equals the weight of the displaced fluid: F_b = rho_fluid V_displaced g.",
+   "wsu": "- Avoid treating buoyancy as a property of the object alone.\n- The surrounding fluid density and displaced fluid volume determine the buoyant force.\n- The object weight still depends on the object mass, so floating, sinking, and accelerating depend on the net force comparison.",
+   "hp": "1. Draw a force diagram.\n2. Identify the displaced volume.\n3. Use the fluid density in F_b.\n4. Apply Newton's second law to the chosen object or system.\n\nEquilibrium means net force is zero; acceleration means the force difference is not zero.",
+   "am": "Start with a force diagram: weight downward, buoyant force upward, and any applied or contact forces; then write net force from those forces.",
+   "cpl": "Using the object mass in the buoyant-force expression instead of the displaced fluid density and displaced volume.",
+   "pb": "Back in practice, write rho_fluid and V_displaced in the buoyant-force line. That keeps buoyancy separate from the object weight line.",
+   "qt": "The answer move: Start with a force diagram: weight downward, buoyant force upward, and any applied or contact forces; then write net force from them.\nHow points are lost: Using the object's mass in the buoyant-force expression instead of the displaced fluid's density and displaced volume.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "89a08424fcf28f33e002a87d81691cfe"
+  },
+  {
+   "t": "8.4",
+   "unit": 8,
+   "title": "Fluids and Conservation Laws",
+   "core": "- For ideal incompressible flow in a filled tube, continuity says volume flow rate is conserved, so A1 v1 = A2 v2.\n- Bernoulli applies conservation of mechanical energy along the flow using pressure, gravitational potential energy per volume, and kinetic energy per volume.",
+   "wsu": "- Choose which conservation law answers the question.\n- Continuity links area and speed; Bernoulli links pressure, height, and speed.\n- Torricelli's result follows from energy conservation for fluid exiting from a height difference.\n- The CED boundary assumes ideal fluids and completely filled pipes unless the prompt says otherwise.",
+   "hp": "1. Check assumptions.\n2. Match two points in the same flow.\n3. Keep height references consistent.\n4. Do not use a single shortcut such as faster means lower pressure unless height and energy terms have been accounted for.",
+   "am": "Use continuity first when areas and speeds are linked; then apply Bernoulli between two points with clearly chosen y values, pressures, and speeds.",
+   "cpl": "Assuming higher speed always means higher pressure without applying Bernoulli with height and reference points.",
+   "pb": "In practice, use continuity for area-speed changes before Bernoulli. Then use Bernoulli only after choosing the two points and height reference.",
+   "qt": "The answer move: Use continuity first when areas and speeds are linked; then apply Bernoulli between two points with clearly chosen y values, pressures and speeds.\nHow points are lost: Assuming higher speed always means higher pressure, without applying Bernoulli with height and reference points.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "1e315ef966a87fdfd81a72d5c7794987"
+  }
+ ],
+ "w": [
+  {
+   "t": "8.1",
+   "q": "Two sealed containers hold the same liquid. Container A has twice the liquid volume and twice the liquid mass of container B. How do their densities compare?",
+   "weak": "Container A has greater density because it has more mass.",
+   "strong": "- The densities are the same if the liquid is uniform.\n- Density is rho = m/V, so doubling both mass and volume leaves the ratio unchanged.\n- More mass alone is not enough; density compares mass to volume."
+  },
+  {
+   "t": "8.2",
+   "q": "A horizontal plate of area A is under water at depth h. The water pressure at that depth is P0 + rho gh. What fluid force magnitude acts perpendicular to the plate?",
+   "weak": "The force is rho gh because pressure already includes the force of the water.",
+   "strong": "1. Pressure is force per area, so the force magnitude is F = PA = (P0 + rho gh)A if absolute pressure is acting on that side.\n2. If the question asks only for the extra force due to the water column compared with atmosphere, the gauge part is rho gh A.\n3. The area must be included to convert pressure to force."
+  },
+  {
+   "t": "8.3",
+   "q": "A block is fully submerged in water and held at rest by a string. What determines the buoyant force magnitude on the block?",
+   "weak": "The buoyant force is the block mass times g because the block is at rest.",
+   "strong": "- The buoyant force equals the weight of the displaced water: F_b = rho_water V_displaced g.\n- The block being at rest tells you the net force is zero after including weight and string force.\n- It does not make buoyant force equal to the block weight unless the other forces and densities make that true."
+  },
+  {
+   "t": "8.4",
+   "q": "An ideal incompressible fluid flows through a horizontal pipe that narrows from area 2A to area A. If the speed in the wider section is v, what is the speed in the narrow section?",
+   "weak": "The speed stays v because the same fluid is flowing through the pipe.",
+   "strong": "1. Continuity requires A1 v1 = A2 v2 for incompressible flow.\n2. With A1 = 2A, v1 = v, and A2 = A, the narrow-section speed is v2 = 2v.\n3. The same volume per time must pass through each cross section, so smaller area means larger speed."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}
