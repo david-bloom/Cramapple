@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The antiderivative and evaluation in steps (1)–(2) are incorrect and contradict the correct displacement in step (3).",
+          "evidence": "Standard calculus: d/dt(t² − 4t) = 2t − 4, not t − 4. Use F(t) = t²/2 − 4t. Then F(6) − F(0) = (18 − 24) − 0 = −6, consistent with the source and the stated interpretation. Replace steps (1)–(2); the displayed result 12 is not the displacement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.8",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand",
+          "issue": "The source overstates the prohibition on mixed-variable intermediate work and the requirement to change bounds immediately. The draft correctly allows returning to x before evaluating.",
+          "evidence": "Standard calculus: a substitution must be completed before integrating in u, but mixed-variable expressions may appear during the rewriting process. For a definite integral, either evaluate a u-antiderivative using converted u-bounds or back-substitute and evaluate using the original x-bounds. The source should distinguish unfinished rewriting from an invalid completed substitution. The draft’s worked substitution and rounding to 3.393 are correct."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "2.3": {
+  "title": "Exponential Functions",
+  "core_idea": "- f(x) = abˣ needs a ≠ 0, b > 0 and b ≠ 1.\n- b = 1 gives the constant function a; b ≤ 0 leaves bˣ undefined for some real x, such as x = 1/2 when b = −4.\n- a = f(0), the initial value.",
+  "what_students_need_to_understand": "Signs of a and b fix the shape:\n\n| a and b | Graph |\n| a > 0, b > 1 | increasing, concave up (growth) |\n| a > 0, 0 < b < 1 | decreasing, concave up (decay) |\n| a < 0, b > 1 | decreasing, concave down |\n| a < 0, 0 < b < 1 | increasing, concave down |",
+  "how_this_becomes_points": "1. Identify a (the value at x = 0) and b (the factor per unit of x) from the given information.\n2. Check a ≠ 0, b > 0 and b ≠ 1.\n3. Accept f(x) = abˣ as exponential only if every restriction holds.",
+  "common_point_loss": "Weak: “f(x) = 200(1)ˣ is a valid exponential model, since it starts at 200.” It skips step 2: b = 1 is excluded.",
+  "answer_move": "Full credit: (1) a = 200 and the proposed b = 1. (2) b = 1 fails b ≠ 1: 1ˣ = 1 for every x, so f(x) = 200, a constant. (3) Not exponential; a valid model needs b > 0, b ≠ 1, such as f(x) = 200(1.05)ˣ for 5% growth.",
+  "practice_bridge": "2.13 relies on bˣ > 0 for every x (from b > 0) to reject a solution such as eˣ = −3."
+ },
+ "2.5": {
+  "title": "Exponential Function Context and Data Modeling",
+  "core_idea": "- A percent change per unit of input gives the base: b = 1 + rate for growth, b = 1 − rate for decay (rate as a decimal).\n- a is the value when the input is 0.\n- The power law restates the rate over another input unit: 2ᵈ = (2⁷)^(d/7) = 128^(d/7), a factor of 128 per 7 units of d.",
+  "what_students_need_to_understand": "| Stated change per unit | b | Model |\n| grows 5% | 1 + 0.05 = 1.05 | a(1.05)ˣ |\n| decays 5% | 1 − 0.05 = 0.95 | a(0.95)ˣ |\n| bare rate as b (error) | 0.05 | a(0.05)ˣ keeps 5% per unit: a 95% decay |",
+  "how_this_becomes_points": "1. Convert the stated percent rate to b: 1 + rate for growth, 1 − rate for decay.\n2. Take a as the value when the input is 0.\n3. Write f(x) = abˣ and interpret outputs in the context's units and domain.",
+  "common_point_loss": "Weak: “f(x) = 200(0.05)ˣ, since 0.05 is the 5% rate.” It skips step 1: the bare rate as b keeps only 5% each year, modeling rapid decay instead of growth.",
+  "answer_move": "Full credit: (1) 5% growth per year: b = 1 + 0.05 = 1.05. (2) a = 200, the population at the start (x = 0). (3) f(x) = 200(1.05)ˣ is the population x years after the start.",
+  "practice_bridge": "2.6 checks whether a model like this one is appropriate for real data, using residuals."
+ }
+}

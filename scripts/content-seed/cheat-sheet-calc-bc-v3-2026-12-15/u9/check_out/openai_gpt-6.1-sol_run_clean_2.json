@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "9.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The axis-distance rows do not distinguish signed coordinates from distances. A positive dx/dθ does not necessarily mean distance from the y-axis is increasing; likewise for dy/dθ and the x-axis.",
+          "evidence": "Standard calculus, beyond the explicit source statements: the distances are |x(θ)| and |y(θ)|. Where x ≠ 0, d|x|/dθ = sgn(x)·dx/dθ, and similarly for y. Specify these absolute values and the required sign interpretation; for example, x < 0 and dx/dθ > 0 means approaching the y-axis."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The statement that two-curve polar-area bounds are where the curves meet is too general.",
+          "evidence": "Standard polar-area calculus: boundaries can instead come from a specified angular interval or a complete tracing. For example, the area between r = 1 and r = 2 uses a full revolution although the curves never intersect. Replace with 'choose bounds from the region’s tracing and boundary intersections, as applicable.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The instructions make intersection bounds universal and imply that solving R(θ) = r(θ) finds all geometric intersections. Neither claim holds for arbitrary polar curves.",
+          "evidence": "Standard polar-coordinate calculus: an annulus between concentric circles needs full-revolution bounds without intersections. Also, curves can meet at the pole at different parameter angles, or represent the same point using different angles and signed radii. For example, r = sin θ and r = cos θ both pass through the pole, but equating their formulas does not identify that intersection. Present equality-solving as a method for same-angle intersections, then require checking the pole, tracing, and any specified angular boundaries."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 9.9 what_to_understand; steps; answer_move",
+          "issue": "The source guidance itself should qualify its intersection-based procedure.",
+          "evidence": "The source says to 'Find the intersection bounds' and 'Find theta bounds from intersections' without stating the applicable conditions. Bounds should be determined from the actual region and tracing; intersections are not always the endpoints, and equal-radius equations need not identify every geometric intersection."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

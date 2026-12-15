@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (3) incorrectly identifies the degree as 2. The stated differences support a degree-3 (cubic) polynomial.",
+          "evidence": "First differences 2, 6, 12, 20 give second differences 4, 6, 8 and third differences 2, 2. The first constant round is the third, consistent with the source worked answer and the draft's own table."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The constant-ratio rule needs conditions, and 'not a polynomial' is too absolute.",
+          "evidence": "A constant ratio of 1 gives constant outputs, which also fit a constant polynomial. A negative ratio cannot describe a real-domain exponential function across consecutive equally spaced inputs. State that a constant positive ratio other than 1 supports a nonconstant exponential model, rather than proving the data cannot fit a polynomial."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Retain the added odd-degree real-zero conclusion and odd-multiplicity crossing rule; both are valid standard precalculus.",
+          "evidence": "For real coefficients, conjugate nonreal zeros account for an even number of zeros counting multiplicity, so odd degree requires a real zero. Near a real zero of odd multiplicity, the polynomial changes sign. These additions are mathematically valid even though they are not explicitly stated in the topic's published fields."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The odd-degree, negative-leading-coefficient row has both ends reversed.",
+          "evidence": "It should read: as x → −∞, p(x) → ∞; as x → ∞, p(x) → −∞. The current row incorrectly duplicates the odd-degree, positive-leading-coefficient row and contradicts the correct Full-credit answer."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Retain the rational-function connection; it is a valid standard-precalculus addition.",
+          "evidence": "For sufficiently large input magnitude, a rational function's numerator and denominator are each dominated by their leading terms, so their ratio determines its end behavior. This connection is correct independently of the supplied topic 1.6 source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

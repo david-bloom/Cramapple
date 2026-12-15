@@ -1,0 +1,11 @@
+{
+  "8.13": {
+    "title": "Arc Length of a Smooth Planar Curve",
+    "core_idea": "- y = f(x) with f′ continuous on [a, b]: L = ∫ from a to b √(1 + (f′(x))²) dx.\n- x = g(y) with g′ continuous on [c, d]: L = ∫ from c to d √(1 + (g′(y))²) dy.\n- Only the derivative enters the integrand, never the function's own values.",
+    "what_students_need_to_understand": "A short piece of curve is close to its chord, a hypotenuse with legs Δx and Δy: √(Δx² + Δy²) = √(1 + (Δy/Δx)²)·Δx. Summing chords as Δx → 0 gives L.\n\n| Quantity | Integrand for y = f(x) | Built from |\n| Area under the curve (f ≥ 0) | f(x) | the height |\n| Arc length | √(1 + (f′(x))²) | the slope |",
+    "how_this_becomes_points": "1. Find the derivative explicitly.\n2. Square it inside √(1 + (dy/dx)²) and integrate over the given interval.\n3. Evaluate, with a calculator if there is no simple antiderivative.",
+    "common_point_loss": "Weak: for y = x² on [0, 2], \"L = ∫ from 0 to 2 √(1 + (x²)²) dx.\" It skips step 1: it squares the function x², not its derivative.",
+    "answer_move": "Full credit: y = x² on [0, 2]. (1) dy/dx = 2x. (2) L = ∫ from 0 to 2 √(1 + (2x)²) dx = ∫ from 0 to 2 √(1 + 4x²) dx. (3) By calculator, L ≈ 4.647.",
+    "practice_bridge": "9.3 measures a parametric curve the same way: L = ∫ √((dx/dt)² + (dy/dt)²) dt over the t-interval."
+  }
+}

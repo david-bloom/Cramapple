@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Slopes approaching zero as y approaches 5 do not by themselves establish that solutions starting below 5 approach 5 as x increases. The direction of motion and the long-term behavior must also be established.",
+          "evidence": "Standard-calculus check: y′ = y − 5 has slopes approaching zero as y approaches 5 from below, but its solutions y = 5 + Ceˣ with C < 0 move away from 5 as x increases. Add sufficient information about the field and its forward solution paths before concluding convergence to 5."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 7.4 — WORKED EXAMPLE question and WORKED point-attaining answer",
+          "issue": "The source itself makes the same unsupported inference from flattening slopes to limiting equilibrium behavior.",
+          "evidence": "The question supplies flattening slopes near y = 5, while the point-attaining answer concludes that solutions starting below 5 approach 5. Strengthen the example's hypotheses or explicitly describe forward solution paths approaching that level."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The antiderivative of 1/y² has the wrong sign.",
+          "evidence": "Standard-calculus check: ∫ y⁻² dy = −y⁻¹ + C, so the table entry must be −1/y, not 1/y. Differentiating 1/y gives −1/y²."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The particular solution's interval must exclude both endpoints: −2 < x < 2, not −2 ≤ x ≤ 2.",
+          "evidence": "Standard-calculus check: at x = ±2, y = 0, so −x/y is undefined and y = √(4 − x²) has no finite derivative. The maximal solution interval containing x = 0 is (−2, 2). The closed interval also contradicts the Weak explanation's requirement that the solution be defined and differentiable."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 7.7 — WORKED point-attaining answer",
+          "issue": "The source incorrectly includes the endpoints in the differential-equation solution's domain.",
+          "evidence": "Its stated interval −2 ≤ x ≤ 2 is the algebraic domain of √(4 − x²), not its interval of validity as a solution of y′ = −x/y. Correct the source to −2 < x < 2."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

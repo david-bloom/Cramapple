@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source's claim that distant points necessarily produce a worse estimate is too absolute. Nearby points are generally preferred, but their estimate is not guaranteed to be more accurate. The draft appropriately avoids that guarantee.",
+          "evidence": "The source says, “Using distant points produces a worse estimate.” For a linear function, both nearby and distant secant slopes equal the derivative exactly. The draft instead says “generally better.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "The source's proposed derivative contains a coefficient error in addition to its grouping error. The draft correctly repairs the coefficient so that its weak answer isolates the missing-parentheses error.",
+          "evidence": "The source question writes “2t − 4 times e^t,” although d/dt(2t² − 4t) = 4t − 4. The draft uses “4t − 4·eᵗ.” Its corrected full derivative and the added graph interpretations are valid standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.7",
+      "findings": [],
+      "verdict": "pass",
+      "calculus_check": "The derivative formulas, logarithm domain, graph observations, and extension of the chain-rule steps to the four listed function families are correct standard calculus. The worked derivative is correct, and its numbered parts correspond to the stated steps."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "10.13",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.14",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (substitution row); SCORE steps 2–3",
+          "issue": "The unrestricted substitution rule conflates convergence of a series in u(x) with the radius and interval of a power series in x. An arbitrary substitution need not directly produce a power series in x, and expanding and collecting powers can change the convergence region. Restrict this recipe to substitutions such as u = cx^m, or require separate convergence analysis after re-expansion.",
+          "evidence": "By standard calculus, substituting u = x + x² into the geometric series gives Σ(x + x²)^n, which converges for (−1−√5)/2 < x < (−1+√5)/2. But the Maclaurin power series for the resulting function 1/(1−x−x²) has radius (√5−1)/2 and diverges at both endpoints. Thus the parent's condition does not generally give the interval of the resulting power series in x. The draft's particular example u = −3x is correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "10.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The ratio-test procedure needs an applicability condition. As written, it presents setting the ratio-test limit below 1 as a general procedure for power series, but that limit need not exist. Add “When the ratio-test limit exists” and note that otherwise another assessed test or a reformulation is needed.",
+          "evidence": "Standard calculus fact, assessed independently of the sources: for Σ cₙxⁿ with cₙ = 1 for even n and cₙ = 2 for odd n, |uₙ₊₁/uₙ| alternates between 2|x| and |x|/2, so its limit does not exist for x ≠ 0, although the radius of convergence is 1. The draft’s worked example is correct; the defect is the unrestricted procedure."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.15",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

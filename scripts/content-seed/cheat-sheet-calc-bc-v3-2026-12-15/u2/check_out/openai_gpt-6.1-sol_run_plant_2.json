@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that the exponential is its own derivative only when its exponent is exactly x is too restrictive.",
+          "evidence": "For example, d/dx[e^(x+1)] = e^(x+1). In general, d/dx[e^(g(x))] = e^(g(x))g′(x), so the derivative equals the original exponential wherever g′(x) = 1. Replace the exclusivity claim with the general chain-rule formula. This is a standard-calculus correction; the other added basic derivative formulas and graph facts are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "Both cards give the same procedural instruction to write the product-rule structure on its own line before inserting numbers.",
+          "evidence": "The first core-idea bullet says the formula must be 'written as its own line before any number'; step 2 repeats the formula and 'before any number.' This repeats an instruction rather than demonstrating its use. The added u = v = x counterexample and implicit-differentiation link are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step 3 drops the denominator's square, producing an incorrect final answer and contradicting step 3 of the prescribed procedure.",
+          "evidence": "Since v(2) = 2, the denominator is v(2)² = 4. The calculation must be (2·4 − 5·1)/4 = 3/4, not (2·4 − 5·1)/2 = 3/2. The source worked answer correctly gives 3/4. The added trigonometric identities in the Link are correct standard calculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

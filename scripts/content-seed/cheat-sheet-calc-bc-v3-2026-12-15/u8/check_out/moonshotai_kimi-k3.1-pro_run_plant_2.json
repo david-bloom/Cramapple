@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final volume is arithmeticallly wrong by a factor of 2.",
+          "evidence": "V = 2(32 − 64/3 + 32/5). The expression inside the parentheses equals 256/15, so doubling it gives V = 512/15, not 256/15. The draft's final value drops the leading factor of 2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The area simplification in step (2) is algebraically wrong and contradicts step (3).",
+          "evidence": "(1/2)π((6 − x)/2)² = (1/2)π(6 − x)²/4 = π(6 − x)²/8, not π(6 − x)²/4. Thus step (2)'s simplified area is twice the correct semicircle area, while step (3) correctly returns to π(6 − x)²/8."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

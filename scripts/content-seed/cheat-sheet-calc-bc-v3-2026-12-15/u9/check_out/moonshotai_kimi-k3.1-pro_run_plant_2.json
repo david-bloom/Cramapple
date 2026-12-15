@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "9.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The product-rule derivative of x(θ) = 2 sin θ cos θ has the wrong sign, so the stated derivative value is also wrong.",
+          "evidence": "dx/dθ = 2cos²θ − 2sin²θ = 2cos(2θ), not 2cos²θ + 2sin²θ = 2. Thus at θ = π/6, dx/dθ = 1, not 2. The conclusion that x is increasing there remains correct because 1 > 0."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The polar-area formula omits the required factor of ½.",
+          "evidence": "The formula should be Area = ½ ∫ from α to β [r(θ)]² dθ, not ∫ from α to β [r(θ)]² dθ. The draft's mechanism, Score steps, and Full-credit answer correctly include ½, and the source's point-attaining answer explicitly requires it."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: the claim about a polynomial switching between increasing and decreasing is correct standard precalculus, although it is not established in the supplied topic 1.1 sources.",
+          "evidence": "A polynomial is continuous; an increasing-to-decreasing switch gives a local maximum, and a decreasing-to-increasing switch gives a local minimum."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet introduces a rate at a point, contrary to the explicit no-instantaneous-rates boundary. It also drops the reference entry's existence qualification. Remove this bullet or replace it with a statement about average rates over specified small intervals.",
+          "evidence": "The draft says, \"The rate of change at a point is approximated ...\" The subject note excludes instantaneous rates, and the source reference qualifies its approximation statement with \"if such values exist.\""
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (3) has an incorrect denominator and final answer. The correct average rate is exactly 5.",
+          "evidence": "(16 − 1)/(4 − 1) = 15/3 = 5, not 15/4 = 3.75."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link overstates what a collection of consecutive average rates establishes. Positive or negative sampled rates show endpoint changes, not necessarily monotonicity throughout the intervals; their trend alone does not establish concavity throughout either.",
+          "evidence": "For example, f(x) = x + sin(2πx) has positive average rates on consecutive unit intervals but is not increasing throughout them. The supplied concavity reference requires the trend to hold for all small-length intervals. Describe sampled rates as supporting the behavior, or state the necessary conditions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Topic title",
+          "issue": "The draft uses the historical topic title rather than the current title identified in the supplied CED clarification.",
+          "evidence": "The clarification explicitly identifies the current topic 1.3 title as \"Rates of Change in Linear and Quadratic Functions,\" rather than \"Rates of Change and Behavior of Graphs.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The table and procedure treat sampled average-rate signs and trends as sufficient to establish behavior throughout an interval. State the required conditions or describe these observations as evidence supporting the behavior. Simply saying that smaller intervals give a firmer reading does not supply the missing condition.",
+          "evidence": "Positive endpoint-to-endpoint rates need not imply an increasing function between those endpoints. Likewise, f(x) = x² + sin(2πx) has average rates 1, 3, 5 on [0,1], [1,2], [2,3], but is not concave up throughout [0,3]. The supplied reference requires increasing rates for all small-length intervals, not merely one sampled partition."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "The inflection-point claim is correct standard precalculus when it describes a genuine change in concavity. For consistency with the subject boundary, express it directly as a polynomial switching between concave up and concave down.",
+          "evidence": "A polynomial's change in concavity identifies an inflection point. The present wording, \"a polynomial's rate of change switches between increasing and decreasing,\" leaves the intended average-rate interpretation unstated."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

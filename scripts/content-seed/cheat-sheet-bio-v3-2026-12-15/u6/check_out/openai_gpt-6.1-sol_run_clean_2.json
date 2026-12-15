@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The frameshift effects are stated too absolutely. A frameshift changes the downstream reading frame, but not necessarily every downstream codon or amino acid.",
+          "evidence": "The table says “every codon after it changes,” and the worked answer says “B changes every amino acid after Met.” Some newly grouped codons can coincide with original codons, and different codons can encode the same amino acid. The displayed sequence does change the three shown amino acids after Met, but it does not establish what happens throughout the unspecified continuation. Use “shifts the downstream reading frame and can change downstream amino acids and the stop position.” This correction follows standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The procedure needs a condition limiting codon analysis to mutations that affect a translated coding sequence. As written, it presents protein-sequence analysis as the required route for all mutations.",
+          "evidence": "Steps 1–3 require comparing mRNA codons and tracing an effect on protein structure and function. The source steps explicitly say “when appropriate,” and source answer_move includes an “amino acid or regulation change.” Regulatory mutations can affect expression without changing the encoded amino-acid sequence. Add a branch for effects on regulation or RNA processing."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The supplied codon table is insufficient to establish the claimed amino-acid changes in mutant B.",
+          "evidence": "The stated table supplies only AUG, AAG, and UAG. Comparing the displayed original and frameshifted translations also requires UUC, GGC, AGU, UCG, and GCU. Those codons encode Phe, Gly, Ser, Ser, and Ala, respectively, under the standard genetic code. Supply the relevant entries or a complete codon table; memorization beyond AUG is excluded by the CED. The deletion and regrouping into AUG AGU UCG GCU… are otherwise correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.8",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

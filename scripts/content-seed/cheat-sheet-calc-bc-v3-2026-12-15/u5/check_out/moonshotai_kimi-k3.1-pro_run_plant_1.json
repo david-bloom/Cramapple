@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "core_idea",
+          "issue": "The Second Derivative Test classifications are reversed.",
+          "evidence": "The draft states that f″(c) > 0 implies a local max and f″(c) < 0 implies a local min. With f′(c) = 0, the correct conclusions are f″(c) > 0 ⇒ local minimum and f″(c) < 0 ⇒ local maximum. The mechanism card states these signs correctly, so the two Know cards also contradict each other."
+        },
+        {
+          "severity": "suggestion",
+          "card": "steps",
+          "issue": "For completeness, include f″(c) being undefined in the inconclusive branch.",
+          "evidence": "The source's answer_move and practice_bridge both say to declare the test inconclusive and switch methods when f″(c) = 0 or is undefined. Steps 2–3 currently give an explicit branch only for f″(c) = 0."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

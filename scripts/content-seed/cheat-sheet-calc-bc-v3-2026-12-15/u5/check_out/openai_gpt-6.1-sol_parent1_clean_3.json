@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The unqualified alternative “uses a derivative test” suggests that a local derivative test alone would justify the absolute maximum. Specify a global sign argument or a local maximum together with an explicit statement that this is the only critical point on the interval.",
+          "evidence": "The CED excerpt explicitly distinguishes local derivative-test arguments from absolute-extremum justifications. The KNOW mechanism correctly states the single-critical-point condition, but the Weak explanation omits it."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.11: what_to_understand, answer_move, practice_bridge",
+          "issue": "Qualify these source fields’ references to a “derivative test” so they do not imply that a merely local argument establishes an absolute extremum.",
+          "evidence": "The supplied CED excerpt requires endpoint comparison, a derivative-sign argument covering the interval, or a local-extremum argument explicitly supplemented by the single-critical-point condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.12",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

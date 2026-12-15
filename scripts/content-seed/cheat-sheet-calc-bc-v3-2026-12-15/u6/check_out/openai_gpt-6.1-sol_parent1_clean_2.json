@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "6.7",
+      "findings": [],
+      "calculus_check": "Standard-calculus additions, including the FTC conditions, cancellation of the integration constant, rate interpretations, and topic links, are correct. The displacement calculation and sign interpretation are correct. No redundant-card overlap found.",
+      "verdict": "pass"
+    },
+    {
+      "id": "6.8",
+      "findings": [],
+      "calculus_check": "The added integration formulas, all table entries, and topic links were checked as standard calculus and are correct. The worked answer correctly includes + C and matches the numbered steps. No redundant-card overlap found.",
+      "verdict": "pass"
+    },
+    {
+      "id": "6.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand",
+          "issue": "Revise the source's absolute prohibitions on mixed-variable intermediate expressions and its requirement to change bounds immediately. An unfinished substitution can legitimately contain both variables during the rewriting process. For definite integrals, returning to x before applying the original bounds is also valid. The draft correctly permits that alternative and should not be penalized.",
+          "evidence": "SOURCE core_idea calls a mixed expression 'not a valid intermediate step'; SOURCE what_to_understand requires bounds to change 'at the moment of substitution.' The actual requirement is to use matching variables and bounds when evaluating, and to complete the variable conversion before integrating in u."
+        }
+      ],
+      "calculus_check": "The added substitution identity, constant-factor adjustment, table entries, and differential-equation link are correct as standard calculus. The worked value (5√5 − 1)/3 rounds correctly to 3.393, and the weak answer breaks the named bounds-conversion step. No redundant-card overlap found.",
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "2.1": {
+    "title": "Defining Average and Instantaneous Rates of Change at a Point",
+    "core_idea": "- Average rate over [a, b]: the slope of the secant line through the two endpoint values.\n- Instantaneous rate at x = a: the limit of those secant slopes as the second point moves toward a; this limit is f′(a).\n- The prompt's wording decides which one is asked.",
+    "what_students_need_to_understand": "Read the wording before choosing a formula:\n\n| Prompt says | Quantity | Compute |\n| over the interval [a, b] | average rate | (f(b) − f(a))/(b − a) |\n| at x = a, at that instant | instantaneous rate | f′(a), or a local slope estimate |",
+    "how_this_becomes_points": "1. Mark whether each part asks over an interval or at a point.\n2. Interval: use the endpoint values. Point: use the derivative at that point.\n3. Label each value with the quantity it answers.",
+    "common_point_loss": "Weak: “It's the instantaneous rate, since it describes the car's speed.” It skips step 1: 180 miles in 3 hours describes the whole 3-hour interval, not a single moment.",
+    "answer_move": "Full credit: (1) A car travels 180 miles in 3 hours: the data cover the whole trip, an interval. (2) Use the totals: 180 miles ÷ 3 hours = 60 miles per hour. (3) This is the average rate over the trip; an instantaneous rate would need information about a single moment.",
+    "practice_bridge": "5.1's Mean Value Theorem links the two: if f is continuous on [a, b] and differentiable on (a, b), some c in (a, b) has f′(c) equal to the average rate."
+  },
+  "2.2": {
+    "title": "Defining the Derivative of a Function and Using Derivative Notation",
+    "core_idea": "- f′(a) is the instantaneous rate of change of f at x = a: the tangent-line slope, in output units per input unit.\n- f′(a) and f(a) are different kinds of number.\n- A derivative symbol, once defined, keeps its exact name; renaming it without defining the new name is a documented notation error that can cost a point.",
+    "what_students_need_to_understand": "| Symbol | What it is | On the graph of f |\n| f(a) | the output at x = a | the height of the point |\n| f′(a) | the rate of change at x = a | the slope of the tangent line there |\n| f′(x) | a new function of x | not the graph of f |",
+    "how_this_becomes_points": "1. Read which quantity is asked: the function's value, f(a), or its rate of change, f′(a).\n2. Use the number that belongs to that exact symbol; never substitute one for the other.\n3. State the answer with its meaning: a value of f, or a rate.",
+    "common_point_loss": "Weak: “That's correct, since 3 is the number associated with x = 2.” It skips step 1: 3 is f′(2), the rate of change at x = 2, but the question asked for the function's value.",
+    "answer_move": "Full credit: (1) “The function's value at x = 2” asks for f(2), not f′(2). (2) f(2) = 10 is given; f′(2) = 3 is the rate of change there, so it is not the answer. (3) The student's 3 is incorrect: the value is 10.",
+    "practice_bridge": "4.6's tangent line y − f(a) = f′(a)(x − a) needs both numbers: f(a) for the point and f′(a) for the slope."
+  },
+  "2.3": {
+    "title": "Estimating Derivatives of a Function at a Point",
+    "core_idea": "- From a table, f′(a) is estimated by a difference quotient: the slope between two nearby data points.\n- The result is an estimate (≈), in output units per input unit; the table alone does not give the exact derivative.",
+    "what_students_need_to_understand": "Choosing the two rows for f′(a):\n\n| Table shows | Use |\n| a between two listed x-values | the listed values just either side of a |\n| a listed, with data on both sides | the nearest point on each side of a (generally better than one side only) |",
+    "how_this_becomes_points": "1. Find the two table rows closest to the target x-value, one on each side when possible.\n2. Compute (change in output)/(change in input) between them.\n3. Write the result as an estimate (≈), with units when the table has them.",
+    "common_point_loss": "Weak: “Using f(1) and f(7): (38 − 2)/(7 − 1) = 6.” It breaks step 1: x = 1 and x = 7 are not the closest rows around x = 5; x = 3 and x = 7 are.",
+    "answer_move": "Full credit: (1) The closest rows around x = 5 are x = 3 (f = 8) and x = 7 (f = 38). (2) (38 − 8)/(7 − 3) = 30/4 = 7.5. (3) f′(5) ≈ 7.5, an estimate built from the nearest points; the table does not give the exact value.",
+    "practice_bridge": "4.1 asks for this same table estimate in context, where the units and the meaning of the rate are scored."
+  },
+  "2.4": {
+    "title": "Connecting Differentiability and Continuity",
+    "core_idea": "- f′(a) exists only if the left- and right-hand limits of the difference quotient at a are equal and finite.\n- Not continuous at a means not differentiable at a.\n- Continuity alone never proves differentiability: corners, cusps and vertical tangents can occur on a continuous graph.",
+    "what_students_need_to_understand": "| Continuous at a? | One-sided derivatives at a | Conclusion |\n| No | not needed | not differentiable |\n| Yes | unequal, or not finite | not differentiable |\n| Yes | equal and finite | differentiable |",
+    "how_this_becomes_points": "1. Check continuity at the point: lim x→a f(x) = f(a).\n2. Compute the left- and right-hand derivatives separately.\n3. Conclude differentiable only if f is continuous and the one-sided derivatives are equal and finite.",
+    "common_point_loss": "Weak: “Yes, since the function is continuous at x = 0, the derivative exists there too.” It skips step 2: continuity alone never shows that the one-sided slopes agree.",
+    "answer_move": "Full credit: (1) f(x) = |x| is continuous at x = 0: lim x→0 |x| = 0 = f(0). (2) Left of 0, f(x) = −x, so the left-hand slope is −1; right of 0, f(x) = x, so the right-hand slope is 1. (3) −1 ≠ 1, so f′(0) does not exist, even though f is continuous there: x = 0 is a corner.",
+    "practice_bridge": "5.1's Mean Value Theorem requires f differentiable on (a, b); a corner like this one inside the interval breaks that hypothesis."
+  },
+  "2.5": {
+    "title": "Applying the Power Rule",
+    "core_idea": "- The power rule also covers negative and fractional exponents; writing each term as c·xⁿ first makes it apply reliably.\n- Rewrites: 1/x² = x⁻², √x = x^(1/2), 1/√x = x^(−1/2).\n- The coefficient stays attached: c·xⁿ becomes c·n·xⁿ⁻¹.",
+    "what_students_need_to_understand": "Subtract 1 from the exponent after rewriting: −3 − 1 = −4, not −2.\n\n| Written | As a power | Derivative |\n| 1/x³ | x⁻³ | −3x⁻⁴ |\n| ∛x | x^(1/3) | (1/3)x^(−2/3) |\n| 1/√x | x^(−1/2) | −(1/2)x^(−3/2) |",
+    "how_this_becomes_points": "1. Rewrite each root and reciprocal as a power of x, coefficient in front.\n2. Apply n·xⁿ⁻¹ to each term, keeping every coefficient and sign.\n3. Rewriting back as a fraction or radical is optional: answers need not be simplified.",
+    "common_point_loss": "Weak: “f′(x) = −2/x², keeping the same exponent.” It breaks step 2: n·xⁿ⁻¹ lowers the exponent from −2 to −3; the answer keeps −2.",
+    "answer_move": "Full credit: (1) f(x) = 1/x² = x⁻². (2) f′(x) = −2x⁻³: the exponent drops by one, from −2 to −3. (3) Optionally, f′(x) = −2/x³.",
+    "practice_bridge": "3.1's chain rule extends this rule to powers of an inner function, such as (x² + 1)^(1/2)."
+  },
+  "2.6": {
+    "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+    "core_idea": "- Differentiate a sum or difference term by term; each coefficient and sign stays with its term.\n- A standalone constant term differentiates to exactly 0; a constant multiplier is kept.\n- A multi-term result that multiplies another factor needs parentheses: (2x + 1)·cos x, not 2x + 1·cos x.\n- Products and quotients need 2.8 and 2.9.",
+    "what_students_need_to_understand": "Why the rules hold, read from the graph:\n\n| Piece | Effect on the graph | Effect on the slope |\n| + c (constant term) | shifts it up or down | none: derivative 0 |\n| c·f(x) | scales it vertically by c | multiplies f′ by c |\n| f(x) + g(x) | adds the heights | adds the slopes: f′ + g′ |",
+    "how_this_becomes_points": "1. Differentiate each term, keeping its coefficient and sign; a standalone constant becomes 0.\n2. If the result has more than one term and multiplies another factor, wrap it in parentheses before writing that factor.",
+    "common_point_loss": "Weak: calling “4t − 4·eᵗ + (2t² − 4t)eᵗ” correct “since the numbers match the product rule”. It skips step 2: without parentheses only the 4 multiplies eᵗ, so the expression means something else.",
+    "answer_move": "Full credit: (1) For g(t) = (2t² − 4t)eᵗ, the first factor's derivative is d/dt (2t² − 4t) = 4t − 4. (2) It multiplies eᵗ, so it is grouped: g′(t) = (4t − 4)eᵗ + (2t² − 4t)eᵗ. Written as 4t − 4·eᵗ, it would be a different, incorrect expression.",
+    "practice_bridge": "2.7 uses the same term-by-term split on sine, exponential and logarithm terms, such as 3 sin x − 2eˣ + 5 ln x."
+  },
+  "2.7": {
+    "title": "Derivatives of cos x, sin x, e^x, and ln x",
+    "core_idea": "- d/dx sin x = cos x; d/dx cos x = −sin x.\n- d/dx eˣ = eˣ; d/dx ln x = 1/x (x > 0).\n- Of these four, only cosine's derivative carries a minus sign.\n- For e^(g(x)), the derivative keeps e^(g(x)) and multiplies it by g′(x), the exponent's derivative (chain rule, 3.1).",
+    "what_students_need_to_understand": "The graphs confirm each fact:\n\n| Graph fact | Derivative fact |\n| sin x is flat at its peak, x = π/2 | cos(π/2) = 0 |\n| cos x falls through 0 at x = π/2 | −sin(π/2) = −1 |\n| eˣ rises ever faster | eˣ > 0 and grows |\n| ln x rises ever more slowly | 1/x > 0 and shrinks |",
+    "how_this_becomes_points": "1. Name each term's family (sine, cosine, exponential or logarithm) and check whether its input is exactly x.\n2. Write that family's exact derivative, sign included, at the same input.\n3. If the input is not just x, multiply by the input's derivative, never by the input itself.",
+    "common_point_loss": "Weak: “f′(x) = x²·e^(x²).” It breaks step 3: it multiplies by the exponent x² itself, not by its derivative 2x.",
+    "answer_move": "Full credit: (1) f(x) = e^(x²) is exponential, and its exponent is x², not x. (2) The exponential is its own derivative: e^(x²). (3) Multiply by (x²)′ = 2x: f′(x) = 2x·e^(x²).",
+    "practice_bridge": "2.8 and 2.9 combine these facts with the product and quotient rules, as in f(x) = x²eˣ."
+  },
+  "2.8": {
+    "title": "The Product Rule",
+    "core_idea": "- Product rule: (uv)′ = u′v + uv′; at x = a, f′(a) = u(a)v′(a) + v(a)u′(a).\n- AP scoring guidelines score the structure and the value as separate points: a correct number with no structure shown can lose the structure point.",
+    "what_students_need_to_understand": "Why it is not u′·v′: test u = v = x.\n\n| Method | Result |\n| d/dx (x·x) = d/dx x² | 2x |\n| u′v + uv′ = 1·x + x·1 | 2x (matches) |\n| u′·v′ = 1·1 | 1 (wrong) |",
+    "how_this_becomes_points": "1. Name u and v, with their values and derivatives at the point.\n2. Write the structure line f′(a) = u(a)v′(a) + v(a)u′(a), both terms, before any number.\n3. Substitute and evaluate; if a calculator value is required, give three places after the decimal point.",
+    "common_point_loss": "Weak: “(uv)′(3) = u(3)v′(3) = −5, using only the first term.” It breaks step 2: the structure line keeps only one of its two terms, so v(3)u′(3) = 8 is never added.",
+    "answer_move": "Full credit: (1) u(3) = 5, u′(3) = 2, v(3) = 4, v′(3) = −1. (2) (uv)′(3) = u(3)v′(3) + v(3)u′(3). (3) = 5·(−1) + 4·2 = −5 + 8 = 3.",
+    "practice_bridge": "3.2's implicit differentiation applies this rule to products of x and y, such as d/dx (xy) = y + x·dy/dx."
+  },
+  "2.9": {
+    "title": "The Quotient Rule",
+    "core_idea": "- Quotient rule numerator order is fixed: u′v − uv′; swapping it flips the sign of the whole derivative.\n- The denominator is v², not v.\n- It applies where v(x) ≠ 0.",
+    "what_students_need_to_understand": "Compared with the product rule:\n\n| Rule | Numerator | Order | Denominator |\n| Product u·v | u′v + uv′ | either order | none |\n| Quotient u/v | u′v − uv′ | fixed (subtraction) | v² |",
+    "how_this_becomes_points": "1. Name u (top) and v (bottom), with their values and derivatives at the point.\n2. Write (u′v − uv′)/v² in that order before substituting.\n3. Substitute and evaluate, with the denominator squared.",
+    "common_point_loss": "Weak: “(u/v)′(2) = (u(2)v′(2) − v(2)u′(2))/v(2)² = (5·1 − 2·4)/4 = −3/4.” It breaks step 2: the numerator order is reversed, so the sign of the answer flips.",
+    "answer_move": "Full credit: (1) u(2) = 5, u′(2) = 4, v(2) = 2, v′(2) = 1. (2) (u/v)′(2) = (v(2)u′(2) − u(2)v′(2))/v(2)². (3) = (2·4 − 5·1)/2² = 3/4.",
+    "practice_bridge": "2.10 gets the derivatives of tan x = sin x/cos x and sec x = 1/cos x from this rule."
+  },
+  "2.10": {
+    "title": "Derivatives of tan x, cot x, sec x, and csc x",
+    "core_idea": "- d/dx tan x = sec²x; d/dx cot x = −csc²x (squared forms).\n- d/dx sec x = sec x tan x; d/dx csc x = −csc x cot x (two-factor forms).\n- The co-functions, cot and csc, carry the minus sign.",
+    "what_students_need_to_understand": "Each fact comes from the quotient rule:\n\n| Function | Rewrite | Quotient rule gives |\n| tan x | sin x/cos x | (cos²x + sin²x)/cos²x = sec²x |\n| sec x | 1/cos x | (0 − (−sin x))/cos²x = sec x tan x |",
+    "how_this_becomes_points": "1. Name the function and its form: tan and cot give a squared derivative, sec and csc a two-factor product.\n2. Write its exact derivative with its sign (minus for cot and csc), keeping any coefficient.",
+    "common_point_loss": "Weak: “f′(x) = csc²x.” It breaks step 2: the squared form is right, but cot's derivative carries a minus sign.",
+    "answer_move": "Full credit: (1) cot x is a co-function with the squared form, built on csc²x. (2) Its sign is minus: f′(x) = −csc²x.",
+    "practice_bridge": "6.8 reverses these facts: ∫ sec²x dx = tan x + C and ∫ sec x tan x dx = sec x + C."
+  }
+}

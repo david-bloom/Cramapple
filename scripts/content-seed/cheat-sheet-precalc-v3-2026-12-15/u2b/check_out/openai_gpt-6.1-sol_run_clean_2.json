@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "State the positivity condition for this linearization: y = abˣ must have a > 0 (with b > 0). Negative-output exponential functions cannot be plotted on a real logarithmic y-axis, and log_n a is undefined when a < 0.",
+          "evidence": "The draft says exponential data appear linear and gives log_n y = (log_n b)x + log_n a without restricting the outputs to positive values. The reference's general exponential form allows a ≠ 0, including negative a, so the necessary narrower condition is not established. This is a standard real-logarithm domain requirement."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; WORKED point-attaining answer",
+          "issue": "Correct the source's distinction between algebraic validity and the stated plotting convention. The draft appropriately makes this distinction and should not be marked wrong for doing so.",
+          "evidence": "The source says the linearization 'only holds' for n > 1 and calls n = 1/2 invalid 'for this linearization.' Algebraically, the identity also holds for 0 < n < 1 when a and b are positive. The restriction n > 1 is the supplied semi-log plotting convention; the draft correctly notes that the fractional-base algebra still holds."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

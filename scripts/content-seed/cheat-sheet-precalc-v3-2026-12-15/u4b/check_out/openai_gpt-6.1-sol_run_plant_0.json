@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "4.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The magnitude calculation contains incorrect squaring and contradictory results.",
+          "evidence": "Since (−4)² = 16, √(3² + (−4)²) = √(9 + 16) = √25 = 5. The displayed equalities to √(9 − 16) and √7 are false. The approximation 2.65 also contradicts the correct final statement that the length is 5. Replace the entire calculation with the exact result 5, as in the source worked example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that every matrix-function output entry uses every input entry is too absolute.",
+          "evidence": "By standard precalculus matrix multiplication, each output component is a linear combination of input components, but coefficients can be zero. For example, the identity matrix maps ⟨x, y⟩ to ⟨x, y⟩, so each output component depends on only one input component. Say that a matrix transformation can combine multiple input components in each output component."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "Both the compatibility condition and the result dimensions for AB are reversed.",
+          "evidence": "By standard precalculus matrix multiplication, if A is m × n and B is p × q, AB is defined when n = p: columns of A must equal rows of B. Its size is m × q: rows of A × columns of B. The table instead states rows of A = columns of B and gives columns of A × rows of B. It would incorrectly give a 3 × 3 result for the (2 × 3)(3 × 2) product that the Full-credit answer correctly identifies as 2 × 2."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

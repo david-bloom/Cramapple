@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "9.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Standard-calculus verification",
+          "issue": "No correction needed. The added derivative, radial-motion rule, and optimization link are correct standard calculus, rather than claims requiring explicit source support.",
+          "evidence": "For nonzero r, d|r|/dθ = sign(r)·dr/dθ, so matching signs mean motion away from the origin. For x = 2 sin θ cos θ, dx/dθ = 2 cos(2θ), which equals 1 at θ = π/6. Distance from the y-axis is |x|."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "No correction needed. The illustrative tracing and area calculations are correct standard calculus additions.",
+          "evidence": "The curve r = 2 sin θ is traced once on [0, π] and twice on [0, 2π]. Its area is ∫₀^π 2sin²θ dθ = π."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "No correction needed. The illustrative intersections, outer/inner ordering, exact area, and rounding are correct standard calculus additions.",
+          "evidence": "The relevant intersections occur at θ = π/6 and 5π/6. On that interval, 2 sin θ ≥ 1, and ½∫(4sin²θ − 1)dθ = π/3 + √3/2 ≈ 1.913222955, correctly rounded to 1.913."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

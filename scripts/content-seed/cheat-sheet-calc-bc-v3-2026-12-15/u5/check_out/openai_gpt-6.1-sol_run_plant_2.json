@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The Second Derivative Test classifications are reversed. At a stationary point, f″(c) > 0 implies a local minimum, and f″(c) < 0 implies a local maximum.",
+          "evidence": "Standard calculus: positive second derivative gives the minimum case; negative second derivative gives the maximum case. The draft’s KNOW mechanism correctly describes these as a bottom and a top, respectively, contradicting the core card."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "“Without [f″ information], claim no concavity or inflection point” is too restrictive. Concavity and inflection points can also be established from intervals where f′ increases or decreases. Require evidence about concavity, not necessarily explicitly supplied f″ information.",
+          "evidence": "Standard calculus: f′ increasing supports concave-up behavior, and f′ decreasing supports concave-down behavior. For example, a graph of f′ can establish a concavity change without explicitly supplying f″. Draft 5.9 correctly teaches this method. In the specific 5.8 worked example, only signs of f′ are given, so its conclusion that no inflection point is supported remains correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.8 — WORKED point-attaining answer",
+          "issue": "The source’s statement that an inflection point “requires evidence about concavity from f″” is itself unnecessarily restrictive. Revise it to require evidence of a concavity change, obtainable from f″ signs or from changes in the monotonicity of f′.",
+          "evidence": "Standard calculus permits reading concavity directly from whether f′ increases or decreases. The source’s rejection of the proposed inflection point is still correct because the supplied signs of f′ alone do not establish a concavity change."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

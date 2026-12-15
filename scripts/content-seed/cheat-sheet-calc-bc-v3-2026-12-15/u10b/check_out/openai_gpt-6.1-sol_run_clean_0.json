@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "10.9",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The geometric explanation is too strict: qualifying alternating series can have equal consecutive term magnitudes, and partial sums can equal S rather than step past it.",
+          "evidence": "Standard calculus permits nonincreasing magnitudes tending to zero. For magnitudes 1, 1/2, 1/2, 1/4, 1/4, 1/8, 1/8, ..., the alternating series has S = S₁ = 1. Thus neither 'each partial sum steps past S' nor 'each step is shorter than the last' holds universally. Say that successive partial sums bracket S, possibly with equality, and step sizes do not increase."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "To replace a Lagrange bound on function-approximation error, the Taylor series must also represent the function at the chosen x.",
+          "evidence": "This is a standard-calculus condition not supplied by the topic source. Alternation and decreasing magnitudes tending to zero bound the difference between a partial sum and the series sum; they do not establish that the sum equals f(x). Revise to: 'When a Taylor series represents f at the chosen x and its terms alternate with magnitudes decreasing to 0, this bound can replace 10.12’s Lagrange bound.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "'Best near a' overstates a general tendency as a universal property of Taylor-polynomial error.",
+          "evidence": "The source describes Taylor polynomials as local approximations, not as necessarily most accurate near the center. Standard calculus does not guarantee that actual error increases with distance from a; the polynomial may even match f exactly at other points. Replace with 'it is a local approximation, generally most useful near a.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

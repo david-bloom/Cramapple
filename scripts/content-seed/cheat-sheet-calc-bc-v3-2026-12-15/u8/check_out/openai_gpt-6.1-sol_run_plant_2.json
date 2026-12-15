@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final volume is incorrect: it should be 512/15, not 256/15.",
+          "evidence": "The displayed intermediate expression equals 2(32 − 64/3 + 32/5) = 2(256/15) = 512/15. The setup and antiderivative evaluation are correct; the final simplification loses the factor of 2. This added numerical evaluation is checked as standard calculus and arithmetic."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) incorrectly simplifies the semicircle's area to π(6 − x)²/4. The denominator must be 8.",
+          "evidence": "(1/2)π((6 − x)/2)² = π(6 − x)²/8, consistent with the source's worked point-attaining answer and the draft's KNOW formula. Step (3) uses the correct denominator, but that does not make the equality in step (2) correct. The simplification is checked as standard algebra."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

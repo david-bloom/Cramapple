@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "6.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (3) has a sign error. The completed antiderivative is x eˣ − eˣ + C, not x eˣ + eˣ + C.",
+          "evidence": "From step (2), subtracting ∫ eˣ dx gives −eˣ. The source WORKED point-attaining answer also explicitly gives x eˣ − eˣ + C. The added mechanism examples and improper-integral Link are correct by standard calculus, independently of the sources."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 says to integrate each term to a logarithm, but step 1 also allows improper rational functions after long division. In that case, the polynomial quotient must be retained and integrated separately; its antiderivative is not generally logarithmic.",
+          "evidence": "For example, x²/((x − 1)(x + 2)) = 1 + (−x + 2)/((x − 1)(x + 2)), so the antiderivative includes x as well as logarithms. Revise step 3 to integrate the simple-fraction terms to logarithms and integrate any polynomial quotient separately. This is a standard-calculus check. The added Full-credit constants, final antiderivative, and logistic Link decomposition are correct by algebra and calculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The interior-singularity rule incorrectly says the integral converges if either of the two improper integrals converges. Both must converge.",
+          "evidence": "For an interior singularity c, ∫ₐᵇ f(x) dx converges only when ∫ₐᶜ f(x) dx and ∫ᶜᵇ f(x) dx each converge to finite values; if either diverges, the original integral diverges. Replace 'either one' with 'both'. This is standard calculus consistent with the source's finite-limit requirement. The added table calculations and integral-test Link are correct by standard calculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

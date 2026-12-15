@@ -1,0 +1,65 @@
+{
+ "4.8": {
+  "title": "Vectors",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A vector has a magnitude and a direction; component form ⟨a, b⟩.\n- Magnitude: ‖⟨a, b⟩‖ = √(a² + b²).\n- Componentwise: ⟨a, b⟩ + ⟨c, d⟩ = ⟨a + c, b + d⟩; k⟨a, b⟩ = ⟨ka, kb⟩.",
+  "what_students_need_to_understand": "Signs carry direction; the magnitude drops them:\n\n| Quantity | Signs matter? |\n| Components a, b | Yes: left or right, down or up |\n| Magnitude √(a² + b²) | No: squaring removes signs, so length ≥ 0 |\n| Resultant u + v | Add components; ‖u + v‖ = ‖u‖ + ‖v‖ only when u and v point the same way (or one is the zero vector) |",
+  "how_this_becomes_points": "1. Write each vector in components, keeping the signs.\n2. For a resultant, add (or scale) matching components first.\n3. Find magnitude or direction from the final components, with units in context.",
+  "common_point_loss": "Weak: “The magnitude of ⟨3, −4⟩ is −1, because 3 + (−4) = −1.” It breaks step 3: it adds the components instead of squaring them, so the “length” comes out negative.",
+  "answer_move": "Full credit: (1) The displacement has components 3 and −4. (3) ‖⟨3, −4⟩‖ = √(3² + (−4)²) = √(9 + 16) = √25 = 5. The length is 5; the signs belong to the direction (3 right, 4 down).",
+  "practice_bridge": "In 4.9 each component becomes a function of t, so a vector-valued function outputs one of these vectors for every input."
+ },
+ "4.9": {
+  "title": "Vector-Valued Functions",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- r(t) = ⟨x(t), y(t)⟩: one input t, one vector output.\n- Both components are evaluated at the same t; the pair x(t), y(t) is a set of parametric functions.",
+  "what_students_need_to_understand": "What the output means depends on what r models:\n\n| r(t) models | ⟨x, y⟩ at t is | Its magnitude is |\n| Position | the point (x, y) at time t | the distance from the origin |\n| Velocity | the horizontal and vertical velocity components | the speed |",
+  "how_this_becomes_points": "1. Substitute the same t into every component.\n2. Write the result as one vector ⟨x, y⟩, not a single number.\n3. Say what the vector means in context, with units.",
+  "common_point_loss": "Weak: “r(3) = 3, because t is 3.” It skips steps 1 and 2: it never evaluates the components and reports a scalar.",
+  "answer_move": "Full credit: (1) For r(t) = ⟨t², 2t⟩: x(3) = 3² = 9 and y(3) = 2·3 = 6. (2) r(3) = ⟨9, 6⟩, a vector, not a scalar. (3) If r(t) gives position, the object is at the point (9, 6) when t = 3.",
+  "practice_bridge": "A matrix function in 4.13 also returns a vector, and each output entry can combine several input entries."
+ },
+ "4.10": {
+  "title": "Matrices",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- m × n means m rows and n columns; aᵢⱼ sits in row i, column j.\n- In AB, entry (i, j) = row i of A times column j of B: multiply matching entries and add.\n- AB and BA are generally different, and one may be undefined.",
+  "what_students_need_to_understand": "Dimensions decide whether an operation exists:\n\n| Operation | Defined when | Result size |\n| A + B or A − B | A and B are both m × n | m × n |\n| kA (scalar) | always | same as A |\n| AB | columns of A = rows of B | rows of A × columns of B |",
+  "how_this_becomes_points": "1. Write the dimensions of each matrix.\n2. Use the table to decide whether the operation is defined; if not, say so and stop.\n3. If it is defined, compute entry by entry and give the result's dimensions.",
+  "common_point_loss": "Weak: “Yes, a 2 × 3 and a 3 × 2 matrix can be added, because both contain six numbers.” It breaks step 2: addition needs the same dimensions, not the same number of entries.",
+  "answer_move": "Full credit: (1) The matrices are 2 × 3 and 3 × 2. (2) Addition needs identical dimensions, and 2 × 3 is not 3 × 2, so the sum is not defined. (Their product is a separate test: (2 × 3)(3 × 2) is defined and is 2 × 2.)",
+  "practice_bridge": "4.11's determinant and inverse exist only for square n × n matrices, so the dimension check comes first there too."
+ },
+ "4.11": {
+  "title": "The Inverse and Determinant of a Matrix",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- For A with rows (a, b) and (c, d): det A = ad − bc.\n- If det A ≠ 0: A⁻¹ = (1/(ad − bc)) × the matrix with rows (d, −b) and (−c, a), and AA⁻¹ = A⁻¹A = I.\n- Only square matrices can have inverses.",
+  "what_students_need_to_understand": "The determinant decides whether A can be reversed:\n\n| det A | A⁻¹ | Effect on the plane |\n| ≠ 0 | exists | areas scaled by the absolute value of det A; reversible |\n| = 0 | does not exist | plane collapsed onto a line or a point; not reversible |",
+  "how_this_becomes_points": "1. Check that the matrix is square (the formula here is for 2 × 2).\n2. Compute det A = ad − bc.\n3. If det A = 0, state that there is no inverse; otherwise build A⁻¹ and check AA⁻¹ = I.",
+  "common_point_loss": "Weak: “Yes, every matrix has an inverse if its entries are nonzero.” It skips steps 2 and 3: it ignores the determinant, and nonzero entries do not make det A nonzero.",
+  "answer_move": "Full credit: (Illustrative matrix, chosen for this model answer.) (1) A is 2 × 2, so it is square. (2) det A = 0 is given; for example, rows (1, 2) and (2, 4) have no zero entry, yet 1·4 − 2·2 = 0. (3) det A = 0, so A has no inverse, and inverse-based solving or reversal is not valid.",
+  "practice_bridge": "When det A ≠ 0, 4.13 uses A⁻¹ as the matrix function that undoes v ↦ Av: A⁻¹(Av) = v."
+ },
+ "4.12": {
+  "title": "Linear Transformations and Matrices",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A 2 × 2 matrix A sends each vector v to Av.\n- The columns of A are the images of ⟨1, 0⟩ and ⟨0, 1⟩.\n- A(u + v) = Au + Av and A(kv) = kAv; A⟨0, 0⟩ = ⟨0, 0⟩, so a matrix never translates.",
+  "what_students_need_to_understand": "| Matrix (rows) | Effect on the plane |\n| (2, 0), (0, 3) | horizontal ×2, vertical ×3 |\n| (k, 0), (0, k), k > 0 | dilation by k |\n| (1, 0), (0, −1) | reflection over the x-axis |\n| (0, −1), (1, 0) | rotation 90° counterclockwise |\n| (cos θ, −sin θ), (sin θ, cos θ) | rotation θ counterclockwise |",
+  "how_this_becomes_points": "1. Multiply A by both ⟨1, 0⟩ and ⟨0, 1⟩.\n2. Compare each output with its input.\n3. Name the effect (scale, reflect, rotate) from those outputs, not from a guess at the entries.",
+  "common_point_loss": "Weak: “It translates every point right and up.” It breaks step 3: a matrix keeps ⟨0, 0⟩ fixed, so it cannot translate; the outputs show stretching, not shifting.",
+  "answer_move": "Full credit: (1) A⟨1, 0⟩ = ⟨2, 0⟩ and A⟨0, 1⟩ = ⟨0, 3⟩. (2) Each output lies along its input's axis, 2 and 3 times as long. (3) A scales horizontal components by 2 and vertical components by 3: A⟨x, y⟩ = ⟨2x, 3y⟩. It adds no translation; ⟨0, 0⟩ stays fixed.",
+  "practice_bridge": "4.13 chains transformations: applying B and then A is the single matrix AB."
+ },
+ "4.13": {
+  "title": "Matrices as Functions",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- An m × n matrix A gives the function v ↦ Av: inputs are n-entry column vectors, outputs are m-entry column vectors.\n- Composition: A(Bv) = (AB)v, so B acts first; AB and BA generally differ.",
+  "what_students_need_to_understand": "Columns of A fix the input size; rows fix the output size:\n\n| A is | Input v | Output Av |\n| 2 × 2 | 2 entries | 2 entries |\n| 2 × 3 | 3 entries | 2 entries |\n| 3 × 2 | 2 entries | 3 entries |",
+  "how_this_becomes_points": "1. Read A's dimensions, m × n.\n2. Match the input to the columns: with A on the left (Av), v needs n entries.\n3. State the output: a vector with m entries, not a scalar.",
+  "common_point_loss": "Weak: “A 2-entry vector, because A has 2 rows.” It breaks step 2: the rows set the output size; the input has to match the columns.",
+  "answer_move": "Full credit: (1) A is 2 × 3. (2) In Av, A's 3 columns must match v's entries, so v is a 3-entry column vector: (2 × 3)(3 × 1). (3) Av is 2 × 1, a vector with 2 entries.",
+  "practice_bridge": "4.14 uses v ↦ Av as a model: each multiplication moves a state vector one step forward in time."
+ },
+ "4.14": {
+  "title": "Matrices Modeling Contexts",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- The same numbers can model different situations; the labels, not the entries, set the meaning.\n- Transition model with column state vectors: next state = A × current state; after k steps, Aᵏ × starting state.",
+  "what_students_need_to_understand": "With column state vectors (next = A × now):\n\n| Piece | Means |\n| Entry aᵢⱼ | the fraction of category j that moves to category i in one step |\n| Column j of A | where category j goes; its entries add to 1 when nothing enters or leaves |\n| Input vector | the count in each category now |\n| Output Av | the count in each category one step later |",
+  "how_this_becomes_points": "1. Label what each row, column and vector entry represents, with units.\n2. Check the dimensions and multiply in the order the labels require.\n3. Interpret each output entry in context: category, units or counts, and time step.",
+  "common_point_loss": "Weak: “⟨40, 60⟩. Nothing else; the vector is the final answer.” It skips step 3: the numbers never say what 40 and 60 count.",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) (1) The state vector counts customers at stores X and Y this week, ⟨50, 50⟩; A has rows (0.6, 0.2) and (0.4, 0.8), and column j says where store j's customers go next week. (2) A is 2 × 2 and the vector has 2 entries: A⟨50, 50⟩ = ⟨0.6·50 + 0.2·50, 0.4·50 + 0.8·50⟩ = ⟨40, 60⟩. (3) Next week, 40 customers shop at store X and 60 at store Y.",
+  "practice_bridge": "Repeated multiplication by A is the matrix version of a geometric sequence (2.1): one factor per step, k factors after k steps."
+ }
+}

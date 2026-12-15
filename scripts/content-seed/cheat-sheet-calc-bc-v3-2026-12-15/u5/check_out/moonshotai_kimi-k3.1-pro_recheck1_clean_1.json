@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea / SCORE steps",
+          "issue": "For completeness, include the case in which f″(c) is undefined: with f′(c) = 0, the Second Derivative Test is likewise inconclusive and another method is needed. The draft currently gives instructions only for f″(c) = 0.",
+          "evidence": "SOURCE 5.7 answer_move and practice_bridge explicitly include “f''(c)=0 or is undefined.” The draft's stated sign rules, mechanism, and calculation for −(x − 2)⁴ are otherwise correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2's instruction “with no such evidence, claim no concavity or inflection point” can be read as telling students to assert that these features do not exist. Missing evidence supports no claim about them; it does not establish their absence. Replace this with “make no concavity or inflection-point claim, and do not mark one.”",
+          "evidence": "SOURCE 5.8 limits the sketch to features supported by evidence. The draft's own Full-credit card correctly says that no concavity change or inflection point “can be claimed,” not that none exists."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The blanket statement “a sign change of f′ marks an extremum” omits the First Derivative Test's continuity condition and the local qualifier. With f continuous at c, a positive-to-negative change supports a local maximum and a negative-to-positive change supports a local minimum; the sign change alone does not guarantee an extremum at c.",
+          "evidence": "The Full-credit card itself adds “f continuous there.” That condition is not derivable merely from f′ being positive on one side and negative on the other."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.8 WORKED point-attaining answer",
+          "issue": "The source's statement that the sign change in f′ alone supports a local maximum at x = 2 should also state the continuity assumption. In the draft Full-credit card, “f continuous there” would be clearer as an explicit assumption, since it was not among the original givens.",
+          "evidence": "A function can satisfy the two stated derivative-sign conditions yet be discontinuous at x = 2 and fail to have a local maximum there."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The first table row mislabels negative feedback as positive feedback.",
+          "evidence": "A response that opposes the original stimulus and returns the variable toward its set point is negative feedback. Change that row's Loop entry to 'negative'."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link incorrectly generalizes that a feedback response is itself a signal acting on receptor-bearing target cells.",
+          "evidence": "Insulin and oxytocin are signaling molecules, but cellular responses include changes in glucose uptake and contraction strength. Feedback is defined by the response's effect on the original stimulus, not by the response necessarily being another signal. Restrict this link to the hormonal examples and distinguish the signal from its downstream response. This distinction is standard biology."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table assigns unreplicated DNA to G2.",
+          "evidence": "DNA replication occurs during S phase, before G2. For an actively cycling cell that has not yet begun DNA replication, the appropriate phase is G1; a non-dividing G0 cell can also have unreplicated DNA."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak; SCORE full credit",
+          "issue": "The explanations overstate what an intact nuclear envelope and absent spindle can rule out.",
+          "evidence": "The Weak commentary says these features 'rule out mitosis', and Full credit says they rule out 'every later stage of mitosis'. Nuclear envelopes reform during telophase, and the spindle disassembles as mitosis ends. The provided evidence supports the intended G2 identification, but these two features are not universal exclusions of all mitotic stages. This qualification follows standard biology and the draft's own telophase description."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The 'Not tested' statement incorrectly excludes cyclin–CDK interactions.",
+          "evidence": "CED EK 4.6.A.2 explicitly includes cyclin–CDK interactions. Only specific cyclin–CDK pairs and specific growth factors are beyond scope. Replace the exclusion accordingly."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The normal-checkpoint outcome is stated as a guarantee that damaged DNA cannot be inherited.",
+          "evidence": "The table says 'damaged DNA is not passed on', and Full credit repeats that categorical outcome. Functional checkpoints reduce this risk by permitting repair, maintaining arrest, or triggering apoptosis; they do not guarantee that every lesion is detected and eliminated. Use 'helps prevent damaged DNA from being passed on' or explicitly condition the outcome on successful repair or prevention of division."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.6 — WORKED point-attaining answer, Control row",
+          "issue": "The source inaccurately assigns DNA-damage detection directly to cyclin–CDK activity.",
+          "evidence": "DNA-damage sensors and checkpoint signaling regulate cyclin–CDK activity to arrest progression. The draft's wording that the checkpoint detects damage and acts through cyclin–CDK-based control is a better account and should be retained."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.6 — WORKED point-attaining answer, Outcome row",
+          "issue": "The source itself contains the overly absolute claim that damaged DNA is 'never passed on'.",
+          "evidence": "Checkpoint control helps prevent transmission of damaged DNA but is not an infallible guarantee. Qualifying this source statement would also resolve the corresponding overgeneralization in the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.12",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) incorrectly sets k = 2. It must set k = 4. The stated value contradicts both the computed limit and step (3), so the worked answer does not remove the discontinuity as written.",
+          "evidence": "Step (1) correctly computes lim x→2 f(x) = 4. Since f(2) = k, continuity requires k = 4, as the source WORKED point-attaining answer states."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that both one-sided limits must be infinite for a vertical asymptote is false. One one-sided limit equal to ∞ or −∞ is sufficient. Replace “Only if both” with “If at least one.”",
+          "evidence": "By the standard calculus criterion, x = c is a vertical asymptote if either one-sided limit is ∞ or −∞. This added claim is judged as calculus and also contradicts the draft's SCORE step 2: “If either side is infinite, state the vertical asymptote x = c.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

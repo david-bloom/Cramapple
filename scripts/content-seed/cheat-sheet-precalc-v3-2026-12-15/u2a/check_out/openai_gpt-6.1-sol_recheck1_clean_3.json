@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The quadratic criterion needs a nonzero constant second difference. As written, it also classifies linear data as quadratic.",
+          "evidence": "“Differences change by a constant amount” includes an amount of zero. For example, outputs 2, 4, 6, 8 have constant second differences of zero but a linear, not degree-two quadratic, pattern. Specify “constant nonzero second differences.” This is a standard precalculus condition."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "Qualify “no exact fit” as “no exact linear, quadratic, or exponential fit.” Failure of the three tested patterns does not rule out an exact fit by another function type.",
+          "evidence": "At equally spaced inputs 0, 1, 2, 3, outputs 0, 1, 8, 27 have neither constant first differences nor constant second differences, and consecutive ratios are not all defined. Nevertheless, f(x) = x³ fits exactly. The source's worked example confines its conclusion to the competing models. This qualification follows standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

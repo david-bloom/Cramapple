@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet reverses the valid implication. Nondifferentiability does not imply discontinuity. Replace it with “Not continuous at a means not differentiable at a.”",
+          "evidence": "The source states that differentiability implies continuity, not conversely. The draft’s own example f(x) = |x| at 0 disproves the bullet: it is continuous but not differentiable."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "The source incorrectly treats corners, cusps, and vertical tangents as an exhaustive list of ways a continuous function can fail to be differentiable. Retain the draft’s more reliable finite, equal one-sided difference-quotient criterion.",
+          "evidence": "As a standard calculus fact, a continuous function can fail to have a derivative because its difference quotients oscillate, without a corner, cusp, or vertical tangent. Thus the source’s “only if none of those are present does a derivative exist” is not a sufficient test."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand",
+          "issue": "The source incorrectly presents explicitly rewriting a radical or reciprocal as a mathematical prerequisite for applying the power rule. It is a useful instructional step, not a requirement. The draft appropriately avoids saying that the rule cannot apply otherwise.",
+          "evidence": "As a standard calculus fact, equivalent expressions define the same function on their common domain. A student may correctly apply the power rule directly to 1/x² or √x without displaying an intermediate power-form rewrite."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "The source’s proposed derivative contains an arithmetic error as well as a grouping error. Its first term starts with 2t − 4, but the derivative of 2t² − 4t is 4t − 4. The draft correctly repairs this so its weak answer isolates the grouping error.",
+          "evidence": "By the power and constant-multiple rules, d/dt(2t² − 4t) = 4t − 4, as correctly stated in both the source’s point-attaining answer and the draft."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

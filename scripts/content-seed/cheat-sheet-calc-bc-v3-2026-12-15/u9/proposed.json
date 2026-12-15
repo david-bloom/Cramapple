@@ -1,0 +1,83 @@
+{
+ "9.1": {
+  "title": "Defining and Differentiating Parametric Equations",
+  "core_idea": "- For x = x(t), y = y(t): dy/dx = (dy/dt)/(dx/dt), provided dx/dt ≠ 0.\n- The slope comes out as a function of t: evaluate it at the t-value of the point.",
+  "what_students_need_to_understand": "Each rate answers a different question:\n\n| Expression | What it measures |\n| dx/dt | horizontal change per unit t |\n| dy/dt | vertical change per unit t, not the slope |\n| (dy/dt)/(dx/dt) | slope: y-change per unit x |",
+  "how_this_becomes_points": "1. Differentiate each component: dx/dt and dy/dt, on separate lines.\n2. Divide with dy/dt on top and dx/dt below.\n3. Simplify and state that the result holds only where dx/dt ≠ 0.",
+  "common_point_loss": "Weak: “dy/dx = 3t² because y′ is the slope.” It breaks step 2: 3t² is dy/dt, the change in y per unit t, and it was never divided by dx/dt.",
+  "answer_move": "Full credit: For x(t) = t², y(t) = t³: (1) dx/dt = 2t and dy/dt = 3t². (2) dy/dx = (3t²)/(2t). (3) dy/dx = 3t/2, for t ≠ 0, where dx/dt = 2t ≠ 0.",
+  "practice_bridge": "9.2 differentiates this t-expression again and divides by dx/dt a second time to get concavity."
+ },
+ "9.2": {
+  "title": "Second Derivatives of Parametric Equations",
+  "core_idea": "- d²y/dx² = [d/dt (dy/dx)] ÷ (dx/dt), provided dx/dt ≠ 0.\n- d²y/dx² > 0: concave up; d²y/dx² < 0: concave down.",
+  "what_students_need_to_understand": "- d/dt (dy/dx) is the slope's change per unit t; dividing by dx/dt converts it to change per unit x.\n- The sign can flip: where dx/dt < 0, d²y/dx² has the opposite sign of d/dt (dy/dx).",
+  "how_this_becomes_points": "1. Find dy/dx as a function of t.\n2. Differentiate dy/dx with respect to t.\n3. Divide that result by dx/dt; read its sign for concavity if asked.",
+  "common_point_loss": "Weak: “d²y/dx² = 6t, because that is the derivative of the slope.” It stops after step 2: 6t is d/dt (dy/dx), and it was never divided by dx/dt.",
+  "answer_move": "Full credit: (Illustrative curve, chosen to match the given values.) x = 2t, y = 2t³. (1) dx/dt = 2, dy/dt = 6t², so dy/dx = 6t²/2 = 3t². (2) d/dt (dy/dx) = 6t. (3) d²y/dx² = 6t ÷ 2 = 3t, so the curve is concave up for t > 0.",
+  "practice_bridge": "9.6 uses the same idea for motion: a(t) is the t-derivative of velocity, while concavity of the path needs the extra ÷ dx/dt."
+ },
+ "9.3": {
+  "title": "Arc Lengths of Parametric Curves",
+  "core_idea": "- Arc length for a ≤ t ≤ b: L = ∫ from a to b √((dx/dt)² + (dy/dt)²) dt.\n- It counts path length, so a curve traced twice on [a, b] is counted twice.",
+  "what_students_need_to_understand": "The integrand decides what is measured:\n\n| Integral from a to b | Gives |\n| ∫ dx/dt dt | net horizontal change x(b) − x(a) only |\n| ∫ √((dx/dt)² + (dy/dt)²) dt | length along the curve, never negative |",
+  "how_this_becomes_points": "1. Take the t-bounds from the problem.\n2. Find dx/dt and dy/dt.\n3. Integrate √((dx/dt)² + (dy/dt)²) over those bounds.",
+  "common_point_loss": "Weak: “x′(t) alone is enough, because x controls the horizontal position, so it gives the whole length.” It breaks step 3: the integrand drops dy/dt, so vertical motion is ignored.",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) x = t², y = t³. (1) 0 ≤ t ≤ 1. (2) dx/dt = 2t, dy/dt = 3t². (3) L = ∫ from 0 to 1 √(4t² + 9t⁴) dt = (13√13 − 8)/27 ≈ 1.440.",
+  "practice_bridge": "The integrand is the speed of 9.6, so the same integral gives a particle's total distance traveled."
+ },
+ "9.4": {
+  "title": "Defining and Differentiating Vector-Valued Functions",
+  "core_idea": "- r(t) = ⟨x(t), y(t)⟩ has derivative r′(t) = ⟨x′(t), y′(t)⟩: differentiate each component.\n- If r(t) is position, r′(t) is velocity and r″(t) is acceleration.",
+  "what_students_need_to_understand": "The question decides whether the answer stays a vector:\n\n| Asked for | Answer is |\n| r′(t) or velocity | a vector ⟨x′(t), y′(t)⟩ |\n| speed | a scalar: √((x′(t))² + (y′(t))²) |\n| slope of the path | a scalar: y′(t)/x′(t), where x′(t) ≠ 0 |",
+  "how_this_becomes_points": "1. Differentiate each component with respect to t.\n2. Write the result in vector form ⟨ , ⟩.\n3. Interpret it in context (velocity, when r is position).",
+  "common_point_loss": "Weak: “r′(t) = 2t, because that is the derivative of the first component.” It breaks step 1: the sin t component was never differentiated, so half the vector is missing.",
+  "answer_move": "Full credit: For r(t) = ⟨t², sin t⟩: (1) d/dt (t²) = 2t and d/dt (sin t) = cos t. (2) r′(t) = ⟨2t, cos t⟩. (3) If r(t) is a position, r′(t) is the velocity vector at time t.",
+  "practice_bridge": "9.5 runs this in reverse: integrating each component of velocity gives displacement."
+ },
+ "9.5": {
+  "title": "Integrating Vector-Valued Functions",
+  "core_idea": "- ∫ from a to b ⟨x(t), y(t)⟩ dt = ⟨∫ from a to b x(t) dt, ∫ from a to b y(t) dt⟩.\n- Position: r(b) = r(a) + ∫ from a to b v(t) dt.",
+  "what_students_need_to_understand": "Velocity and speed integrate to different things:\n\n| Integral from a to b of | Gives | Type |\n| velocity v(t) | displacement (net change in position) | vector |\n| speed | total distance traveled | scalar |",
+  "how_this_becomes_points": "1. Integrate each component of v(t).\n2. Apply the bounds to each component.\n3. Call the vector result displacement; for total distance, integrate speed instead.",
+  "common_point_loss": "Weak: “∫ from a to b v(t) dt is the total distance traveled, because velocity describes motion.” It breaks step 3: the vector integral is displacement, not distance.",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) v(t) = ⟨2t, cos t⟩, 0 ≤ t ≤ π/2. (1) ∫ 2t dt = t², ∫ cos t dt = sin t. (2) Displacement = ⟨π²/4 − 0, 1 − 0⟩ = ⟨π²/4, 1⟩. (3) This is the net change in position; total distance would be ∫ from 0 to π/2 √(4t² + cos² t) dt.",
+  "practice_bridge": "9.6 decides from the question's wording whether to use this integral, the speed integral or a derivative."
+ },
+ "9.6": {
+  "title": "Motion Problems Using Parametric and Vector-Valued Functions",
+  "core_idea": "- Position r(t) → velocity v(t) = r′(t) → acceleration a(t) = v′(t): all vectors.\n- Speed = |v(t)| = √((x′(t))² + (y′(t))²), a scalar.\n- A particle that moves and returns to its start has displacement ⟨0, 0⟩ but positive distance traveled.",
+  "what_students_need_to_understand": "Match the wording to the operation:\n\n| Wording | Operation | Result |\n| velocity, acceleration at t | differentiate r(t) once, twice | vector |\n| position at t = b | r(a) + ∫ from a to b v(t) dt | vector |\n| displacement, net change | ∫ from a to b v(t) dt | vector |\n| total distance traveled | ∫ from a to b speed dt | scalar |",
+  "how_this_becomes_points": "1. Name the quantity asked: position, velocity, acceleration, displacement, speed or distance.\n2. Apply the matching operation.\n3. State the result as a vector or a scalar, with units when they are given.",
+  "common_point_loss": "Weak: “Its displacement is the length of the curve it traveled.” It breaks step 2: path length is total distance, the speed integral, not the net change in position.",
+  "answer_move": "Full credit: (1) Displacement is asked: the net change in position. (2) Final position − initial position = ⟨0, 0⟩, because the particle returns to its start. (3) Displacement is the zero vector; the total distance traveled is the path length, which is not zero.",
+  "practice_bridge": "9.7 turns a polar curve into this parametric form, with θ as the parameter: x = r cos θ, y = r sin θ."
+ },
+ "9.7": {
+  "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+  "core_idea": "- Polar curve r = f(θ): x(θ) = r(θ)cos θ, y(θ) = r(θ)sin θ.\n- Slope: dy/dx = (dy/dθ)/(dx/dθ), provided dx/dθ ≠ 0.\n- r alone is the signed distance from the origin, not x or y.",
+  "what_students_need_to_understand": "Pick the derivative:\n\n| Question about the curve | Use |\n| moving toward or away from the origin | signs of r and dr/dθ: same sign, away as θ increases |\n| x-coordinate (distance from the y-axis is its absolute value) | x(θ) and dx/dθ |\n| y-coordinate (distance from the x-axis is its absolute value) | y(θ) and dy/dθ |\n| slope | (dy/dθ)/(dx/dθ) |",
+  "how_this_becomes_points": "1. Write x(θ) = r(θ)cos θ or y(θ) = r(θ)sin θ.\n2. Differentiate with respect to θ (product rule), forming dy/dx = (dy/dθ)/(dx/dθ) if slope is asked.\n3. Interpret the sign or value for the curve.",
+  "common_point_loss": "Weak: “x(θ) = 2 sin θ, because r is the horizontal coordinate.” It breaks step 1: r is the signed radial coordinate, not the horizontal one, so x(θ) needs the cos θ factor.",
+  "answer_move": "Full credit: For r(θ) = 2 sin θ: (1) x(θ) = r(θ)cos θ = 2 sin θ cos θ. (2) dx/dθ = 2cos²θ − 2sin²θ = 2cos(2θ). (3) (Illustrative angle.) At θ = π/6, dx/dθ = 2cos(π/3) = 1 > 0, so x is increasing as θ increases there.",
+  "practice_bridge": "A farthest point from the y-axis is a global question: maximize |x(θ)| with the Candidates Test (5.5), checking critical points and endpoints."
+ },
+ "9.8": {
+  "title": "Area of a Polar Region or the Area Bounded by a Single Polar Curve",
+  "core_idea": "- Area = ½ ∫ from α to β r(θ)² dθ.\n- The θ-interval must trace the region exactly once.",
+  "what_students_need_to_understand": "- Each slice is a thin sector of area ½r²Δθ, not a rectangle; adding sectors as Δθ → 0 gives ½ ∫ r² dθ.\n- Bounds come from the tracing: a loop that starts and ends at the origin often runs between consecutive θ where r = 0.",
+  "how_this_becomes_points": "1. Find θ-bounds that trace the region once.\n2. Square r(θ) and multiply by ½.\n3. Integrate over those bounds and evaluate.",
+  "common_point_loss": "Weak: “Area = ∫ r(θ) dθ, because r is the height of the region.” It breaks step 2: r is a sector radius, so the integrand must be ½r(θ)², not r(θ).",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) r = 2 sin θ. (1) r = 0 at θ = 0 and θ = π; 0 ≤ θ ≤ π traces the circle once (0 to 2π traces it twice). (2) ½(2 sin θ)² = 2sin²θ. (3) Area = ∫ from 0 to π 2sin²θ dθ = π.",
+  "practice_bridge": "9.9 subtracts squared radii, ½ ∫ (R² − r²) dθ, over θ-bounds read from the region, often where the two curves meet."
+ },
+ "9.9": {
+  "title": "Area of the Region Bounded by Two Polar Curves",
+  "core_idea": "- Area between curves = ½ ∫ from α to β (R(θ)² − r(θ)²) dθ, R the outer curve, r the inner.\n- Bounds often come from where the curves meet: R(θ) = r(θ) finds same-θ meetings; check the origin separately.\n- Split the integral where the outer curve changes.",
+  "what_students_need_to_understand": "Why squared radii: a sector's area is ½(radius)²Δθ.\n\n| Integrand | Verdict |\n| ½(R² − r²) | correct: outer sector minus inner sector |\n| ½(R − r)² | wrong: (R − r)² ≠ R² − r² |\n| ½(R² − c) for an inner circle r = c | wrong: square the constant too, c² |",
+  "how_this_becomes_points": "1. Find the θ-bounds from the region, often where the curves meet; test an angle between them to find the outer curve.\n2. Square each radius: R² − r².\n3. Multiply by ½, split where the outer curve changes, and integrate.",
+  "common_point_loss": "Weak: “The integrand is outer radius − inner radius, because area is the distance between the curves.” It breaks step 2: sector area depends on the radius squared, so the radii must be squared before subtracting.",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) Inside r = 2 sin θ, outside r = 1. (1) 2 sin θ = 1 at θ = π/6, 5π/6; at θ = π/2, 2 > 1, so 2 sin θ is outer. (2) (2 sin θ)² − 1² = 4sin²θ − 1. (3) No switch, so Area = ½ ∫ from π/6 to 5π/6 (4sin²θ − 1) dθ = π/3 + √3/2 ≈ 1.913.",
+  "practice_bridge": "This is the polar version of 8.6: where top − bottom switches there, the outer curve switches here, and both need a split."
+ }
+}

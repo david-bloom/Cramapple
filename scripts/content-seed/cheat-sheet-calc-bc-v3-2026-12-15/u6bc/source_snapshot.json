@@ -1,0 +1,70 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 6,
+ "ex": [
+  {
+   "t": "6.11",
+   "unit": 6,
+   "title": "Integrating Using Integration by Parts",
+   "core": "- Integration by parts is not complete once the remaining integral term v du is written down.\n- That remaining integral still has to be evaluated and combined with the uv term into one final antiderivative.\n- A response that stops at the formula's skeleton has not actually integrated anything.",
+   "wsu": "- This technique is BC-only content (the CED marks it explicitly BC ONLY, the same tagging pattern used for L'Hospital's other-indeterminate-forms exclusion).\n- Choosing u to be the factor that simplifies upon differentiation is what makes the remaining integral v du solvable rather than more complicated than the original.",
+   "hp": "1. Identify u, dv, du, and v explicitly.\n2. Write out the formula integral u dv = uv - integral v du.\n3. Fully evaluate the remaining integral v du to reach one final closed-form antiderivative.",
+   "am": "Choose u as the factor that simplifies when differentiated, identify dv, du, and v, write the full by-parts formula, then evaluate the remaining integral to completion.",
+   "cpl": "Dropping the remaining integral or reversing signs in the uv - integral v du step.",
+   "pb": "After writing the by-parts formula, always evaluate the remaining integral term to completion before treating the antiderivative as finished.",
+   "qt": "The answer move: Choose u as the factor that simplifies when differentiated, identify dv, du, and v, write the full by-parts formula, then finish the remaining integral.\nHow points are lost: Dropping the remaining integral, or reversing signs in the uv - integral v du step.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "358f65f45255279abf80914f4bed0837"
+  },
+  {
+   "t": "6.12",
+   "unit": 6,
+   "title": "Integrating Using Linear Partial Fractions",
+   "core": "- Linear partial fraction decomposition is scoped by the CED to nonrepeating linear factors only.\n- A denominator with a repeated linear factor or an irreducible quadratic factor falls outside what this technique covers, even though BC students learn it.",
+   "wsu": "- Before setting up A/(x-a) + B/(x-b), confirm the denominator factors into distinct, not repeated, linear factors.\n- Also confirm the numerator's degree is already less than the denominator's, or long division is needed first.",
+   "hp": "1. Factor the denominator correctly into distinct linear factors.\n2. Set up the decomposition A/(x-a)+B/(x-b) explicitly.\n3. Solve for the constants.\n4. Integrate each resulting term to a logarithm.",
+   "am": "Factor the denominator into distinct linear factors, set up A/(x-a)+B/(x-b), solve for A and B by clearing denominators and substituting convenient x-values, then integrate each term.",
+   "cpl": "Attempting the technique on a repeated linear factor or an irreducible quadratic factor, which are both out of scope, or skipping long division when the numerator's degree is too high.",
+   "pb": "Before setting up a partial fraction decomposition, confirm every factor in the denominator is a distinct linear factor -- if any factor repeats or is an irreducible quadratic, this technique as scoped for the exam does not apply.",
+   "qt": "The answer move: Factor the denominator into distinct linear factors and set up A/(x-a)+B/(x-b). Clear denominators, substitute convenient x-values to solve A and B, then integrate each term.\nHow points are lost: Using this on a repeated linear or irreducible quadratic factor (both out of scope), or skipping long division when the numerator's degree is too high.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "53d058639bc73235e78c0206feffcf54"
+  },
+  {
+   "t": "6.13",
+   "unit": 6,
+   "title": "Evaluating Improper Integrals",
+   "core": "- An improper integral, with an infinite bound or a discontinuous integrand, is only defined as the limit of a proper definite integral as the problematic bound approaches infinity or the point of discontinuity.\n- A numeric answer without that limit step skips the actual definition.",
+   "wsu": "- The limit must actually be evaluated and shown to exist as a finite value before the integral can be called convergent.\n- If the limit is infinite or does not exist, the integral diverges, regardless of how the final expression looks.",
+   "hp": "1. Rewrite the improper integral explicitly as a limit of a proper integral.\n2. Evaluate that limit.\n3. State the convergence conclusion (a finite value) or divergence conclusion based on the limit's actual result.",
+   "am": "Rewrite the improper integral as lim(b -> value) of the definite integral from a to b, evaluate the resulting limit, and state convergence with a finite value or divergence based on that limit.",
+   "cpl": "Substituting infinity directly into an antiderivative instead of taking an explicit limit, or failing to split an integral with an interior discontinuity into two separate improper integrals.",
+   "pb": "Before evaluating any improper integral, rewrite it explicitly as a limit first, and only conclude convergence if that limit evaluates to an actual finite number.",
+   "qt": "The answer move: Rewrite the improper integral as lim(b -> value) of the definite integral from a to b. Evaluate the limit, then state convergence to a finite value or divergence.\nHow points are lost: Substituting infinity directly into an antiderivative instead of taking a limit. Not splitting an interior discontinuity into two improper integrals.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "5f381b60d7f6496fb3ea6510cae23d72"
+  }
+ ],
+ "w": [
+  {
+   "t": "6.11",
+   "q": "For the integral of x times e^x dx, a student sets u = x, dv = e^x dx, correctly finds du = dx and v = e^x, writes x*e^x - integral of e^x dx, and stops there as the final answer.",
+   "weak": "This is complete, since the by-parts formula has been correctly applied.",
+   "strong": "- The formula's skeleton is correct, but the response stops short -- the remaining integral of e^x dx still must be evaluated.\n- The correct complete antiderivative is x*e^x - e^x + C, not x*e^x - integral of e^x dx.\n- A dangling unevaluated integral term does not count as a finished antiderivative."
+  },
+  {
+   "t": "6.12",
+   "q": "A student is asked to integrate 1/((x-1)(x+2)^2) dx using linear partial fractions.",
+   "weak": "This decomposes into A/(x-1) + B/(x+2), since both factors involve linear terms.",
+   "strong": "- This denominator is out of scope for this technique -- (x+2)^2 is a repeated linear factor, and the CED restricts linear partial fractions to nonrepeating linear factors only.\n- A properly scoped example instead has two distinct linear factors, such as 1/((x-1)(x+2)) = A/(x-1) + B/(x+2).\n- Clear denominators to get 1 = A(x+2) + B(x-1), then substitute x=1 and x=-2 to find A and B separately."
+  },
+  {
+   "t": "6.13",
+   "q": "A student integrates 1/x^2 from 1 to infinity and writes the answer as [-1/x] evaluated from 1 to infinity, substituting infinity directly to get 0 - (-1) = 1, without showing a limit step.",
+   "weak": "This is fine, since plugging infinity directly into the antiderivative gives the same final answer.",
+   "strong": "- The final value of 1 happens to be correct here, but the setup skipped the required limit step.\n- The correct approach writes this as lim(b->infinity) of the integral from 1 to b of 1/x^2 dx, and evaluates the antiderivative to get lim(b->infinity) (-1/b + 1) = 0 + 1 = 1.\n- The limit must be shown explicitly, since for other integrands the same substitute-infinity-directly shortcut can produce an incorrect or undefined result instead of quietly working out."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Geometric series are not the only family for which a partial-sum formula and its limit can be found.",
+          "evidence": "For example, Σ from n = 1 to ∞ of 1/[n(n+1)] has Sₙ = 1 − 1/(n+1), so lim Sₙ = 1. This is a standard-calculus counterexample, not a source-derived claim. Replace 'the one family' with 'a family with an explicit partial-sum formula.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final sum is arithmetically incorrect.",
+          "evidence": "5/(1 − 1/2) = 5/(1/2) = 10, not 20. Steps (1) and (2) are correct; step (3) must conclude that the sum is 10."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The term-quotient definition of the ratio needs a nonzero-denominator condition.",
+          "evidence": "The statement 'r = (any term) ÷ (the term before it)' fails for geometric series containing zero terms. For example, 5 + 0 + 0 + ⋯ has r = 0, but later successive-term quotients are 0/0. Define r by aₙ₊₁ = r·aₙ, and say that it can be calculated by division when the preceding term is nonzero. This is a standard-calculus qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 omits the nonzero-first-term condition that the core card correctly includes.",
+          "evidence": "If a = 0, Σ arⁿ is the zero series and converges even when |r| ≥ 1. State 'If |r| ≥ 1 and a ≠ 0, the series diverges,' or explicitly restrict the procedure to a ≠ 0."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 10.2 — answer_move",
+          "issue": "The source's divergence instruction should also state its nonzero-first-term assumption.",
+          "evidence": "The source says, 'If not, state that the infinite series diverges.' That requires a ≠ 0; otherwise the zero series is an exception."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

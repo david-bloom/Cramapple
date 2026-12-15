@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "10.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The p-series rule misstates the threshold at p = 1. The correct rule is that Σ 1/nᵖ converges for p > 1 and diverges for p ≤ 1.",
+          "evidence": "By the standard integral-test calculation, p = 1 gives the divergent harmonic series, with ∫ from 1 to ∞ of 1/x dx = lim b→∞ ln b = ∞. The draft's next bullet and its p = 1 table row also say that this series diverges, contradicting “converges if p ≥ 1.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The row with goal “Σ aₙ diverges” uses the wrong comparison direction. From 0 ≤ aₙ ≤ bₙ and a divergent Σ bₙ, no conclusion about Σ aₙ follows. To prove Σ aₙ diverges, use 0 ≤ bₙ ≤ aₙ with Σ bₙ divergent; alternatively, retain 0 ≤ aₙ ≤ bₙ and use divergence of Σ aₙ to conclude divergence of Σ bₙ.",
+          "evidence": "As a standard direct-comparison counterexample, aₙ = 1/n² and bₙ = 1/n satisfy 0 ≤ aₙ ≤ bₙ for n ≥ 1, and Σ bₙ diverges, but Σ aₙ converges. The table's following “(no conclusion)” row correctly describes this same failed direction, so the two rows conflict."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

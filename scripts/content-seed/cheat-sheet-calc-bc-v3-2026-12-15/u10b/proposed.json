@@ -1,0 +1,65 @@
+{
+ "10.9": {
+  "title": "Absolute and Conditional Convergence",
+  "core_idea": "- Absolutely convergent: Σ|aₙ| converges. Then Σaₙ converges too.\n- Conditionally convergent: Σaₙ converges but Σ|aₙ| diverges.\n- If a series converges absolutely, any regrouping or rearrangement of its terms has the same value.",
+  "what_students_need_to_understand": "Two series, two results, one classification:\n\n| Σ of absolute values | Σaₙ | Classification |\n| converges | converges (follows) | absolutely convergent |\n| diverges | converges | conditionally convergent |\n| diverges | diverges | divergent |",
+  "how_this_becomes_points": "1. Test Σ|aₙ|; its terms are nonnegative, so comparison-type tests apply to it.\n2. If Σ|aₙ| diverges, test Σaₙ itself, often with the alternating series test.\n3. Classify, citing both results.",
+  "common_point_loss": "Weak: “For conditional convergence, the absolute-value series must converge.” It breaks step 3: a convergent Σ|aₙ| means absolute convergence; conditional needs Σ|aₙ| to diverge while Σaₙ converges.",
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (−1)ⁿ⁺¹/n: (1) Σ|aₙ| = Σ1/n is the harmonic series, which diverges. (2) 1/n decreases to 0, so Σ(−1)ⁿ⁺¹/n converges by the alternating series test. (3) The series converges but not absolutely: conditionally convergent.",
+  "practice_bridge": "In 10.13, an endpoint where the series converges only conditionally, such as Σ(−1)ⁿ/n, still belongs in the interval of convergence."
+ },
+ "10.10": {
+  "title": "Alternating Series Error Bound",
+  "core_idea": "- Applies when the terms alternate in sign and their magnitudes decrease to 0.\n- If Sₙ is the sum of the first n terms and S the series' value: |S − Sₙ| ≤ |aₙ₊₁|, the magnitude of the first omitted term.\n- It bounds the error; it is not necessarily the exact error.",
+  "what_students_need_to_understand": "- Successive partial sums land alternately on either side of S (or on it), and the steps between them never grow.\n- So S lies between Sₙ and Sₙ₊₁, and the gap between those two is |aₙ₊₁|.",
+  "how_this_becomes_points": "1. Check that the terms alternate in sign and their magnitudes decrease to 0.\n2. Find the first term not included in the partial sum used, and take its magnitude.\n3. State that the error is at most that value (≤).",
+  "common_point_loss": "Weak: “With S₄, the bound is the fourth term, because it was the last term used.” It breaks step 2: S₄ includes the fourth term; the first omitted term is the fifth.",
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (−1)ⁿ⁺¹/n², approximated by S₄: (1) The signs alternate and 1/n² decreases to 0. (2) S₄ uses n = 1 to 4, so the first omitted term is the fifth: 1/5² = 0.04. (3) |S − S₄| ≤ 0.04: the error is at most 0.04.",
+  "practice_bridge": "When a Taylor series converges to f at the chosen x and its terms there alternate and shrink to 0, this bound can replace 10.12's Lagrange bound."
+ },
+ "10.11": {
+  "title": "Taylor Polynomial Approximations of Functions",
+  "core_idea": "- Centered at x = a, the coefficient of the nth-degree term is f⁽ⁿ⁾(a)/n!.\n- Pₙ(x) = f(a) + f′(a)(x − a) + f″(a)/2! · (x − a)² + … + f⁽ⁿ⁾(a)/n! · (x − a)ⁿ.\n- Pₙ matches f and its first n derivatives at a; it is a local approximation, generally most useful near a.",
+  "what_students_need_to_understand": "What the question asks for decides what to write:\n\n| Asked for | Give |\n| Degree-n polynomial | every term through (x − a)ⁿ; a zero coefficient drops its term |\n| First k nonzero terms | skip zero terms, so the degree can exceed k − 1 |\n| Approximate f(x₀) | Pₙ(x₀): put x₀ into each (x − a)ᵏ |",
+  "how_this_becomes_points": "1. Divide each derivative value f⁽ᵏ⁾(a) by k! to get the coefficients.\n2. Write each term with a power of (x − a), keeping the center.\n3. Substitute the given x into the polynomial for the approximation.",
+  "common_point_loss": "Weak: (Illustrative example.) “Use x because x is the variable: P₃(x) = 3 − x + 2x² + 2x³.” It breaks step 2: centered at x = 2, every term needs a power of (x − 2).",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) f(2) = 3, f′(2) = −1, f″(2) = 4, f‴(2) = 12. (1) Coefficients: 3, −1, 4/2! = 2, 12/3! = 2. (2) P₃(x) = 3 − (x − 2) + 2(x − 2)² + 2(x − 2)³. (3) f(2.1) ≈ P₃(2.1) = 3 − 0.1 + 0.02 + 0.002 = 2.922.",
+  "practice_bridge": "10.12 bounds how far P₃(2.1) can be from f(2.1), using a bound on the next derivative, f⁽⁴⁾, between 2 and 2.1."
+ },
+ "10.12": {
+  "title": "Lagrange Error Bound",
+  "core_idea": "- |f(x) − Pₙ(x)| ≤ M/(n + 1)! · |x − a|ⁿ⁺¹, where M ≥ |f⁽ⁿ⁺¹⁾(z)| for every z between a and x.\n- The result is a maximum possible error: the error is at most this value, not necessarily equal to it.",
+  "what_students_need_to_understand": "Everything steps up one from the polynomial's degree:\n\n| Polynomial | M bounds | Divide by | Exponent on the distance from x to a |\n| P₁ | f″ | 2! | 2 |\n| P₂ | f‴ | 3! | 3 |\n| Pₙ | f⁽ⁿ⁺¹⁾ | (n + 1)! | n + 1 |",
+  "how_this_becomes_points": "1. Take the degree n and a bound M on |f⁽ⁿ⁺¹⁾| between the center a and x.\n2. Compute M/(n + 1)! · |x − a|ⁿ⁺¹.\n3. Conclude |f(x) − Pₙ(x)| ≤ that value: the error is at most it.",
+  "common_point_loss": "Weak: “The error equals 0.01.” It breaks step 3: 0.01 is a maximum, so the conclusion must say the error is at most 0.01 (≤ 0.01).",
+  "answer_move": "Full credit: For P₂ centered at x = 1, with max |f‴(x)| = 60 for x between 1 and 1.1: (1) n = 2, so use f‴ with M = 60. (2) 60/3! · |1.1 − 1|³ = 10 × 0.001 = 0.01. (3) |f(1.1) − P₂(1.1)| ≤ 0.01: the error is at most 0.01.",
+  "practice_bridge": "For eˣ, sin x and cos x this bound shrinks to 0 as n → ∞ at every x, which is why 10.14's Maclaurin series equal those functions everywhere."
+ },
+ "10.13": {
+  "title": "Radius and Interval of Convergence of Power Series",
+  "core_idea": "- Power series centered at a: Σ from n = 0 to ∞ of cₙ(x − a)ⁿ (the CED writes the center as r).\n- Radius R: a distance. It gives the open interval a − R < x < a + R.\n- Interval of convergence: a set of x-values; when 0 < R < ∞, it is found only after testing both endpoints.",
+  "what_students_need_to_understand": "Ratio test on the whole nth term uₙ: L(x) = lim |uₙ₊₁/uₙ|.\n\n| L(x) | Result |\n| 0 for every x | R = ∞: converges for all x |\n| k × (distance from x to a), k > 0 | R = 1/k; test both endpoints |\n| ∞ for every x ≠ a | R = 0: converges only at x = a |",
+  "how_this_becomes_points": "1. When the ratio-test limit exists, set it < 1 and solve for the open interval, centered at a.\n2. For finite R > 0, substitute each endpoint and test that series with an assessed test, naming it.\n3. State the interval, including each endpoint where the series converges.",
+  "common_point_loss": "Weak: “Center 4, radius 3, so −3 < x < 3.” It breaks step 1: the interval is centered at 4, so it runs from 4 − 3 to 4 + 3: 1 < x < 7.",
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (x − 4)ⁿ/(n·3ⁿ): (1) |uₙ₊₁/uₙ| = (n/(n + 1))·|x − 4|/3 → |x − 4|/3 < 1, so 1 < x < 7. (2) x = 7: Σ1/n, the harmonic series, diverges by the integral test. x = 1: Σ(−1)ⁿ/n converges by the alternating series test. (3) Interval: 1 ≤ x < 7.",
+  "practice_bridge": "A series in 10.14 and 10.15 can represent its function only on its interval of convergence; at x = 8 here the series diverges, so it represents nothing there."
+ },
+ "10.14": {
+  "title": "Taylor and Maclaurin Series for a Function",
+  "core_idea": "- Taylor series at a: Σ f⁽ⁿ⁾(a)/n! · (x − a)ⁿ. Maclaurin series: centered at 0.\n- eˣ = 1 + x + x²/2! + x³/3! + …, all x\n- sin x = x − x³/3! + x⁵/5! − …, all x\n- cos x = 1 − x²/2! + x⁴/4! − …, all x\n- 1/(1 − x) = 1 + x + x² + …, |x| < 1",
+  "what_students_need_to_understand": "The pattern that keeps signs and factorials right:\n\n| Series | Powers | Signs | Denominator of xⁿ |\n| eˣ | all n | all + | n! |\n| sin x | odd | alternate, start + | n! |\n| cos x | even | alternate, start + | n! |\n| 1/(1 − x) | all n | all + | 1 |",
+  "how_this_becomes_points": "1. Write the foundational series, with its signs and factorials, centered at 0.\n2. Transform it into the requested function: substitute, multiply, or differentiate or integrate term by term inside the interval of convergence.",
+  "common_point_loss": "Weak: “A Maclaurin series can be centered at any value a.” It breaks step 1: a Maclaurin series is centered at 0, so its terms are powers of x; a Taylor series is the broader term for center a.",
+  "answer_move": "Full credit: (Illustrative function, chosen for this model answer.) Maclaurin series for x sin x: (1) sin x = x − x³/3! + x⁵/5! − …, centered at 0. (2) Multiply each term by x: x sin x = x² − x⁴/3! + x⁶/5! − … = x² − x⁴/6 + x⁶/120 − ….",
+  "practice_bridge": "Read derivatives back from a series with 10.11's coefficient formula: f⁽ⁿ⁾(0) = n! × (coefficient of xⁿ); for x sin x, f⁽⁴⁾(0) = 24 × (−1/6) = −4."
+ },
+ "10.15": {
+  "title": "Representing Functions as Power Series",
+  "core_idea": "- A representation is the series plus the x-values where it equals the function.\n- Parent: 1/(1 − u) = Σ from n = 0 to ∞ of uⁿ, valid for |u| < 1.\n- Substitute, multiply or integrate/differentiate a known series term by term to build a new one.",
+  "what_students_need_to_understand": "How each operation changes where the series is valid:\n\n| Operation | Radius |\n| Substitute u = kxᵐ for x (k ≠ 0, m a positive integer) | from the parent's condition on u |\n| Multiply by a nonzero constant or xᵏ (k a positive integer) | unchanged |\n| Differentiate or integrate term by term | unchanged; recheck endpoints |",
+  "how_this_becomes_points": "1. Rewrite the function to match a parent series, e.g. 1/(1 − u).\n2. Substitute u into each term and simplify.\n3. State the interval from the parent's condition on u; after term-by-term differentiation or integration, recheck the endpoints.",
+  "common_point_loss": "Weak: “Use x = 3x because the denominator has 3x.” It breaks step 1: 1/(1 + 3x) is not 1/(1 − 3x); matching 1/(1 − u) needs u = −3x.",
+  "answer_move": "Full credit: (1) 1/(1 + 3x) = 1/(1 − (−3x)), so u = −3x in 1/(1 − u) = Σuⁿ. (2) 1/(1 + 3x) = Σ(−3x)ⁿ = 1 − 3x + 9x² − 27x³ + …. (3) Valid for |−3x| < 1, so −1/3 < x < 1/3.",
+  "practice_bridge": "At a point such as x = 0.1, Σ(−3x)ⁿ alternates with terms shrinking to 0, so 10.10's bound caps the error of a partial sum."
+ }
+}

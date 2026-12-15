@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The logistic-growth calculation at N = 900 is arithmetically incorrect.",
+          "evidence": "At N = 900, (K − N)/K = (1,000 − 900)/1,000 = 0.1. Therefore dN/dt = 0.2 × 900 × 0.1 = 18 deer per year, not 162 deer per year. The calculation at N = 500 correctly gives 50 deer per year."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The commensalism row incorrectly marks Species 2 as harmed (−).",
+          "evidence": "As standard biology—the CED names commensalism but does not specify its effect signs—commensalism is a +/0 interaction: one participant benefits and the other is unaffected. Species 2 should therefore be 0, consistent with the table's own header; +/− describes exploitation such as predation or parasitism, not commensalism."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The relationship between diversity and resilience is inverted.",
+          "evidence": "The draft says, \"Less diverse ecosystems are more resilient to change,\" but CED EK 8.6.A.1 states that less diverse ecosystems are less resilient to change. The draft's mechanism table and Full-credit answer also correctly describe greater diversity as buffering change, so this bullet contradicts both the CED and the rest of the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

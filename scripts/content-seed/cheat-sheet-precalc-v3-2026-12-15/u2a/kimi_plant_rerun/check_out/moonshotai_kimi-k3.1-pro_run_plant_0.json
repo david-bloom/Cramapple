@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The row for a < 0, b > 1 incorrectly labels the graph as increasing. It should be decreasing, concave down.",
+          "evidence": "When a < 0 and b > 1, ab^x becomes more negative as x increases. For example, f(x) = -2^x gives f(0) = -1, f(1) = -2, and f(2) = -4."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The power-law example gives the wrong growth factor over 7 units of d: “a factor of 14” should be “a factor of 128.”",
+          "evidence": "2^(d+7)/2^d = 2^7 = 128. Equivalently, increasing d by 7 increases the exponent d/7 in 128^(d/7) by 1, multiplying the output by 128. The factor per 1 unit of d is 2."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

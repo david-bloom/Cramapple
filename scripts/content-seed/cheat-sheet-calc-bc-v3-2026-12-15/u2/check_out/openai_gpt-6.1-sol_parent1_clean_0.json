@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source's input-count shortcut is not reliable. A question can provide several input values and still ask for an instantaneous rate estimated from those data. The draft correctly bases the choice on what the question asks.",
+          "evidence": "The source says, 'one point signals instantaneous rate, two distinct points signal average rate.' Topic 2.3 itself uses multiple input values to estimate an instantaneous rate. The draft's added Mean Value Theorem link is correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source overstates the accuracy advantage of nearby points. Nearby surrounding points are a standard estimation choice, but distant points do not necessarily produce a worse estimate. The draft appropriately avoids that absolute claim.",
+          "evidence": "The source says, 'Using distant points produces a worse estimate even if the arithmetic is clean.' For a linear function, all secant slopes give the same exact derivative; for other functions, errors can also cancel. The draft's added link to interpreting derivative estimates in context is correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

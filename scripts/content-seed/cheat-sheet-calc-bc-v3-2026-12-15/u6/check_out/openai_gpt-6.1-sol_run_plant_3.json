@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "6.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final antiderivative is missing a factor of 1/2 in the arctangent term.",
+          "evidence": "Standard calculus gives ∫ dx/(x² + 4) = (1/2) arctan(x/2) + C. Thus the answer is x − (3/2) arctan(x/2) + C, not x − 3 arctan(x/2) + C. The source WORKED point-attaining answer also supplies the magnitude 3/2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Every later integral … starts with this classification” overgeneralizes an antidifferentiation strategy to all integration tasks.",
+          "evidence": "Standard calculus includes definite integrals evaluated geometrically, from supplied accumulation information, or by numerical approximation rather than by choosing an antidifferentiation technique. In particular, arc-length integrals need not have elementary antiderivatives. Qualify the link: “When these applications require antidifferentiation, use this classification to choose a technique.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

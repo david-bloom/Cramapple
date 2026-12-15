@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.3",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The opening rule identifies a polynomial's actual degree from finite data without the necessary qualification. Finite differences identify the least degree fitting the table, not necessarily the degree of the polynomial that generated it.",
+          "evidence": "A higher-degree polynomial can agree with a lower-degree polynomial at every listed input. For example, x and x + x(x−1)(x−2) have identical values at x = 0, 1, 2, despite having different degrees. Use the SCORE wording, 'the least degree that fits the data,' consistently. This qualification follows from standard precalculus algebra."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The constant-difference rule needs an exception for constant output data. As written, the table and steps classify constant data as degree 1.",
+          "evidence": "For outputs 5, 5, 5, the first differences are 0, 0, but the least-degree fitting polynomial is the constant polynomial p(x) = 5, of degree 0. State that constant outputs indicate degree 0, while a first constant difference round with a nonzero value indicates the corresponding positive degree. The zero polynomial has no defined degree."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.4 core_idea; steps; WORKED point-attaining answer",
+          "issue": "The source itself overstates what finite tabulated data establish and omits the constant-data exception.",
+          "evidence": "The source says the degree is 'confirmed' by the constant difference round. Qualify this as the least degree fitting equally spaced data, and address constant outputs separately. The draft's worked conclusion that the displayed data fit a cubic is correctly qualified, and its difference calculations are correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

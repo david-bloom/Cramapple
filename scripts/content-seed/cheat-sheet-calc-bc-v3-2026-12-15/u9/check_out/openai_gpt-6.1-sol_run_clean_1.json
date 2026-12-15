@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "9.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Verification note only: the added speed and path-slope formulas are correct standard calculus, evaluated independently of the topic source. No revision is needed.",
+          "evidence": "Speed is √((x′(t))² + (y′(t))²), and dy/dx = y′(t)/x′(t) under the stated condition x′(t) ≠ 0. The worked derivative ⟨2t, cos t⟩ is also correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; SCORE full credit",
+          "issue": "Verification note only: the added position-recovery formula and illustrative numerical example are correct standard calculus, evaluated independently of the source example. No revision is needed.",
+          "evidence": "Integrating ⟨2t, cos t⟩ from 0 to π/2 gives displacement ⟨π²/4, 1⟩. The stated distance integral correctly integrates the magnitude of velocity."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that a path ending where it started has positive distance traveled needs a nonzero-motion condition. A particle that remains stationary also ends where it started, but travels zero distance.",
+          "evidence": "For r(t) = ⟨0, 0⟩ on [0, 1], displacement and total distance are both zero. The source worked-example question explicitly supplies motion: “after moving around a curve.” Revise to: “A particle that moves a nonzero distance and returns to its starting point has displacement ⟨0, 0⟩ but positive total distance traveled.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; LINK",
+          "issue": "Verification note only: the added operation formulas and polar-to-parametric conversion are correct standard calculus, evaluated independently of the topic source.",
+          "evidence": "Position recovery uses r(a) + ∫ from a to b v(t) dt. For a polar curve r = f(θ), the conversion x = r cos θ, y = r sin θ is correct, with r understood as a function of θ."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

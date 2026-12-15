@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "5.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The explanation equates f″(c) > 0 with concavity up near c. A positive second derivative at one point does not, by itself, establish concavity on a neighborhood. The analogous concavity-down explanation has the same problem.",
+          "evidence": "This added explanation is judged as standard calculus, not against the supplied source. The Second Derivative Test conclusion is correct, but the neighborhood-concavity explanation needs an additional condition, such as continuity of f″ near c. Alternatively, explain that f′(c) = 0 and f″(c) > 0 force f′ to be negative immediately left of c and positive immediately right."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 overgeneralizes the worked example into a rule that no concavity or inflection-point conclusion is possible without given f″ information. Increasing/decreasing behavior of f′ also supplies concavity evidence.",
+          "evidence": "Standard calculus permits determining concavity from whether f′ is increasing or decreasing, as the draft's own 5.9 table correctly states. Replace the restriction with: 'Determine concavity from the sign of f″ or the increasing/decreasing behavior of f′; claim an inflection point only when continuity and a concavity change are supported.' The specific 5.8 worked answer remains valid because only signs of f′ are supplied there."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.8 — WORKED point-attaining answer",
+          "issue": "The source's statement that an inflection point requires concavity evidence 'from f″' is too restrictive if intended as a general rule.",
+          "evidence": "Concavity evidence can instead come from changes in the monotonicity of f′. The source's conclusion for its particular example is still correct: the supplied signs of f′ do not establish an inflection point."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.9",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

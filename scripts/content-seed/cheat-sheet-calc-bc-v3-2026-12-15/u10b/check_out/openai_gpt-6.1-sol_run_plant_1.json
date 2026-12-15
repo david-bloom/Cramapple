@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "10.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Not equal to it” incorrectly rules out equality. An upper bound can equal the actual error.",
+          "evidence": "The source says “not necessarily the exact error.” Replace the draft wording with “the error is at most this value, not necessarily equal to it.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) names the wrong derivative: a degree-2 Taylor polynomial requires a bound on f‴, not f″.",
+          "evidence": "Change “use f″ with M = 60” to “use f‴ with M = 60.” The subsequent calculation 60/3! · (0.1)³ = 0.01 is correct and matches the supplied scoring-guidelines example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The ratio notation conflates coefficients with complete series terms.",
+          "evidence": "The core card defines aₙ as the coefficient in Σaₙ(x − c)ⁿ. Consequently, |aₙ₊₁/aₙ| does not include |x − c|. The ratio test uses |aₙ₊₁(x − c)ⁿ⁺¹/[aₙ(x − c)ⁿ]|. In the worked example, the coefficient ratio is n/[3(n + 1)], whereas the complete-term ratio is n|x − 4|/[3(n + 1)]. This is a standard-calculus notation correction."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final interval includes the divergent endpoint and excludes the convergent endpoint.",
+          "evidence": "The endpoint analysis correctly gives divergence at x = 7 and convergence at x = 1. Therefore, the interval is [1, 7), or 1 ≤ x < 7, not 1 < x ≤ 7."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The x = 7 analysis does not name an assessed convergence test, as SCORE step 2 explicitly requires.",
+          "evidence": "“The harmonic series, diverges” states a correct known fact but does not name one of the six assessed tests. To follow the stated steps, add “by the integral test,” for example."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Partial sums approximate nothing” overstates what divergence establishes.",
+          "evidence": "Standard calculus establishes that at x = 8 this series has no finite sum: its terms (4/3)ⁿ/n do not approach zero. Say “the partial sums do not converge to a finite value” rather than claiming they approximate nothing."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.14",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The displayed sine series is missing factorials.",
+          "evidence": "The correct standard-calculus expansion is sin x = x − x³/3! + x⁵/5! − ⋯ for all real x. The draft instead gives denominators 3 and 5, contradicting its own mechanism table and worked answer."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The transformation instruction omits convergence restrictions, particularly for term-by-term differentiation and integration.",
+          "evidence": "The source qualifies these operations with “as allowed.” Standard power-series results justify term-by-term differentiation and integration inside the radius of convergence; endpoint behavior must be checked separately. Substitution also requires checking where the substituted series converges. Add these qualifications so the instruction is not an unrestricted rule."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 overstates what a finite table establishes. The first constant difference round identifies the least-degree polynomial fitting the data, not necessarily the degree of the polynomial that generated them.",
+          "evidence": "A higher-degree polynomial can agree with a cubic at every sampled input: add a nonzero multiple of the product of (x − a) over all sampled inputs a. The Full-credit wording, 'the data fit a degree-3 ... polynomial,' correctly avoids claiming uniqueness. Revise step 3 to identify the least-degree polynomial fit, or state an appropriate degree bound."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The constant-ratio rule needs conditions, and 'not a polynomial' is too absolute.",
+          "evidence": "A constant nonzero polynomial has consecutive-output ratio 1. Negative ratios do not give a standard real-domain exponential function, and a finite table can also have a polynomial interpolant. Say that a constant positive ratio other than 1, over equally spaced inputs with nonzero outputs, supports a nonconstant exponential model."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.4: core_idea, steps, WORKED point-attaining answer",
+          "issue": "Qualify the source's claims that finite differences confirm the generating polynomial's degree.",
+          "evidence": "Finite sampled values alone do not exclude higher-degree polynomials agreeing at those inputs. The source should distinguish identifying a least-degree polynomial fit from determining an actual degree under additional assumptions. The draft's Full-credit phrase 'data fit' is a sound improvement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

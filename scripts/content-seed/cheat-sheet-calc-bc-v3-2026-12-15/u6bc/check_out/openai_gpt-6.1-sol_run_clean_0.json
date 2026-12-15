@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "6.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 permits long division, but step 3 says to integrate each term to a logarithm without accounting for the polynomial quotient. Retain and integrate that quotient separately; only the simple partial-fraction terms integrate to logarithms.",
+          "evidence": "By standard calculus, x²/((x − 1)(x + 2)) = 1 + (1/3)/(x − 1) − (4/3)/(x + 2). Its antiderivative includes x as well as logarithms. Revise step 3 to: 'Integrate any polynomial quotient, then integrate each partial-fraction term to a logarithm; combine and add C.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.12 — steps",
+          "issue": "The source's instruction to 'Integrate each resulting term to a logarithm' needs the same qualification when long division is required.",
+          "evidence": "SOURCE 6.12 what_to_understand allows long division, which can produce a nonzero polynomial quotient. Only the resulting simple partial-fraction terms necessarily integrate to logarithms."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.13",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

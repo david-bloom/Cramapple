@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "7.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final Euler approximation is arithmetically incorrect: y(1) ≈ 2.5, not 3.5.",
+          "evidence": "The first step gives y = 1.5. The second step gives Δy = 2(0.5) = 1, so the updated value is 1.5 + 1 = 2.5. This numerical extension of the source example is checked by standard Euler-method arithmetic."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The model must state K > 0 as well as k > 0 for the listed logistic properties to hold.",
+          "evidence": "As written, K = 0 makes the equation undefined, and K < 0 makes the rate parabola open upward rather than downward and invalidates the asserted positive-population limit. Write “k > 0, K > 0.” This parameter condition follows from standard logistic-model calculus."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The table incorrectly labels the solution as concave up for K/2 < P < K. It is concave down there.",
+          "evidence": "For positive k and K, P″ = kP′(1 − 2P/K). On K/2 < P < K, P′ > 0 and 1 − 2P/K < 0, so P″ < 0. The correct cell is “increasing, concave down.” This table addition is checked by standard calculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

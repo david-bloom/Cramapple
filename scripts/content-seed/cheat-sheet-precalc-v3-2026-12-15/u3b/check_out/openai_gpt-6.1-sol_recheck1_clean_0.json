@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "3.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; LINK",
+          "issue": "Validation note only: the added sign/output table, inverse-function domains, and polar-conversion connection are correct standard precalculus. No correction is needed.",
+          "evidence": "All table endpoints agree with the principal ranges. The link correctly specifies adding π to arctan(y/x) when x < 0. The worked answer correctly returns π/4, and its numbered parts match the stated steps."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The inequality procedure needs to include undefined points as partition boundaries, not just solutions of the corresponding equation. As written, it can mislead students solving tangent or other discontinuous trigonometric inequalities.",
+          "evidence": "For tan θ > 1 on [0, 2π), the equation has solutions π/4 and 5π/4, but the interval between them also contains the undefined point π/2 and does not have a constant truth value. Partition at both equality solutions and undefined points, test each resulting interval, and include equality endpoints only when permitted by the inequality and domain. This is a standard-precalculus domain condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "Source core_idea; steps; answer_move; REFERENCE formula",
+          "issue": "Correct the source's blanket description of cotangent as the reciprocal of tangent. The draft already makes the necessary correction and should retain it.",
+          "evidence": "Cotangent is cos θ/sin θ wherever sin θ ≠ 0. Its equality to 1/tan θ additionally requires tangent to be defined and nonzero. At θ = π/2, cot θ = 0 although tan θ is undefined. This standard-precalculus correction is not a draft defect. The draft's reciprocal-versus-inverse table, notation distinction, identity link, and worked value sec(π/3) = 2 are also correct."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

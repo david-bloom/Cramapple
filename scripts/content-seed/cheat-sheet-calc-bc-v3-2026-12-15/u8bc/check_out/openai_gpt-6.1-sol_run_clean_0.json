@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "8.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The hypotenuse gives the length of a straight chord, not the exact length of a curved piece. The explanation needs an approximation followed by a limiting argument.",
+          "evidence": "Judged as standard calculus beyond the supplied source: for Δx > 0, √(Δx² + Δy²) = √(1 + (Δy/Δx)²)·Δx is the chord length. Say that a short piece of curve is approximated by this chord and that the sums approach arc length as the partition is refined."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — comparison table",
+          "issue": "The area row omits the condition that the function is nonnegative. Without that condition, integrating f(x) gives signed accumulation, not necessarily geometric area.",
+          "evidence": "Judged as standard calculus beyond the supplied source: area between y = f(x) and the x-axis uses |f(x)|; the integrand f(x) gives that area when f(x) ≥ 0. Label the row “Area under a nonnegative curve” or “Signed area.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

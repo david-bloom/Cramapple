@@ -1,0 +1,65 @@
+{
+ "4.1": {
+  "title": "Interpreting the Meaning of the Derivative in Context",
+  "core_idea": "- f′(a) is the rate of change of f with respect to its input at the input value a.\n- Its units are (units of f) per (units of the input).\n- Its sign says increasing (+) or decreasing (−).",
+  "what_students_need_to_understand": "Every piece of the symbol becomes a piece of the sentence:\n\n| In f′(a) | In the sentence |\n| f | the quantity, named in context |\n| a | the input value, with its units |\n| sign of f′(a) | increasing or decreasing |\n| size of f′(a) | the rate, in output units per input unit |",
+  "how_this_becomes_points": "1. Name the quantity f measures and the input value a, with units.\n2. Read the sign as increasing or decreasing.\n3. State the size of the rate with output units per input unit, all in one sentence.",
+  "common_point_loss": "Weak: “C′(4) = −3.2.” It skips step 1: a bare number names no quantity, no time and no units, so it is not an interpretation.",
+  "answer_move": "Full credit: (1) At t = 4 minutes after brewing, the coffee's temperature (2) is decreasing (3) at a rate of 3.2 degrees Celsius per minute.",
+  "practice_bridge": "4.2 reads the same kind of sentence for a moving object, where the derivatives are velocity and acceleration."
+ },
+ "4.2": {
+  "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+  "core_idea": "- v(t) = x′(t) and a(t) = v′(t) = x″(t).\n- Speed = |v(t)|: a negative velocity means motion in the negative direction, not a smaller speed.\n- Speeding up or slowing down depends on the signs of v and a together, never on one alone.",
+  "what_students_need_to_understand": "| Sign of v(t) | Sign of a(t) | Speed is |\n| + | + | increasing (speeding up) |\n| − | − | increasing (speeding up) |\n| + | − | decreasing (slowing down) |\n| − | + | decreasing (slowing down) |",
+  "how_this_becomes_points": "1. Evaluate v(t) and a(t) at the given time.\n2. Compare their signs: same sign means speeding up, opposite signs mean slowing down.\n3. State the conclusion and cite both signs as the reason.",
+  "common_point_loss": "Weak: “Speeding up, because velocity is positive.” It skips step 2: it uses the sign of v(5) alone and never compares it with the sign of a(5).",
+  "answer_move": "Full credit: (1) v(5) = 3 ft/sec and a(5) = −2 ft/sec². (2) v(5) > 0 and a(5) < 0 have opposite signs. (3) The elevator is slowing down at t = 5, because v(5) and a(5) have opposite signs, even though its velocity is still positive.",
+  "practice_bridge": "8.2 runs this chain backward: it integrates velocity to get displacement and acceleration to get velocity."
+ },
+ "4.3": {
+  "title": "Rates of Change in Applied Contexts Other Than Motion",
+  "core_idea": "- Outside motion, dy/dx is still a rate: the change in y per unit change in x.\n- The same symbol changes meaning with the scenario: dV/dt for a filling tank is not dV/dt for a shrinking ice cube.",
+  "what_students_need_to_understand": "Read the two variables from the problem's own sentence:\n\n| In the problem | In dy/dx |\n| The quantity described as changing | y, the dependent variable; its units go on top |\n| What change is measured against (usually time) | x, the independent variable; its units go below |",
+  "how_this_becomes_points": "1. Identify the dependent and independent quantities from the scenario before writing notation.\n2. State the rate with the problem's own vocabulary, full units (dependent per independent) and the input value.",
+  "common_point_loss": "Weak: “V′(8) = −15 gallons.” It skips step 2: the units are partial (no “per minute”), and it never says what is changing, in which direction, or at what time.",
+  "answer_move": "Full credit: (1) V is the tank's volume in gallons; t is time in minutes. (2) At t = 8 minutes, the volume of the tank is decreasing at 15 gallons per minute.",
+  "practice_bridge": "4.4 links two such rates through one equation, so a known rate gives an unknown one (related rates)."
+ },
+ "4.4": {
+  "title": "Introduction to Related Rates",
+  "core_idea": "- Related rates: the changing quantities in the relationship are all functions of t; differentiate the whole equation with respect to t.\n- Each variable keeps its own rate: d/dt(x²) = 2x(dx/dt).\n- The relationship may be a geometric formula or a given curve equation.",
+  "what_students_need_to_understand": "In released AP scoring (2025), two paths earned credit; citing the identity alone earned none:\n\n| Path | Credit |\n| Differentiate with respect to t, substitute, solve for the unknown rate | yes |\n| Find dy/dx at the point, then multiply by dx/dt | yes, if the product is computed |\n| Write dy/dt = (dy/dx)(dx/dt) and stop | none |",
+  "how_this_becomes_points": "1. Differentiate the relationship with respect to t, keeping d/dt on every variable.\n2. Substitute the given point and the given rate.\n3. Solve for the unknown rate as a number.",
+  "common_point_loss": "Weak: “dx/dt = (dx/dy)(dy/dt)”, then stop, as if stating the relationship were enough. It stops before step 1: nothing is differentiated and nothing is evaluated, so dx/dt never becomes a number, and a cited identity alone earns no credit.",
+  "answer_move": "Full credit: For x³ + 2xy = 12 with dy/dt = −3 at (2, 1), the curve's point with x = 2: (1) 3x²(dx/dt) + 2y(dx/dt) + 2x(dy/dt) = 0. (2) 12(dx/dt) + 2(dx/dt) + 4(−3) = 0. (3) 14(dx/dt) = 12, so dx/dt = 6/7.",
+  "practice_bridge": "4.5 carries the same setup through product and composite terms such as 3xy² and eʸ, where every product-rule and chain-rule term must appear."
+ },
+ "4.5": {
+  "title": "Solving Related Rates Problems",
+  "core_idea": "- At the snapshot, one rate is unknown; any variable value not given is found from the original equation first.\n- In released AP scoring (2025), the setup point allowed at most one error in the d/dt step; the execution point needed every product-rule and chain-rule term.",
+  "what_students_need_to_understand": "| Term | d/dt |\n| 2xy | 2x(dy/dt) + 2y(dx/dt) |\n| ln y | (1/y)(dy/dt) |\n| ln y, with y = 1 substituted first | ln 1 is a constant: d/dt gives 0, so the dy/dt term is lost |",
+  "how_this_becomes_points": "1. Differentiate the full equation with respect to t: two terms per product, a chain-rule factor per composition.\n2. Substitute the snapshot values into the completed equation.\n3. Solve for the unknown rate.",
+  "common_point_loss": "Weak: “3(dy/dt) + eʸ(dy/dt) = 0.” It breaks step 1: 3xy² yields one term instead of its two product-rule terms, 3y²(dx/dt) + 6xy(dy/dt).",
+  "answer_move": "Full credit: (Constant corrected to 12 + e², so that the point (1, 2) is on the curve.) For 3xy² + eʸ = 12 + e² with x = 1, y = 2, dx/dt = 5: (1) 3y²(dx/dt) + 6xy(dy/dt) + eʸ(dy/dt) = 0. (2) 60 + 12(dy/dt) + e²(dy/dt) = 0. (3) dy/dt = −60/(12 + e²) ≈ −3.095.",
+  "practice_bridge": "This is 3.2's implicit differentiation with t as the variable: every term in x or y gets its rate factor (dx/dt or dy/dt), and constants give 0."
+ },
+ "4.6": {
+  "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+  "core_idea": "- Tangent line at x = a: L(x) = f(a) + f′(a)(x − a).\n- For x near a, f(x) ≈ L(x).\n- In released AP scoring (2025), the slope value f′(a) and the build-and-evaluate mechanics earned two separate points.",
+  "what_students_need_to_understand": "With follow-through, the mechanics point survived a wrong slope used consistently:\n\n| Response | Slope point | Mechanics point |\n| Correct f′(a), L evaluated to one number | yes | yes |\n| Wrong f′(a) used consistently, evaluated to one number | no | yes |\n| Expression left unresolved, no final number | slope only if correct | no |",
+  "how_this_becomes_points": "1. Compute f(a) and f′(a).\n2. Build L(x) = f(a) + f′(a)(x − a).\n3. Substitute the nearby x-value and simplify to one final number, even if unsure of the slope.",
+  "common_point_loss": "Weak: “No credit at all, since the slope was computed incorrectly.” It misreads steps 2 and 3: the mechanics point rewards building L and evaluating it to one number, which this response did with its slope used consistently.",
+  "answer_move": "Full credit: (Illustrative value, chosen for this model answer: g(5) = 1.) (1) The slope −2 is wrong (g′(5) = −4), so the slope point is lost. (2) L(4.8) = 1 + (−2)(4.8 − 5) is built at a = 5 (3) and evaluated to one number, 1.4, so the mechanics point is earned. The correct estimate is 1 + (−4)(−0.2) = 1.8.",
+  "practice_bridge": "5.6's concavity, where it holds on the whole interval between a and x, tells whether this tangent-line estimate lies above or below the true value of f."
+ },
+ "4.7": {
+  "title": "Using L'Hospital's Rule for Determining Limits of Indeterminate Forms",
+  "core_idea": "- If lim x→a f(x)/g(x) has the form 0/0 or ∞/∞ (a may be ±∞), f and g are differentiable near a, and g′(x) ≠ 0 near a (except possibly at a), then it equals lim x→a f′(x)/g′(x) when that limit exists or is ±∞.\n- Never write lim f(x)/g(x) = 0/0: the form is a label.\n- Not assessed: other indeterminate forms, such as ∞ − ∞.",
+  "what_students_need_to_understand": "Substitute first; the result decides the move:\n\n| Substitution gives | Move |\n| f(a)/g(a), f and g continuous at a, g(a) ≠ 0 | that value is the limit; the rule does not apply |\n| 0/0 or ∞/∞ | state the form in words, then apply the rule |\n| 0/0 or ∞/∞ again after one use | check the conditions, apply again |",
+  "how_this_becomes_points": "1. Substitute and state in words that the form is 0/0 or ∞/∞.\n2. Differentiate the numerator and the denominator separately, not with the quotient rule.\n3. Evaluate the new limit; if it is still 0/0 or ∞/∞, repeat.",
+  "common_point_loss": "Weak: “ln(1)/(1 − 1) = 0/0, so apply the quotient rule to ln x and x − 1.” It breaks step 2: the rule takes f′/g′, not the quotient rule; and step 1 writes the form with an equals sign as if it were a value.",
+  "answer_move": "Full credit: (1) As x → 1, ln x → 0 and x − 1 → 0, so the limit has the form 0/0 and L'Hospital's Rule applies. (2) Differentiating separately gives (1/x)/1. (3) As x → 1, (1/x)/1 → 1, so lim x→1 ln x/(x − 1) = 1.",
+  "practice_bridge": "It gives a second route to limits like those in 1.6 and 1.15 when substitution gives 0/0 or ∞/∞."
+ }
+}

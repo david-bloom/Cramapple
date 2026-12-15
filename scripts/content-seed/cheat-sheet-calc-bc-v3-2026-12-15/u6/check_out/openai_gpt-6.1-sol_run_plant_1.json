@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; WORKED point-attaining answer",
+          "issue": "The source incorrectly calls f(8) − f(6) a difference quotient. It is only a difference of function values. The draft correctly avoids this error.",
+          "evidence": "A difference quotient would include division by the change in input, such as (f(8) − f(6))/(8 − 6)."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source describes g′(8) = f(8) as a general statement, although it is an evaluation at one input. The draft correctly uses g′(x) = f(x) before substituting.",
+          "evidence": "The source says to state “g′(8) = f(8) explicitly as a general rule,” whereas its steps and the supplied scoring excerpt require the general identity g′(x) = f(x)."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The positive-to-negative sign-change row incorrectly identifies a relative minimum. It should identify a relative maximum.",
+          "evidence": "Because F′ = f, a change in f from positive to negative means F changes from increasing to decreasing."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source overstates what follows from f being decreasing: this does not guarantee that f′ exists or is strictly negative everywhere. The draft correctly justifies concavity using decreasing F′ instead.",
+          "evidence": "The source asserts “F″(x) = f′(x) < 0 there.” As a standard calculus fact, a differentiable strictly decreasing function can have derivative zero at some points."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Explicitly require a < b for the rule equating the integral of a nonpositive function to negative geometric area. Reversed bounds change the sign.",
+          "evidence": "As a standard calculus check, for f(x) = −1, ∫ from 1 to 0 of f(x) dx = 1, not −1. The mechanism card supplies a < b, but the core rule does not state that condition."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source incorrectly says that two different properties were needed. Only reversal is needed to find the requested integral; additivity computes an unnecessary different integral. The draft correctly uses reversal alone.",
+          "evidence": "The supplied value ∫ from 1 to 4 of f(x) dx = 3 immediately gives ∫ from 4 to 1 of f(x) dx = −3."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

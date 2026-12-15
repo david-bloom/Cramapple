@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The row with negative velocity and negative acceleration incorrectly says speed is decreasing. Replace it with “increasing (speeding up).”",
+          "evidence": "The source states that matching signs mean speeding up. By standard calculus, when v(t) < 0, speed is |v(t)| = −v(t), so its derivative is −a(t) > 0 when a(t) < 0. This row also contradicts SCORE step 2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source's claim that “any other rate symbol” means change per unit time. A derivative can describe change with respect to a variable other than time. The draft correctly generalizes to change per unit of the independent variable; this is not a draft defect.",
+          "evidence": "The source says “dV/dt, dP/dt, or any other rate symbol still means change per unit time.” By standard calculus, dy/dx has units of y per unit of x; those are per-time units only when x measures time."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

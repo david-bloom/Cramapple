@@ -1,0 +1,20 @@
+{
+ "10.10": {
+  "title": "Alternating Series Error Bound",
+  "core_idea": "- Applies when the terms alternate in sign and their magnitudes decrease to 0.\n- If Sₙ is the sum of the first n terms and S the series' value: |S − Sₙ| ≤ |aₙ₊₁|, the magnitude of the first omitted term.\n- It bounds the error; it is not necessarily the exact error.",
+  "what_students_need_to_understand": "- Successive partial sums land alternately on either side of S (or on it), and the steps between them never grow.\n- So S lies between Sₙ and Sₙ₊₁, and the gap between those two is |aₙ₊₁|.",
+  "how_this_becomes_points": "1. Check that the terms alternate in sign and their magnitudes decrease to 0.\n2. Find the first term not included in the partial sum used, and take its magnitude.\n3. State that the error is at most that value (≤).",
+  "common_point_loss": "Weak: “With S₄, the bound is the fourth term, because it was the last term used.” It breaks step 2: S₄ includes the fourth term; the first omitted term is the fifth.",
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (−1)ⁿ⁺¹/n², approximated by S₄: (1) The signs alternate and 1/n² decreases to 0. (2) S₄ uses n = 1 to 4, so the first omitted term is the fifth: 1/5² = 0.04. (3) |S − S₄| ≤ 0.04: the error is at most 0.04.",
+  "practice_bridge": "When a Taylor series converges to f at the chosen x and its terms there alternate and shrink to 0, this bound can replace 10.12's Lagrange bound."
+ },
+ "10.12": {
+  "title": "Lagrange Error Bound",
+  "core_idea": "- |f(x) − Pₙ(x)| ≤ M/(n + 1)! · |x − a|ⁿ⁺¹, where M ≥ |f⁽ⁿ⁺¹⁾(z)| for every z between a and x.\n- The result is a maximum possible error: the error is at most this value, not necessarily equal to it.",
+  "what_students_need_to_understand": "Everything steps up one from the polynomial's degree:\n\n| Polynomial | M bounds | Divide by | Exponent on the distance from x to a |\n| P₁ | f″ | 2! | 2 |\n| P₂ | f‴ | 3! | 3 |\n| Pₙ | f⁽ⁿ⁺¹⁾ | (n + 1)! | n + 1 |",
+  "how_this_becomes_points": "1. Take the degree n and a bound M on |f⁽ⁿ⁺¹⁾| between the center a and x.\n2. Compute M/(n + 1)! · |x − a|ⁿ⁺¹.\n3. Conclude |f(x) − Pₙ(x)| ≤ that value: the error is at most it.",
+  "common_point_loss": "Weak: “The error equals 0.01.” It breaks step 3: 0.01 is a maximum, so the conclusion must say the error is at most 0.01 (≤ 0.01).",
+  "answer_move": "Full credit: For P₂ centered at x = 1, with max |f‴(x)| = 60 for x between 1 and 1.1: (1) n = 2, so use f‴ with M = 60. (2) 60/3! · |1.1 − 1|³ = 10 × 0.001 = 0.01. (3) |f(1.1) − P₂(1.1)| ≤ 0.01: the error is at most 0.01.",
+  "practice_bridge": "For eˣ, sin x and cos x this bound shrinks to 0 as n → ∞ at every x, which is why 10.14's Maclaurin series equal those functions everywhere."
+ }
+}

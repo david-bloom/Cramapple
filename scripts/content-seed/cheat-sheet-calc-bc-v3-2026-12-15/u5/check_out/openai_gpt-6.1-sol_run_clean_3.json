@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The domain rule is overgeneralized: optimization constraints do not always bound the remaining variable, and optimization variables need not represent lengths.",
+          "evidence": "This is an added standard-calculus claim, not a rule supplied by the source. For example, a fixed-area rectangle can have x > 0 with no finite upper bound. Qualify the statement: 'For this fixed-perimeter rectangle, nonnegative side lengths and the constraint give 0 ≤ x ≤ 20. In general, determine the domain from the constraint and the context.'"
+        },
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / KNOW mechanism",
+          "issue": "Both cards repeat the same setup instruction: use the constraint to eliminate a variable so the objective depends on one variable.",
+          "evidence": "Core: 'objective is a function of one variable, with the constraint substituted in'; mechanism: 'solve it for one variable and substitute, so the objective depends on one variable only.' These are repeated instructions rather than a concept followed by an application."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move / what_to_understand / practice_bridge",
+          "issue": "Clarify the source's references to using a derivative test: a merely local derivative-test argument does not by itself justify an absolute extremum. The draft's justification table appropriately supplies the single-critical-point condition.",
+          "evidence": "The CED excerpt distinguishes local tests from global justification and explicitly accepts the relative-then-absolute argument when there is only one critical point. The draft's continuous-interval, single-critical-point rule is also correct as standard calculus. Its rectangle calculations and endpoint comparison are correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.12",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Optionally state that x ≠ 0 on the relation before dividing by x, making the derivative-domain check explicit.",
+          "evidence": "Substituting x = 0 into x² + xy = 10 would give 0 = 10, so division by x is valid everywhere on this curve. Checked as standard calculus beyond the supplied worked example: the derivative formula, the conclusion that there are no horizontal tangents, and the slope-field connection are correct."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

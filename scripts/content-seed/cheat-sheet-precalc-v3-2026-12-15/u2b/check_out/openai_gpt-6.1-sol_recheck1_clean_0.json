@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 presents common-base evaluation without stating when that method applies. Restrict these steps to logarithms whose base and argument can be expressed using known powers of a common base.",
+          "evidence": "The source conditions this method on the base and argument being powers of the same number. The draft also includes log₂ 5, for which equating known common-base exponents does not produce a numerical exact value. The worked log₂ 8 example itself is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.11",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The added four-case shape table is correct as standard precalculus; it need not be changed.",
+          "evidence": "For x > 0, log_b x = ln x / ln b. The sign of a/ln b gives exactly the increasing/decreasing and concavity combinations shown. The Full-credit example also correctly identifies the coefficient, base, stretch, reflection, and decreasing behavior."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.12",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "Revise the source's suggestion that reversing the power property requires an additional justification. The draft correctly treats the identity as reversible.",
+          "evidence": "For a valid logarithmic base and x > 0, log_b(xⁿ) = n·log_b x is an equality usable in either direction. The draft explicitly identifies the property and correctly obtains 3·log_b x = log_b(x³). Its horizontal-dilation/vertical-translation statement is also correct standard precalculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that every differentiated y-term picks up a dy/dx factor is too broad for terms involving both x and y.",
+          "evidence": "Standard calculus: d(xy)/dx = y + x(dy/dx), so not every resulting term contains dy/dx. Say that differentiating a function of y requires the chain-rule factor dy/dx, while mixed products may also require the product rule."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps, step 1",
+          "issue": "The instruction to attach dy/dx to each differentiated y-term overgeneralizes the chain rule to mixed x-and-y terms.",
+          "evidence": "Standard calculus, also demonstrated correctly in the draft's mechanism table: d(xy)/dx = y + x(dy/dx), not a derivative with dy/dx attached to every resulting term. Specify that the factor accompanies differentiation through y, and apply product or quotient rules where needed."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The general procedure omits checking and explicitly selecting points that satisfy any stated domain restriction.",
+          "evidence": "SOURCE 3.2 steps and answer_move explicitly require selecting the admissible root when a domain restriction excludes another root; the CED excerpt emphasizes that merely listing both roots is insufficient. Add this check to step 3. The worked circle example itself has no stated restriction and correctly includes both points."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea, first bullet",
+          "issue": "Clarify that 'they coincide only when f(a) = a' refers to the inputs a and b, not the derivative values.",
+          "evidence": "Standard calculus: a = b is equivalent to f(a) = a here. However, f′(a) and f′(b) can coincide even when a and b differ—for example, with f(x) = x + 1. Writing 'the inputs a and b coincide only when f(a) = a' removes the ambiguity."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

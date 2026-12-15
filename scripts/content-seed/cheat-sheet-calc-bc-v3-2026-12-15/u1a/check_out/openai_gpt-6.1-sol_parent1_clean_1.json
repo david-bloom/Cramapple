@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: WORKED point-attaining answer",
+          "issue": "The source overstates the uncertainty by saying that no conclusion can be drawn. The draft correctly strengthens this to exclude a finite limit.",
+          "evidence": "Since f(x) approaches 5 and g(x) approaches 0, f(x)/g(x) cannot have a finite limit. More information is needed to distinguish +∞, −∞, and neither. This added conclusion, along with the draft's continuity condition for composition, is correct standard calculus, judged independently of the source."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: core_idea; answer_move",
+          "issue": "The source suggests too broadly that rewriting a 0/0 expression will permit substitution and reveal a real limiting value. The draft correctly makes substitution conditional on continuity of the rewritten form.",
+          "evidence": "A 0/0 substitution does not guarantee a finite limit or that one algebraic rewrite will resolve it. For example, x/x² gives 0/0 at 0, but rewriting it as 1/x does not produce a two-sided limit. The draft's punctured-neighborhood equivalence rule and conditional substitution rule are correct standard calculus, judged independently of the source."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

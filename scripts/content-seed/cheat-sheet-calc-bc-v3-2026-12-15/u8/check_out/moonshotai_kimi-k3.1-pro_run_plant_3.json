@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit / SOURCE WORKED EXAMPLE question",
+          "issue": "The worked geometry produces a washer, not a pure disc. The draft's calculus is correct, but its sole worked volume example therefore demonstrates the washer case rather than an 8.10 disc setup. Clarify the source WORKED EXAMPLE question or use a region that reaches the rotation line for a pure disc example.",
+          "evidence": "Rotating the region 0 <= y <= f(x) about y = -3 gives outer radius f(x) + 3 and inner radius 3, so V = pi integral from a to b of ((f(x) + 3)^2 - 3^2) dx, exactly as the draft states. The source setup supplies this same geometry without clarifying that it is a washer."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) gives the inner radius as r = g(x) - 2, which is the wrong distance to y = -2 and contradicts step (3).",
+          "evidence": "Because the line is below the region, r = g(x) - (-2) = g(x) + 2. Step (3) correctly uses (g(x) + 2)^2, so step (2) must be corrected to r = g(x) + 2."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

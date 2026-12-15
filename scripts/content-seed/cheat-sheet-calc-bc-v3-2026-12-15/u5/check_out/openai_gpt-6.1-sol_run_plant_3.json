@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "5.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The domain rule overgeneralizes: nonnegative lengths and a constraint do not necessarily give a bounded interval for the remaining variable.",
+          "evidence": "“No length can be negative, so the constraint bounds the one remaining variable.” As a standard-calculus counterexample, a fixed-area constraint xy = 100 permits every x > 0, with y = 100/x. Say that the domain comes from the constraint and contextual restrictions; for the perimeter-40 rectangle specifically, these give 0 ≤ x ≤ 20."
+        },
+        {
+          "severity": "overlap",
+          "card": "KNOW core_idea / KNOW mechanism",
+          "issue": "Both cards repeat the requirement to substitute the constraint into the objective to obtain a one-variable function.",
+          "evidence": "Core: “the objective is a function of one variable, with the constraint substituted in.” Mechanism: “solve it for one variable and substitute, so the objective depends on one variable only.” These repeat the same setup requirement rather than demonstrate it."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.11",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation implies that using a derivative test alone would justify the absolute maximum, without requiring a global argument.",
+          "evidence": "“Nothing compares A(10) with the endpoint values or uses a derivative test.” The CED excerpt explicitly distinguishes a merely local derivative test from an absolute-extremum justification. Require an endpoint comparison, derivative signs across the entire domain, or a local test together with the fact that this is the only critical point on the interval."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 5.11 — what_to_understand, answer_move, practice_bridge",
+          "issue": "The source fields themselves should qualify their references to derivative tests when justifying absolute extrema.",
+          "evidence": "These fields allow “using a derivative test” or “apply a derivative test” without stating the needed global reasoning. The supplied CED excerpt says a local argument alone does not earn the absolute-extremum justification point. The draft's mechanism table correctly adds the single-critical-point condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The derivative of xy is missing the product-rule term y.",
+          "evidence": "The table gives d/dx(xy) = x·dy/dx. It must be x·dy/dx + y. This contradicts both SOURCE 5.12 and the draft's correctly worked Full-credit answer."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

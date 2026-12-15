@@ -1,0 +1,230 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 6,
+ "ex": [
+  {
+   "t": "6.1",
+   "unit": 6,
+   "title": "Exploring Accumulations of Change",
+   "core": "- An accumulation total is only as trustworthy as the rate-times-interval reasoning behind it.\n- Stating the final number without identifying the rate function and the interval it was integrated over does not show where that number came from.",
+   "wsu": "- A rate function describes how fast a quantity is changing at an instant.\n- The definite integral of that rate over an interval gives the total accumulated change, a genuinely different quantity from any single instantaneous value.",
+   "hp": "1. State the rate function explicitly.\n2. State the interval of accumulation explicitly.\n3. Connect the integral notation to the total-change interpretation, not just a number pulled from a calculator.",
+   "am": "Name the rate function being accumulated and the interval of accumulation before stating any total, then interpret the result as total change over exactly that interval.",
+   "cpl": "Treating the rate value at one point as the accumulated total over an interval.",
+   "pb": "Before answering any accumulation question, write the rate function and its interval of integration as an explicit definite integral before stating any total-change number.",
+   "qt": "The answer move: Name the rate function being accumulated and the interval, then interpret the result as total change over exactly that interval.\nHow points are lost: Treating the rate value at one point as the accumulated total over an interval.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "75957ea9b117b741d4360e378c65c3f4"
+  },
+  {
+   "t": "6.2",
+   "unit": 6,
+   "title": "Approximating Areas with Riemann Sums",
+   "core": "- A Riemann sum is only as defensible as its subinterval widths and sample-point choice.\n- Reporting a numeric approximation without showing which endpoint (left, right, or midpoint) generated each height, and the width used, does not earn credit even when the arithmetic is right.",
+   "wsu": "- The CED does not codify universal over/underestimate rules by name; that a right sum overestimates an increasing function, for instance, is standard teaching convention, not required CED text.\n- A response still must show its subinterval structure explicitly, since that structure is what's actually being scored.",
+   "hp": "1. Show each subinterval's width.\n2. Show the chosen sample height.\n3. Write them as an explicit product before summing, not just a final number.",
+   "am": "List each subinterval's width and sample height as base times height, sum the products, then attach units to the final total.",
+   "cpl": "Using the wrong endpoint or assuming all subintervals have equal width when they do not.",
+   "pb": "Whenever subinterval widths in a table are unequal, write out each width times height term explicitly before summing, rather than assuming a uniform width shortcut.",
+   "qt": "The answer move: List each subinterval's width and sample height as base times height, sum the products, then attach units to the total.\nHow points are lost: Using the wrong endpoint, or assuming all subintervals have equal width when they do not.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "7c228a8a5c102878185bdf5e0d1e1f4b"
+  },
+  {
+   "t": "6.3",
+   "unit": 6,
+   "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+   "core": "- Definite integral notation is the limit of a Riemann sum: the integral from a to b of f(x)dx equals the limit, as the maximum subinterval width goes to zero, of the sum of sample heights times widths.\n- Reading the symbol as just 'find area' misses what the notation actually asserts.",
+   "wsu": "- Moving between summation notation, a Riemann sum picture, and definite integral notation is itself a tested skill.\n- Misreading which function is being summed, or which variable the bounds refer to, breaks the translation even when the final area value would have been correct.",
+   "hp": "1. Identify the integrand.\n2. Identify the variable of integration.\n3. Identify the bounds a and b as matching the Riemann sum's function and interval, not just recognizing that 'integral' means 'area.'",
+   "am": "Before evaluating, explicitly restate what the integral symbol claims: an integrand, a variable, and bounds a and b, matching the limit-of-sums definition.",
+   "cpl": "Misreading the bounds or treating definite integral notation as an antiderivative request only.",
+   "pb": "Before evaluating any definite integral, restate in words what the notation is claiming as a limit of a Riemann sum before applying any shortcut for computing its value.",
+   "qt": "The answer move: Restate what the integral symbol claims: an integrand, a variable, and bounds a and b, matching the limit-of-sums definition.\nHow points are lost: Misreading the bounds, or treating definite integral notation as only an antiderivative request.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "4a91d954d3504e2f9abe04fec16003f1"
+  },
+  {
+   "t": "6.4",
+   "unit": 6,
+   "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+   "core": "- Stating the final derivative value of an accumulation function without an explicit statement that g'(x) = f(x) (the Fundamental Theorem's own claim) does not earn the FTC-statement point, even if the final numeric answer is fully correct.\n- The answer and the FTC statement are two separate, independently scored requirements.",
+   "wsu": "- A real documented AP error confuses the derivative of an accumulation function with a difference quotient -- writing g'(8) = f(8) - f(6) instead of the correct g'(8) = f(8).\n- That error can still earn the answer point if numerically consistent, but never the separate FTC-statement point, because it never actually states the theorem's claim.",
+   "hp": "1. State the explicit general statement g'(x) = f(x) (adjusted by chain rule if the upper bound is not x) as its own step.\n2. Give it separately from, and in addition to, the final numeric answer.",
+   "am": "Write g'(x) = f(x) as an explicit general statement first (applying the chain rule if the bound is a function of x, not x itself), then substitute the specific x-value.",
+   "cpl": "Replacing the accumulation function with a number or forgetting the chain rule for variable bounds.",
+   "pb": "Before computing any accumulation-function derivative numerically, write the general statement g'(x) = f(x) (with chain rule adjustment if needed) as its own explicit step.",
+   "qt": "The answer move: Write g'(x) = f(x) as a general statement first, applying the chain rule if the bound is a function of x, then substitute the x-value.\nHow points are lost: Replacing the accumulation function with a number, or forgetting the chain rule for variable bounds.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "b3f29fbcb45b5833543be5135191670d"
+  },
+  {
+   "t": "6.5",
+   "unit": 6,
+   "title": "Interpreting the Behavior of Accumulation Functions",
+   "core": "- Reading an accumulation function's increasing/decreasing or concavity behavior directly off the area picture answers the question using the wrong object's behavior.\n- The integrand should be treated as the accumulation function's own derivative first.",
+   "wsu": "- The integrand f is literally F' for the accumulation function F(x) = integral from a to x of f(t)dt.\n- Every increasing/decreasing and concavity fact about F must be derived through f's sign and f's own increasing/decreasing behavior, exactly like any other first- and second-derivative analysis.",
+   "hp": "1. Treat the given integrand as the derivative of the accumulation function.\n2. Apply standard sign-of-derivative reasoning to reach conclusions about the accumulation function itself.",
+   "am": "Explicitly relabel the given integrand as F'(x), then use its sign for increasing/decreasing and its own increasing/decreasing behavior for F's concavity.",
+   "cpl": "Judging the accumulation function directly from the area picture without using the integrand as its derivative.",
+   "pb": "Whenever a question gives the graph of an integrand and asks about the accumulation function's behavior, relabel the integrand as F' explicitly before applying any increasing/decreasing or concavity rule.",
+   "qt": "The answer move: Relabel the given integrand as F'(x). Use its sign for increasing or decreasing, and its own increasing or decreasing behavior for F's concavity.\nHow points are lost: Judging the accumulation function from the area picture without using the integrand as its derivative.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "7422195e605c1538369a4e11c4e26544"
+  },
+  {
+   "t": "6.6",
+   "unit": 6,
+   "title": "Applying Properties of Definite Integrals",
+   "core": "- Combining partial areas from a graph or table using definite integral properties requires explicitly tracking sign and interval direction.\n- Adding magnitudes together without checking whether an interval was traversed backward or whether a piece lies below the axis treats every area as automatically positive, which the properties do not guarantee.",
+   "wsu": "- Interval additivity, sign reversal on reversed bounds, and constant-multiple scaling are algebraic properties of the integral itself, not just bookkeeping conventions.\n- Misapplying any one of them produces a genuinely wrong total, not just an imprecise one.",
+   "hp": "1. Rewrite the requested integral explicitly in terms of the given sub-integrals.\n2. Name the specific property invoked (additivity, reversal, or constant multiple).\n3. Do not give a combined number with no visible property-based justification.",
+   "am": "Write the requested integral as an explicit sum or difference of the given sub-integrals, naming which property (additivity, sign reversal, constant multiple) justifies each step.",
+   "cpl": "Adding areas without accounting for sign or reversed bounds.",
+   "pb": "Before combining any partial areas, name explicitly which property, additivity, sign reversal, or constant multiple, justifies each step in rewriting the requested integral.",
+   "qt": "The answer move: Write the requested integral as a sum or difference of the given sub-integrals, naming the property (additivity, sign reversal, constant multiple) behind each step.\nHow points are lost: Adding areas without accounting for sign or reversed bounds.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "a3f370b4e320d2812cbbc50cbf0016f0"
+  },
+  {
+   "t": "6.7",
+   "unit": 6,
+   "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+   "core": "- Evaluating a definite integral via the Fundamental Theorem requires subtracting the antiderivative's value at the lower bound from its value at the upper bound in that specific order.\n- Reversing the order changes the sign and, when the integral represents signed change, silently converts a real decrease into a reported increase or vice versa.",
+   "wsu": "- A definite integral can be negative when the integrand represents a rate that is negative over part or all of the interval.\n- A negative final answer is not automatically a sign of an arithmetic error -- it may be exactly what a decreasing accumulated quantity should produce.",
+   "hp": "1. Write an explicit antiderivative F.\n2. Evaluate F(b) minus F(a) in that order.\n3. Interpret the result in context, including units when the integral represents a real-world change.",
+   "am": "Find an antiderivative F explicitly, compute F(b) minus F(a) in that exact order, then attach the contextual units and sign interpretation.",
+   "cpl": "Subtracting in the wrong order or forgetting that a definite integral can be negative when it represents signed change.",
+   "pb": "Always write the subtraction explicitly as F(upper bound) minus F(lower bound) in that order, and accept a negative result as meaningful when the integrand can be negative.",
+   "qt": "The answer move: Find an antiderivative F, compute F(b) minus F(a) in that exact order, then attach the contextual units and sign interpretation.\nHow points are lost: Subtracting in the wrong order, or forgetting a definite integral can be negative when it represents signed change.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "2e036b5de0882077e758e2c0b7b9e925"
+  },
+  {
+   "t": "6.8",
+   "unit": 6,
+   "title": "Finding Antiderivatives and Indefinite Integrals",
+   "core": "- An indefinite integral names an entire family of antiderivatives, not one specific function.\n- Omitting the constant of integration when no bounds are given reports only one member of that family as if it were the unique answer, which is not what the indefinite integral notation actually represents.",
+   "wsu": "- Finding an antiderivative is the reverse operation of differentiation.\n- Check it by differentiating the proposed answer and confirming it reproduces the original integrand exactly, not by pattern-matching to a memorized rule alone.",
+   "hp": "1. Apply the correct reverse-derivative rule.\n2. Include the constant of integration, +C, whenever no bounds are given.",
+   "am": "Ask explicitly what function differentiates to the given integrand, verify by differentiating the proposed antiderivative, then append +C since no bounds restrict the family to one member.",
+   "cpl": "Forgetting +C or applying derivative rules forward instead of reversing them.",
+   "pb": "After finding any indefinite integral, check explicitly whether bounds were given -- if not, append +C before considering the answer complete.",
+   "qt": "The answer move: Ask what function differentiates to the integrand, verify by differentiating your antiderivative, then append +C since no bounds restrict the family.\nHow points are lost: Forgetting +C, or applying derivative rules forward instead of reversing them.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "733dde98543f3c7fdebdebe5343ac00d"
+  },
+  {
+   "t": "6.9",
+   "unit": 6,
+   "title": "Integrating Using Substitution",
+   "core": "- Substitution requires every instance of the original variable to be rewritten in terms of the new variable u, including the differential.\n- Leaving a mixed expression with both x and u present part way through is not a valid intermediate step; it is an unfinished substitution that cannot be integrated as written.",
+   "wsu": "- For a definite integral, the bounds themselves must be converted from x-values to the corresponding u-values at the moment of substitution.\n- Integrating in terms of u while still using the original x-bounds evaluates the wrong quantity entirely.",
+   "hp": "1. Define u and du explicitly.\n2. Rewrite the entire integral purely in terms of u with no x remaining.\n3. For definite integrals, convert the bounds to u-values before evaluating.",
+   "am": "Define u and du explicitly, rewrite the whole integral with no x remaining, and for a definite integral convert the bounds to u-values before evaluating in u.",
+   "cpl": "Leaving a mix of x and u in the same integral or forgetting to adjust definite bounds.",
+   "pb": "For any definite integral solved by substitution, convert the bounds to u-values as an explicit step at the same time u and du are defined, before integrating.",
+   "qt": "The answer move: Define u and du, rewrite the whole integral with no x remaining, and for a definite integral convert the bounds to u-values before evaluating.\nHow points are lost: Leaving a mix of x and u in the same integral, or forgetting to adjust definite bounds.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "c70eea6bca6a6ee62cd879212e9ba8ff"
+  },
+  {
+   "t": "6.10",
+   "unit": 6,
+   "title": "Integrating Functions Using Long Division and Completing the Square",
+   "core": "- A rational integrand that does not match a basic antiderivative form must first be rewritten before any technique is applied to it.\n- Use long division when the numerator's degree is at least the denominator's, or completing the square for an irreducible-quadratic denominator.",
+   "wsu": "- Long division and completing the square are preparation steps, not integration techniques themselves.\n- The actual integration only becomes possible once the rewritten pieces individually match a recognizable antiderivative form, such as a basic power rule term plus an arctangent-form term.",
+   "hp": "1. Show the algebraic rewrite (long division or completed-square form) as an explicit step.\n2. Only then apply antiderivative rules to the resulting simpler pieces.",
+   "am": "Check the integrand's structure first; if it's an improper rational expression or has an irreducible quadratic denominator, perform the algebraic rewrite as its own visible step before integrating the resulting pieces.",
+   "cpl": "Trying to integrate a complicated rational expression directly without making the needed algebraic rewrite.",
+   "pb": "Before choosing an integration technique for a rational integrand, check whether long division or completing the square is needed first, and perform that rewrite as its own visible step.",
+   "qt": "The answer move: Check the integrand's structure first. If it is an improper rational expression or has an irreducible quadratic denominator, do the algebraic rewrite as its own visible step before integrating.\nHow points are lost: Integrating a complicated rational expression directly without making the needed algebraic rewrite.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "fb8bb7aece592cfc8e57328973c4a814"
+  },
+  {
+   "t": "6.14",
+   "unit": 6,
+   "title": "Selecting Techniques for Antidifferentiation",
+   "core": "- Forcing a memorized technique, such as substitution, onto an integrand whose actual structure calls for a different method wastes setup work and often cannot be completed at all.\n- The integrand's structure has to be classified first, before any specific rule is chosen.",
+   "wsu": "1. Does the integrand match a basic reverse-derivative rule directly?\n2. Does it have a composite structure suited to substitution?\n3. Is it a rational expression needing an algebraic rewrite first?\n4. Is it a product suited to integration by parts?",
+   "hp": "1. Show an explicit classification step, naming which structural category the integrand fits.\n2. Show it before the chosen technique is applied, not a technique applied first and abandoned if it fails.",
+   "am": "Before integrating, classify the integrand's structure explicitly among basic rule, substitution-composite, rational-needing-rewrite, or by-parts-product, then apply only the matching technique.",
+   "cpl": "Forcing substitution or a memorized pattern when the integrand structure points elsewhere.",
+   "pb": "Before starting any integration, explicitly name which structural category, basic rule, substitution, algebraic rewrite, or by-parts, the integrand fits, then apply only that matching technique.",
+   "qt": "The answer move: Before integrating, classify the integrand as basic rule, substitution-composite, rational-needing-rewrite, or by-parts-product, then apply only the matching technique.\nHow points are lost: Forcing substitution or a memorized pattern when the integrand's structure points elsewhere.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "1de4d41b52999dc5c0decfe8f6b91c32"
+  }
+ ],
+ "w": [
+  {
+   "t": "6.1",
+   "q": "Water flows into a tank at a rate of r(t) = 3 + 2t gallons per minute for 0 <= t <= 5. A student answers 'the tank gained about 40 gallons' with no supporting work. Does this response show the required reasoning?",
+   "weak": "Yes, since 40 gallons is the correct total amount that accumulated.",
+   "strong": "No -- even if 40 is numerically correct, the response never identifies r(t) as the rate being accumulated or states that the integral is taken over [0,5].\n\nFull credit requires writing the definite integral of r(t) from 0 to 5 and interpreting the result as the total gallons that flowed in during that specific interval."
+  },
+  {
+   "t": "6.2",
+   "q": "A table gives v(t) at t = 0, 2, 5, 9 (unequal widths). A student uses a right Riemann sum and reports a single final number with no subinterval breakdown shown. What is missing?",
+   "weak": "Nothing -- the final number is what matters for a Riemann sum approximation.",
+   "strong": "The subinterval breakdown is missing.\n\n- With unequal widths (2, 3, 4), each term needs its own width times the correct right-endpoint height shown explicitly.\n- Assuming equal widths or omitting the individual products is exactly the kind of setup error this topic is scored on, not just the final sum."
+  },
+  {
+   "t": "6.3",
+   "q": "A student sees the notation integral from 2 to 7 of g(x)dx and immediately writes 'this asks for g(7) minus g(2)' without further explanation. What is the error?",
+   "weak": "There is no error -- that is exactly what the definite integral computes.",
+   "strong": "- That shortcut is only valid once an antiderivative relationship is established.\n- As written, the notation itself claims the limit of Riemann sums of g(x) from x=2 to x=7, the total accumulated change in the rate g over that interval.\n- Writing g(7) minus g(2) skips past what the notation is actually defining and substitutes a different (later-justified) evaluation shortcut in its place."
+  },
+  {
+   "t": "6.4",
+   "q": "g(x) = integral from 3 to x of f(t)dt. A student is asked for g'(8) and writes g'(8) = f(8) - f(6) = 5, getting a numerically correct final value by coincidence. Does this earn full credit?",
+   "weak": "Yes, since g'(8) = 5 is the correct final value.",
+   "strong": "- The final value may be numerically fine, but this earns only the answer point, not the FTC-statement point.\n- The FTC's actual claim is g'(x) = f(x), so the correct approach states g'(8) = f(8) explicitly as a general rule before substituting.\n- Writing f(8) - f(6) confuses the derivative of an accumulation function with a difference quotient and never states the theorem being used."
+  },
+  {
+   "t": "6.5",
+   "q": "The graph of f(x) is given, and F(x) = integral from 0 to x of f(t)dt. f(x) > 0 and decreasing on (2,5). A student concludes 'F is decreasing on (2,5) because f is decreasing there.'",
+   "weak": "Correct, since f decreasing means F is decreasing.",
+   "strong": "- Incorrect -- F's increasing/decreasing behavior depends on the sign of f, not on whether f itself is increasing or decreasing.\n- Since f(x) > 0 on (2,5), F is increasing there.\n- That f is decreasing on (2,5) instead tells you something about F's concavity: F is concave down on (2,5), since F''(x) = f'(x) < 0 there."
+  },
+  {
+   "t": "6.6",
+   "q": "Given that the integral from 1 to 6 of f(x)dx = 8 and the integral from 1 to 4 of f(x)dx = 3, a student is asked to find the integral from 4 to 1 of f(x)dx and writes 8 - 3 = 5.",
+   "weak": "Correct, since 8 minus 3 gives the remaining piece.",
+   "strong": "- The subtraction correctly finds the integral from 4 to 6 (which is 8 - 3 = 5), but the question asked for the integral from 4 to 1, not 4 to 6.\n- Reversing the bounds requires the sign-reversal property, so the integral from 4 to 1 of f(x)dx equals negative the integral from 1 to 4, which is -3, not 5.\n- Two different properties were needed and only additivity was applied."
+  },
+  {
+   "t": "6.7",
+   "q": "A particle's velocity is v(t) = t - 4 on [0,6]. A student computes the antiderivative F(t) = t^2/2 - 4t and reports the displacement as F(0) - F(6) = 0 - (-6) = 6.",
+   "weak": "Correct, since displacement should be a positive distance traveled.",
+   "strong": "- The subtraction order is reversed -- the Fundamental Theorem requires F(6) - F(0), not F(0) - F(6).\n- Computed correctly, F(6) - F(0) = -6 - 0 = -6, meaning the particle's net displacement is negative 6 (it ended up 6 units to the left of where it started).\n- That is a legitimate signed result, not an error to be corrected by flipping the sign after the fact."
+  },
+  {
+   "t": "6.8",
+   "q": "A student is asked for the indefinite integral of 6x^2 dx and writes 2x^3 as the final answer, checking that the derivative of 2x^3 is indeed 6x^2.",
+   "weak": "Correct, since differentiating 2x^3 does give back 6x^2.",
+   "strong": "- The reverse-derivative rule is applied correctly, but the answer is incomplete.\n- An indefinite integral (no bounds given) represents an entire family of antiderivatives that differ only by a constant, since d/dx of any constant is zero.\n- The complete answer must be written as 2x^3 + C, not just 2x^3, to represent that whole family rather than a single member of it."
+  },
+  {
+   "t": "6.9",
+   "q": "For the integral from 0 to 2 of x times the square root of (x^2+1) dx, a student sets u = x^2+1, correctly finds du = 2x dx, but then evaluates the resulting u-integral using the original bounds 0 and 2 instead of converting them.",
+   "weak": "This is fine, since the bounds describe the same interval either way.",
+   "strong": "- The bounds must be converted along with the variable.\n- Since u = x^2+1, the bound x=0 becomes u=1 and the bound x=2 becomes u=5.\n- Evaluating the u-integral from 0 to 2 instead of from 1 to 5 computes a completely different, incorrect quantity, even though every other step of the substitution was done correctly."
+  },
+  {
+   "t": "6.10",
+   "q": "A student is asked to integrate (x^2 + 1)/(x^2 + 4) dx and immediately tries substitution with u = x^2+4, getting stuck since du does not match the numerator.",
+   "weak": "Substitution should always work eventually with enough algebra manipulation inside the same attempt.",
+   "strong": "- Substitution is the wrong first move here -- the numerator's degree equals the denominator's degree, so long division applies first: (x^2+1)/(x^2+4) = 1 - 3/(x^2+4).\n- This splits into a constant term (integrates to x) and a recognizable arctangent-form term (integrates to (3/2)arctan(x/2)).\n- The rewrite must happen before any antiderivative rule is chosen, not as a fallback after substitution fails."
+  },
+  {
+   "t": "6.14",
+   "q": "A student is asked to integrate x times cos(x) dx and first attempts u-substitution with u = cos(x), finds the attempt does not resolve, then tries again with a different technique.",
+   "weak": "Trying substitution first is always a reasonable default technique to attempt on any integral.",
+   "strong": "- The integrand x*cos(x) is a product of two unrelated factors, not a composite function.\n- That structure calls for integration by parts, not substitution, from the start.\n- Classifying the structure correctly first (a product of a polynomial and a trig function, suited to by-parts with u=x) avoids the wasted, unresolvable substitution attempt entirely."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

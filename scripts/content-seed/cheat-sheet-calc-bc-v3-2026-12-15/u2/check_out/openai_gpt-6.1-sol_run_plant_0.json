@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE practice_bridge",
+          "issue": "The source's input-count shortcut is not reliable. Two supplied input values can be used to estimate an instantaneous rate; the requested quantity, not the number of given inputs, determines the task. The draft correctly prioritizes the prompt's wording.",
+          "evidence": "The source says 'two distinct points signal average rate.' Topic 2.3 itself uses two surrounding points to estimate an instantaneous rate."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: this addition is correct standard calculus, judged independently of the supplied topic source.",
+          "evidence": "The Mean Value Theorem guarantees such a c when f is continuous on [a,b] and differentiable on (a,b), with a < b understood."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: the added tangent-line equation is correct standard calculus, judged independently of the supplied topic source.",
+          "evidence": "When f′(a) exists, y − f(a) = f′(a)(x − a) uses f(a) to locate the point and f′(a) as the slope. The notation-error warning in the Know card is also supported by the supplied CED excerpt."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source overstates that distant points necessarily produce a worse estimate. Nearer surrounding points are a useful general heuristic, not a universal accuracy guarantee. The draft appropriately uses 'generally better.'",
+          "evidence": "For a linear function, every secant slope equals the derivative, regardless of the distance between the points."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; SCORE full credit",
+          "issue": "For extra precision, replace 'not the exact derivative' with 'not established to be the exact derivative.' An estimate can happen to equal the true derivative.",
+          "evidence": "All four supplied data values fit f(x) = (3x² + 1)/4, whose derivative at 5 is exactly 7.5. The finite table alone does not establish that this quadratic is the underlying function."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No correction needed: the added connection to interpreting derivative estimates in context is consistent with standard calculus, rather than established by the supplied topic source.",
+          "evidence": "A derivative estimate has output-units per input-unit, and its contextual meaning describes the estimated instantaneous rate."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.10",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE worked example",
+          "issue": "The source example describes a washer, not a disc. The draft correctly repairs this by including an inner radius of 3; consider replacing the source example with a genuine disc example for this topic.",
+          "evidence": "The region lies above y = 0 while the rotation line is y = −3, leaving a hole of radius 3. By standard calculus, its volume is π∫ₐᵇ((f(x) + 3)² − 9) dx, as the draft correctly states."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.11",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) gives the inner radius with the wrong sign on the shift. Replace r = g(x) − 2 with r = g(x) + 2.",
+          "evidence": "The line is y = −2 and is below the region, so r = g(x) − (−2) = g(x) + 2. The draft's final integral and the source worked point-attaining answer correctly use (g(x) + 2)², contradicting the radius stated in step (2)."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

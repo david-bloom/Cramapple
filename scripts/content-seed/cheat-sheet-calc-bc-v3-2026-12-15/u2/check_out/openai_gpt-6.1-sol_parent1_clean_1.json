@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "The source incorrectly treats the absence of corners, cusps, and vertical tangents as sufficient for differentiability. Other failures, such as oscillating difference quotients, are possible. The draft correctly replaces this with the one-sided difference-quotient criterion.",
+          "evidence": "For example, f(x) = x sin(1/x) for x ≠ 0, with f(0) = 0, is continuous at 0 but its difference quotient sin(1/h) has no limit. The draft's derivative criterion and Mean Value Theorem link are correct standard calculus, judged independently of the source."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "The source's claim that the power rule cannot apply to a radical or fraction until it is explicitly rewritten confuses a useful solution strategy with a mathematical requirement. The draft appropriately recommends rewriting without making that false restriction.",
+          "evidence": "Equivalent expressions represent the same function on their domains; explicitly writing √x as x^(1/2) is helpful but not mathematically necessary before differentiating. The draft's added derivative formulas and chain-rule link are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED EXAMPLE question",
+          "issue": "The source's student expression contains an additional differentiation error, not just missing grouping: it uses 2t where 4t is required. The draft correctly repairs this so the worked unit isolates the intended parentheses error.",
+          "evidence": "d/dt(2t² − 4t) = 4t − 4. The draft uses 4t − 4·eᵗ in the weak expression and correctly groups (4t − 4)eᵗ in the full-credit expression. Its added constant, sum, and constant-multiple explanations are correct standard calculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

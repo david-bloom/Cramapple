@@ -1,0 +1,541 @@
+{
+ "subject": "ap_precalculus",
+ "unit": 1,
+ "ex": [
+  {
+   "t": "1.8",
+   "unit": 1,
+   "title": "Rational Functions and Zeros",
+   "core": "- A rational function's zero requires the numerator to equal zero at that input.\n- It also requires that the same factor doesn't cancel with a matching factor in the denominator.\n- A cancelable common factor produces a hole there instead of a genuine zero.",
+   "wsu": "- Finding where the numerator equals zero is necessary but not sufficient for a true zero.\n- The same input value must be checked against the denominator's factors too, since a shared factor changes that point from a zero into a removable discontinuity.",
+   "hp": "1. Find the numerator's zeros explicitly.\n2. Check each one against the denominator's factors.\n3. Confirm it isn't a canceling common factor before calling it a genuine zero.",
+   "am": "Find where the numerator equals zero, then check whether that same input also makes the denominator zero via a shared, canceling factor -- if so, it's a hole, not a zero.",
+   "cpl": "Listing a numerator zero as a genuine zero of the rational function without checking whether it's actually a canceling common factor (a hole).",
+   "pb": "After finding where a rational function's numerator equals zero, always check whether that same input is also canceled by the denominator before calling it a genuine zero.",
+   "qt": "The answer move: Find where the numerator equals zero, then check whether a shared canceling factor also zeroes the denominator. If so, it is a hole, not a zero.\nHow points are lost: Listing a numerator zero as a zero of the rational function without checking for a canceling common factor.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "6bd09a5717ad9530fcabde8e3936a604"
+  },
+  {
+   "t": "1.9",
+   "unit": 1,
+   "title": "Rational Functions and Vertical Asymptotes",
+   "core": "- A vertical asymptote occurs where the denominator equals zero and that factor does not cancel with a matching factor in the numerator.\n- A canceling factor at that same input instead produces a hole, not unbounded behavior.",
+   "wsu": "- Both a vertical asymptote and a hole come from the denominator equaling zero at some input.\n- So the distinguishing question is always whether that specific factor cancels with the numerator or survives uncanceled.",
+   "hp": "1. Check every denominator zero against the numerator's factors.\n2. Identify vertical asymptotes only at the ones that don't cancel.",
+   "am": "Find where the denominator equals zero, then check each one against the numerator's factors -- an uncanceled factor gives a vertical asymptote, a canceled one gives a hole instead.",
+   "cpl": "Identifying a vertical asymptote at a denominator zero without checking whether that factor actually cancels with the numerator (which would make it a hole instead).",
+   "pb": "Before calling any denominator zero a vertical asymptote, check whether that specific factor cancels with the numerator -- if it does, it's a hole, not an asymptote.",
+   "qt": "The answer move: Find where the denominator equals zero, then check each against the numerator's factors. An uncanceled factor gives a vertical asymptote; a canceled one gives a hole.\nHow points are lost: Naming a vertical asymptote at a denominator zero without checking whether the factor cancels with the numerator.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "24230ea3eda58180463af829f311d340"
+  },
+  {
+   "t": "1.10",
+   "unit": 1,
+   "title": "Rational Functions and Holes",
+   "core": "- A hole appears exactly where a factor cancels between the numerator and denominator.\n- The hole's location is the input value making that shared factor zero.\n- Its height is found by evaluating the simplified (post-cancellation) function at that input, not by leaving it undefined.",
+   "wsu": "- Canceling a common factor changes the function's formula (removing the discontinuity from the expression) but not its actual behavior.\n- The original function is still undefined at that exact input, even though the simplified expression would compute a value there.",
+   "hp": "1. Identify the hole's x-location from the canceling factor.\n2. Compute its y-value by substituting that x into the simplified expression after cancellation, not the original unsimplified one.",
+   "am": "Identify the canceling factor and its zero as the hole's x-location, simplify the expression by canceling that factor, then substitute the x-location into the simplified expression to find the hole's y-value.",
+   "cpl": "Leaving a hole's y-value undefined instead of computing it from the simplified expression after canceling the common factor.",
+   "pb": "After identifying a hole's x-location from a canceling factor, always compute its y-value by substituting into the simplified expression, not the original unsimplified one.",
+   "qt": "The answer move: Find the canceling factor's zero as the hole's x-location, cancel the factor, then substitute that x into the simplified expression for the y-value.\nHow points are lost: Leaving a hole's y-value undefined instead of computing it from the simplified expression.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "ddb97bdd87c8e8b20a77b7b3431ae0ad"
+  },
+  {
+   "t": "1.11",
+   "unit": 1,
+   "title": "Equivalent Representations",
+   "core": "- Polynomial division rewrites a rational expression as f(x)=g(x)q(x)+r(x), with the remainder's degree strictly less than the divisor's degree.\n- This rewrite reveals a rational function's slant or curved asymptotic behavior, which the original unrewritten fraction form doesn't show directly.",
+   "wsu": "- The quotient q(x) from this division is exactly the function the rational expression approaches for large x-values.\n- The remainder term r(x)/g(x) shrinks toward zero as x grows, making q(x) the asymptotic behavior in a rewritten, equivalent form.",
+   "hp": "1. Perform the division identity correctly.\n2. Confirm the remainder's degree is less than the divisor's.\n3. Identify the quotient term as the asymptotic behavior for large x.",
+   "am": "Perform polynomial division to write the rational function as quotient plus remainder-over-divisor, confirm the remainder's degree is less than the divisor's, then read the quotient as the large-x asymptotic behavior.",
+   "cpl": "Stopping a polynomial division before the remainder's degree is strictly less than the divisor's degree.",
+   "pb": "When performing polynomial division to rewrite a rational function, confirm the final remainder's degree is strictly less than the divisor's degree before treating the division as complete.",
+   "qt": "The answer move: Divide polynomials to write quotient plus remainder over divisor. Confirm the remainder's degree is less than the divisor's, then read the quotient as the large-x behavior.\nHow points are lost: Stopping polynomial division before the remainder's degree is strictly less than the divisor's degree.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "c2233e771c303d7f7c5858c66e1fb333"
+  },
+  {
+   "t": "1.12",
+   "unit": 1,
+   "title": "Transformations of Functions",
+   "core": "- The four transformation forms are f(x)+k, f(x+h), a*f(x), f(bx).\n- Each moves or reshapes a parent function's graph in a specific, distinct way.\n- A change made inside the function's input (h or b) behaves in the opposite direction from what its sign might suggest.",
+   "wsu": "- f(x+h) shifts the graph horizontally by -h, not +h.\n- An input-side change acts in the reverse direction of an output-side change, which is the single most common transformation direction error.",
+   "hp": "| Parameter | Effect |\n| k | vertical shift |\n| h | horizontal shift, opposite direction of h's sign |\n| a | vertical stretch/reflection |\n| b | horizontal stretch/compression |",
+   "am": "Identify whether each change is inside or outside the function, then apply outside changes (k, a) directly and inside changes (h, b) in the reversed and/or reciprocal direction.",
+   "cpl": "Shifting a graph in the same direction as an inside-the-function parameter's sign, instead of the reversed direction that horizontal shifts actually require.",
+   "pb": "Before applying any transformation, check whether the change is inside or outside the function -- inside changes (horizontal shift and stretch) act in the reversed and/or reciprocal direction from what the sign alone suggests.",
+   "qt": "The answer move: Decide whether each change is inside or outside the function. Apply outside changes (k, a) directly and inside changes (h, b) in the reversed and/or reciprocal direction.\nHow points are lost: Shifting a graph in the same direction as an inside parameter's sign, instead of the reversed direction.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8b4ea9a778b5d3d649004360b3a4ee05"
+  },
+  {
+   "t": "1.13",
+   "unit": 1,
+   "title": "Function Model Selection and Assumption Articulation",
+   "core": "- Selecting a function model from data requires computing the data's actual constant pattern (difference, ratio, or another structural check).\n- State that computed value as the assumption.\n- Do not describe the data's general growth trend or cite a regression statistic.",
+   "wsu": "- A documented real error mislabels an exponential decay's actual ratio: describing data as 'decreasing at a factor of 2' when the computed ratio is really 0.5.\n- This is a genuine reciprocal-confusion mistake, not just imprecise wording, since a decay factor of 0.5 and a growth factor of 2 describe very different behaviors.",
+   "hp": "1. Compute the model type's defining pattern (constant difference, constant ratio, or other) explicitly from the data.\n2. State the exact computed value (not its reciprocal) as the model's assumption.",
+   "am": "Compute the actual constant difference or ratio directly from the data, then state that exact computed number as the model's assumption, checking it isn't accidentally reported as its reciprocal.",
+   "cpl": "Stating a data pattern's reciprocal (such as saying 'factor of 2' when the computed ratio is actually 0.5) instead of the exact computed value.",
+   "pb": "When stating a data pattern's constant ratio or difference as a model assumption, double-check the number is the actual computed value, not its reciprocal.",
+   "qt": "The answer move: Compute the constant difference or ratio directly from the data and state that exact number as the model's assumption. Check it is not the reciprocal.\nHow points are lost: Stating the reciprocal of the data's pattern, such as \"factor of 2\" when the computed ratio is 0.5.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "4dcd2962160f46f26ea87f6ff88ddc0a"
+  },
+  {
+   "t": "1.14",
+   "unit": 1,
+   "title": "Function Model Construction and Application",
+   "core": "- Constructing a function model from context requires translating every given piece of information (an initial value, a rate, a constraint) into a specific parameter in the model's equation.\n- Choosing the right function family is not enough; parameters must not be left unset or guessed.",
+   "wsu": "- Model construction is a distinct, later step from model selection.\n- After the function type is chosen, every numeric detail given in the context must be matched to a specific parameter, since an unset or guessed parameter makes the model unusable for prediction.",
+   "hp": "1. Translate every given numeric detail in the context into a specific, correctly-placed parameter in the model equation.\n2. Leave none as a placeholder or assumed value.",
+   "am": "List every numeric detail given in the context, match each one to a specific parameter in the chosen model type, then write the fully parameterized equation before using it.",
+   "cpl": "Selecting the correct model type without translating every given numeric detail into a specific, correctly-placed parameter.",
+   "pb": "After selecting a model type from context, explicitly match every given numeric detail to a specific parameter before treating the model as complete.",
+   "qt": "The answer move: List every numeric detail given, match each to a parameter of the chosen model, then write the fully parameterized equation first.\nHow points are lost: Choosing the right model type but not translating every given numeric detail into a correctly placed parameter.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "38a5d032e8a0cf8998c6e888eee9d8ea"
+  }
+ ],
+ "w": [
+  {
+   "t": "1.8",
+   "q": "For f(x) = (x-2)(x+3)/(x-2), a student lists x=2 and x=-3 as the function's two zeros.",
+   "weak": "This is correct, since both values make the numerator equal to zero.",
+   "strong": "- x=2 is not a genuine zero: the factor (x-2) cancels between the numerator and denominator, creating a hole at x=2, not a zero.\n- The only actual zero of this rational function is x=-3, since that value makes the numerator zero without any canceling factor in the denominator."
+  },
+  {
+   "t": "1.9",
+   "q": "For f(x) = (x+1)/[(x+1)(x-5)], a student identifies vertical asymptotes at both x=-1 and x=5.",
+   "weak": "This is correct, since both values make the denominator equal zero.",
+   "strong": "- x=-1 is not a vertical asymptote: the factor (x+1) cancels with the matching factor in the numerator, producing a hole there instead.\n- The only vertical asymptote is at x=5, since that denominator factor does not cancel with anything in the numerator."
+  },
+  {
+   "t": "1.10",
+   "q": "For f(x) = (x-3)(x+2)/(x-3), a student identifies a hole at x=3 but leaves its y-value as undefined since the original expression is 0/0 there.",
+   "weak": "The y-value should be reported as undefined, since substituting x=3 into the original expression gives 0/0.",
+   "strong": "1. The hole's y-value is found from the simplified expression, not the original.\n2. After canceling (x-3), the simplified function is f(x)=x+2.\n3. At x=3 the hole's height is 3+2=5, so the hole is located at the point (3,5), not left as an undefined y-value.\n4. The original unsimplified expression is indeed undefined there."
+  },
+  {
+   "t": "1.11",
+   "q": "For f(x) = (x^2+3)/(x-1), a student performs division and gets a remainder of degree 1, matching the divisor's own degree of 1.",
+   "weak": "A remainder of the same degree as the divisor is a valid final result for this division.",
+   "strong": "1. The division identity requires the remainder's degree to be strictly less than the divisor's degree.\n2. A degree-1 remainder over a degree-1 divisor means the division isn't finished.\n3. Continuing correctly gives f(x) = x+1 + 4/(x-1), where the remainder 4 has degree 0, properly less than the divisor's degree 1.\n4. x+1 is the correct slant-asymptote behavior for large x."
+  },
+  {
+   "t": "1.12",
+   "q": "For g(x) = f(x+3), a student states the graph of f is shifted 3 units to the right to produce g.",
+   "weak": "This is correct, since the +3 suggests a shift in the positive direction.",
+   "strong": "1. An input-side change acts in the opposite direction from its sign.\n2. f(x+3) shifts the graph of f 3 units to the left, not to the right.\n3. Replacing x with x+3 means the graph reaches the same output values 3 units earlier (at a smaller x).\n4. A rightward shift of 3 would instead require f(x-3)."
+  },
+  {
+   "t": "1.13",
+   "q": "Data at equally spaced intervals shows values 100, 50, 25, 12.5. A student describes this as 'decreasing exponentially at a factor of 2.'",
+   "weak": "This is a correct description, since the values are clearly halving.",
+   "strong": "1. This is a documented, real reciprocal-confusion error.\n2. The actual computed ratios are 50/100=0.5, 25/50=0.5, 12.5/25=0.5, a constant ratio of 0.5, not 2.\n3. Describing this as 'a factor of 2' states the reciprocal of the actual computed ratio, which is a genuinely different (growth, not decay) number."
+  },
+  {
+   "t": "1.14",
+   "q": "A context states a company's revenue starts at $10,000 and grows by $2,000 each year. A student selects the linear model type f(x)=mx+b but leaves m and b as unspecified variables when answering a prediction question.",
+   "weak": "Selecting the correct model type, linear, is enough to answer the prediction question.",
+   "strong": "1. Selecting the model type is not the same as constructing it.\n2. The context gives both needed values: the initial value 10,000 is b, and the yearly change 2,000 is m.\n3. The fully constructed model is f(x)=2000x+10000.\n4. Leaving m and b unspecified means the model can't actually be used to answer any numeric prediction question."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "vocabulary",
+   "title": "Zero of a function",
+   "body": "A zero is an input value whose output is zero, where the graph intersects the x-axis.",
+   "items": [],
+   "codes": [
+    "1.1",
+    "1.5",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Hole condition",
+   "body": "A rational function has a hole at an input if the multiplicity of that real zero in the numerator is greater than or equal to its multiplicity in the denominator.",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Location of a hole",
+   "body": "\\text{If the graph of a rational function } r \\text{ has a hole at } x=c, \\text{ and input values sufficiently close to } c \\text{ give output values arbitrarily close to } L, \\text{ then the hole is at } (c,L);\\ \\lim_{x\\to c^-}r(x)=\\lim_{x\\to c^+}r(x)=\\lim_{x\\to c}r(x)=L",
+   "items": [],
+   "codes": [
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Binomial theorem uses a row of Pascal's Triangle",
+   "body": "Expanding (a+b)^n, including (x+c)^n, uses the entries in a single row of Pascal's Triangle.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Factored form vs. standard form",
+   "body": "The factored form of a polynomial or rational function readily provides information about real zeros, and can therefore reveal information about x-intercepts, asymptotes, holes, domain, and range. The standard form can reveal information about end behavior.",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Polynomial long division identity",
+   "body": "f(x)=g(x)\\,q(x)+r(x),\\quad \\deg r<\\deg g",
+   "items": [],
+   "codes": [
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Additive and multiplicative transformations",
+   "body": "The four transformation forms of f and the effect each has on the graph of f.",
+   "items": [
+    {
+     "label": "g(x) = f(x) + k",
+     "meaning": "Additive transformation giving a vertical translation of the graph of f by k units (1.12.A.1)."
+    },
+    {
+     "label": "g(x) = f(x + h)",
+     "meaning": "Additive transformation giving a horizontal translation of the graph of f by -h units (1.12.A.2)."
+    },
+    {
+     "label": "g(x) = a f(x), a ≠ 0",
+     "meaning": "Multiplicative transformation giving a vertical dilation of the graph of f by a factor of a; if a < 0 the transformation involves a reflection over the x-axis (1.12.A.3)."
+    },
+    {
+     "label": "g(x) = f(bx), b ≠ 0",
+     "meaning": "Multiplicative transformation giving a horizontal dilation of the graph of f by a factor of 1/b; if b < 0 the transformation involves a reflection over the y-axis (1.12.A.4)."
+    }
+   ],
+   "codes": [
+    "1.12",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Combined transformations and changed domain/range",
+   "body": "Transformations can be combined, mapping the preimage points to image points, and the domain and range of the transformed function may differ from those of the parent function.",
+   "items": [],
+   "codes": [
+    "1.12",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Choosing a function type for a model",
+   "body": "Match the function type to the pattern in the data or context, in the order the CED lists them.",
+   "items": [
+    {
+     "label": "Linear",
+     "meaning": "Data or contexts that demonstrate roughly constant rates of change (1.13.A.1)."
+    },
+    {
+     "label": "Quadratic",
+     "meaning": "Data or contexts with roughly linear rates of change, or roughly symmetric data with a unique maximum or minimum value (1.13.A.2). Geometric contexts involving area or two dimensions can often be modeled by quadratic functions (1.13.A.3)."
+    },
+    {
+     "label": "Cubic",
+     "meaning": "Geometric contexts involving volume or three dimensions can often be modeled by cubic functions (1.13.A.3)."
+    },
+    {
+     "label": "Polynomial",
+     "meaning": "Data or contexts with multiple real zeros or multiple maxima or minima (1.13.A.4)."
+    },
+    {
+     "label": "Polynomial of degree n",
+     "meaning": "Data or contexts that demonstrate roughly constant nonzero nth differences (1.13.A.5)."
+    },
+    {
+     "label": "Piecewise-defined",
+     "meaning": "A set of functions defined over nonoverlapping domain intervals, useful when a data set or scenario demonstrates different characteristics over different intervals (1.13.A.7)."
+    }
+   ],
+   "codes": [
+    "1.13",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Model assumptions and restrictions",
+   "body": "The kinds of underlying assumptions and restrictions a function model may have.",
+   "items": [
+    {
+     "label": "Assumptions about what is consistent",
+     "meaning": "A model may assume certain things stay consistent (1.13.B.1)."
+    },
+    {
+     "label": "Assumptions about how quantities change together",
+     "meaning": "A model may assume a particular way the quantities vary together (1.13.B.2)."
+    },
+    {
+     "label": "Domain restrictions",
+     "meaning": "Based on mathematical clues, contextual clues, or extreme values in the data set (1.13.B.3)."
+    },
+    {
+     "label": "Range restrictions",
+     "meaning": "Such as rounding values, based on mathematical clues, contextual clues, or extreme values in the data set (1.13.B.4)."
+    }
+   ],
+   "codes": [
+    "1.13",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Points determine polynomial degree",
+   "body": "A polynomial function of degree n or less can model a graph of n+1 points with distinct input values.",
+   "items": [],
+   "codes": [
+    "1.13",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Inversely proportional quantities suggest rational models",
+   "body": "Data or scenarios with inversely proportional quantities, such as force versus squared distance, can often be modeled by rational functions.",
+   "items": [],
+   "codes": [
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Using a model and units",
+   "body": "A model can answer questions and predict values, rates of change, average rates of change, and changing rates of change, with units of measure extracted or inferred from the context.",
+   "items": [],
+   "codes": [
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Ways to construct a function model",
+   "body": "The construction approaches the CED names for linear, quadratic, cubic, quartic, degree-n polynomial, and piecewise-defined models.",
+   "items": [
+    {
+     "label": "From identified restrictions",
+     "meaning": "Build the model based on restrictions identified in a mathematical or contextual scenario (1.14.A.1)."
+    },
+    {
+     "label": "Transformations of a parent function",
+     "meaning": "Model a data set or scenario using transformations of the parent function (1.14.A.2)."
+    },
+    {
+     "label": "Technology and regression",
+     "meaning": "Use linear, quadratic, cubic, or quartic regression to model a data set (1.14.A.3)."
+    },
+    {
+     "label": "Combined techniques for piecewise models",
+     "meaning": "Construct a piecewise-defined model through a combination of modeling techniques (1.14.A.4)."
+    }
+   ],
+   "codes": [
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Average rate of change over [a, b]",
+   "body": "\\frac{f(b)-f(a)}{b-a}",
+   "items": [],
+   "codes": [
+    "1.2",
+    "1.3",
+    "1.14"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Average rates of change for linear and quadratic functions",
+   "body": "Linear functions have a constant average rate of change over any equal-length intervals (changing at rate zero), while for quadratics the average rates over consecutive equal-length intervals follow a linear function (changing at a constant rate).",
+   "items": [],
+   "codes": [
+    "1.3",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Polynomial function in standard form",
+   "body": "p(x)=a_n x^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\\cdots+a_2x^2+a_1x+a_0,\\quad n \\text{ a positive integer},\\ a_i \\text{ a real number for each } i \\text{ from } 0 \\text{ to } n,\\ a_n\\neq 0",
+   "items": [],
+   "codes": [
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Degree from successive differences",
+   "body": "The degree of a polynomial equals the least n for which the successive nth differences of outputs over equal-interval inputs are constant.",
+   "items": [],
+   "codes": [
+    "1.5",
+    "1.13"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Multiplicity of a zero",
+   "body": "If a linear factor (x - a) is repeated n times, the corresponding zero has multiplicity n, and a polynomial function of degree n has exactly n complex zeros when counting multiplicities.",
+   "items": [],
+   "codes": [
+    "1.5",
+    "1.9",
+    "1.10"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Zeros and linear factors",
+   "body": "If a is a zero of p (a root of p(x)=0), then for real a the expression (x-a) is a linear factor of p if and only if a is a zero, and a real zero gives an x-intercept at (a, 0).",
+   "items": [],
+   "codes": [
+    "1.5",
+    "1.8",
+    "1.9",
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Zeros as endpoints of inequality intervals",
+   "body": "Real zeros of a polynomial can be endpoints of intervals satisfying polynomial inequalities, and for a rational function the real zeros of the numerator and denominator are endpoints or asymptotes for intervals satisfying r(x) ≥ 0 or r(x) ≤ 0.",
+   "items": [],
+   "codes": [
+    "1.5",
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Rational end behavior: compare leading terms",
+   "body": "End behavior of a rational function comes from the quotient of the leading terms, in three cases of which polynomial dominates.",
+   "items": [
+    {
+     "label": "Numerator dominates",
+     "meaning": "Quotient of leading terms is a nonconstant polynomial; the function has that polynomial's end behavior, and a linear quotient gives a slant asymptote parallel to that line."
+    },
+    {
+     "label": "Neither dominates",
+     "meaning": "Quotient of leading terms is a constant, which gives the horizontal asymptote."
+    },
+    {
+     "label": "Denominator dominates",
+     "meaning": "Quotient is a constant over a nonconstant polynomial, giving a horizontal asymptote at y=0."
+    }
+   ],
+   "codes": [
+    "1.7",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Rational function",
+   "body": "A rational function is analytically represented as a quotient of two polynomial functions.",
+   "items": [],
+   "codes": [
+    "1.7",
+    "1.8",
+    "1.9",
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Rational inequalities: endpoints and asymptotes",
+   "body": "The real zeros of both the numerator and denominator of r are endpoints or asymptotes for the intervals satisfying r(x) ≥ 0 or r(x) ≤ 0.",
+   "items": [],
+   "codes": [
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Zeros of a rational function",
+   "body": "The real zeros of a rational function correspond to the real zeros of the numerator that lie in its domain.",
+   "items": [],
+   "codes": [
+    "1.8"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "convention",
+   "title": "Vertical asymptote condition",
+   "body": "A rational function has a vertical asymptote at x=a if a is a real zero of the denominator and not of the numerator, or if a has greater multiplicity in the denominator than in the numerator.",
+   "items": [],
+   "codes": [
+    "1.9",
+    "1.10",
+    "1.11"
+   ],
+   "unit": 1
+  },
+  {
+   "kind": "formula",
+   "title": "Vertical asymptote limit notation",
+   "body": "\\lim_{x\\to a^{+}}r(x)=\\pm\\infty\\quad\\text{and}\\quad\\lim_{x\\to a^{-}}r(x)=\\pm\\infty",
+   "items": [],
+   "codes": [
+    "1.9"
+   ],
+   "unit": 1
+  }
+ ],
+ "hooks": []
+}

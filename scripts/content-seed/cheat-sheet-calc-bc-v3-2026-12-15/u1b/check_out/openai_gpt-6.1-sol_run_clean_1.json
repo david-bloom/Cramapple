@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "1.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The piecewise-boundary row needs an interior-point condition. At an included endpoint, only the one-sided limit from inside the interval must equal the function value; requiring both sides can incorrectly reject continuity on the interval.",
+          "evidence": "The table requires “left-hand limit = right-hand limit = f(c)” at every piecewise boundary in the interval. For example, f(x)=0 for x<0 and f(x)=1 for x≥0 is continuous on [0,1], despite unequal one-sided limits at 0. Change the row label to “Interior piecewise boundary.” This qualification follows from standard calculus, beyond the source’s explicit statements."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.13",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.14",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

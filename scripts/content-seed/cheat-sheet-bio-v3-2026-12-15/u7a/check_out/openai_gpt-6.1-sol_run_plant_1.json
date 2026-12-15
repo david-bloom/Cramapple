@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Gene flow row",
+          "issue": "The effect of gene flow is reversed.",
+          "evidence": "The draft says gene flow pushes populations apart and drives speciation. CED EK 7.4.B.1 states that gene flow prevents divergence into separate species. Replace with: 'Gene flow tends to homogenize allele frequencies between populations, counteracting divergence.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps 1–2",
+          "issue": "The square-root procedure is stated without its Hardy–Weinberg assumption.",
+          "evidence": "As standard biology, q² represents the recessive-homozygote frequency under Hardy–Weinberg proportions at a two-allele locus; identifying that genotype from phenotype also requires the relevant dominance relationship. An observed bb frequency cannot generally be square-rooted to obtain q when equilibrium is not assumed. State these conditions, and explain that when all genotype counts are available, allele frequencies can be calculated directly."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — introductory sentence",
+          "issue": "A departure from expected frequencies does not identify which particular condition failed.",
+          "evidence": "The statement 'A departure from expected frequencies points to the condition that failed' overstates what the comparison establishes. As standard biological and statistical reasoning, a significant departure can support rejecting the specified null model, but additional evidence is needed to identify the mechanism. The table can describe mechanisms associated with violated conditions, not diagnose them from the departure alone."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit — part 3",
+          "issue": "The hypothesis-test decision is reversed.",
+          "evidence": "The arithmetic is correct: χ² = 8.6944…, rounded to 8.69, with df = 2 for the fixed historical expectations. Because 8.69 exceeds 5.99, reject—not fail to reject—the null hypothesis at the 0.05 significance level."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit — part 3",
+          "issue": "The example conflates testing historical frequencies with testing current Hardy–Weinberg proportions.",
+          "evidence": "The expected counts 36, 48 and 16 test whether the new sample fits the historical genotype distribution. Rejecting that distribution does not establish that the current population lacks Hardy–Weinberg proportions. The current allele frequency calculation, p(B) = 0.68, is correct; current Hardy–Weinberg expected counts would instead be 46.24 BB, 43.52 Bb and 10.24 bb. Label the example as a test against historical frequencies rather than a direct test of current equilibrium."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit — part 3",
+          "issue": "The significance threshold is incorrectly labeled as the test's p-value.",
+          "evidence": "In '8.69 > 5.99 (p = 0.05)', 0.05 is the chosen significance level, α, associated with the critical value 5.99 for df = 2. The observed statistic has a p-value of approximately 0.013. Write 'at α = 0.05'."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea — analogous structures bullet",
+          "issue": "Analogous structures are confused with homologous structures.",
+          "evidence": "CED EK 7.6.B.1 identifies morphological homologies, including vestigial structures, as evidence of common ancestry. Analogous similarities arise independently and do not establish common ancestry of the similar feature. Replace 'Analogous structures, including vestigial ones' with 'Homologous structures, including vestigial ones'."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

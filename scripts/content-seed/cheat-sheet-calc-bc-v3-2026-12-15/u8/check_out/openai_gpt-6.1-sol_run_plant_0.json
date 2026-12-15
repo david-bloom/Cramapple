@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) gives an incorrect antiderivative and an incorrect derivative check. It also contradicts the correct position formula in step (3).",
+          "evidence": "An antiderivative of 3t² is t³, not t³/3. The derivative of t³/3 is t², not 3t². Replace step (2) with: “An antiderivative of 3t² is t³; check: d/dt(t³) = 3t².”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 includes finding change in velocity, but step 2 unconditionally instructs students to antidifferentiate velocity. That procedure finds displacement, not change in velocity.",
+          "evidence": "For change in velocity, integrate acceleration: v(b) − v(a) = ∫ₐᵇ a(t) dt. Revise step 2 to distinguish integrating acceleration for velocity change, velocity for displacement, and speed for distance. This is a standard-calculus check."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE weak; SOURCE 8.2 core_idea and steps",
+          "issue": "The source turns a particular scoring rubric's leading-coefficient restriction into a general rule for motion problems. The draft faithfully repeats that source, but the scoring claim should be scoped to the documented rubric.",
+          "evidence": "The CED excerpt cites a specific restriction from 2025 Q5 Part D. That establishes the restriction for that answer point, not a universal scoring policy for every position or displacement problem. Consider saying that a wrong coefficient can disqualify a final-answer point under the applicable rubric."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps and worked unit; SOURCE 8.3 steps",
+          "issue": "The source's unconditional follow-through wording should be qualified by the applicable scoring rubric. The draft follows the source, and its numerical example correctly illustrates possible follow-through credit.",
+          "evidence": "The source says, “A later part is not penalized for an error that originated upstream.” The supplied evidence establishes that specified later-part criteria permit imported values; it does not establish unrestricted immunity from downstream penalties. Consider: “When the rubric permits follow-through, use the earlier result consistently with otherwise-correct reasoning; the later part can still earn full credit.”"
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

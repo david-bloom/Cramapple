@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "This added claim is correct standard precalculus, although it is not established by the supplied topic 1.1 source.",
+          "evidence": "For a polynomial, a switch from increasing to decreasing gives a local maximum, and a switch from decreasing to increasing gives a local minimum."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The worked answer correctly addresses the supplied interval-notation question, but its '(3)' does not actually demonstrate step 3 as written. Consider using an unnumbered answer here or aligning the steps with this particular question.",
+          "evidence": "Step 3 asks for an interval-by-interval description of increasing/decreasing behavior; the worked answer instead explains why distinguishing endpoint notation is unnecessary. Its conclusion matches the source and the CED exclusion."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The second bullet introduces a rate at a point despite the explicit subject boundary excluding instantaneous rates. It also drops the existence qualification from the reference entry.",
+          "evidence": "The draft says, 'The rate of change at a point is approximated by average rates of change over small intervals containing that point.' The subject note permits average rates only, and SOURCE 1.2 reference entries qualifies this statement with 'if such values exist.' Replace it with an interval-based statement about average rates."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link presents signs and trends of sampled average rates as conclusive descriptions of behavior throughout intervals.",
+          "evidence": "Positive average rates on a finite collection of consecutive intervals establish increases between their endpoints, not necessarily increasing behavior everywhere between them. Likewise, increasing sampled average rates do not alone establish concavity. Say that finite data support these behaviors, or state the required all-interval conditions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "Explicitly require distinct endpoints, preferably a < b for the displayed interval convention.",
+          "evidence": "SOURCE 1.2 what_to_understand explicitly requires two distinct inputs. If a = b, the displayed difference quotient has denominator zero."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.2 reference entries",
+          "issue": "The reference entry about a rate at a point conflicts with the supplied subject boundary and with this source's own core_idea and what_to_understand fields.",
+          "evidence": "The reference introduces pointwise rates, while the subject note excludes instantaneous rates and the source's other fields place them outside this course. Resolve that source inconsistency rather than carrying the entry into the cheat sheet."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism / SCORE steps",
+          "issue": "The table and procedure overgeneralize what a finite set of average rates establishes. Smaller sampled intervals do not remove this logical limitation.",
+          "evidence": "All-positive sampled average rates do not guarantee that a function increases throughout the intervening intervals, and a rising sequence of sampled rates does not guarantee concavity. SOURCE 1.3 reference entries requires increasing average rates 'for all small-length intervals' for its concavity conclusion. For finite samples, use 'supports increasing behavior' and 'supports concave-up behavior'; reserve definitive conclusions for an established function model or the appropriate all-interval conditions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "The arithmetic and conclusion are correct, but explicitly distinguish the known quadratic model from an inference based only on three sampled rates.",
+          "evidence": "For f(x) = x², the rates are correctly 1, 3, and 5, and the function is increasing and concave up on [0, 3]. Those three numbers alone would not establish the same behavior for an otherwise unspecified function."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Topic title / KNOW core_idea",
+          "issue": "Update the title and consider including the linear-versus-quadratic rate patterns identified by the current CED clarification.",
+          "evidence": "The clarification names topic 1.3 'Rates of Change in Linear and Quadratic Functions' and includes constant average rates for linear functions and linearly changing average rates over equal-length intervals for quadratics. The draft retains the older title and does not summarize those patterns."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "The inflection-point connection is correct standard precalculus when it describes a change in concavity. State it directly in that vocabulary to avoid suggesting pointwise calculus rates.",
+          "evidence": "A polynomial has an inflection point where its graph switches between concave up and concave down. This standard fact is not established by the supplied topic 1.3 source; the current wording, 'a polynomial's rate of change switches,' leaves the type of rate unspecified."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

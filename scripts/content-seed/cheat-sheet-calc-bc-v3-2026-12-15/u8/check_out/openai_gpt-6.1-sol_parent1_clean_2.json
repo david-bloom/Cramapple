@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "8.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: WORKED point-attaining answer",
+          "issue": "Correct the source's statement that integrating the unsquared base length computes a length. It computes the base region's area. The draft correctly says it does not compute the solid's volume.",
+          "evidence": "∫ from −2 to 2 (4 − x²) dx is an area, whereas ∫ from −2 to 2 (4 − x²)² dx is the volume. The draft's added bounds, expansion, and value 512/15 were checked as standard calculus and are correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "Verification note only; no revision needed. The additional geometric formulas and error factors were checked as standard mathematics rather than source-derived claims.",
+          "evidence": "The equilateral-triangle and isosceles-right-triangle formulas are correct. Using the diameter as a semicircle's radius makes its area four times too large; also dropping the semicircle factor makes it eight times too large. Using s²/2 instead of s²/4 doubles the area."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; KNOW mechanism; LINK",
+          "issue": "Verification note only; no revision needed. The added disc-method formulas, orientation table, and link to rotation about other axes were checked as standard calculus.",
+          "evidence": "The radius is perpendicular to the rotation axis, the stated integration variables are correct, and the table explicitly restricts its coordinate-value radius descriptions to regions above the x-axis or right of the y-axis. The missing-π scoring statement matches the supplied source and CED excerpt."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

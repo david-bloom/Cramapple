@@ -4,6 +4,9 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
+- 2026-12-15: Cheat Sheet v3: all 58 published AP Precalculus topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-precalc-v3-2026-12-15/SUMMARY.md`.
+- 2026-12-15: Cheat Sheet v3: all 111 published AP Calculus BC topics drafted and two-family checked (drafts only, nothing written to Development or Production); 81 shared topics reuse AB Learn text. Summary: `scripts/content-seed/cheat-sheet-calc-bc-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 43 published AP Physics 1 topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-physics-1-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 55 published AP Statistics topics drafted and two-family checked (drafts only, nothing written to Development or Production; no placeholders). Summary: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/SUMMARY.md`.
 - 2026-12-15: "Helpful?" ratings now stored server-side in Production (`APPROVAL-0294`): `app.feedback_ratings` + `feedback-rating` function (PR #709). Verified with the Production test student; test rows removed.
@@ -386,6 +389,95 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-15 — Cheat Sheet v3: AP Biology drafted (drafts only; no approval needed)
+
+David asked for Biology after Precalculus, with read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 60 explainer md5s and all match.
+
+**Drafting.** Nine subagents drafted from scratch.
+- Placeholders: 32, all of Units 5-8. Each has a template worked example ("A free-response prompt asks you to explain an observed biological pattern using <title>") and a boilerplate Link. Their Score cards are newly written from the CED on labelled illustrative cases.
+- The fact pack's exam-wide rules (calculator and formula sheet, task verbs, chi-square in scope) and the CED exclusions were added to the `ap_biology` subject note so the checkers see them.
+
+**Checks.**
+- Plants: gpt caught 35 of 35. Kimi caught 28 in the main runs; the other 7 were in no-JSON batches, and reruns on copies caught all 7.
+- The agents fixed about 75 defects, mostly rules stated too absolutely.
+- A parent gpt-6.1-sol pass over all 60 topics found 5 more (2.8, 3.1, 5.4, 6.6, 8.2). All are fixed and rechecked clean on both models.
+- Two Kimi Link findings (1.4, 7.11) were rejected with reasons; gpt passes both.
+- Words went from 10,001 to 14,777 (+48%): Units 1-4 +13%, Units 5-8 +98%.
+- Gateway spend was about $13.6, or $0.23 a topic, above the guide.
+
+**Source defects** are reported, not edited. The main ones:
+- The 4.6 worked example says cyclin-CDK activity detects DNA damage.
+- The 1.6 worked example gives the wrong cause for antiparallel strands.
+- The Unit 1 Reference entry calls adhesion water–water hydrogen bonding.
+- 3.3 conflates ATP hydrolysis with sequential pathways.
+- Ten wsu lines make exam-frequency claims.
+- The 7.11 fields teach a different LO than the CED.
+
+Nothing was applied, rendered or human-read. The decisions for David are in the summary: the Units 5-8 Score cards, 7.11 scope, the 4.6 worked example, the 8.4 title, centrosome timing, NEW facts and labelled illustrations.
+
+## 2026-12-15 — Cheat Sheet v3: AP Precalculus drafted (drafts only; no approval needed)
+
+David asked for Precalculus after Calculus BC, with read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 58 explainer md5s and all match.
+
+**Drafting.** Eight subagents drafted from scratch; there is no overlap with another subject.
+- Placeholders: 0. Every Unit 4 Link field copies its "how points are lost" field word for word.
+- Unit 4 (parameters, vectors, matrices) is not assessed on the AP Exam and has no fact-pack detail. It was drafted with a "not on the AP Exam" line and no scoring claims.
+- The fact pack's exam-wide FRQ rules were not reaching the checkers' CED excerpt. They are now in the `ap_precalculus` subject note.
+
+**Checks.**
+- Plants: gpt caught 31 of 32 and Kimi 30 of 32 in the first runs. Both missed a subtle 1.5 plant; a rerun on a copy was caught by both, and the parent read 1.5. Kimi's 2.5 miss was a no-JSON call; a rerun on a copy caught it.
+- The agents fixed about 60 defects, mostly missing conditions.
+- A parent gpt-6.1-sol pass over all 58 topics found 2 more (1.6 degree-0 case, 1.2 rate-at-a-point line). Both are fixed and rechecked clean on both models.
+- Words went from 11,557 to 13,132 (+14%): Units 1-3 +3%, Unit 4 +66%.
+- Gateway spend was about $9.40, or $0.16 a topic.
+
+**Source defects** are reported, not edited. The main ones:
+- "A cancelling factor makes a hole" (1.8-1.10) ignores multiplicity.
+- 2.15 says the linearization "only holds" for n > 1.
+- 2.4 says exponent rules "never" apply to sums in the exponent.
+- Every 3.4 field teaches 3.6 content.
+- Cotangent is defined only as 1/tan.
+- Reference arcsin x = arccos(√(1 − x²)) holds only for x ≥ 0.
+- Eight lines quote exam outcomes.
+- The fact pack's 2.15 line is missing log_n on the left side.
+
+Nothing was applied, rendered or human-read. The decisions for David are in the summary: Unit 4 in the app, 3.4 scope, the 1.3 title, the 1.13 example, the second 3.3 hook, and the labelled illustrations.
+
+## 2026-12-15 — Cheat Sheet v3: AP Calculus BC drafted, reusing AB (drafts only; no approval needed)
+
+David asked for Calculus BC after Physics 1, with cheat sheets reused wherever a topic is the same in both subjects and read-only SQL already approved.
+
+**Production reads.** Production was read only, through per-unit SELECTs on `pcntajvbdfqhbeewmdry` via the Supabase connector. The parent recomputed all 111 explainer md5s and all match. BC has 0 published Reference entries and 0 hooks.
+
+**How the AB drafts were reused.**
+- 81 BC topics share their code and title with AB. Every one of their published fields and worked examples differs from AB.
+- Those topics keep the AB v3 Learn text where it is true for BC. 6.10 and 6.14 were adapted for parts and partial fractions, and "Reference" pointers were removed.
+- Weak and Full credit were rebuilt from BC's own worked examples. This drops AB's illustrative Units 6-8 examples.
+- The 30 BC-only topics were drafted from scratch.
+
+**Checks.**
+- Nine subagents did the drafting.
+- Plants: gpt caught 48 of 48; Kimi caught 47 (it missed 10.10 twice). The parent read 10.10 and it is correct.
+- A parent gpt-6.1-sol pass over all 111 topics found 9 more defects (3.5, 5.11, 7.4, 8.3, 10.6, 10.7, 10.13, 10.15), all fixed and rechecked on both models.
+- Placeholders: 0. Words went from 22,114 to 25,773 (+17%); Unit 10's stub fields nearly doubled.
+- Gateway spend was about $16, or $0.15 a topic.
+
+**Source defects in BC worked examples.**
+- The 8.10 "disc" example is a washer.
+- The 4.4 and 4.5 points are not on their curves.
+- The 6.10 antiderivative is missing a minus sign.
+- The 6.12 question is outside the CED scope.
+- The 2.6 derivative is wrong.
+- Every 10.2-10.15 `practice_bridge` copies its `cpl`.
+
+**AB follow-up.** The AB 1.12 draft has a piecewise-row defect found during reuse. It is not fixed in the AB folder.
+
+Nothing was applied, rendered or human-read. Decisions for David are in the summary.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Physics 1 drafted (drafts only; no approval needed)
 

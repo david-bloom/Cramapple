@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.12",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "State the positivity conditions for the logarithmic rewrites, especially the horizontal-dilation claim. Without them, rewriting can change the real domain, and a horizontal dilation need not be equivalent to a vertical translation.",
+          "evidence": "For log_b(kx) = log_b k + log_b x, require k > 0 and x > 0, with b > 0 and b ≠ 1. For example, log_b(−x) is defined for x < 0 but cannot be written as log_b(−1) + log_b x over the reals. Similarly, log_b(x²) is defined for negative x, whereas 2 log_b x is not. These conditions follow from standard precalculus."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE REFERENCE entries",
+          "issue": "The source formulas also omit the positivity conditions. Add them so the reference does not encourage domain-changing applications.",
+          "evidence": "The entries 'Power property for logarithms' and 'Product property for logarithms and horizontal dilation' should specify positive logarithm arguments; the horizontal-dilation identity requires k > 0."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.13",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) gives the wrong roots and contradicts the roots used in steps (2) and (3). Replace 'u = −4 or u = 3' with 'u = 4 or u = −3.'",
+          "evidence": "(u − 4)(u + 3) = 0 implies u = 4 or u = −3, not u = −4 or u = 3. Rejecting −3 and obtaining x = ln 4 are correct once step (1) is repaired."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.14",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

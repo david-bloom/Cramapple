@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The arccos row has the wrong sign. Its template needs a minus sign.",
+          "evidence": "By standard calculus, d/dx[arccos u] = −u′/√(1 − u²), where |u| < 1 and u is differentiable. Change the arccos sign cell from + to −."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The proposed product-rule approach is valid, so it does not actually break step 1. Calling it wrong teaches that an equivalent product representation cannot be differentiated using the product rule.",
+          "evidence": "By standard calculus, (3x + 1)⁵ = (3x + 1)(3x + 1)⁴. Applying the product rule, with the chain rule inside the second factor, gives 3(3x + 1)⁴ + (3x + 1)·12(3x + 1)³ = 15(3x + 1)⁴. Replace the Weak answer with an actual error, such as omitting the inner derivative."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea, what_to_understand, common_point_loss, and WORKED weak answer",
+          "issue": "The source itself incorrectly treats product-rule differentiation of the factored power as an invalid method.",
+          "evidence": "The chain rule is the most direct approach, but the product rule is also valid after rewriting the expression as (3x + 1)(3x + 1)⁴. Revise these source fields to distinguish an inefficient valid method from a genuinely incorrect application."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) gives an incorrect second derivative, and step (3) then evaluates a different expression from the one stated.",
+          "evidence": "Differentiating s′(t) = 3t² − 12t + 9 gives s″(t) = 6t − 12, not 6t² − 12. The stated formula would give s″(2) = 12, whereas the correct formula gives 0, as the source and the final calculation indicate. Replace 6t² − 12 with 6t − 12."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

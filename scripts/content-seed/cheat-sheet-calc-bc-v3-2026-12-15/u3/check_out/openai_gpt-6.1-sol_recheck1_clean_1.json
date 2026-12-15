@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly says that factoring (3x + 1)⁵ as (3x + 1)(3x + 1)⁴ breaks step 1. This is a valid product representation, so choosing the product rule is not itself an error. The answer is incomplete because it gives no derivative, not because its chosen first rule is invalid.",
+          "evidence": "By standard calculus, the proposed approach gives 3(3x + 1)⁴ + (3x + 1)·4(3x + 1)³·3 = 15(3x + 1)⁴. The draft acknowledges that the split can work but still calls it a structural misreading. Use a genuinely incorrect derivative or identify incompleteness rather than an invalid rule choice."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.5: core_idea, what_to_understand, common_point_loss, and WORKED example",
+          "issue": "Correct the source's overly exclusive distinction between product and chain rules. The chain rule is the direct approach here, but a valid algebraic rewrite can make the product rule applicable as well.",
+          "evidence": "The source says the expression requires the chain rule, 'not a product of two separate factors,' and presents a valid product decomposition as the weak answer. Rule selection depends on the representation used; the product-rule approach still requires the chain rule for the fourth-power factor."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}
