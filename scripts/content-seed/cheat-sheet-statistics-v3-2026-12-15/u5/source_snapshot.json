@@ -1,0 +1,110 @@
+{
+ "subject": "ap_statistics",
+ "unit": 5,
+ "ex": [
+  {
+   "t": "5.1",
+   "unit": 5,
+   "title": "Graphical Representations Between Two Quantitative Variables",
+   "core": "- A scatterplot's four-part description is a fixed checklist, not a menu: form, direction, strength, unusual features.\n- Naming only one or two of the four leaves points unclaimed even when the description given is accurate.",
+   "wsu": "- Strong and weak describe how tightly points cluster around a pattern, not how many points there are or how large the values are.\n- Strength is about scatter around the pattern, not sample size or magnitude.",
+   "hp": "1. Name all four components in a single description: form, direction, strength, and any unusual features.\n2. Address each explicitly rather than implying it.",
+   "am": "Write four short phrases -- form, direction, strength, unusual features -- and fill in each one before combining them into a single description sentence.",
+   "cpl": "Describing only strength or only direction without also naming form and checking for unusual features.",
+   "pb": "Before describing any scatterplot, write four short phrases -- form, direction, strength, unusual features -- and fill in each one before combining them into a sentence.",
+   "qt": "The answer move: Fill in four short phrases, form, direction, strength and unusual features, before combining them into one description sentence.\nHow points are lost: Describing only strength or only direction without naming form and checking for unusual features.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "87d3ea505e2af0f3cc0d6103457856e5"
+  },
+  {
+   "t": "5.2",
+   "unit": 5,
+   "title": "Correlation",
+   "core": "- r is unit-free precisely so it can compare relationships measured in completely different units.\n- A large |r| only measures how closely points follow a straight line: it never proves that line is the right model, and it never proves one variable causes the other.",
+   "wsu": "- This course does not expect you to compute r by hand from raw data; the CED states r is calculated using technology.\n- Cite and interpret the technology-reported value rather than attempting a hand formula.",
+   "hp": "1. Use sign-as-direction and magnitude-as-strength language, sourced from technology.\n2. Recognize that r alone, even close to 1 or -1, does not confirm linearity without a residual-plot check.",
+   "am": "State the sign as direction and the magnitude as strength, note the value came from technology, then explicitly separate the causation question from the linearity question rather than answering either from r alone.",
+   "cpl": "Concluding causation from a strong correlation, or treating an r value close to 1 as sufficient evidence of a linear fit without checking a residual plot.",
+   "pb": "Whenever a correlation value is given, ask two separate questions before concluding anything: does this prove causation (no), and does this alone prove a linear model fits (no, check a residual plot).",
+   "qt": "The answer move: State sign as direction and magnitude as strength, note it came from technology, and answer neither causation nor linearity from r alone.\nHow points are lost: Concluding causation from a strong correlation, or treating r near 1 as enough evidence of a linear fit without a residual plot.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "2810943aa3ffa67d7585aa3f3c4f447b"
+  },
+  {
+   "t": "5.3",
+   "unit": 5,
+   "title": "Linear Regression Models",
+   "core": "- The regression equation only reliably predicts within the range of x-values used to build it.\n- Predicting outside that range is a substantively different, less trustworthy activity, even though the arithmetic looks identical either way.",
+   "wsu": "- Interpolation vs. extrapolation depends entirely on where the requested x-value sits relative to the data's x-range, not on the model's r or r-squared value.\n- A great-fitting model can still make an unreliable extrapolated prediction.",
+   "hp": "1. State whether the requested x-value is inside or outside the original data's range.\n2. Name interpolation or extrapolation accordingly, not just computing y-hat.",
+   "am": "Before computing or trusting y-hat, locate the requested x-value against the original data's range and name the prediction as interpolation or extrapolation.",
+   "cpl": "Treating any x-value as valid to plug into y-hat = a + bx without checking whether it falls inside or outside the original data's range.",
+   "pb": "Before trusting any regression prediction, locate the requested x-value against the original data's range first -- inside is interpolation, outside is extrapolation.",
+   "qt": "The answer move: Before trusting y-hat, locate the requested x-value in the data's range and name the prediction interpolation or extrapolation.\nHow points are lost: Plugging any x-value into y-hat = a + bx without checking whether it falls inside the original data's range.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "fbdc41f84a2a18f4f202e33c54d649ec"
+  },
+  {
+   "t": "5.4",
+   "unit": 5,
+   "title": "Residuals",
+   "core": "- The sign of a residual is easy to flip in your head.\n- A positive residual means the actual value came in higher than predicted, so the model underpredicted, not that the model was somehow more correct or more positive.",
+   "wsu": "- A residual plot showing patternless scatter around zero supports the linear model.\n- A residual plot showing clear curvature is direct evidence the straight-line model is the wrong shape for this data, regardless of how large r is.",
+   "hp": "1. Compute residual as observed minus predicted (never predicted minus observed).\n2. Read the residual plot's shape as the deciding evidence for whether a linear model is appropriate.",
+   "am": "Compute observed minus predicted first, then say the underpredicted-or-overpredicted conclusion out loud from that sign before writing it down, since this is exactly where the label gets flipped.",
+   "cpl": "Correctly computing a residual's numeric value but then mislabeling a negative residual as underpredicting or a positive residual as overpredicting.",
+   "pb": "After computing any residual's sign, say the underpredicted-or-overpredicted conclusion out loud before writing it down -- this is the exact spot the sign gets flipped.",
+   "qt": "The answer move: Compute observed minus predicted first, then say the underpredicted-or-overpredicted conclusion aloud from that sign.\nHow points are lost: Computing a residual correctly but labeling a negative residual as underpredicting or a positive one as overpredicting.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "eb2159f5dad7eaec508d85f79b8587ea"
+  },
+  {
+   "t": "5.5",
+   "unit": 5,
+   "title": "Least-Squares Regression",
+   "core": "- The least-squares line is the one specific line that minimizes the sum of squared residuals across every data point.\n- Unlike the slope, the y-intercept sometimes should not be interpreted at all, when x = 0 is far outside the data or a negative predicted y has no real meaning.",
+   "wsu": "- r-squared is the proportion of the variation in the response variable explained by the linear relationship with the explanatory variable.\n- It is not the correlation coefficient itself, and not the proportion of individual points that fit exactly.",
+   "hp": "1. Interpret the slope in context: predicted increase or decrease in y for a one-unit increase in x.\n2. Interpret r-squared as the proportion of variation explained.\n3. Recognize explicitly when the y-intercept has no real-world meaning, rather than interpreting it automatically.",
+   "am": "Check whether x = 0 falls inside the data's range and produces a realistic y-value before interpreting any y-intercept; if either check fails, state explicitly that it should not be interpreted.",
+   "cpl": "Interpreting the y-intercept automatically without checking whether x = 0 falls inside the data's range or produces a realistic value.",
+   "pb": "Before interpreting any y-intercept, check whether x = 0 is inside the original data's range and whether the resulting y-value is realistic -- if either check fails, say explicitly that the intercept should not be interpreted.",
+   "qt": "The answer move: Check x = 0 is in range and gives a realistic y; if either check fails, state explicitly that the intercept should not be interpreted.\nHow points are lost: Interpreting the y-intercept without checking whether x = 0 is in range or realistic.",
+   "updated_at": "2026-11-13T16:12:26.84511+00:00",
+   "md5": "043e3a4f1c3e37db3a3b0a3e3b5d1673"
+  }
+ ],
+ "w": [
+  {
+   "t": "5.1",
+   "q": "A scatterplot of study hours (x) versus test score (y) shows points tightly clustered along an upward line, with one point far above the pattern. Describe the relationship.",
+   "weak": "There's a strong positive relationship.",
+   "strong": "The relationship is linear, positive, and strong, with one unusual point.\n\n| Component | Description |\n| Form | linear |\n| Direction | positive |\n| Strength | strong |\n| Unusual feature | a student scoring far higher than the pattern would predict for that number of study hours |"
+  },
+  {
+   "t": "5.2",
+   "q": "A study reports r = 0.91 between ice cream sales and drowning incidents across many cities. A student concludes that ice cream causes drowning. Evaluate this conclusion.",
+   "weak": "The conclusion is correct, since r = 0.91 is a very strong correlation.",
+   "strong": "The conclusion is not supported.\n\nA strong correlation only shows a strong linear association, not that one variable causes the other.\n\nA third variable, such as hot weather driving both ice cream sales and swimming, likely explains the pattern."
+  },
+  {
+   "t": "5.3",
+   "q": "A regression model is built from data with x-values (advertising spend) ranging from $10,000 to $50,000. A manager uses the model to predict sales at an advertising spend of $200,000. Evaluate this prediction.",
+   "weak": "The prediction is valid since we can plug $200,000 into the equation.",
+   "strong": "The prediction is an extrapolation: $200,000 falls far outside the $10,000 to $50,000 range used to build the model.\n\nSo the prediction is unreliable regardless of how well the model fits the original data."
+  },
+  {
+   "t": "5.4",
+   "q": "A model predicts a house will sell for $310,000; it actually sells for $295,000. Find the residual and state what it means about the prediction.",
+   "weak": "The residual is -15,000, so the model underpredicted the house's value.",
+   "strong": "The residual is 295,000 minus 310,000, which equals -15,000.\n\nA negative residual means the actual sale price came in below the predicted price, so the model overpredicted this house's value."
+  },
+  {
+   "t": "5.5",
+   "q": "A least-squares regression predicts adult height from age in months for ages 24 to 60 months, with y-intercept a = 45 cm. Should this y-intercept be interpreted in context?",
+   "weak": "Yes, a 45 cm intercept means a newborn at age 0 is predicted to be 45 cm tall.",
+   "strong": "No, the y-intercept should not be interpreted here: age = 0 is far outside the 24 to 60 month range the model was built from.\n\nInterpreting it would be extrapolation far beyond the data."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}
