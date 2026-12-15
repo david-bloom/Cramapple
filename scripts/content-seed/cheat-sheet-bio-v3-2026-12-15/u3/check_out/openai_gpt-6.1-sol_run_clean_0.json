@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link implies that inhibitors act by changing active-site fit. Competitive inhibitors can block substrate access without changing the active site's shape or substrate compatibility.",
+          "evidence": "The draft says temperature, pH and inhibitors 'change the active-site fit.' Source 3.2 distinguishes competitive inhibitors occupying the active site from noncompetitive inhibitors binding elsewhere. Revise to say these factors affect enzyme activity through changes in structure or substrate access. This distinction is standard biology."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that temperature outside the optimum disrupts structural hydrogen bonds is too absolute, especially for temperatures below the optimum.",
+          "evidence": "Lower-than-optimal temperature generally slows enzyme activity by reducing molecular motion and productive collisions; it does not necessarily denature the enzyme. Qualify the structural claim: sufficiently high temperatures or sufficiently extreme chemical conditions can disrupt enzyme structure. This is a standard-biology correction to an overgeneralization also present in the supplied sources."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.2 core_idea and REFERENCE convention: Temperature and pH outside the optimum range",
+          "issue": "These source fields should distinguish reduced activity from denaturation rather than treating every departure from the optimum as structural disruption.",
+          "evidence": "Low temperature commonly reduces collision frequency without denaturation. Changes in pH can also affect active-site ionization without necessarily denaturing the protein. The CED's separate collision-frequency statement should be retained alongside a qualified account of structural disruption."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, Noncompetitive inhibitor row",
+          "issue": "The result 'enzyme activity changes' loses the required direction of the effect.",
+          "evidence": "Source what_to_understand says noncompetitive inhibitors 'still reduce activity.' An inhibitor decreases activity; merely saying it changes activity could also describe an activator. Replace the result with 'enzyme activity decreases.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, ATP hydrolysis row; SCORE full credit, step 2",
+          "issue": "The wording incorrectly attributes energy release to breaking ATP's terminal phosphate bond.",
+          "evidence": "Both passages say that hydrolysis 'breaks the bond to the terminal phosphate, releasing energy.' Bond breaking requires energy; ATP hydrolysis releases energy overall because the complete reaction yields lower-free-energy products. Replace with 'ATP hydrolysis is energy-releasing overall and can be coupled to phosphate transfer and transport.' This is standard biology, although the supplied worked answer repeats the error."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 3.3 WORKED point-attaining answer, step 1",
+          "issue": "Correct the source's bond-breaking explanation.",
+          "evidence": "The source states that ATP hydrolysis 'breaks the bond to its terminal phosphate group, releasing energy.' Attribute energy release to the overall hydrolysis reaction, not to bond cleavage alone."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism heading and table; SCORE steps",
+          "issue": "A particular phosphorylation-driven transport mechanism is presented as the general mechanism of ATP coupling.",
+          "evidence": "The heading 'How ATP coupling does work' and the required steps make phosphate transfer to a working protein and a protein shape change appear necessary for all ATP-coupled work. ATP coupling can instead involve phosphorylation of a substrate or ATP binding and hydrolysis without covalent phosphorylation of the working protein. Label this as one example involving a phosphorylation-driven transport protein and explicitly scope the steps to that example. This qualification is standard biology."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

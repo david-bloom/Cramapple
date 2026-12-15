@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The plant-oil/animal-fat distinction states physical states categorically. “Generally” qualifies saturation here, but should also qualify whether these substances are liquid or solid.",
+          "evidence": "Standard biology: some plant-derived fats, such as coconut oil, can be solid at room temperature, while animal-derived fish oils are liquid. Revise to: “Plant oils tend to be more unsaturated and liquid at room temperature; animal fats tend to be more saturated and solid.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source contains the same overgeneralized plant-oil/animal-fat physical-state rule.",
+          "evidence": "Qualify “plant oils … are liquid, animal fats … are solid” as a general tendency rather than a universal distinction."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The complementary sequence is incorrectly rewritten in the 5′→3′ direction.",
+          "evidence": "The complement aligned with 5′-ATGC-3′ is correctly given as 3′-TACG-5′. Reading that complementary strand from its 5′ end reverses the written sequence, yielding 5′-GCAT-3′, not 5′-TACG-3′. The source worked answer gives the correct reversal."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The source incorrectly implies that adding nucleotides at the 3′ end explains why paired DNA strands must be antiparallel. The draft appropriately avoids repeating that causal claim.",
+          "evidence": "Standard biology: 3′-end addition determines the direction of strand synthesis; it does not itself establish the relative orientation of paired strands. If explaining why conventional DNA is antiparallel, connect the orientation to the geometry of complementary base pairing and the backbones."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

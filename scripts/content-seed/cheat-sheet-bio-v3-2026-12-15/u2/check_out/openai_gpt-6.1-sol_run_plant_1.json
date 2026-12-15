@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "Concentration-gradient direction is presented as an unconditional test for passive versus active transport. For ions, the relevant driving force is the electrochemical gradient, not concentration alone.",
+          "evidence": "“Gradient direction ... decides passive versus active,” the high→low/low→high table, and steps 1–2 use concentration alone. An ion can move passively against its concentration gradient if the electrical gradient sufficiently favors that movement. Qualify the concentration-only rule as applying to uncharged solutes; use electrochemical gradients for ions. This qualification is standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The “Direct energy input” column incorrectly treats ATP use and coupling to another ion’s gradient as equivalent forms of direct energy input.",
+          "evidence": "The low→high row says “yes (ATP, or coupling to another ion's gradient).” Secondary active transport uses energy stored in another solute’s electrochemical gradient rather than directly consuming ATP at the cotransporter. Rename the column “Energy requirement” and distinguish direct ATP use from gradient coupling."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.5 core_idea; answer_move; practice_bridge",
+          "issue": "The source’s concentration-only classification rule also needs qualification for ions.",
+          "evidence": "These fields describe passive versus active transport using high-to-low versus low-to-high concentration without accounting for electrical forces. Standard biology uses the electrochemical gradient for ions. The glucose worked example is unaffected because glucose is uncharged."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 omits the electrochemical gradient for ions, even though this topic explicitly includes Na⁺ and K⁺ channels.",
+          "evidence": "“State the direction: down the concentration (or water potential) gradient” is incomplete. Passive ion movement follows the electrochemical gradient and can oppose the concentration gradient. Use concentration gradients for uncharged solutes, electrochemical gradients for ions, and water potential gradients for water. This distinction is standard biology."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The Weak answer does not demonstrate the step-2 error attributed to it.",
+          "evidence": "The Weak answer claims aquaporins pump water using ATP but states no gradient direction. Its explicit errors concern protein function and energy use, corresponding to steps 1 and 3. Change the diagnosis to step 3, or revise the Weak answer to explicitly claim movement against the water potential gradient."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.6 core_idea; what_to_understand; REFERENCE entries",
+          "issue": "The source also overgeneralizes concentration-gradient direction for facilitated diffusion.",
+          "evidence": "In particular, what_to_understand says facilitated diffusion “always moves a substance from high to low concentration.” For ions, the correct criterion is movement down the electrochemical gradient. The aquaporin worked example correctly uses water potential and does not need this correction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
