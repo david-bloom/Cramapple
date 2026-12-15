@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "3.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The stated frequency determines the period, but not the phase. Presenting y = a sin(400πt) + d as the contextual model unjustifiably assumes the signal is at its midline when t = 0.",
+          "evidence": "The source's general sinusoidal form includes a phase parameter, and its modeling reference determines phase from a matching input-output pair. By standard precalculus, use y = a sin(400π(t + c)) + d, with a, c, and d determined from additional context, or explicitly state the assumption that permits c = 0."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.8",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

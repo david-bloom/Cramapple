@@ -11,7 +11,7 @@
  "2.2": {
   "title": "Change in Linear and Exponential Functions",
   "core_idea": "- Over equal-length input intervals: outputs changing by a constant amount mean linear; outputs changing by a constant factor (positive, not 1) mean exponential.\n- The justification is the computed differences or ratios; a regression statistic such as r² is not the reason.",
-  "what_students_need_to_understand": "Sequences use whole-number inputs; these functions use all real inputs, with the same structure:\n\n| Sequence | Function | Structure |\n| aₙ = a₀ + dn | f(x) = b + mx | initial value plus repeated addition of d or m |\n| gₙ = g₀rⁿ | f(x) = abˣ | initial value times repeated multiplication by r or b |",
+  "what_students_need_to_understand": "Sequences use whole-number inputs; these functions use all real inputs, with the same structure:\n\n| Sequence | Function | Structure |\n| aₙ = a₀ + dn | f(x) = b + mx | initial value plus repeated addition of d or m |\n| gₙ = g₀rⁿ | f(x) = abˣ (a ≠ 0, b > 0, b ≠ 1) | initial value times repeated multiplication by r or b |",
   "how_this_becomes_points": "1. Confirm the input values are equally spaced.\n2. Compute consecutive output differences or ratios from the data and show them.\n3. Name the constant one as the reason: constant difference, linear; constant ratio (positive, not 1), exponential.",
   "common_point_loss": "Weak: “Exponential, because exponential regression gave r² = 0.999.” It skips step 2: no ratio is computed from the data, and a fit statistic does not show proportional change.",
   "answer_move": "Full credit: (1) The x-values are equally spaced; outputs 5, 10, 20, 40. (2) 10/5 = 2, 20/10 = 2, 40/20 = 2. (3) The outputs change by a constant ratio of 2 over equal-length intervals, so the data are exponential.",
@@ -29,7 +29,7 @@
  "2.4": {
   "title": "Exponential Function Manipulation",
   "core_idea": "- A sum in the exponent becomes a product of powers; a product in the exponent becomes a power of a power.\n- In general bˣ + bᵏ ≠ b^(x+k) and (u + v)ⁿ ≠ uⁿ + vⁿ: no exponent law applies to a sum of terms.\n- A test input that gives different outputs proves two forms differ; matching at one input does not prove they are equivalent.",
-  "what_students_need_to_understand": "Each rewrite reads as a graph transformation:\n\n| Rewrite | Meaning |\n| b^(x+k) = bᵏ·bˣ | horizontal shift = vertical dilation by bᵏ |\n| b^(cx) = (bᶜ)ˣ, c ≠ 0 | horizontal dilation = new base bᶜ |\n| b⁻ˣ = (1/b)ˣ | reflection over the y-axis = base 1/b |",
+  "what_students_need_to_understand": "For b > 0, each rewrite reads as a graph transformation:\n\n| Rewrite | Meaning |\n| b^(x+k) = bᵏ·bˣ | horizontal shift = vertical dilation by bᵏ |\n| b^(cx) = (bᶜ)ˣ, c ≠ 0 | horizontal dilation = new base bᶜ |\n| b⁻ˣ = (1/b)ˣ | reflection over the y-axis = base 1/b |",
   "how_this_becomes_points": "1. Name the structure: a sum or a product in the exponent.\n2. Apply the matching exponent law, one step at a time.\n3. Check: substitute one input into both forms; different outputs mean they are not equivalent.",
   "common_point_loss": "Weak: “2^(x+3) = 2ˣ + 2³, since the exponent was expanded.” It breaks step 2: a sum in the exponent gives a product, 2ˣ·2³, not a sum.",
   "answer_move": "Full credit: (1) 2^(x+3) has a sum in the exponent. (2) Product property: 2^(x+3) = 2ˣ·2³ = 8·2ˣ. (3) At x = 0 the original gives 2³ = 8, while 2ˣ + 2³ gives 1 + 8 = 9, so that rewrite is a different function; 8·2⁰ = 8 matches.",
@@ -47,8 +47,8 @@
  "2.6": {
   "title": "Competing Function Model Validation",
   "core_idea": "- residual = actual − predicted: positive means the model underestimates, negative means it overestimates.\n- A residual plot without a pattern supports the model; a pattern suggests another model type.\n- Context can favor one model; r² alone does not justify a choice.",
-  "what_students_need_to_understand": "Over equal-length input intervals:\n\n| Pattern in the outputs | Suggests |\n| constant differences | linear |\n| differences change by a constant amount | quadratic |\n| constant ratios (positive, not 1) | exponential |\n| none constant | no exact fit: compare residuals and context |",
-  "how_this_becomes_points": "1. Compute consecutive differences, the differences of those, and consecutive ratios from the data.\n2. Choose the model whose pattern is constant; if none is, say no exact fit and compare residuals and context.\n3. Cite the computed values as the reason.",
+  "what_students_need_to_understand": "Over equal-length input intervals:\n\n| Pattern in the outputs | Suggests |\n| constant differences | linear |\n| differences change by a constant nonzero amount | quadratic |\n| constant ratios (positive, not 1) | exponential |\n| none constant | none of these fits exactly: use residuals and context |",
+  "how_this_becomes_points": "1. Compute consecutive differences, the differences of those, and consecutive ratios from the data.\n2. Choose the model whose pattern is constant; if none is, say none fits exactly and use residuals and context.\n3. Cite the computed values as the reason.",
   "common_point_loss": "Weak: “Exponential, since the outputs grow faster and faster.” It skips step 1: speeding-up growth does not show a constant ratio, and here the ratios are not constant.",
   "answer_move": "Full credit: (1) Outputs 4, 7, 12, 19: differences 3, 5, 7; ratios 7/4 = 1.750, 12/7 ≈ 1.714, 19/12 ≈ 1.583. (2) Neither list is constant, so neither linear nor exponential fits exactly; the differences rise by a constant 2, a quadratic pattern. (3) Reason: the computed differences and ratios above.",
   "practice_bridge": "2.15 gives one more check for an exponential model of positive data: the data look linear on a semi-log plot."

@@ -1,0 +1,562 @@
+{
+ "subject": "ap_precalculus",
+ "unit": 2,
+ "ex": [
+  {
+   "t": "2.1",
+   "unit": 2,
+   "title": "Change in Arithmetic and Geometric Sequences",
+   "core": "- A sequence is classified as arithmetic or geometric by an actual computed check, not by how the numbers look at a glance.\n- Arithmetic: constant term-to-term difference.\n- Geometric: constant term-to-term ratio.",
+   "wsu": "- The same list of numbers could look like it fits either pattern at first glance.\n- Only the explicit difference-then-ratio check distinguishes them, and a sequence can fail both checks entirely.",
+   "hp": "1. Show the consecutive-difference computation explicitly.\n2. If differences aren't constant, show the consecutive-ratio computation too.\n3. Do not just name a sequence type.",
+   "am": "Compute at least two consecutive differences; if they match, state constant difference and classify as arithmetic. If not, compute consecutive ratios and classify as geometric if those match.",
+   "cpl": "Assuming a sequence is arithmetic or geometric from its appearance without actually computing differences or ratios.",
+   "pb": "Before classifying any sequence, compute at least two consecutive differences and, if those aren't constant, two consecutive ratios, rather than judging by the numbers' general appearance.",
+   "qt": "The answer move: Compute at least two consecutive differences; if they match, state the constant difference and call it arithmetic. If not, compute ratios and call it geometric if they match.\nHow points are lost: Assuming a sequence is arithmetic or geometric from its appearance without computing differences or ratios.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "94dfcf7901f7609aa5064bc0a31aa699"
+  },
+  {
+   "t": "2.2",
+   "unit": 2,
+   "title": "Change in Linear and Exponential Functions",
+   "core": "- Justifying that data is exponential requires computing the actual constant ratio between consecutive outputs.\n- Citing a calculator's regression fit statistic like r-squared is a documented, real reasoning error that fails to earn credit even with the correct classification.",
+   "wsu": "- A high r-squared value only says a model fits well.\n- It says nothing about which family of function actually produces constant ratios in the data, which is the real defining test for exponential behavior.",
+   "hp": "1. Compute the actual constant ratio (or constant difference) from the data and show it.\n2. Do not cite a regression-fit statistic as justification.",
+   "am": "Compute the ratio of consecutive equally-spaced outputs directly from the data and state that constant ratio as the reason the data is exponential, never citing r or r-squared as the justification.",
+   "cpl": "Citing 'exponential regression' or a high r-squared value as the reason data is exponential, instead of computing the actual constant ratio.",
+   "pb": "Whenever justifying that data is exponential, compute and state the actual constant ratio between consecutive outputs, and never cite a regression statistic like r or r-squared as the reasoning.",
+   "qt": "The answer move: Compute the ratio of consecutive equally-spaced outputs from the data. State that constant ratio as the reason the data is exponential, not r or r-squared.\nHow points are lost: Citing \"exponential regression\" or a high r-squared as the reason data is exponential instead of the computed constant ratio.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8dcca19f8c7be7d36cfec6bfb4e21f6d"
+  },
+  {
+   "t": "2.3",
+   "unit": 2,
+   "title": "Exponential Functions",
+   "core": "- The exponential form f(x) = a*b^x carries three required restrictions: a nonzero, b positive, b not equal to 1.\n- Each restriction rules out a specific way the function would otherwise break or degenerate.",
+   "wsu": "- b=1 would make f(x) constant (not exponential at all).\n- b≤0 would make the function undefined or oscillate wildly for non-integer x.\n- So these are not arbitrary technicalities but conditions that keep the function meaningfully exponential.",
+   "hp": "1. State the general form with a and b correctly identified from the given information.\n2. Confirm the restrictions are satisfied rather than assumed.",
+   "am": "Write f(x) = a*b^x explicitly, substitute the identified initial value for a and growth/decay factor for b, then check b > 0 and b ≠ 1 before treating the model as valid.",
+   "cpl": "Proposing an exponential model with b ≤ 0 or b = 1, which violates the form's required restrictions.",
+   "pb": "Before accepting any exponential model, check explicitly that its base b is positive and not equal to 1, since either violation means the model isn't a valid exponential function at all.",
+   "qt": "The answer move: Write f(x) = a*b^x, substitute the initial value for a and the growth/decay factor for b, then check b > 0 and b ≠ 1.\nHow points are lost: Proposing an exponential model with b ≤ 0 or b = 1, which violates the form's restrictions.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "d0a782a502f193cd2564ed2b837f4628"
+  },
+  {
+   "t": "2.4",
+   "unit": 2,
+   "title": "Exponential Function Manipulation",
+   "core": "- Rewriting an exponential expression into an equivalent form (a different base, a different-looking growth rate) requires the exponent laws applied correctly step by step.\n- A rewrite not checked against the original at a test value can silently be a different function, not an equivalent one.",
+   "wsu": "- Exponent rules like (b^m)^n = b^(mn) apply to products and powers of the base, never to sums in the exponent or the base itself.\n- A rewrite that distributes an exponent across addition breaks the expression's actual value.",
+   "hp": "1. Show each exponent-law step explicitly.\n2. Verify the rewritten expression against the original at a test input value.",
+   "am": "Apply one exponent law at a time to rewrite the expression, then substitute a test value into both the original and rewritten forms to confirm they produce the same output.",
+   "cpl": "Misapplying an exponent rule (such as distributing an exponent across a sum) when rewriting an exponential expression.",
+   "pb": "After rewriting any exponential expression, substitute one test value into both the original and the rewritten form to confirm they actually produce the same output.",
+   "qt": "The answer move: Apply one exponent law at a time to rewrite the expression, then substitute a test value into both forms to confirm the same output.\nHow points are lost: Misapplying an exponent rule, such as distributing an exponent across a sum.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "9f326be52a5318703df431831d8a2bfd"
+  },
+  {
+   "t": "2.5",
+   "unit": 2,
+   "title": "Exponential Function Context and Data Modeling",
+   "core": "- Building an exponential model from a stated growth or decay rate requires converting that percentage into b as 1 plus or minus the rate as a decimal.\n- Using the raw percentage itself as b, without the 1, produces a model that shrinks or grows in the wrong direction entirely.",
+   "wsu": "- A '5% growth' rate means the new amount is 105% of the old amount, so b = 1.05, not b = 0.05.\n- The same logic in reverse gives b = 0.95 for 5% decay, since the new amount is 95% of the old.",
+   "hp": "1. Convert the rate to b (1 plus or minus the decimal rate).\n2. Identify the initial value as a.\n3. Interpret the model's output using the context's units.",
+   "am": "Convert the stated rate to b using 1 plus the rate for growth or 1 minus the rate for decay, identify a as the value at x=0, then interpret the model's result with correct units.",
+   "cpl": "Converting a stated percentage rate into b incorrectly, such as using b=0.05 instead of b=1.05 for 5% growth.",
+   "pb": "Whenever converting a stated percentage rate into an exponential base b, write it as 1 plus the rate for growth or 1 minus the rate for decay, never the bare decimal rate alone.",
+   "qt": "The answer move: Convert the rate to b: 1 plus the rate for growth, 1 minus the rate for decay. Take a as the value at x=0, then interpret the result with units.\nHow points are lost: Converting a percentage rate into b incorrectly, such as using b=0.05 instead of b=1.05 for 5% growth.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "6158ff7b2496b61630279199d27eb985"
+  },
+  {
+   "t": "2.6",
+   "unit": 2,
+   "title": "Competing Function Model Validation",
+   "core": "- Choosing between two competing model types for the same data requires computing the data's actual difference and ratio patterns directly.\n- Comparing which model has the higher r-squared value is not valid justification, even when it points to the same correct answer.",
+   "wsu": "- Test the data against both patterns: if consecutive differences are constant, linear fits; if consecutive ratios are constant instead, exponential fits.\n- A data set should not fit both patterns simultaneously unless it is genuinely constant.",
+   "hp": "1. Show both the consecutive-difference and consecutive-ratio computations.\n2. Select the model based on which pattern is actually constant in the data.",
+   "am": "Compute consecutive differences and consecutive ratios for the given data, then select the model type (linear or exponential) whose corresponding pattern is constant, citing the actual computed values.",
+   "cpl": "Choosing between competing models by comparing r-squared values instead of computing the data's actual difference and ratio patterns.",
+   "pb": "Before selecting between competing model types, compute both the consecutive differences and consecutive ratios directly from the data, rather than judging from the data's general growth appearance or a regression statistic.",
+   "qt": "The answer move: Compute consecutive differences and consecutive ratios, then choose linear or exponential by which pattern is constant, citing the computed values.\nHow points are lost: Choosing between models by comparing r-squared values instead of computing the data's difference and ratio patterns.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "80ea85cf7d9d7c0236ce977b50648a39"
+  },
+  {
+   "t": "2.7",
+   "unit": 2,
+   "title": "Composition of Functions",
+   "core": "- Function composition applies the inner function first and substitutes its entire output into the outer function.\n- f(g(x)) and g(f(x)) are generally different functions entirely, not just two ways of writing the same computation.",
+   "wsu": "- The notation f(g(x)) reads right-to-left in terms of application order: g acts on x first.\n- Only that full result becomes the input to f, so every instance of the outer function's variable must be replaced by the complete inner expression.",
+   "hp": "1. Substitute the entire inner function's expression correctly into the outer function.\n2. Use the order specified by the notation.\n3. Simplify the result.",
+   "am": "Identify the inner and outer functions from the notation exactly as written, substitute the inner function's full expression for every instance of the outer function's variable, then simplify.",
+   "cpl": "Computing g(f(x)) when f(g(x)) was requested, treating composition as commutative.",
+   "pb": "Before computing any composition, identify exactly which function is inner and which is outer from the notation, and never assume the reversed order gives the same result.",
+   "qt": "The answer move: Identify inner and outer functions from the notation as written, substitute the inner function's full expression for every instance of the outer variable, then simplify.\nHow points are lost: Computing g(f(x)) when f(g(x)) was requested, treating composition as commutative.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "0c23df6b52c5b7065909d8e9d9ed8e00"
+  },
+  {
+   "t": "2.8",
+   "unit": 2,
+   "title": "Inverse Functions",
+   "core": "- An inverse function only exists when the original function is one-to-one over its domain.\n- Swapping x and y and solving for a function that fails this check produces a relation, not a genuine inverse function.",
+   "wsu": "- A function that assigns the same output to two different inputs cannot have its pairs cleanly reversed into a function.\n- The reversed relation would need to send one input back to two different outputs.",
+   "hp": "1. Confirm the function is one-to-one (or restrict its domain so it is) before computing an inverse.\n2. Then correctly swap the variables and solve.",
+   "am": "Confirm the function is one-to-one over the relevant domain first, then swap x and y in the equation and solve for the new y to obtain the inverse.",
+   "cpl": "Finding an inverse for a function without checking or restricting for one-to-one behavior first.",
+   "pb": "Before finding any inverse function, confirm the original function is one-to-one over the domain in question, restricting the domain first if it isn't.",
+   "qt": "The answer move: Confirm the function is one-to-one over the relevant domain first, then swap x and y and solve for the new y.\nHow points are lost: Finding an inverse without checking or restricting for one-to-one behavior first.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "f0352c65ff06b472855096f23df9fb02"
+  }
+ ],
+ "w": [
+  {
+   "t": "2.1",
+   "q": "A sequence begins 3, 6, 12, 24. A student classifies it as arithmetic because each term is visibly increasing at a steady-looking pace.",
+   "weak": "This is arithmetic, since the terms increase steadily.",
+   "strong": "1. This is not arithmetic: the differences (3, 6, 12) are not constant, so the arithmetic check fails.\n2. Checking ratios instead (6/3=2, 12/6=2, 24/12=2) gives a constant ratio of 2.\n3. So this sequence is geometric with common ratio 2."
+  },
+  {
+   "t": "2.2",
+   "q": "Given data at equally spaced x-values with outputs 5, 10, 20, 40, a student justifies exponential behavior by saying 'my calculator's exponential regression gave r-squared = 0.999.'",
+   "weak": "This is sufficient justification, since a very high r-squared confirms the exponential fit.",
+   "strong": "1. Citing r-squared is not sufficient reasoning; this is a documented real scoring pattern where such justification fails to earn the point.\n2. Compute the actual ratios of consecutive outputs: 10/5=2, 20/10=2, 40/20=2.\n3. The constant ratio of 2 is what actually demonstrates exponential behavior."
+  },
+  {
+   "t": "2.3",
+   "q": "A student proposes modeling a population with f(x) = 200*(1)^x because the population starts at 200 and a coworker said 'exponential growth' applies.",
+   "weak": "This is a valid exponential model, since it starts at the correct initial value of 200.",
+   "strong": "- This is not a valid exponential model: b=1 is explicitly excluded by the required form, since (1)^x always equals 1, making f(x) constant at 200 rather than exponential.\n- A valid exponential model needs a growth or decay factor b that is positive and not equal to 1, such as f(x)=200*(1.05)^x for 5% growth."
+  },
+  {
+   "t": "2.4",
+   "q": "A student rewrites 2^(x+3) as 2^x + 2^3, treating the exponent's addition as distributing across the base.",
+   "weak": "This is a valid equivalent form, since the exponent was expanded correctly.",
+   "strong": "1. This is not equivalent: exponent addition in 2^(x+3) means 2^x * 2^3, not 2^x + 2^3.\n2. Test at x=0: the original gives 2^3=8, while the incorrect rewrite gives 2^0+2^3=1+8=9.\n3. So the rewritten form is a different function, not an equivalent one."
+  },
+  {
+   "t": "2.5",
+   "q": "A population grows at 5% per year starting from 200. A student models this as f(x) = 200*(0.05)^x.",
+   "weak": "This is correct, since 0.05 represents the 5% growth rate.",
+   "strong": "1. The base is wrong: a 5% growth rate means the population becomes 105% of the previous year's value each year, so b should be 1.05, not 0.05.\n2. Using b=0.05 would model rapid decay toward zero, the opposite of growth.\n3. The correct model is f(x) = 200*(1.05)^x."
+  },
+  {
+   "t": "2.6",
+   "q": "Given data at equally spaced x-values with outputs 4, 7, 12, 19, a student is asked to choose between a linear and an exponential model and picks exponential because 'the numbers are growing.'",
+   "weak": "Exponential is the right choice, since the outputs are clearly increasing faster and faster.",
+   "strong": "1. Neither pattern actually holds here, and 'growing faster' alone isn't valid reasoning.\n2. Consecutive differences are 3, 5, 7 (not constant, so not linear).\n3. Consecutive ratios are 7/4=1.75, 12/7≈1.71, 19/12≈1.58 (not constant either, so not exponential).\n4. This data doesn't cleanly fit either competing model, and neither should be selected without an actual constant pattern found."
+  },
+  {
+   "t": "2.7",
+   "q": "For f(x) = x^2 + 1 and g(x) = x - 3, a student is asked to find f(g(x)) and computes g(f(x)) = (x^2+1) - 3 = x^2 - 2 instead.",
+   "weak": "This is correct, since composition can be evaluated in either order and gives the same result.",
+   "strong": "1. This computed g(f(x)), not the requested f(g(x)); these are generally different functions.\n2. Substitute g(x)=x-3 into f: f(g(x)) = (x-3)^2 + 1.\n3. This expands to x^2 - 6x + 10, a different function from x^2 - 2."
+  },
+  {
+   "t": "2.8",
+   "q": "For f(x) = x^2 (over all real numbers), a student swaps variables to get x = y^2, solves to get y = sqrt(x), and calls this the inverse function of f.",
+   "weak": "This is a valid inverse function, since the algebra of swapping and solving was done correctly.",
+   "strong": "1. f(x) = x^2 over all real numbers is not one-to-one (both x=2 and x=-2 give f(x)=4), so it has no true inverse function over its full domain.\n2. y = sqrt(x) is only the inverse of the restricted function f(x) = x^2 for x ≥ 0, not of f(x) = x^2 over all real numbers."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "formula",
+   "title": "Arithmetic sequence general term",
+   "body": "a_n = a_0 + dn \\quad\\text{or}\\quad a_n = a_k + d(n-k)",
+   "items": [],
+   "codes": [
+    "2.1",
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Arithmetic vs. geometric: constant difference vs. constant ratio",
+   "body": "Arithmetic sequences have a common difference (constant rate of change), while geometric sequences have a common ratio (constant proportional change); an increasing geometric sequence of positive values increases by a larger amount each step.",
+   "items": [],
+   "codes": [
+    "2.1",
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Geometric sequence general term",
+   "body": "g_n = g_0 r^{n} \\quad\\text{or}\\quad g_n = g_k r^{\\,n-k}",
+   "items": [],
+   "codes": [
+    "2.1",
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Sequence",
+   "body": "A sequence is a function from the whole numbers to the real numbers, so its graph is a set of discrete points rather than a curve.",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Exponential function from a known ratio and a point",
+   "body": "f(x) = y_i\\, b^{\\,x - x_i}",
+   "items": [],
+   "codes": [
+    "2.2",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Linear function forms",
+   "body": "f(x)=b+mx \\qquad\\text{and}\\qquad f(x)=y_i+m(x-x_i)",
+   "items": [],
+   "codes": [
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Linear vs. exponential: how outputs change over equal-length intervals",
+   "body": "Over equal-length input intervals, outputs that change at a constant rate (addition) indicate a linear function, and outputs that change proportionally (multiplication) indicate an exponential function whose ratio cannot be 0 or 1.",
+   "items": [],
+   "codes": [
+    "2.2",
+    "2.3",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Two distinct values determine these sequences and functions",
+   "body": "Arithmetic sequences, linear functions, geometric sequences, and exponential functions can each be determined by two distinct sequence or function values.",
+   "items": [],
+   "codes": [
+    "2.2",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Additive transformation of an exponential function",
+   "body": "If outputs of f are not proportional over equal-length input intervals but outputs of an additive transformation of f are, then f can be modeled by an additive transformation of an exponential function.",
+   "items": [],
+   "codes": [
+    "2.3",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "End behavior of exponential functions",
+   "body": "\\lim_{x\\to\\pm\\infty} ab^{x} = \\infty,\\quad \\lim_{x\\to\\pm\\infty} ab^{x} = -\\infty,\\quad\\text{or}\\quad \\lim_{x\\to\\pm\\infty} ab^{x} = 0",
+   "items": [],
+   "codes": [
+    "2.3"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Exponential growth and exponential decay",
+   "body": "For f(x)=ab^x, exponential growth occurs when a>0 and b>1, and exponential decay occurs when a>0 and 0<b<1.",
+   "items": [],
+   "codes": [
+    "2.3",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "General form of an exponential function",
+   "body": "f(x)=ab^{x},\\quad a\\neq 0,\\; b>0,\\; b\\neq 1",
+   "items": [],
+   "codes": [
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.10",
+    "2.15"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Shape and extrema of exponential functions",
+   "body": "A general-form exponential function is always increasing or always decreasing, its graph is always concave up or always concave down, and it has no extrema except on a closed interval and no points of inflection.",
+   "items": [],
+   "codes": [
+    "2.3"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Negative exponent and unit-fraction exponent",
+   "body": "b^{-n} = \\frac{1}{b^{n}};\\quad b^{1/k} = \\sqrt[k]{b}\\ \\text{(when it exists)}",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.13"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Power property for exponents and horizontal dilation",
+   "body": "(b^{m})^{n} = b^{mn};\\quad b^{cx} = (b^{c})^{x},\\ c \\neq 0",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.5",
+    "2.13"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Product property for exponents and horizontal translation",
+   "body": "b^{m}b^{n} = b^{m+n};\\quad b^{x+k} = b^{k}b^{x} = ab^{x},\\ a = b^{k}",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.13"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Base as growth factor and percent change",
+   "body": "In f(x)=ab^x the base b is the growth factor for each unit change in input and relates to a percent change in context.",
+   "items": [],
+   "codes": [
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Building an exponential model from two input-output pairs",
+   "body": "\\begin{cases} ab^{x_1}=y_1 \\\\ ab^{x_2}=y_2 \\end{cases}\\quad\\text{solve the system for } a \\text{ and } b \\text{ in } f(x)=ab^{x}",
+   "items": [],
+   "codes": [
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Equivalent exponential forms reveal different rates",
+   "body": "f(d) = 2^{d} = \\left(2^{7}\\right)^{d/7}",
+   "items": [],
+   "codes": [
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Model use limited by context domain",
+   "body": "Models predict dependent-variable values within contextual domain constraints and can also be used to determine independent-variable values.",
+   "items": [],
+   "codes": [
+    "2.5",
+    "2.14"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Natural base e",
+   "body": "The natural base e, approximately 2.718, is often used as the base in exponential functions that model contextual scenarios.",
+   "items": [],
+   "codes": [
+    "2.5",
+    "2.12"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Choosing among linear, quadratic, and exponential models",
+   "body": "Data with a slightly changing rate of change can be modeled by linear, quadratic, or exponential functions, and the most appropriate model is chosen using contextual clues and applicability.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Model errors: over- and underestimates",
+   "body": "Errors can be viewed as signed differences or unsigned absolute values of residuals, and may show the model underestimates or overestimates actual values on an input interval; the context may indicate which is preferred.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Residual",
+   "body": "\\text{residual} = y_{\\text{actual}} - y_{\\text{predicted}}",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Residual plot",
+   "body": "A residual plot graphs the residuals of a regression (actual dependent value minus the value predicted by the model) on the vertical axis against the independent variable on the horizontal axis, and a model is justified as appropriate if the plot appears without pattern.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Building and decomposing compositions",
+   "body": "How the CED has students construct a composition and rewrite a function as a composition.",
+   "items": [
+    {
+     "label": "Analytic construction",
+     "meaning": "Substitute g(x) for every instance of x in f to get f(g(x))."
+    },
+    {
+     "label": "Numerical or graphical construction",
+     "meaning": "Calculate or estimate values for (x, f(g(x)))."
+    },
+    {
+     "label": "Decomposition",
+     "meaning": "Break an analytic function into less complicated functions, where the variable in one function replaces each instance of the function it was composed with."
+    },
+    {
+     "label": "Additive transformation",
+     "meaning": "Vertical and horizontal translations are the composition of g(x) = x + k with f."
+    },
+    {
+     "label": "Multiplicative transformation",
+     "meaning": "Vertical and horizontal dilations are the composition of g(x) = kx with f."
+    }
+   ],
+   "codes": [
+    "2.7"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Composite function",
+   "body": "(f\\circ g)(x) = f(g(x))",
+   "items": [],
+   "codes": [
+    "2.7",
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Composition is not commutative",
+   "body": "Composition of functions is not commutative: f∘g and g∘f are typically different functions, so f(g(x)) and g(f(x)) are typically different values.",
+   "items": [],
+   "codes": [
+    "2.7"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Identity function",
+   "body": "f(x)=x;\\quad g(f(x)) = f(g(x)) = g(x)",
+   "items": [],
+   "codes": [
+    "2.7",
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Composition of a function and its inverse",
+   "body": "f^{-1}(f(x)) = f(f^{-1}(x)) = x",
+   "items": [],
+   "codes": [
+    "2.8",
+    "2.10",
+    "2.13"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Contextual restrictions on inverses",
+   "body": "Besides restricting a function's domain to make it invertible, contextual restrictions may also limit the applicability of an inverse function.",
+   "items": [],
+   "codes": [
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Invertible function and inverse function",
+   "body": "A function is invertible on a specified domain if each output is mapped from a unique input; its inverse maps outputs back to inputs so that f(a)=b means f^{-1}(b)=a.",
+   "items": [],
+   "codes": [
+    "2.8",
+    "2.10",
+    "2.13"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Ways to find an inverse",
+   "body": "Representations of the inverse of y=f(x) on an invertible domain.",
+   "items": [
+    {
+     "label": "Table",
+     "meaning": "Reverse input-output pairs: (a, b) becomes (b, a); domain and range swap"
+    },
+    {
+     "label": "Graph",
+     "meaning": "Reflect the graph over the identity function h(x)=x"
+    },
+    {
+     "label": "Equation",
+     "meaning": "Reverse the roles of x and y in y=f(x), then solve for y=f^{-1}(x)"
+    }
+   ],
+   "codes": [
+    "2.8",
+    "2.10",
+    "2.13"
+   ],
+   "unit": 2
+  }
+ ],
+ "hooks": []
+}

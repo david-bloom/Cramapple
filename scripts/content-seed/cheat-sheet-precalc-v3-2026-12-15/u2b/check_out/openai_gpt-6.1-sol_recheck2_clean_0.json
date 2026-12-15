@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "For precision, replace “Not powers of one number” with “No simple common-power rewrite.” This is a wording clarification, not a computational defect.",
+          "evidence": "As standard precalculus, 5 can be written as 2^(log₂ 5), so the current label is not literally true for arbitrary real powers. The intended distinction is clear, and all three table evaluations, including log₂ 5 ≈ 2.322, are correct. The added logarithm identities and domain conditions are also correct standard precalculus."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.15",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE common_point_loss; WORKED point-attaining answer",
+          "issue": "Correct the source’s conflation of the course’s semi-log plotting convention with the algebraic conditions for linearization. The draft correctly distinguishes them and should retain that distinction.",
+          "evidence": "For a > 0 and b > 0, log_n(abˣ) = x log_n b + log_n a holds for every logarithm base n > 0, n ≠ 1, including n = 1/2. The supplied CED specifies n > 1 for semi-log plots, but that does not make the algebra invalid for fractional bases. The draft’s fractional-base slope of −1, parameter-recovery formulas, and rounded values 0.301 and 0.699 are correct by standard precalculus."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}
