@@ -1,0 +1,150 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 7,
+ "ex": [
+  {
+   "t": "7.1",
+   "unit": 7,
+   "title": "Modeling Situations with Differential Equations",
+   "core": "- A differential equation models a rate relationship, so the equation itself must be written in terms of dy/dx (or dy/dt) equal to an expression.\n- Writing a formula for y directly, without ever expressing the rate, skips past what a differential equation model actually is.",
+   "wsu": "- The modeling step asks only for the rate relationship as an equation, not yet its solution.\n- Solving that equation is a separate, later step handled by other topics in this unit.",
+   "hp": "- Write the differential equation explicitly as dy/dx (or dy/dt) equals an expression in the relevant variables.\n- Do not give a solved formula for y.",
+   "am": "Identify the quantity and what its rate depends on, then write dy/dx (or dy/dt) equals that dependency as the model, stopping there rather than solving it.",
+   "cpl": "Writing a formula for y instead of an equation for the rate of change.",
+   "pb": "Before answering any modeling question, check whether the response is an equation for a rate (dy/dx or dy/dt equals something) or an already-solved formula, and stop at the rate equation unless solving is explicitly asked for.",
+   "qt": "The answer move: Identify the quantity and what its rate depends on, then write dy/dx (or dy/dt) equal to that dependency as the model. Stop there; do not solve it.\nHow points are lost: Writing a formula for y instead of an equation for the rate of change.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "07d946a930962b8199191471f904b50b"
+  },
+  {
+   "t": "7.2",
+   "unit": 7,
+   "title": "Verifying Solutions for Differential Equations",
+   "core": "- Verifying a solution to a differential equation with an initial condition requires checking two separate things.\n- The derivative of the proposed solution must match the equation's right-hand side, and the proposed solution must actually pass through the given initial point.\n- Confirming only one does not verify the whole claim.",
+   "wsu": "- These are two independent checks.\n- The differentiation-and-substitution check confirms the equation is satisfied everywhere.\n- The initial-condition check confirms this particular member of the solution family is the one asked about.",
+   "hp": "1. Differentiate and substitute to verify the equation.\n2. Separately substitute the initial x and y values to verify the condition.\n3. Show both checks explicitly when both are part of the claim.",
+   "am": "When asked to verify a particular solution, perform both checks as separate explicit steps: differentiate-and-substitute for the equation, then plug in the initial point for the condition.",
+   "cpl": "Checking only the initial condition or only the equation, rather than verifying both when both are asked.",
+   "pb": "Whenever a proposed solution comes with an initial condition, verify the differential equation and the initial condition as two separate, explicitly shown steps.",
+   "qt": "The answer move: To verify a particular solution, do two separate checks: differentiate and substitute into the equation, then plug in the initial point for the condition.\nHow points are lost: Checking only the initial condition or only the equation when both are asked.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "4ac365f416daa952f3a92ba24ba05fa4"
+  },
+  {
+   "t": "7.3",
+   "unit": 7,
+   "title": "Sketching Slope Fields",
+   "core": "- Each segment in a slope field represents only the local slope, computed from dy/dx at that single point.\n- The segment's length or its connection to neighboring segments carries no meaning.\n- A slope field is a grid of independent local directions, not a sketch of any one solution curve.",
+   "wsu": "- Sketching a field correctly means treating every point as its own independent slope calculation.\n- A segment drawn too long, or drawn to visually connect with the next one, misrepresents what the field is actually showing.",
+   "hp": "1. Compute the slope correctly at each specified point.\n2. Draw it as a short segment with the correct sign and relative steepness.\n3. Do not draw it as part of a continuous curve.",
+   "am": "Compute dy/dx independently at each given point, then draw a short segment with that exact sign and steepness, without connecting it visually to neighboring points.",
+   "cpl": "Drawing solution curves when the task asks for field segments, or ignoring the sign of the slope.",
+   "pb": "Before sketching any slope field, compute dy/dx independently at each required point and draw only a short segment there, resisting the urge to connect segments into a smooth curve.",
+   "qt": "The answer move: Compute dy/dx separately at each given point, then draw a short segment with that exact sign and steepness, not connected to neighboring points.\nHow points are lost: Drawing solution curves when the task asks for field segments, or ignoring the sign of the slope.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "655244321925cf0646a77033064bd063"
+  },
+  {
+   "t": "7.4",
+   "unit": 7,
+   "title": "Reasoning Using Slope Fields",
+   "core": "- A slope field's segments describe directions a solution curve would follow, not the values of y itself.\n- Reading the field as if it were a direct graph of y against x, rather than as instructions for how a solution moves, answers the wrong question about the picture.",
+   "wsu": "- Qualitative reasoning from a slope field means tracing how a solution curve would move by following the local directions point to point.\n- This includes recognizing where segments flatten toward an equilibrium or where the direction reverses.",
+   "hp": "1. Describe the behavior (increasing, decreasing, leveling off, or changing direction).\n2. Tie it explicitly to following the field's local slope directions from the given starting point, not just a description of the picture's general appearance.",
+   "am": "Starting from the given point, trace the solution curve by following the local slope directions step by step, and describe behavior in terms of what those directions imply.",
+   "cpl": "Reading the slope field as a graph of y-values rather than as directions for solution curves.",
+   "pb": "Before describing any slope-field behavior, explicitly trace a solution curve from the given starting point by following local directions, rather than reading the field as a plotted graph.",
+   "qt": "The answer move: From the given point, trace the solution curve by following the local slope directions step by step, and describe behavior in terms of those directions.\nHow points are lost: Reading the slope field as a graph of y-values rather than as directions for solution curves.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "0a1d4d6de844589533452ced66f1177a"
+  },
+  {
+   "t": "7.6",
+   "unit": 7,
+   "title": "Finding General Solutions Using Separation of Variables",
+   "core": "- The CED states directly that failing to separate variables, or omitting the constant of integration, severely limits the points a student can earn.\n- These are not minor stylistic slips; they are treated as substantive breaks in the required solution method.",
+   "wsu": "- A documented misconception is assuming every differential equation involving fractions has a logarithmic solution.\n- The actual antiderivative depends entirely on the specific separated expression.\n- Forcing a logarithmic form onto the wrong structure produces a genuinely incorrect antiderivative.",
+   "hp": "1. Fully separate the variables (all y-terms with dy, all x-terms with dx) as an explicit step.\n2. Integrate both sides using the antiderivative rule that actually matches each side's structure.\n3. Include +C.",
+   "am": "Separate all y-terms with dy from all x-terms with dx as an explicit step, integrate each side using the rule matching its actual structure (not an assumed logarithmic form), and include +C.",
+   "cpl": "Mixing x and y after separation or omitting the integration constant.",
+   "pb": "After separating variables, check the actual structure of each side before choosing an antiderivative rule, rather than defaulting to a logarithmic form just because the original equation involved a fraction.",
+   "qt": "The answer move: Separate all y-terms with dy from all x-terms with dx. Integrate each side by the rule matching its actual structure (not an assumed logarithm), and include +C.\nHow points are lost: Mixing x and y after separation, or omitting the integration constant.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "214a4f2aa05840ce69dc84c8dba813e7"
+  },
+  {
+   "t": "7.7",
+   "unit": 7,
+   "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+   "core": "- A general solution found by separation of variables can be subject to domain restrictions.\n- The algebraic solution formula may only be valid on the connected piece of its domain that actually contains the given initial point, not across its entire algebraic domain.",
+   "wsu": "- Solving for C using the initial condition determines one specific curve from the general family.\n- That curve's valid domain must also be checked against the initial point, since some particular solutions are legitimately restricted to less than their full algebraic domain.",
+   "hp": "1. Solve generally.\n2. Substitute the initial condition to determine C.\n3. Present the particular solution.\n4. Check whether the initial point restricts the solution's valid domain.",
+   "am": "Solve generally, substitute the initial condition explicitly to solve for C, present the particular solution, then check whether the initial point restricts which piece of the domain is valid.",
+   "cpl": "Leaving the answer with an undetermined C or applying the initial condition to the derivative instead of the solution.",
+   "pb": "After determining C from the initial condition, check explicitly whether that same initial point restricts the particular solution to less than its full algebraic domain.",
+   "qt": "The answer move: Solve generally, then substitute the initial condition to solve for C. Present the particular solution and check whether the initial point restricts which piece of the domain is valid.\nHow points are lost: Leaving C undetermined, or applying the initial condition to the derivative instead of the solution.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "5153dec1a6de2569c55e013486f80c46"
+  },
+  {
+   "t": "7.8",
+   "unit": 7,
+   "title": "Exponential Models with Differential Equations",
+   "core": "- The exponential model dy/dt = ky with solution y = y0*e^(kt) may be used or interpreted directly, without re-deriving it from the differential equation each time.\n- A response is not required to re-solve the differential equation by separation whenever the exponential form is already the appropriate model.",
+   "wsu": "- Recognizing the dy/dt = ky structure (rate proportional to the current amount) is what identifies this as an exponential model in the first place.\n- The sign of k then determines growth (k>0) versus decay (k<0), which must be interpreted in the context given.",
+   "hp": "1. Recognize the dy/dt = ky structure explicitly.\n2. Apply the exponential solution form with the correct initial value.\n3. Interpret the sign of k correctly in context.",
+   "am": "Confirm the rate is proportional to the current amount (dy/dt = ky), then apply y = y0*e^(kt) directly using the given initial value and interpret the sign of k.",
+   "cpl": "Using a linear model when the rate depends on the current amount.",
+   "pb": "Once a rate is confirmed proportional to the current amount, apply the exponential solution form directly with the correct initial value rather than re-deriving it every time.",
+   "qt": "The answer move: Confirm the rate is proportional to the current amount (dy/dt = ky). Then apply y = y0*e^(kt) with the given initial value and interpret the sign of k.\nHow points are lost: Using a linear model when the rate depends on the current amount.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "a929a5f544992b2e968a073bc49ea432"
+  }
+ ],
+ "w": [
+  {
+   "t": "7.1",
+   "q": "A snowball's radius decreases at a rate proportional to its current radius. A student models this by writing r(t) = r0 * e^(-kt) directly as the answer.",
+   "weak": "This is a correct and complete model of the situation.",
+   "strong": "- This is the solution to a differential equation, not the model itself.\n- The modeling step asks for the rate relationship as an equation: dr/dt = -kr, expressing that the rate of change is proportional to the current radius.\n- The exponential formula for r(t) is a later result obtained by solving that differential equation, not the model requested here."
+  },
+  {
+   "t": "7.2",
+   "q": "A student is asked to verify that y = 3e^(2x) - 1 is the particular solution to dy/dx = 2y + 2 with y(0) = 2, and only checks that the derivative of 3e^(2x) - 1 equals 2(3e^(2x)-1) + 2.",
+   "weak": "This is a complete verification, since the differential equation checks out.",
+   "strong": "- The equation check alone is incomplete -- verifying a particular solution also requires confirming the initial condition.\n- Substituting x=0 gives y = 3e^0 - 1 = 2, which does match y(0)=2, so this specific check also needs to be shown.\n- Verifying only the equation leaves the 'particular' part of the claim (that this is the specific solution satisfying that initial point) unconfirmed."
+  },
+  {
+   "t": "7.3",
+   "q": "For dy/dx = x - y, a student draws segments at (0,0), (1,0), and (2,0), then connects them into one smooth continuous curve to make the sketch look cleaner.",
+   "weak": "This is fine, since a smooth connected curve is easier to read than separate segments.",
+   "strong": "Each point's segment must be computed and drawn independently.\n\n| Point | dy/dx | Segment |\n| (0,0) | 0 | flat |\n| (1,0) | 1 | positive slope |\n| (2,0) | 2 | steeper positive slope |\n\nConnecting these into one smooth line misrepresents the field, since each segment only shows the local slope at that exact point, not a piece of an actual solution curve."
+  },
+  {
+   "t": "7.4",
+   "q": "A slope field shows segments that flatten toward zero slope as y approaches 5 from below, for all starting points with y less than 5. A student says 'the graph has a horizontal asymptote at y=5.'",
+   "weak": "This is a correct reading of the slope field.",
+   "strong": "- The conclusion is directionally right but stated as if reading a graph of y directly, rather than reasoning from the field.\n- The correct qualitative statement is that a solution curve starting below y=5 approaches y=5 as its limiting (equilibrium) behavior, since the slope field shows the rate of change itself approaching zero there.\n- The field shows directions a solution follows, not a plotted curve of y-values to read off directly."
+  },
+  {
+   "t": "7.6",
+   "q": "For dy/dx = x/y^2, a student separates to get y^2 dy = x dx, then integrates the left side as ln|y| dx (assuming a logarithmic solution) instead of using the power rule.",
+   "weak": "Using a logarithmic antiderivative is a safe default for any differential equation involving fractions like this.",
+   "strong": "- Not every fraction-form differential equation has a logarithmic solution -- this is a documented misconception.\n- y^2 dy integrates by the power rule to y^3/3 + C, not a logarithmic expression, since the separated left side is a simple power of y, not 1/y.\n- The antiderivative rule must match the actual separated expression's structure, not a default assumption based on the equation merely containing a fraction."
+  },
+  {
+   "t": "7.7",
+   "q": "Separation of variables on dy/dx = -x/y with y(0) = 2 gives x^2 + y^2 = C, and substituting the initial condition gives C = 4, so a student presents the particular solution as x^2 + y^2 = 4 for all real x.",
+   "weak": "This is the complete particular solution, since C has been correctly determined.",
+   "strong": "- The equation x^2 + y^2 = 4 is correct, but presenting it as valid for all real x ignores the domain restriction the initial condition implies.\n- Since y(0)=2 is positive, the particular solution must be restricted to y = sqrt(4 - x^2), the upper semicircle, valid only for -2 <= x <= 2, not the full implicit relation or an unrestricted domain.\n- The initial condition determines which branch and which domain are actually valid, not just the value of C."
+  },
+  {
+   "t": "7.8",
+   "q": "A quantity decays at a rate proportional to its current amount, with k = -0.3 and y0 = 50. A student re-derives the solution from scratch via separation of variables before using it, treating this as a required step.",
+   "weak": "Re-deriving the solution from separation of variables is always required before it can be used.",
+   "strong": "- Re-derivation is not required here -- the CED explicitly permits the exponential model's solution form to be used or interpreted directly once dy/dt = ky is recognized.\n- The correct response applies y = 50*e^(-0.3t) directly, using the negative k to confirm this is decay.\n- It does not need to re-solve the differential equation by separation as if starting from nothing."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

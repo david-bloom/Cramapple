@@ -1,0 +1,210 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 2,
+ "ex": [
+  {
+   "t": "2.1",
+   "unit": 2,
+   "title": "Defining Average and Instantaneous Rates of Change at a Point",
+   "core": "- Average rate of change is a secant line's slope over an interval.\n- Instantaneous rate of change is what that secant slope approaches as the interval shrinks to a single point.\n- These are genuinely two different computations, not two names for the same thing.",
+   "wsu": "- The average rate formula (f(b)-f(a))/(b-a) requires two distinct input values.\n- The instantaneous rate at one point is a limit.\n- Plugging a single point into the average-rate formula produces an undefined 0/0, not an answer.",
+   "hp": "Full credit requires identifying which type of rate the question actually asks for before choosing a formula, since the average-rate formula and the derivative are structurally different tools.",
+   "am": "Read whether the question describes two specific inputs (average rate) or asks about one exact moment or point (instantaneous rate), then choose the matching formula.",
+   "cpl": "Using the average rate formula when the question asks for the rate at one instant.",
+   "pb": "Before computing any rate, count how many input values you're given -- one point signals instantaneous rate, two distinct points signal average rate.",
+   "qt": "The answer move: Decide whether the question gives two specific inputs (average rate) or one exact moment or point (instantaneous rate), then choose the matching formula.\nHow points are lost: Using the average rate formula when the question asks for the rate at one instant.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "aaf9f1b0368642f06d23aee23f1f59aa"
+  },
+  {
+   "t": "2.2",
+   "unit": 2,
+   "title": "Defining the Derivative of a Function and Using Derivative Notation",
+   "core": "- f'(a) is a rate -- a slope, a speed, a number of units per unit.\n- It is never a y-value of f itself.\n- Treating f'(a) as if it were f evaluated at a produces a completely different, usually wrong, quantity.",
+   "wsu": "- f(a) answers: what is the function's value here.\n- f'(a) answers: how fast is the function changing here.\n- Confusing them is a category error, not a computational slip.",
+   "hp": "Full credit requires keeping f(a) and f'(a) as distinct quantities throughout a response, never substituting one for the other.",
+   "am": "Before using a value, check the notation: f(a) is a value of the function itself, f'(a) is the function's rate of change at that point -- these answer different questions.",
+   "cpl": "Treating f'(a) as a y-value of the original function instead of as a rate or slope.",
+   "pb": "Whenever both f(a) and f'(a) are given, pause and label which one the question is actually asking for before writing an answer.",
+   "qt": "The answer move: Check the notation before using a value: f(a) is a value of the function itself, f'(a) is its rate of change at that point. They answer different questions.\nHow points are lost: Treating f'(a) as a y-value of the original function instead of as a rate or slope.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "ebfb4fb7c4acae9d7dbbc54df8e4d5e5"
+  },
+  {
+   "t": "2.3",
+   "unit": 2,
+   "title": "Estimating Derivatives of a Function at a Point",
+   "core": "- Estimating a derivative from data means computing a secant slope between the two table or graph points closest to the target input, in both directions if possible.\n- Using distant points produces a worse estimate even if the arithmetic is clean.",
+   "wsu": "- An estimate is not the same as an exact value, and the response should say so.\n- The estimate should be built from the nearest available x-values surrounding the target point, not just any two points in the table.",
+   "hp": "1. Select the closest surrounding data points, not distant ones.\n2. Label the result as an estimate.\n3. Include units when the context provides them.",
+   "am": "Scan the table or graph for the two x-values closest to the target input, on either side if available, and compute the secant slope between exactly those two points.",
+   "cpl": "Using distant data values or failing to distinguish an estimate from an exact derivative.",
+   "pb": "Before estimating any derivative from a table, circle the closest x-values on both sides of the target point first, then compute the secant slope only between those.",
+   "qt": "The answer move: Find the two x-values closest to the target input, on either side if available. Compute the secant slope between exactly those two points.\nHow points are lost: Using distant data values, or failing to distinguish an estimate from an exact derivative.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "ad49d0fde127346675964ee57bb6b678"
+  },
+  {
+   "t": "2.4",
+   "unit": 2,
+   "title": "Connecting Differentiability and Continuity",
+   "core": "- Differentiability implies continuity, but continuity does not imply differentiability.\n- A function can be perfectly continuous, no gaps or jumps, and still fail to have a derivative at a sharp corner, a cusp, or a vertical tangent.",
+   "wsu": "- At a corner, like the graph of |x| at x=0, the function is continuous but the left-hand and right-hand slopes disagree.\n- So no single derivative value exists there.\n- Continuity alone never guarantees a derivative exists.",
+   "hp": "- Recognize that continuity is necessary but not sufficient for differentiability.\n- Specifically check for corners, cusps, or vertical tangents before claiming a derivative exists.",
+   "am": "Confirm continuity first, then separately check for corners, cusps, or vertical tangents -- only if none of those are present does a derivative exist at that point.",
+   "cpl": "Claiming a derivative exists at a corner or discontinuity because the graph has points on both sides.",
+   "pb": "Never conclude a derivative exists from continuity alone -- always check separately for corners, cusps, and vertical tangents.",
+   "qt": "The answer move: Confirm continuity, then separately check for corners, cusps, or vertical tangents. A derivative exists at the point only if none of those are present.\nHow points are lost: Claiming a derivative exists at a corner or discontinuity because the graph has points on both sides.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "f9d54184d5556436199403f16fdc5bce"
+  },
+  {
+   "t": "2.5",
+   "unit": 2,
+   "title": "Applying the Power Rule",
+   "core": "- The power rule applies cleanly to x^n only after negative and fractional exponents are rewritten in that exact form.\n- Differentiating a radical or a reciprocal without first rewriting it as a power is where this topic's arithmetic most often goes wrong.",
+   "wsu": "- The square root of x is x^(1/2), and 1/x^3 is x^(-3).\n- The power rule does not apply to a radical or a fraction as written, only to the rewritten power form.\n- So that rewriting step has to happen first.",
+   "hp": "1. Show the explicit rewriting step, radical or reciprocal to a power.\n2. Then apply the power rule.\n\nSkipping the rewriting is where sign and exponent errors happen.",
+   "am": "Rewrite any radical or reciprocal expression as x to a power first, then apply the power rule: multiply by the exponent, subtract one from the exponent.",
+   "cpl": "Dropping coefficients or mishandling negative and fractional exponents.",
+   "pb": "Before applying the power rule to any radical or fraction, write the rewritten power form as its own separate step first.",
+   "qt": "The answer move: Rewrite any radical or reciprocal expression as x to a power, then apply the power rule: multiply by the exponent, subtract one from the exponent.\nHow points are lost: Dropping coefficients or mishandling negative and fractional exponents.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "2bd0fd310f765fce8710a7f7d96ffe02"
+  },
+  {
+   "t": "2.6",
+   "unit": 2,
+   "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+   "core": "- Differentiating term by term is safe only when every coefficient and sign is carried through with explicit grouping.\n- Writing 2t minus 4 times e to a power without parentheses around (2t-4) changes what the expression actually means, even if the intended derivative was correct.",
+   "wsu": "- When a derivative produces a binomial coefficient in front of another factor, that coefficient needs parentheses around it.\n- The CED's own scoring notes flag this exact omission as a real, documented point-losing error.",
+   "hp": "- Put parentheses around any multi-term coefficient produced by these rules.\n- A response with the right numbers but ambiguous or missing grouping can be marked as a different, incorrect expression.",
+   "am": "Differentiate term by term, keeping every coefficient and sign visible, and wrap any resulting multi-term coefficient in parentheses before it multiplies another factor.",
+   "cpl": "Omitting parentheses around a multi-term coefficient before it multiplies another factor, changing what the expression actually means even when the intended derivative is correct.",
+   "pb": "Whenever a derivative rule produces a coefficient with more than one term, wrap it in parentheses immediately, before combining it with anything else.",
+   "qt": "The answer move: Differentiate term by term, keeping every coefficient and sign visible. Wrap any multi-term coefficient in parentheses before it multiplies another factor.\nHow points are lost: Omitting parentheses around a multi-term coefficient before it multiplies another factor, changing the expression's meaning even when the intended derivative is correct.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "c7cc14450739b50f12e98be87aa26f74"
+  },
+  {
+   "t": "2.7",
+   "unit": 2,
+   "title": "Derivatives of cos x, sin x, e^x, and ln x",
+   "core": "- e^x is its own derivative only when x itself is the variable.\n- When the exponent is a function of x rather than x alone, the chain rule requires multiplying by that inner function's derivative.\n- Skipping this step is a specific, documented, common error.",
+   "wsu": "- Differentiating e^(x^2) as x^2 times e^(x^2) is a garbled version of the product rule mistakenly applied here.\n- The correct chain-rule derivative is e^(x^2) times the derivative of x^2, which is 2x.\n- This gives 2x times e^(x^2).",
+   "hp": "1. Recognize when the exponent is not simply x.\n2. Multiply by that inner function's own derivative rather than by the inner function itself.",
+   "am": "Check whether the exponent on e is exactly x or a more complex expression; if it is more complex, multiply by the derivative of that expression, never by the expression itself.",
+   "cpl": "Multiplying e raised to a non-x exponent by the exponent itself rather than by the exponent's derivative -- a documented, garbled product-rule-shaped error.",
+   "pb": "Whenever e has an exponent that is not simply x, write out 'derivative of the exponent' as its own separate step before multiplying anything together.",
+   "qt": "The answer move: Check whether the exponent on e is exactly x or a more complex expression. If more complex, multiply by the derivative of that expression, never by the expression itself.\nHow points are lost: Multiplying e raised to a non-x exponent by the exponent itself rather than by the exponent's derivative. This is a documented, garbled product-rule-shaped error.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "59b4f29593c06d9cda71c6e258d02b01"
+  },
+  {
+   "t": "2.8",
+   "unit": 2,
+   "title": "The Product Rule",
+   "core": "- The product rule's two terms are scored as two separate, independent points on this exam.\n- Writing the correct structure, first times derivative of second plus second times derivative of first, earns credit even if a later arithmetic slip changes the final number.",
+   "wsu": "- The CED's own scoring notes state that failing to present the product-rule structure explicitly costs the setup point even with a correct final numeric answer.\n- The structural step and the final value are graded as two separate things.",
+   "hp": "Full credit requires showing the explicit structural setup, first factor times derivative of second plus second factor times derivative of first, as its own visible step, separate from the final simplified value.",
+   "am": "Write out the full structural form -- first factor times derivative of second, plus second factor times derivative of first -- as its own line before simplifying to a final number.",
+   "cpl": "Showing or computing only one of the two required product-rule terms instead of both, even when the omitted term would have been easy to compute.",
+   "pb": "Always write the structural product-rule form as a visible, separate step, even when you could compute the final number faster in your head.",
+   "qt": "The answer move: Before simplifying, write the full structure as its own line. First factor times derivative of second, plus second factor times derivative of first.\nHow points are lost: Showing or computing only one of the two required product-rule terms, even when the omitted term would have been easy.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "444b1d3617b10d08a7ceeccfb7bb3c8d"
+  },
+  {
+   "t": "2.9",
+   "unit": 2,
+   "title": "The Quotient Rule",
+   "core": "- The quotient rule's numerator has a fixed order: denominator times derivative of numerator, minus numerator times derivative of denominator.\n- Reversing that subtraction order produces the exact negative of the correct answer, not just a small error.",
+   "wsu": "- Unlike the product rule, order matters here.\n- Swapping which term comes first in the numerator's subtraction produces a completely different, negated, result.\n- Subtraction is not commutative the way the product rule's addition is.",
+   "hp": "- Write the numerator terms in the correct order: denominator times derivative of numerator minus numerator times derivative of denominator.\n- Put it over the denominator squared.\n- A numerically close final answer is not enough.",
+   "am": "Write 'low d-high minus high d-low, over low squared' explicitly, keeping that exact subtraction order, before simplifying to a final value.",
+   "cpl": "Reversing the numerator terms or forgetting to square the denominator.",
+   "pb": "Say 'low d-high minus high d-low' out loud in that exact order before writing any quotient-rule numerator -- reversing it flips the sign of the whole answer.",
+   "qt": "The answer move: Write 'low d-high minus high d-low, over low squared' explicitly, keeping that exact subtraction order, before simplifying to a final value.\nHow points are lost: Reversing the numerator terms or forgetting to square the denominator.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8ca6eb504a61393db3954b7f384b758b"
+  },
+  {
+   "t": "2.10",
+   "unit": 2,
+   "title": "Derivatives of tan x, cot x, sec x, and csc x",
+   "core": "- sec x and tan x have similar-looking derivatives that are easy to swap.\n- The derivative of tan x is sec^2(x), while the derivative of sec x is sec(x)tan(x).\n- Confusing which one produces which is a common error with these four functions.",
+   "wsu": "- cot x and csc x both have negative derivatives, -csc^2(x) and -csc(x)cot(x) respectively.\n- tan x and sec x have positive derivatives.\n- Forgetting the negative sign specifically on the cot/csc pair is a well-known, repeated error.",
+   "hp": "- Cite the exact correct derivative formula for whichever of the four functions is present, including the correct sign.\n- Do not borrow a formula from one of the other three.",
+   "am": "Before differentiating, name which of the four functions is present and recall its exact formula and sign, rather than pattern-matching to sec^2(x) or tan(x) from memory of a different function.",
+   "cpl": "Mixing up the signs for cot x and csc x or confusing sec x tan x with sec^2 x.",
+   "pb": "Make a habit of naming the sign, positive or negative, out loud before writing any of these four derivative formulas -- the sign is where this topic's points are most often lost.",
+   "qt": "The answer move: Before differentiating, name which of the four functions is present and recall its exact formula and sign. Do not pattern-match to sec^2(x) or tan(x) from a different function.\nHow points are lost: Mixing up the signs for cot x and csc x, or confusing sec x tan x with sec^2 x.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "98a3032c4aa6cae13841ca98e49da33f"
+  }
+ ],
+ "w": [
+  {
+   "t": "2.1",
+   "q": "A car travels 180 miles in 3 hours. Is this measurement the car's average rate or instantaneous rate?",
+   "weak": "It's the instantaneous rate, since it describes the car's speed.",
+   "strong": "- It's the average rate.\n- It is computed as total distance (180 miles) divided by total time (3 hours) over the whole trip.\n- An instantaneous rate would require information about a single moment, not the whole interval."
+  },
+  {
+   "t": "2.2",
+   "q": "Given f(2)=10 and f'(2)=3, a student is asked for the function's value at x=2 and answers 3. Evaluate this.",
+   "weak": "That's correct, since 3 is the number associated with x=2.",
+   "strong": "- That's incorrect.\n- f(2)=10 is the function's value at x=2, while f'(2)=3 is the rate of change there.\n- The question asked for the value, so the answer should be 10, not 3."
+  },
+  {
+   "t": "2.3",
+   "q": "A table gives f(1)=2, f(3)=8, f(5)=20, f(7)=38. Estimate f'(5) using the table.",
+   "weak": "Using f(1) and f(7): (38-2)/(7-1) = 6.",
+   "strong": "- Using the closest surrounding values, f(3) and f(7): (38-8)/(7-3) = 7.5.\n- This is an estimate for f'(5), built from the nearest available points rather than the widest-spread ones."
+  },
+  {
+   "t": "2.4",
+   "q": "The graph of f(x) = |x| is continuous everywhere, including at x=0. Does f'(0) exist?",
+   "weak": "Yes, since the function is continuous at x=0, the derivative exists there too.",
+   "strong": "- No -- f is continuous at x=0, but it has a corner there.\n- The left-hand slope is -1 and the right-hand slope is 1, so they disagree.\n- So f'(0) does not exist, even though continuity holds."
+  },
+  {
+   "t": "2.5",
+   "q": "Differentiate f(x) = 1/x^2 (equivalently, x^(-2)).",
+   "weak": "f'(x) = -2/x^2, keeping the same exponent.",
+   "strong": "1. Rewrite as x^(-2).\n2. The power rule gives f'(x) = -2x^(-3), which is -2/x^3.\n3. The exponent decreases by one to -3, not kept at -2."
+  },
+  {
+   "t": "2.6",
+   "q": "A student differentiates g(t) = (2t^2 - 4t) times e^t using the product rule and writes the derivative as 2t - 4 times e^t + (2t^2-4t) times e^t. Evaluate the notation.",
+   "weak": "This is correct, since the numbers match the product rule.",
+   "strong": "- The notation is ambiguous and incorrect as written.\n- The derivative of (2t^2-4t) is (4t-4).\n- It must be grouped in parentheses as (4t-4) times e^t, not written as 4t - 4 times e^t, which changes the meaning of the expression."
+  },
+  {
+   "t": "2.7",
+   "q": "Differentiate f(x) = e^(x^2).",
+   "weak": "f'(x) = x^2 times e^(x^2).",
+   "strong": "- f'(x) = 2x times e^(x^2), using the chain rule.\n- The derivative of e to an inner power is e to that same inner power times the derivative of the inner expression.\n- The derivative of x^2 is 2x, not x^2 itself."
+  },
+  {
+   "t": "2.8",
+   "q": "Given u(3)=5, u'(3)=2, v(3)=4, v'(3)=-1, find (uv)'(3), showing the required structure.",
+   "weak": "(uv)'(3) = u(3)v'(3) = -5, using only the first term.",
+   "strong": "1. (uv)'(3) = u(3)v'(3) + v(3)u'(3)\n2. = (5)(-1) + (4)(2)\n3. = -5 + 8 = 3\n\nBoth structural terms are shown explicitly before combining to the final value."
+  },
+  {
+   "t": "2.9",
+   "q": "Given u(2)=5, u'(2)=4, v(2)=2, v'(2)=1, find (u/v)'(2).",
+   "weak": "(u/v)'(2) = (u(2)v'(2) - v(2)u'(2))/v(2)^2 = (5*1 - 2*4)/4 = -3/4.",
+   "strong": "1. (u/v)'(2) = (v(2)u'(2) - u(2)v'(2))/v(2)^2\n2. = (2*4 - 5*1)/4\n3. = 3/4\n\nDenominator times derivative of numerator minus numerator times derivative of denominator, in that order, over denominator squared."
+  },
+  {
+   "t": "2.10",
+   "q": "Differentiate f(x) = cot(x).",
+   "weak": "f'(x) = csc^2(x).",
+   "strong": "- f'(x) = -csc^2(x).\n- cot(x)'s derivative carries a negative sign.\n- tan(x)'s derivative sec^2(x) is positive, with no negative sign at all."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

@@ -1,0 +1,190 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 9,
+ "ex": [
+  {
+   "t": "9.1",
+   "unit": 9,
+   "title": "Defining and Differentiating Parametric Equations",
+   "core": "Parametric differentiation converts component rates into slope with respect to x by comparing y-change per parameter to x-change per parameter.",
+   "wsu": "- Students need to keep the parameter visible until the end.\n- A slope at a point on the curve is not just y prime of t; it is how y changes relative to x as t changes.",
+   "hp": "1. Find the component derivatives.\n2. Use the correct quotient order.\n3. State the dx/dt nonzero condition.",
+   "am": "Differentiate x(t) and y(t) separately first; then divide dy/dt by dx/dt only after confirming the denominator is nonzero.",
+   "cpl": "Treating dy/dx as dy/dt or dividing in the wrong order.",
+   "pb": "Back in practice, write dx/dt and dy/dt on separate lines before forming dy/dx.",
+   "qt": "The answer move: Differentiate x(t) and y(t) separately, then divide dy/dt by dx/dt only after confirming the denominator is nonzero.\nHow points are lost: Treating dy/dx as dy/dt, or dividing in the wrong order.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "2c60ea679132c78852dd5c9c090981ec"
+  },
+  {
+   "t": "9.2",
+   "unit": 9,
+   "title": "Second Derivatives of Parametric Equations",
+   "core": "Parametric concavity requires one more conversion from parameter-change to x-change after differentiating the slope expression.",
+   "wsu": "- Students need to avoid the tempting shortcut of treating d/dt(dy/dx) as the final second derivative.\n- The formula has the extra division by dx/dt because the derivative requested is with respect to x.",
+   "hp": "1. Find the slope.\n2. Take the parameter derivative of the slope.\n3. Divide by dx/dt.\n4. Interpret the sign if asked.",
+   "am": "After finding dy/dx(t), compute d/dt of that expression, then divide by dx/dt.",
+   "cpl": "Differentiating dy/dx with respect to t and stopping before the second division by dx/dt.",
+   "pb": "Back in practice, circle the final divide-by-dx/dt step before interpreting concavity.",
+   "qt": "The answer move: After finding dy/dx(t), compute d/dt of that expression, then divide by dx/dt.\nHow points are lost: Differentiating dy/dx with respect to t and stopping before the second division by dx/dt.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "7f173e53de60be20c2c715bdf400dc73"
+  },
+  {
+   "t": "9.3",
+   "unit": 9,
+   "title": "Arc Lengths of Parametric Curves",
+   "core": "Parametric arc length accumulates tiny pieces of distance along the path, using both horizontal and vertical component rates.",
+   "wsu": "- Path length is not the same as net displacement.\n- Both x and y component rates contribute to how fast the point moves along the curve.",
+   "hp": "1. Use correct parameter bounds.\n2. Find the component derivatives.\n3. Form a distance-rate integrand.\n4. Set up a definite integral.",
+   "am": "Find dx/dt and dy/dt, combine their rates into the arc-length integrand, and integrate over the parameter interval.",
+   "cpl": "Using only one component rate or integrating displacement instead of path length.",
+   "pb": "Back in practice, check that both component derivatives appear before evaluating an arc-length integral.",
+   "qt": "The answer move: Find dx/dt and dy/dt, combine their rates into the arc-length integrand, and integrate over the parameter interval.\nHow points are lost: Using only one component rate, or integrating displacement instead of path length.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "4ff1c05ac4314a7f12acb182fdb8e100"
+  },
+  {
+   "t": "9.4",
+   "unit": 9,
+   "title": "Defining and Differentiating Vector-Valued Functions",
+   "core": "A vector-valued derivative describes how the whole vector output changes, component by component.",
+   "wsu": "- Students need to preserve vector structure.\n- The derivative may represent velocity when the vector-valued function is position, but the interpretation depends on context.",
+   "hp": "1. Differentiate each component.\n2. Use vector notation.\n3. Give a context-specific interpretation.",
+   "am": "Differentiate each component with respect to the parameter and keep the result in vector form.",
+   "cpl": "Differentiating only one component or turning a vector derivative into a scalar without being asked.",
+   "pb": "Back in practice, leave angle brackets in place until a scalar such as speed or magnitude is requested.",
+   "qt": "The answer move: Differentiate each component with respect to the parameter and keep the result in vector form.\nHow points are lost: Differentiating only one component, or turning a vector derivative into a scalar without being asked.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "2108c6351685589ecebfe71d31fc9ab8"
+  },
+  {
+   "t": "9.5",
+   "unit": 9,
+   "title": "Integrating Vector-Valued Functions",
+   "core": "A vector-valued integral accumulates each component separately into one vector result.",
+   "wsu": "- Students need to distinguish vector accumulation from scalar distance.\n- The definite integral of a velocity vector gives net displacement; the integral of speed gives total distance.",
+   "hp": "1. Integrate each component.\n2. Use the bounds.\n3. Give the correct displacement-versus-distance interpretation.",
+   "am": "Integrate component by component, then interpret the vector result as displacement or accumulated vector change.",
+   "cpl": "Calling the integral of velocity total distance instead of displacement.",
+   "pb": "Back in practice, write vector integral equals displacement and speed integral equals distance.",
+   "qt": "The answer move: Integrate component by component, then interpret the vector result as displacement or accumulated vector change.\nHow points are lost: Calling the integral of velocity total distance instead of displacement.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "6bb45ab99aa685dc09e3610db79a6b86"
+  },
+  {
+   "t": "9.6",
+   "unit": 9,
+   "title": "Motion Problems Using Parametric and Vector-Valued Functions",
+   "core": "Motion questions are mostly about matching the requested physical quantity to the correct calculus operation.",
+   "wsu": "- Students need to read wording closely.\n- Position is a vector.\n- Velocity is position derivative.\n- Acceleration is velocity derivative.\n- Displacement is net vector change.\n- Total distance accumulates speed.",
+   "hp": "1. Choose the right operation.\n2. Interpret the result with units and direction when appropriate.",
+   "am": "Name the quantity first: position, velocity, acceleration, displacement, speed, or distance; then choose derivative, vector integral, or speed integral accordingly.",
+   "cpl": "Using displacement when the question asks for total distance traveled, or vice versa.",
+   "pb": "Back in practice, underline whether the prompt asks for net change or total amount traveled.",
+   "qt": "The answer move: Name the quantity first (position, velocity, acceleration, displacement, speed, or distance), then choose derivative, vector integral, or speed integral accordingly.\nHow points are lost: Using displacement when the question asks for total distance traveled, or vice versa.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "09aeeebff1fe030ee6a114c921ed853d"
+  },
+  {
+   "t": "9.7",
+   "unit": 9,
+   "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+   "core": "Polar calculus tracks a curve through radius and angle, but x- and y-behavior often requires translating through cosine and sine.",
+   "wsu": "- Students need to follow the CED convention r=f(theta) and use theta as the independent variable.\n- Horizontal or vertical distance from an axis usually needs x(theta) or y(theta), not r by itself.",
+   "hp": "1. Translate correctly from polar to rectangular.\n2. Set up the derivative.\n3. Interpret the derivative information.",
+   "am": "Translate polar to x and y when the question asks for rectangular position or horizontal/vertical behavior.",
+   "cpl": "Using r alone as x, or forgetting the cosine factor in x(theta).",
+   "pb": "Back in practice, write x=r cos theta and y=r sin theta before any polar derivative or coordinate claim.",
+   "qt": "The answer move: Translate polar to x and y when the question asks for rectangular position or horizontal or vertical behavior.\nHow points are lost: Using r alone as x, or forgetting the cosine factor in x(theta).",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "aa62908c52d63edbe61bf9ccbbfd4d74"
+  },
+  {
+   "t": "9.8",
+   "unit": 9,
+   "title": "Area of a Polar Region or the Area Bounded by a Single Polar Curve",
+   "core": "A polar area integral accumulates area swept as theta changes, not vertical rectangles or horizontal slices.",
+   "wsu": "- Students need to choose bounds from the actual tracing of the curve and include the polar area constant.\n- The correct setup can fail if the curve is traced twice or if the constant is missing.",
+   "hp": "1. Choose correct bounds.\n2. Use the polar-area structure.\n3. Include the one-half factor.\n4. Evaluate.",
+   "am": "Find the interval that traces the region once, set up the polar area integral with the correct constant, and evaluate carefully.",
+   "cpl": "Omitting the one-half constant or using bounds that trace the region more than once.",
+   "pb": "Back in practice, check both: traced once and one-half r squared.",
+   "qt": "The answer move: Find the interval that traces the region once, set up the polar area integral with the correct constant, and evaluate carefully.\nHow points are lost: Omitting the one-half constant, or using bounds that trace the region more than once.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "ff1dbf3cf4e9f5e72d0d224d3f9ae082"
+  },
+  {
+   "t": "9.9",
+   "unit": 9,
+   "title": "Area of the Region Bounded by Two Polar Curves",
+   "core": "Polar area between curves compares squared radii because sector area depends on radius squared.",
+   "wsu": "- Students need to solve intersections in theta and test intervals.\n- If the outside curve changes, the integral must be split just like top-bottom switching in rectangular area.",
+   "hp": "1. Find the intersection bounds.\n2. Set the outer/inner order.\n3. Use squared radii.\n4. Include the one-half constant.\n5. Split when needed.",
+   "am": "Find theta bounds from intersections, test which curve is outside, and integrate one-half times outer squared minus inner squared.",
+   "cpl": "Subtracting radii instead of squared radii, or failing to split when outer and inner switch.",
+   "pb": "Back in practice, test an angle between intersections to decide outer and inner before writing the integral.",
+   "qt": "The answer move: Find theta bounds from intersections, test which curve is outside, and integrate one-half times outer squared minus inner squared.\nHow points are lost: Subtracting radii instead of squared radii, or not splitting when outer and inner switch.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "e38b16b472ffe259898f282adf32e4cd"
+  }
+ ],
+ "w": [
+  {
+   "t": "9.1",
+   "q": "If x(t)=t^2 and y(t)=t^3, what expression gives dy/dx when t is not zero?",
+   "weak": "dy/dx is 3t^2 because y prime is the slope.",
+   "strong": "dx/dt=2t and dy/dt=3t^2, so dy/dx=(3t^2)/(2t)=3t/2 for t not equal to 0."
+  },
+  {
+   "t": "9.2",
+   "q": "A student finds d/dt(dy/dx)=6t and dx/dt=2. What is d2y/dx2?",
+   "weak": "It is 6t because that is the derivative of the slope.",
+   "strong": "It is (6t)/2=3t, because the parameter derivative of dy/dx must still be divided by dx/dt."
+  },
+  {
+   "t": "9.3",
+   "q": "Why is using only x prime of t usually not enough for parametric arc length?",
+   "weak": "Because x controls the horizontal position, so it gives the whole length.",
+   "strong": "- Arc length depends on motion in both directions.\n- The distance-rate expression must include both dx/dt and dy/dt so vertical change is not ignored."
+  },
+  {
+   "t": "9.4",
+   "q": "If r(t)=<t^2, sin t>, what is r prime of t?",
+   "weak": "It is 2t because that is the derivative of the first component.",
+   "strong": "- r prime of t is <2t, cos t>.\n- Both components must be differentiated and kept as a vector."
+  },
+  {
+   "t": "9.5",
+   "q": "A particle has velocity vector v(t). What does the definite integral of v(t) from a to b represent?",
+   "weak": "It is total distance traveled because velocity describes motion.",
+   "strong": "- It is displacement, the net change in position vector.\n- Total distance would require integrating speed, the magnitude of velocity."
+  },
+  {
+   "t": "9.6",
+   "q": "A particle returns to its starting point after moving around a curve. What is its displacement?",
+   "weak": "Its displacement is the length of the curve it traveled.",
+   "strong": "- Its displacement is the zero vector because final position equals initial position.\n- The total distance traveled is the path length, not displacement."
+  },
+  {
+   "t": "9.7",
+   "q": "For r(theta)=2sin(theta), what expression gives x(theta)?",
+   "weak": "x(theta)=2sin(theta), because r is the horizontal coordinate.",
+   "strong": "- x(theta)=r(theta)cos(theta)=2sin(theta)cos(theta).\n- The radius alone is not the x-coordinate."
+  },
+  {
+   "t": "9.8",
+   "q": "Why is a polar area setup not just the integral of r(theta) dtheta?",
+   "weak": "Because r is the height of the region.",
+   "strong": "Polar area accumulates sector area, so the setup uses one-half times r(theta)^2 integrated with respect to theta over the region."
+  },
+  {
+   "t": "9.9",
+   "q": "For two polar curves, why is the integrand not just r_outer-r_inner?",
+   "weak": "Because area is the distance between the curves.",
+   "strong": "Sector area depends on radius squared, so the polar difference setup uses one-half times (r_outer^2-r_inner^2), with correct theta bounds."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

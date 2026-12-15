@@ -1,0 +1,50 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 7,
+ "ex": [
+  {
+   "t": "7.5",
+   "unit": 7,
+   "title": "Approximating Solutions Using Euler's Method",
+   "core": "- Euler's Method has no single CED-mandated formula or step-size notation.\n- It is defined conceptually as repeated tangent-line approximation.\n- What actually earns credit is using the current point's own slope for each step, not any particular symbolic convention.",
+   "wsu": "- This BC-only technique repeats the same tangent-line-approximation idea used in linearization, just applied step by step.\n- At each stage, the slope must come from the point you are currently standing at, not from where you are heading or from an earlier point.",
+   "hp": "1. Recompute the slope from the current (x,y) point at every single step.\n2. Make each step's change in y equal to that current slope times the step size.\n3. Skip no steps between the start and the target x-value.",
+   "am": "At every step, recompute the slope using the point you currently have, multiply by the step size to get the change in y, update to the new point, and repeat without skipping any intermediate step.",
+   "cpl": "Using the slope from the endpoint instead of the current point or skipping intermediate steps.",
+   "pb": "For every Euler's Method step, explicitly recompute the slope at the point you currently have before moving to the next step, and never reuse an earlier step's slope value.",
+   "qt": "The answer move: At every step, recompute the slope at the current point. Multiply by the step size for the change in y, update the point, and skip no steps.\nHow points are lost: Using the slope from the endpoint instead of the current point, or skipping intermediate steps.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "7d9e2d8c27593ca03bc2cdd3d52b902b"
+  },
+  {
+   "t": "7.9",
+   "unit": 7,
+   "title": "Logistic Models with Differential Equations",
+   "core": "- A logistic model's rate of change depends on both the current population size and its distance from the carrying capacity.\n- Setting the rate expression equal to zero identifies the two equilibrium values (zero and the carrying capacity).\n- Growth is fastest exactly halfway between them, not at either equilibrium.",
+   "wsu": "- This BC-only model is genuinely different from ordinary exponential growth.\n- The rate factor includes a term that shrinks toward zero as the population approaches carrying capacity, so the growth rate itself changes shape rather than staying proportional to population size alone.",
+   "hp": "1. Find the equilibrium values by setting the logistic rate expression to zero.\n2. Identify the carrying capacity as the nonzero equilibrium.\n3. Identify the fastest-growth point as half of the carrying capacity, not confused with either equilibrium.",
+   "am": "Set the logistic differential equation's right-hand side to zero to find both equilibria, identify the nonzero one as the carrying capacity, and locate fastest growth at half that value.",
+   "cpl": "Treating logistic growth as ordinary exponential growth with no upper limit.",
+   "pb": "For any logistic model, set the rate expression to zero to find both equilibria first, then locate fastest growth at half the carrying capacity rather than assuming it occurs near either equilibrium.",
+   "qt": "The answer move: Set the logistic equation's right-hand side to zero to find both equilibria. Take the nonzero one as the carrying capacity and place fastest growth at half that value.\nHow points are lost: Treating logistic growth as ordinary exponential growth with no upper limit.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8750dc77ce04e1fd1c9dccfe7c07eacb"
+  }
+ ],
+ "w": [
+  {
+   "t": "7.5",
+   "q": "Using dy/dx = x + y with step size 0.5 starting at (0,1), a student computes the first step's slope correctly, but for the second step reuses the same starting slope value instead of recomputing it at the new point.",
+   "weak": "This is fine, since the slope does not change much over one small step.",
+   "strong": "- Euler's Method requires the slope recomputed at the current point for every single step, not reused from an earlier point.\n- After the first step moves to a new (x,y), the second step's slope must be evaluated at that new point using dy/dx = x + y again.\n- A stale slope value from the previous step breaks the method's defining tangent-line-at-the-current-point idea, even though there is no single CED-mandated formula dictating the notation used to write this out."
+  },
+  {
+   "t": "7.9",
+   "q": "For dP/dt = 0.4P(1 - P/800), a student is asked where the population is growing fastest and answers 'at P = 800, the carrying capacity, since that is where the model is heading.'",
+   "weak": "This is correct, since growth should be fastest as the population approaches its final size.",
+   "strong": "- This reverses the actual behavior -- at P = 800 (the carrying capacity), the rate dP/dt equals zero, meaning growth has stopped entirely, not peaked.\n- Setting 0.4P(1-P/800) = 0 gives the two equilibria P=0 and P=800.\n- The logistic model's fastest growth occurs at exactly half the carrying capacity, P=400, where the product P(1-P/800) is maximized, not at either equilibrium value."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

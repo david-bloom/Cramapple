@@ -1,0 +1,170 @@
+{
+ "subject": "ap_calculus_bc",
+ "unit": 1,
+ "ex": [
+  {
+   "t": "1.1",
+   "unit": 1,
+   "title": "Introducing Calculus: Can Change Occur at an Instant?",
+   "core": "- An instant has zero width, so there is no direct change-over-an-instant to compute.\n- The instantaneous rate is defined as the value that average rates over shrinking intervals containing that instant approach.\n- It is not a ratio you plug an instant directly into.",
+   "wsu": "Writing (f(a)-f(a))/(a-a) as a way to compute an instantaneous rate is not valid -- the instant case is defined entirely as a limiting value, never a direct quotient with a zero-width interval.",
+   "hp": "Full credit for an 'at this instant' question requires framing the answer as a limit of average rates, not attempting to divide by a zero-width interval.",
+   "am": "Identify whether the question is about an interval (compute an average rate directly) or an instant (frame the answer as the limiting value of average rates over shrinking intervals).",
+   "cpl": "Attempting to compute an instantaneous rate as a direct quotient with a zero-width interval instead of framing it as a limiting value.",
+   "pb": "Practice restating any 'instantaneous rate at t = a' question as 'the limiting value of average rates over intervals shrinking toward a' before doing any arithmetic.",
+   "qt": "The answer move: Decide if the question is about an interval or an instant. For an interval, compute the average rate directly. For an instant, frame it as the limiting value of average rates over shrinking intervals.\nHow points are lost: Computing an instantaneous rate as a direct quotient over a zero-width interval instead of framing it as a limiting value.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "8c22f009a5e604c369c93d7eea6a874a"
+  },
+  {
+   "t": "1.2",
+   "unit": 1,
+   "title": "Defining Limits and Using Limit Notation",
+   "core": "- This course never requires or expects an epsilon-delta proof of a limit.\n- Limit notation and approach language are the full expected toolkit.\n- Producing or reasoning from an epsilon-delta argument is outside what this exam assesses.",
+   "wsu": "Limit notation lim(x approaches c) f(x) = L is read as 'as x approaches c, f(x) approaches L' -- a claim about nearby behavior that never means f(c) = L automatically.",
+   "hp": "Full credit requires reading and writing notation with approach language kept distinct from equality, and never attempting or citing an epsilon-delta argument, since that content is outside what this exam assesses.",
+   "am": "Translate any limit notation into 'as x approaches c, f(x) approaches L' before doing anything else, and never reach for an epsilon-delta argument -- it is not assessed.",
+   "cpl": "Attempting an epsilon-delta argument, which this exam does not assess, instead of using the expected notation-and-approach-language reasoning.",
+   "pb": "If you ever feel tempted to reach for epsilon and delta on this exam, stop and redirect to notation and approach-language reasoning instead, since epsilon-delta is explicitly not assessed.",
+   "qt": "The answer move: Translate any limit notation into 'as x approaches c, f(x) approaches L' first. Never use an epsilon-delta argument; it is not assessed.\nHow points are lost: Attempting an epsilon-delta argument, which this exam does not assess, instead of reasoning with the expected notation and approach language.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "d7cd03bddb9e2ab3ff6c450d282327c1"
+  },
+  {
+   "t": "1.3",
+   "unit": 1,
+   "title": "Estimating Limit Values from Graphs",
+   "core": "- A graph's plotted point at x = c, filled or open, tells you f(c).\n- The limit as x approaches c is read from the curve's behavior near c from both sides.\n- These two pieces of information can disagree with each other.",
+   "wsu": "- Tracing from the left and tracing from the right can approach different y-values.\n- When they disagree, the two-sided limit does not exist even if the graph has a single well-defined point at x = c.",
+   "hp": "Full credit requires checking left-hand and right-hand behavior separately and stating whether they agree before concluding a two-sided limit exists.",
+   "am": "Trace the curve toward x = c from the left, then separately from the right; only if both sides approach the same y-value does the two-sided limit exist.",
+   "cpl": "Using a filled or open point as the limit value without checking nearby graph behavior from both sides.",
+   "pb": "Before answering any graph-based limit question, trace from the left and the right separately and write down both approached values before comparing them.",
+   "qt": "The answer move: Trace the curve toward x = c from the left, then from the right. The two-sided limit exists only if both sides approach the same y-value.\nHow points are lost: Reading a filled or open point as the limit value without checking graph behavior from both sides nearby.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "96995ff8bea8379eefb501fa62aabb28"
+  },
+  {
+   "t": "1.4",
+   "unit": 1,
+   "title": "Estimating Limit Values from Tables",
+   "core": "- A table only ever gives evidence of a trend approaching some value.\n- It cannot prove the limit exactly.\n- No finite table shows every x-value arbitrarily close to the target input.",
+   "wsu": "- The estimate should come from values on both sides of the target input, read as they get closer.\n- Do not pick whichever single row looks closest to a nice round number.",
+   "hp": "1. Cite values approaching from both sides of the input.\n2. State the trend those values suggest.\n3. Do not just quote the single closest entry.",
+   "am": "Read the table entries approaching from both sides of the target input, state the trend, then give the value the trend supports.",
+   "cpl": "Choosing one table entry instead of describing the trend across nearby entries on both sides.",
+   "pb": "Read every table-based limit problem by scanning both directions toward the target input before picking out any single value.",
+   "qt": "The answer move: Read the table entries approaching from both sides of the target input, state the trend, then give the value the trend supports.\nHow points are lost: Choosing a single table entry instead of describing the trend across nearby entries on both sides.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "88df5963e984065e92204568579961b3"
+  },
+  {
+   "t": "1.5",
+   "unit": 1,
+   "title": "Determining Limits Using Algebraic Properties of Limits",
+   "core": "- Limit properties for sums, differences, products, quotients, and compositions only combine limits that individually exist.\n- Applying the quotient property when the denominator's limit is zero is not a shortcut.\n- It is an invalid use of the rule.",
+   "wsu": "- Before applying a limit property, the individual component limits actually have to exist.\n- For the quotient property, the denominator's limit specifically must be nonzero.\n- These are conditions on the property, not optional details.",
+   "hp": "1. Check that component limits exist.\n2. Check that a quotient's denominator limit is nonzero.\n3. Then cite the corresponding property, not just name a property and compute a value.",
+   "am": "Split the expression into components, confirm each component's limit exists (and the denominator's limit is nonzero for a quotient), then apply the matching property.",
+   "cpl": "Applying a limit property, especially the quotient property, when the condition it requires -- such as a nonzero denominator limit -- is not actually met.",
+   "pb": "Before citing any limit property, check off its conditions explicitly: do the component limits exist, and for a quotient, is the denominator's limit nonzero.",
+   "qt": "The answer move: Split the expression into components and confirm each component's limit exists (for a quotient, the denominator's limit must be nonzero). Then apply the matching property.\nHow points are lost: Applying a limit property, especially the quotient property, when its required condition, such as a nonzero denominator limit, is not met.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "ffd431c0f74461d93cf52f3c36eed7ac"
+  },
+  {
+   "t": "1.6",
+   "unit": 1,
+   "title": "Determining Limits Using Algebraic Manipulation",
+   "core": "- A limit expression that gives 0/0 on direct substitution is not undefined.\n- It is a signal the expression needs to be rewritten, by factoring, rationalizing, or simplifying, into an equivalent form.\n- Substitution then reveals the real limiting value.",
+   "wsu": "- Canceling a factor is only valid when that factor is a genuine common factor of both numerator and denominator.\n- Canceling terms that merely look similar, without factoring first, produces a wrong result even when the arithmetic looks tidy.",
+   "hp": "1. Show the rewritten, factored, or rationalized expression as an explicit intermediate step.\n2. Do not just stop at 0/0.\n3. Do not jump straight to a final numeric answer.",
+   "am": "When direct substitution gives 0/0, factor, rationalize, or otherwise rewrite the expression into an equivalent form, then substitute into that rewritten form.",
+   "cpl": "Stopping at 0/0, or canceling terms that are not actually common factors.",
+   "pb": "Whenever direct substitution gives 0/0, treat that as the signal to rewrite the expression, never as a stopping point.",
+   "qt": "The answer move: If direct substitution gives 0/0, factor, rationalize, or otherwise rewrite the expression into an equivalent form, then substitute into the rewritten form.\nHow points are lost: Stopping at 0/0, or canceling terms that are not actually common factors.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "e65d7df63e7483df59b9e54e7895dfcb"
+  },
+  {
+   "t": "1.7",
+   "unit": 1,
+   "title": "Selecting Procedures for Determining Limits",
+   "core": "- The real skill being tested is recognizing which cue applies: direct substitution, one-sided checking, algebraic rewriting, or another strategy.\n- Applying the wrong tool wastes the setup even if later arithmetic is correct.",
+   "wsu": "- A limit problem's form is itself the evidence for which procedure applies.\n- Forms include a nice continuous function, a 0/0 result, a piecewise definition, an absolute value.\n- Reading that form correctly comes before any computation.",
+   "hp": "- Name the correct strategy cue from the problem's form before computing.\n- Do not just eventually arrive at a numeric answer through trial and error.",
+   "am": "Read the expression's form first -- continuous function, 0/0 result, piecewise definition, absolute value, one-sided marker -- and name the matching strategy before computing anything.",
+   "cpl": "Defaulting to a familiar technique without checking whether the problem's form actually calls for it.",
+   "pb": "Before solving any limit problem, name your chosen strategy out loud and justify it from the problem's form, before touching the algebra.",
+   "qt": "The answer move: Read the expression's form first (continuous function, 0/0, piecewise, absolute value, one-sided marker) and name the matching strategy before computing.\nHow points are lost: Defaulting to a familiar technique without checking that the problem's form actually calls for it.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "69a13d2bc0a45d139ec36ece0ebd965e"
+  },
+  {
+   "t": "1.8",
+   "unit": 1,
+   "title": "Determining Limits Using the Squeeze Theorem",
+   "core": "- The squeeze theorem does not just require naming two bounding functions.\n- It requires showing that both bounding functions actually approach the same limiting value at the target input.\n- The conclusion only follows once that match is demonstrated.",
+   "wsu": "- Naming 'squeeze theorem' as the topic is not the same as applying it.\n- The specific bounding inequality has to be shown explicitly.\n- The fact that both outside limits equal each other has to be shown explicitly.",
+   "hp": "1. Write the bounding inequality.\n2. Compute both outside limits and show them equal.\n3. Only then state the concluding statement about the middle function's limit.",
+   "am": "Write the bounding inequality first, compute both outside limits, confirm they match, then conclude the middle function's limit equals that shared value.",
+   "cpl": "Naming the theorem without showing the bounding relationship and the matching outside limits explicitly.",
+   "pb": "Every squeeze-theorem answer should show the inequality and both matching outside limits explicitly, not just cite the theorem's name and a final number.",
+   "qt": "The answer move: Write the bounding inequality, compute both outside limits, confirm they match, then conclude the middle function's limit equals that shared value.\nHow points are lost: Naming the theorem without showing the bounding relationship and the matching outside limits explicitly.",
+   "updated_at": "2026-11-14T00:38:11.777151+00:00",
+   "md5": "99e087a9364ab9547bf3df9eb36e7065"
+  }
+ ],
+ "w": [
+  {
+   "t": "1.1",
+   "q": "A balloon's volume is measured before and after 2-second intervals surrounding t = 5. Explain what it would mean to find the instantaneous rate of volume change at exactly t = 5.",
+   "weak": "It means computing the volume change divided by zero seconds at t = 5.",
+   "strong": "It means finding the value that the average rates of volume change, computed over intervals containing t = 5, approach as those intervals shrink toward zero width -- not a direct quotient at a single instant."
+  },
+  {
+   "t": "1.2",
+   "q": "A student is asked to prove that the limit as x approaches 3 of (2x+1) equals 7 using an epsilon-delta argument. Is this an appropriate way to earn credit on this exam?",
+   "weak": "Yes, an epsilon-delta proof is the most rigorous way to show this.",
+   "strong": "- No -- the epsilon-delta definition of a limit is not assessed on this exam.\n- The expected approach is notation and approach language.\n- State that 2x+1 approaches 7 as x approaches 3, not a formal epsilon-delta proof."
+  },
+  {
+   "t": "1.3",
+   "q": "A graph approaches y = 2 from the left of x = 5 and approaches y = 6 from the right of x = 5, with an open circle plotted at (5, 2). Does the limit as x approaches 5 of f(x) exist?",
+   "weak": "Yes, the limit is 2, matching the open circle.",
+   "strong": "- No, the limit does not exist.\n- The left-hand limit (2) and right-hand limit (6) disagree.\n- The open circle at (5, 2) is irrelevant to the limit and would only describe f(5) if the function were defined there."
+  },
+  {
+   "t": "1.4",
+   "q": "A table gives f(1.9) = 5.98, f(1.99) = 5.998, f(2.01) = 6.002, and f(2.1) = 6.02. Estimate the limit as x approaches 2 of f(x).",
+   "weak": "The limit is 6.002, since that is the table entry closest to x = 2.",
+   "strong": "The limit appears to be 6, since values from both below and above x = 2 approach 6 as x gets closer to 2 from either side."
+  },
+  {
+   "t": "1.5",
+   "q": "Given the limit as x approaches 2 of f(x) equals 5, and the limit as x approaches 2 of g(x) equals 0, a student computes the limit of f(x)/g(x) as 5/0 using the quotient property. Evaluate this.",
+   "weak": "This is correct; the quotient property gives 5/0.",
+   "strong": "- This is not a valid use of the quotient property, since that property requires the denominator's limit to be nonzero.\n- With g's limit equal to 0, more information about g's behavior near x = 2 is needed before any conclusion can be drawn."
+  },
+  {
+   "t": "1.6",
+   "q": "Evaluate the limit as x approaches 3 of (x^2 - 9)/(x - 3).",
+   "weak": "Substituting x = 3 gives 0/0, so the limit does not exist.",
+   "strong": "1. Factoring gives (x-3)(x+3)/(x-3).\n2. This simplifies to x+3 for x not equal to 3.\n3. Substituting x = 3 into the simplified form gives a limit of 6."
+  },
+  {
+   "t": "1.7",
+   "q": "A student is asked to evaluate the limit as x approaches 0 of |x|/x. What procedure applies?",
+   "weak": "Direct substitution: plug in x = 0 to get 0/0, and simplify from there.",
+   "strong": "- The expression involves an absolute value and direct substitution is blocked at x = 0, so one-sided analysis applies.\n- The left-hand limit is -1 and the right-hand limit is 1.\n- They disagree, so the two-sided limit does not exist."
+  },
+  {
+   "t": "1.8",
+   "q": "Given -x^2 <= f(x) <= x^2 for all x, and knowing the limit as x approaches 0 of both x^2 and -x^2 equal 0, find the limit as x approaches 0 of f(x).",
+   "weak": "By the squeeze theorem, the limit is 0.",
+   "strong": "1. -x^2 <= f(x) <= x^2 for all x.\n2. The limit of -x^2 and the limit of x^2 as x approaches 0 both equal 0 and match.\n3. The squeeze theorem gives that the limit of f(x) as x approaches 0 also equals 0."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}
