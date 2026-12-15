@@ -43,6 +43,15 @@ Every number recomputed: 2.1 ratios 2; 2.2 ratios 2; 2.3 1ˣ = 1; 2.4 2³ = 8, 2
 | 2.7 | clean (run; unchanged after) | clean (run; unchanged after) |
 | 2.8 | pass, verification note only (recheck1) | clean (recheck1) |
 
+## SOURCE DEFECTS (published fields; not inherited)
+- 2.2 core_idea: "a documented, real reasoning error" and 2.2 worked strong answer line 1: "a documented real scoring pattern": exam-outcome claims; dropped.
+- 2.3 wsu: "b≤0 would make the function undefined or oscillate wildly for non-integer x": vague; correct: bˣ is undefined for some real x when b ≤ 0.
+- 2.4 wsu: exponent rules apply "never to sums in the exponent": wrong, b^(m+n) = bᵐbⁿ is exactly such a rule; correct: no law distributes over a sum of terms (bᵐ + bⁿ, (u + v)ⁿ).
+- 2.4 am and pb: a test value "confirm[s]" equivalence: one matching input does not prove it; it can only disprove.
+- 2.5 core_idea: the bare rate as b "shrinks or grows in the wrong direction entirely": true only for rates below 100% growth; correct: it gives the wrong factor (for 5% growth, decay to 5% per unit).
+- 2.6 worked strong answer: misses that 4, 7, 12, 19 has constant second differences (2, 2), a quadratic pattern; ratios shown to two places (1.71, 1.58) instead of three (1.714, 1.583); "neither should be selected without an actual constant pattern" is too strict next to the 2.6 Reference entries (residuals and context choose approximate models).
+- 2.6 core_idea frames model choice as needing an exactly constant pattern; the 2.6 Reference entries (residual plots, context) are the CED's validation tools.
+
 ## What the checkers cannot show
 Sources (published fields, worked examples, Reference entries, CED excerpt) are treated as truth; derived or standard facts (NEW items) are judged on precalculus alone. The CED excerpt for Unit 2 is short and has no per-topic Essential Knowledge text.
 
