@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "4.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation incorrectly says that both x and y change with t on every parametric curve.",
+          "evidence": "Under standard precalculus, a vertical line can be parametrized by x = 2, y = t, so x need not change. Replace the universal claim with: “Having both coordinates change with t does not establish that the graph is a line.” The added circle and line formulas otherwise check as standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "“Only one variable squared” needs a condition to identify a parabola.",
+          "evidence": "Judged as standard precalculus, the unsquared variable must appear with a nonzero linear coefficient, and the squared term must have a nonzero coefficient. For example, x² = 1 has only one variable squared but represents two parallel lines, not a parabola. State the nondegenerate standard form, such as (y − k)² = 4p(x − h), p ≠ 0, or its vertical counterpart."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 presents center and radius or half-axes as the features to state for any conic, although the preceding table includes parabolas.",
+          "evidence": "A parabola has no center or radius/half-axes. Make the instruction conditional on conic type—for example, center and radius for a circle, center and half-axes for an ellipse, or vertex and opening direction for a parabola. The worked ellipse's center, half-axes, intercepts, and linked parametrization are correct standard precalculus."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
