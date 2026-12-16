@@ -1,0 +1,254 @@
+{
+ "before": {
+  "ap_physics_2|11.4": {
+   "mini_example_question": "Two identical 4.0 ohm resistors are connected: bulb A alone across a 12 V battery, and bulb B in series with an identical resistor across the same 12 V battery. Which bulb is brighter?",
+   "weak_answer": "Both resistors are 4.0 ohms, so they must dissipate the same power and be equally bright.",
+   "point_attaining_answer": "Bulb A alone carries I = deltaV/R = 12 V/4.0 ohms = 3.0 A, so P = I^2R = (3.0 A)^2(4.0 ohms) = 36 W. Bulb B is in series with an identical resistor, so the pair's total resistance is 8.0 ohms, giving I = 12 V/8.0 ohms = 1.5 A and a potential difference across bulb B alone of (1.5 A)(4.0 ohms) = 6.0 V, so P = IdeltaV = (1.5 A)(6.0 V) = 9.0 W. Bulb A is brighter -- the same resistance does not mean the same power once the circuit configuration changes the current and voltage each resistor actually sees."
+  },
+  "ap_physics_2|11.6": {
+   "mini_example_question": "A single loop contains a 12 V battery and two resistors in series, 2.0 ohms and 4.0 ohms. Use Kirchhoff's loop rule to find the current.",
+   "weak_answer": "Going around the loop: 12 - I(2.0) - I(4.0) = 0, but treating the resistor drops as potential increases gives 12 + 6.0I = 0, so I comes out negative.",
+   "point_attaining_answer": "Walking the loop in the direction of assumed current: the battery is a potential rise (+12 V), and each resistor is a potential drop in the direction of current flow (-IR each). Summing to zero: 12 - I(2.0) - I(4.0) = 0, so 12 = 6.0I, giving I = 2.0 A. Keeping the sign of each element consistent with the walking direction -- rises positive, drops negative -- is what makes the loop sum actually equal zero."
+  },
+  "ap_physics_2|9.4": {
+   "mini_example_question": "An ideal gas is compressed at a constant pressure of 1.5x10^5 Pa from a volume of 0.040 m^3 to 0.025 m^3, while releasing 900 J of thermal energy to its surroundings. Find the work done on the gas and the resulting change in its internal energy.",
+   "weak_answer": "Since the gas is compressed, work on the surroundings is negative, so W = -Pdelta V = -(1.5x10^5 Pa)(0.015 m^3) = -2250 J done on the gas, and since 900 J leaves as heat, deltaU = Q + W = -900 J + (-2250 J) = -3150 J.",
+   "point_attaining_answer": "deltaV = V_f - V_i = 0.025 m^3 - 0.040 m^3 = -0.015 m^3 (volume decreases, since the gas is compressed). Work done on the gas is W = -Pdelta V = -(1.5x10^5 Pa)(-0.015 m^3) = +2250 J, positive because compression does positive work on the gas. Since 900 J of thermal energy leaves the gas, Q = -900 J. So deltaU = Q + W = -900 J + 2250 J = +1350 J: the gas's internal energy increases even though it released heat, because the work done on it during compression more than makes up for that loss."
+  },
+  "ap_physics_2|9.5": {
+   "mini_example_question": "A 0.50 kg piece of metal at 90 degrees C (specific heat 450 J/(kg*degrees C)) is dropped into 0.30 kg of water at 20 degrees C (specific heat 4186 J/(kg*degrees C)) in an insulated container. Find the equilibrium temperature.",
+   "weak_answer": "The equilibrium temperature is just the average of the two starting temperatures, so (90 + 20)/2 = 55 degrees C.",
+   "point_attaining_answer": "Set heat lost by the metal equal to heat gained by the water: m_metal*c_metal*(90 - T) = m_water*c_water*(T - 20). Substituting, (0.50)(450)(90 - T) = (0.30)(4186)(T - 20), so 225(90 - T) = 1255.8(T - 20). Expanding: 20250 - 225T = 1255.8T - 25116, so 45366 = 1480.8T, giving T = 30.6 degrees C -- far below the naive 55 degrees C average, because the water's much larger mass and specific heat mean it absorbs the metal's heat with a far smaller temperature swing."
+  },
+  "ap_physics_2|9.6": {
+   "mini_example_question": "A cup of hot coffee (system: the coffee alone) sits on a table in a large room that is not sealed off from it. Over time the coffee cools to room temperature. Explain what happens to the entropy of the coffee alone, and what happens to the entropy of the coffee-plus-room system as a whole, and why these two claims are not in conflict.",
+   "weak_answer": "Since the second law says entropy never decreases, both the coffee's entropy and the room's entropy must increase separately as the coffee cools.",
+   "point_attaining_answer": "The coffee alone is not an isolated system -- thermal energy leaves it and enters the room, so the coffee's own entropy actually decreases as it cools and its energy becomes concentrated within a smaller temperature range. But the coffee-plus-room system together is approximately isolated, and its total entropy increases, because the energy leaving the coffee spreads out among the far larger number of possible atomic configurations available in the much bigger room -- the room's entropy gain outweighs the coffee's entropy loss. This is consistent with the second law, which only guarantees non-decreasing entropy for a genuinely isolated system, not for every sub-part of it."
+  },
+  "ap_physics_c_em|10.1": {
+   "mini_example_question": "A solid conductor is shaped like a sphere of radius 0.1 m with a sharp, needle-like conical spike attached to one side. The conductor carries a net excess charge of +8 nC and sits alone in electrostatic equilibrium, far from any other object. Compare the surface charge density at the spike's sharp tip to the surface charge density on the smooth, gently curved region of the sphere, and describe the field just inside the conductor's surface versus just outside it near the tip.",
+   "weak_answer": "Since it is a single connected conductor with one total charge of +8 nC, the charge should spread out evenly over the whole surface, so the charge density and the field just outside should be about the same everywhere, including at the tip.",
+   "point_attaining_answer": "Excess charge on a conductor in equilibrium is not uniform across an irregular surface -- it concentrates where curvature is sharpest, so the needle-like tip carries a much higher surface charge density than the smoothly curved spherical region. The field just inside the conductor is zero everywhere, including near the tip, because the conductor is in electrostatic equilibrium throughout its volume; the field just outside the surface is perpendicular to the surface everywhere but is noticeably stronger near the tip than near the smooth shoulder, tracking the higher local charge density -- the same effect a lightning rod and a Faraday cage both rely on."
+  },
+  "ap_physics_c_em|10.3": {
+   "mini_example_question": "A coaxial cylindrical capacitor has an inner conductor of radius R1 = 0.005 m, an outer conductor of radius R2 = 0.02 m, and length L = 0.3 m, with the gap completely filled by a dielectric of constant kappa = 2.5. Find the capacitance.",
+   "weak_answer": "Treat the two cylindrical conductors like a pair of unrolled parallel plates: use the outer cylinder's curved surface area for A and the gap R2-R1 for d, giving C = kappa*epsilon0*(2*pi*R2*L - 2*pi*R1*L)/(R2-R1) = (2.5)(8.85x10^-12)(2*pi*0.02*0.3 - 2*pi*0.005*0.3)/(0.015) = 4.17x10^-11 F, about 41.7 pF.",
+   "point_attaining_answer": "A coaxial cylinder is not a pair of flat plates, so C = kappa*epsilon0*A/d does not apply. Re-derive from the actual geometry: for a line charge lambda = Q/L enclosed by the inner conductor, the potential difference is deltaV = (lambda/(2*pi*epsilon0*kappa))*ln(R2/R1), so C = Q/deltaV = (2*pi*epsilon0*kappa*L)/ln(R2/R1) = (2*pi)(8.85x10^-12)(2.5)(0.3)/ln(0.02/0.005) = 4.17x10^-11/1.386 = 3.01x10^-11 F, about 30.1 pF -- noticeably less than the weak answer's 41.7 pF, because the parallel-plate formula overestimates capacitance for this converging-field geometry."
+  },
+  "ap_physics_c_em|12.2": {
+   "mini_example_question": "A positively charged sphere moves upward through a uniform magnetic field to the right. Which magnetic-force law should be used?",
+   "weak_answer": "Use the wire formula integral I dl cross B because the moving charge is like current.",
+   "point_attaining_answer": "Use the point-charge law F_B = q(v x B). The object is a moving charged particle or sphere, not a current-carrying wire segment. The force direction comes from upward cross rightward, and the magnitude can be written qvB when velocity is perpendicular to B."
+  },
+  "ap_physics_c_em|8.1": {
+   "mini_example_question": "A charge q0 = +5 nC sits at the origin. A second charge qA = +2 nC sits 0.03 m to the right of q0 along the x-axis. A third charge qB = -2 nC sits 0.04 m directly above q0 along the y-axis. Find the magnitude of the net electric force on q0.",
+   "weak_answer": "The force from qA has magnitude k(5nC)(2nC)/(0.03)^2 = 9.99x10^-5 N and the force from qB has magnitude k(5nC)(2nC)/(0.04)^2 = 5.62x10^-5 N, so the net force is just their sum: 9.99x10^-5 + 5.62x10^-5 = 1.56x10^-4 N.",
+   "point_attaining_answer": "qA repels q0 (both positive) in the -x direction with magnitude 9.99x10^-5 N; qB attracts q0 (opposite signs) in the +y direction with magnitude 5.62x10^-5 N. These are perpendicular components, not magnitudes to add directly: net force = sqrt((9.99x10^-5)^2 + (5.62x10^-5)^2) = 1.15x10^-4 N -- smaller than the weak answer's incorrect straight sum because the two forces partially work against combining in a single direction."
+  },
+  "ap_physics_c_mechanics|1.3": {
+   "mini_example_question": "A particle's acceleration is a_x(t) = 4t^2 (m/s^2) for 0 <= t <= 3 s. Find the change in velocity over that interval.",
+   "weak_answer": "Since acceleration changes, use its value at the midpoint time t = 1.5 s: a(1.5) = 4(1.5)^2 = 9 m/s^2. Then delta-v = at = 9(3) = 27 m/s.",
+   "point_attaining_answer": "Because a_x(t) is not constant, integrate directly: delta-v_x = integral from 0 to 3 of 4t^2 dt = [4t^3/3] from 0 to 3 = 4(27)/3 = 36 m/s. The midpoint-value shortcut (27 m/s) is wrong here because a_x(t) = 4t^2 is not linear in t, so its average over the interval isn't its value at the midpoint."
+  },
+  "ap_physics_c_mechanics|2.10": {
+   "mini_example_question": "A car moves around a flat circular track. What force provides the centripetal acceleration if the tires do not slip?",
+   "weak_answer": "There is a centripetal force in addition to friction, pointing toward the center.",
+   "point_attaining_answer": "Static friction is the real horizontal force that points toward the center and supplies the radial net force. The equation is sum F_radial = f_s = mv^2/r, with f_s limited by mu_s F_N. Centripetal force is not an extra interaction."
+  },
+  "ap_physics_c_mechanics|7.4": {
+   "mini_example_question": "A spring-block oscillator has the same spring and same amplitude, but the mass is doubled. Does the total spring-oscillator energy double?",
+   "weak_answer": "Yes. A larger mass means larger energy because the period changes.",
+   "point_attaining_answer": "No. For a spring-block oscillator with the same spring and amplitude, E_total = 1/2 k A^2, so the total energy is unchanged. Doubling mass changes the period and maximum speed relationship, but not the total energy set by k and A."
+  },
+  "ap_physics_2|Ohmic materials and the I–ΔV graph": {
+   "body": "Ohmic materials have constant resistance for all currents, and the resistance of an ohmic element is found from the slope of its graph of current versus potential difference.",
+   "items": []
+  },
+  "ap_physics_2|Total potential energy is a sum over pairs": {
+   "body": "The total electric potential energy of a system is the sum of the potential energies of each pair of charged objects (four or fewer point charges required).",
+   "items": []
+  },
+  "ap_physics_c_mechanics|Apparent weight": {
+   "body": "The magnitude of a system's apparent weight is the magnitude of the normal force exerted on it, which differs from the gravitational force when the system accelerates.",
+   "items": []
+  },
+  "ap_physics_c_mechanics|Solving motion under a resistive force": {
+   "body": "Steps for finding velocity, position, and acceleration of an object under a resistive force such as F_r = -kv.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Apply Newton's second law to the object with the resistive force, which gives a differential equation for velocity."
+    },
+    {
+     "label": "2",
+     "meaning": "Use separation of variables to solve for the velocity."
+    },
+    {
+     "label": "3",
+     "meaning": "Integrate over the proper limits of integration."
+    },
+    {
+     "label": "4",
+     "meaning": "With velocity known as a function of time, use initial conditions and calculus to get position or acceleration."
+    },
+    {
+     "label": "5",
+     "meaning": "Check the result: for F_r = -kv, position, velocity, and acceleration are exponential in time, with asymptotes set by the initial conditions and the forces exerted."
+    },
+    {
+     "label": "6",
+     "meaning": "For terminal velocity, the maximum speed under a constant force and an opposing resistive force, set the net force equal to zero."
+    }
+   ]
+  },
+  "ap_physics_c_mechanics|Terminal velocity": {
+   "body": "Terminal velocity is the maximum speed achieved by an object under a constant force and an opposing resistive force, reached when the net force on the object is zero.",
+   "items": []
+  }
+ },
+ "after_text": {
+  "ap_physics_2|11.4": {
+   "mini_example_question": "Two identical 4.0 ohm bulbs, A and B, are in separate circuits: bulb A alone across a 12 V battery, and bulb B in series with a 4.0 ohm resistor across the same 12 V battery. Which bulb is brighter?",
+   "weak_answer": "Both bulbs are 4.0 ohms, so they must dissipate the same power and be equally bright.",
+   "point_attaining_answer": "Bulb A alone carries I = deltaV/R = 12 V/4.0 ohms = 3.0 A, so P = I^2R = (3.0 A)^2(4.0 ohms) = 36 W. Bulb B is in series with an identical resistor, so the pair's total resistance is 8.0 ohms, giving I = 12 V/8.0 ohms = 1.5 A and a potential difference across bulb B alone of (1.5 A)(4.0 ohms) = 6.0 V, so P = IdeltaV = (1.5 A)(6.0 V) = 9.0 W. Bulb A is brighter -- the same resistance does not mean the same power once the circuit configuration changes the current and voltage each resistor actually sees."
+  },
+  "ap_physics_2|11.6": {
+   "mini_example_question": "A single loop contains a 12 V battery and two resistors in series, 2.0 ohms and 4.0 ohms. Use Kirchhoff's loop rule to find the current.",
+   "weak_answer": "Going around the loop and treating the resistor drops as potential increases: 12 + I(2.0) + I(4.0) = 0, so 12 + 6.0I = 0 and I comes out negative (-2.0 A).",
+   "point_attaining_answer": "Walking the loop in the direction of assumed current: the battery is a potential rise (+12 V), and each resistor is a potential drop in the direction of current flow (-IR each). Summing to zero: 12 - I(2.0) - I(4.0) = 0, so 12 = 6.0I, giving I = 2.0 A. Keeping the sign of each element consistent with the walking direction -- rises positive, drops negative -- is what makes the loop sum actually equal zero."
+  },
+  "ap_physics_2|9.4": {
+   "mini_example_question": "An ideal gas is compressed against a constant external pressure of 1.5x10^5 Pa from a volume of 0.040 m^3 to 0.025 m^3, while releasing 900 J of thermal energy to its surroundings. Find the work done on the gas and the resulting change in its internal energy.",
+   "weak_answer": "Since the gas is compressed, work on the surroundings is negative, so W = -Pdelta V = -(1.5x10^5 Pa)(0.015 m^3) = -2250 J done on the gas, and since 900 J leaves as heat, deltaU = Q + W = -900 J + (-2250 J) = -3150 J.",
+   "point_attaining_answer": "deltaV = V_f - V_i = 0.025 m^3 - 0.040 m^3 = -0.015 m^3 (volume decreases, since the gas is compressed). Work done on the gas is W = -Pdelta V = -(1.5x10^5 Pa)(-0.015 m^3) = +2250 J, positive because compression does positive work on the gas. Since 900 J of thermal energy leaves the gas, Q = -900 J. So deltaU = Q + W = -900 J + 2250 J = +1350 J: the gas's internal energy increases even though it released heat, because the work done on it during compression more than makes up for that loss."
+  },
+  "ap_physics_2|9.5": {
+   "mini_example_question": "A 0.50 kg piece of metal at 90 degrees C (specific heat 450 J/(kg*degrees C)) is dropped into 0.30 kg of water at 20 degrees C (specific heat 4186 J/(kg*degrees C)) in an insulated container. Find the equilibrium temperature.",
+   "weak_answer": "The equilibrium temperature is just the average of the two starting temperatures, so (90 + 20)/2 = 55 degrees C.",
+   "point_attaining_answer": "Set heat lost by the metal equal to heat gained by the water: m_metal*c_metal*(90 - T) = m_water*c_water*(T - 20). Substituting, (0.50)(450)(90 - T) = (0.30)(4186)(T - 20), so 225(90 - T) = 1255.8(T - 20). Expanding: 20250 - 225T = 1255.8T - 25116, so 45366 = 1480.8T, giving T = 30.6 degrees C -- far below the naive 55 degrees C average, because the water's much larger heat capacity (m*c = 1255.8 J/degrees C, against the metal's 225 J/degrees C) means it absorbs the metal's heat with a far smaller temperature swing."
+  },
+  "ap_physics_2|9.6": {
+   "mini_example_question": "A cup of hot coffee (system: the coffee alone) sits on a table in a large room that is not sealed off from it. Over time the coffee cools to room temperature. Explain what happens to the entropy of the coffee alone, and what happens to the entropy of the coffee-plus-room system as a whole, and why these two claims are not in conflict.",
+   "weak_answer": "Since the second law says entropy never decreases, both the coffee's entropy and the room's entropy must increase separately as the coffee cools.",
+   "point_attaining_answer": "The coffee alone is not an isolated system -- thermal energy leaves it and enters the room, so the coffee's own entropy actually decreases as it cools. But the coffee-plus-room system together is approximately isolated, and its total entropy increases, because the energy leaving the hotter coffee enters the cooler room, and the same energy raises the cooler room's entropy more than it lowers the coffee's -- the room's entropy gain outweighs the coffee's entropy loss. This is consistent with the second law, which only guarantees non-decreasing entropy for a genuinely isolated system, not for every sub-part of it."
+  },
+  "ap_physics_c_em|10.1": {
+   "mini_example_question": "A solid conductor is shaped like a sphere of radius 0.1 m with a sharp, needle-like conical spike attached to one side. The conductor carries a net excess charge of +8 nC and sits alone in electrostatic equilibrium, far from any other object. Compare the surface charge density at the spike's sharp tip to the surface charge density on the smooth, gently curved region of the sphere, and describe the field just inside the conductor's surface versus just outside it near the tip.",
+   "weak_answer": "Since it is a single connected conductor with one total charge of +8 nC, the charge should spread out evenly over the whole surface, so the charge density and the field just outside should be about the same everywhere, including at the tip.",
+   "point_attaining_answer": "Excess charge on a conductor in equilibrium is not uniform across an irregular surface -- it concentrates where curvature is sharpest, so the needle-like tip carries a much higher surface charge density than the smoothly curved spherical region. The field just inside the conductor is zero everywhere, including near the tip, because the conductor is in electrostatic equilibrium throughout its volume; the field just outside the surface is perpendicular to the surface everywhere but is noticeably stronger near the tip than near the smooth shoulder, tracking the higher local charge density."
+  },
+  "ap_physics_c_em|10.3": {
+   "mini_example_question": "A coaxial cylindrical capacitor has an inner conductor of radius R1 = 0.005 m, an outer conductor of radius R2 = 0.02 m, and length L = 0.3 m, with the gap completely filled by a dielectric of constant kappa = 2.5. Find the capacitance.",
+   "weak_answer": "Treat the two cylindrical conductors like a pair of unrolled parallel plates: use the difference of the two cylinders' curved surface areas for A and the gap R2-R1 for d, giving C = kappa*epsilon0*(2*pi*R2*L - 2*pi*R1*L)/(R2-R1) = (2.5)(8.85x10^-12)(2*pi*0.02*0.3 - 2*pi*0.005*0.3)/(0.015) = 4.17x10^-11 F, about 41.7 pF.",
+   "point_attaining_answer": "A coaxial cylinder is not a pair of flat plates, so C = kappa*epsilon0*A/d does not apply. Re-derive from the actual geometry: for a line charge lambda = Q/L enclosed by the inner conductor, the potential difference is deltaV = (lambda/(2*pi*epsilon0*kappa))*ln(R2/R1), so C = Q/deltaV = (2*pi*epsilon0*kappa*L)/ln(R2/R1) = (2*pi)(8.85x10^-12)(2.5)(0.3)/ln(0.02/0.005) = 4.17x10^-11/1.386 = 3.01x10^-11 F, about 30.1 pF -- noticeably less than the weak answer's 41.7 pF, because the field between the cylinders is not uniform, so the parallel-plate formula does not apply to this geometry."
+  },
+  "ap_physics_c_em|12.2": {
+   "mini_example_question": "A positively charged sphere moves upward through a uniform magnetic field to the right. Which magnetic-force law should be used?",
+   "weak_answer": "Use the wire formula integral I dl cross B because the moving charge is like current.",
+   "point_attaining_answer": "Use the point-charge law F_B = q(v x B). The object is a moving charged particle or sphere, not a current-carrying wire segment. The force direction comes from upward cross rightward: with right = +x and up = +y, (+y) x (+x) = -z, so the force on the positive sphere points into the page. The magnitude can be written qvB when velocity is perpendicular to B."
+  },
+  "ap_physics_c_em|8.1": {
+   "mini_example_question": "A charge q0 = +5 nC sits at the origin. A second charge qA = +2 nC sits 0.03 m to the right of q0 along the x-axis. A third charge qB = -2 nC sits 0.04 m directly above q0 along the y-axis. Find the magnitude of the net electric force on q0.",
+   "weak_answer": "The force from qA has magnitude k(5nC)(2nC)/(0.03)^2 = 9.99x10^-5 N and the force from qB has magnitude k(5nC)(2nC)/(0.04)^2 = 5.62x10^-5 N, so the net force is just their sum: 9.99x10^-5 + 5.62x10^-5 = 1.56x10^-4 N.",
+   "point_attaining_answer": "qA repels q0 (both positive) in the -x direction with magnitude 9.99x10^-5 N; qB attracts q0 (opposite signs) in the +y direction with magnitude 5.62x10^-5 N. These are perpendicular components, not magnitudes to add directly: net force = sqrt((9.99x10^-5)^2 + (5.62x10^-5)^2) = 1.15x10^-4 N -- smaller than the weak answer's incorrect straight sum, because perpendicular components combine by the Pythagorean theorem, not by simple addition."
+  },
+  "ap_physics_c_mechanics|1.3": {
+   "mini_example_question": "A particle's acceleration is a_x(t) = 4t^2 (m/s^2) for 0 <= t <= 3 s. Find the change in velocity over that interval.",
+   "weak_answer": "Since acceleration changes, use its value at the midpoint time t = 1.5 s: a(1.5) = 4(1.5)^2 = 9 m/s^2. Then delta-v = at = 9(3) = 27 m/s.",
+   "point_attaining_answer": "Because a_x(t) is not constant, integrate directly: delta-v_x = integral from 0 to 3 of 4t^2 dt = [4t^3/3] from 0 to 3 = 4(27)/3 = 36 m/s. The midpoint-value shortcut (27 m/s) is wrong here: the average acceleration over the interval is (36 m/s)/(3 s) = 12 m/s^2, but the value at the midpoint is only 9 m/s^2."
+  },
+  "ap_physics_c_mechanics|2.10": {
+   "mini_example_question": "A car moves at constant speed around a flat circular track. What force provides the centripetal acceleration if the tires do not slip?",
+   "weak_answer": "There is a centripetal force in addition to friction, pointing toward the center.",
+   "point_attaining_answer": "Static friction is the real horizontal force that points toward the center and supplies the radial net force. The equation is sum F_radial = f_s = mv^2/r, with f_s limited by mu_s F_N. Centripetal force is not an extra interaction."
+  },
+  "ap_physics_c_mechanics|7.4": {
+   "mini_example_question": "A spring-block oscillator has the same spring and same amplitude, but the mass is doubled. Does the total spring-oscillator energy double?",
+   "weak_answer": "Yes. A larger mass means larger energy because the period changes.",
+   "point_attaining_answer": "No. For a spring-block oscillator with the same spring and amplitude, E_total = 1/2 k A^2, so the total energy is unchanged. Doubling the mass multiplies the period by sqrt(2) and divides the maximum speed by sqrt(2), but it does not change the total energy set by k and A."
+  },
+  "ap_physics_2|Ohmic materials and the I–ΔV graph": {
+   "body": "Ohmic materials have constant resistance for all currents, and the slope of an ohmic element's graph of current versus potential difference is 1/R, so its resistance is the reciprocal of that slope.",
+   "items": []
+  },
+  "ap_physics_2|Total potential energy is a sum over pairs": {
+   "body": "The total electric potential energy of a system is the sum of the potential energies of each pair of charged objects (calculations are expected only for configurations of four or fewer point charges).",
+   "items": []
+  },
+  "ap_physics_c_mechanics|Apparent weight": {
+   "body": "The magnitude of a system's apparent weight is the magnitude of the normal force exerted on it, which, for a system on a level floor, differs from the gravitational force when the system accelerates vertically.",
+   "items": []
+  },
+  "ap_physics_c_mechanics|Solving motion under a resistive force": {
+   "body": "Steps for finding velocity, position, and acceleration of an object under a resistive force such as F_r = -kv.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Apply Newton's second law to the object with the resistive force, which gives a differential equation for velocity."
+    },
+    {
+     "label": "2",
+     "meaning": "Use separation of variables to solve for the velocity."
+    },
+    {
+     "label": "3",
+     "meaning": "Integrate over the proper limits of integration."
+    },
+    {
+     "label": "4",
+     "meaning": "With velocity known as a function of time, use initial conditions and calculus to get position or acceleration."
+    },
+    {
+     "label": "5",
+     "meaning": "Check the result: for F_r = -kv, velocity and acceleration are exponential in time, with asymptotes set by the initial conditions and the forces exerted; position also has a term linear in time, so it has no asymptote."
+    },
+    {
+     "label": "6",
+     "meaning": "For terminal velocity, the limiting speed under a constant force and an opposing resistive force (the maximum speed for an object that starts slower), set the net force equal to zero."
+    }
+   ]
+  },
+  "ap_physics_c_mechanics|Terminal velocity": {
+   "body": "Terminal velocity is the limiting speed of an object under a constant force and an opposing resistive force, reached when the net force on the object is zero; for an object that starts slower, it is the maximum speed.",
+   "items": []
+  }
+ },
+ "before_md5": {
+  "ap_physics_2|11.4": "ba68381daedf66a5a0ee1526d1d0ae18",
+  "ap_physics_2|11.6": "f533f48ae024a7016f763b1549a42876",
+  "ap_physics_2|9.4": "8abf5de18424a53afefa0602e2198f7e",
+  "ap_physics_2|9.5": "0573e58a7645348c3555e51fb0b77429",
+  "ap_physics_2|9.6": "1d58eaca698f8c21ebec0fca255f5621",
+  "ap_physics_c_em|10.1": "1a6c1010d40d396272ca7352ce8778dd",
+  "ap_physics_c_em|10.3": "753b85718971f0e855990e300364cd81",
+  "ap_physics_c_em|12.2": "3a9770921165a0f838035ac7548bde41",
+  "ap_physics_c_em|8.1": "2e6af42bf3a734d89b1b687572e140ba",
+  "ap_physics_c_mechanics|1.3": "696f124f3f0dee037a27c83d330950ec",
+  "ap_physics_c_mechanics|2.10": "5d480486d1640dd8efafc09a53302f5e",
+  "ap_physics_c_mechanics|7.4": "71e54bbf1354eec18b70f1c07b5c0856",
+  "ap_physics_2|Ohmic materials and the I–ΔV graph": "d88cc8ed5770d5b59949cfcc41cb2c5d",
+  "ap_physics_2|Total potential energy is a sum over pairs": "4b1be3a1d881eb79402c3eb94ebf9795",
+  "ap_physics_c_mechanics|Apparent weight": "15b065af60ce51b3dad45a4602203716",
+  "ap_physics_c_mechanics|Solving motion under a resistive force": "142915285ddc480245e8f7b25bc79795",
+  "ap_physics_c_mechanics|Terminal velocity": "60821d0898b87b1fa6b67e33cf4dee99"
+ },
+ "after_md5": {
+  "ap_physics_2|11.4": "4a5e86c6add78f47cd797175c989d815",
+  "ap_physics_2|11.6": "2de4e3658f892d11c8d69e0ab926d53a",
+  "ap_physics_2|9.4": "41251298e626aed82eb3376c181a579e",
+  "ap_physics_2|9.5": "703b8ee745604b46e505f0bafe5aa578",
+  "ap_physics_2|9.6": "8ab6fa41dde46e1ccc38389e39586a48",
+  "ap_physics_c_em|10.1": "ebe25b29be0629afab3074c27850b4cd",
+  "ap_physics_c_em|10.3": "da47462489850d0d32079d0795d2c9ab",
+  "ap_physics_c_em|12.2": "3382b3dd9ab93f5e2a3c507e861b8883",
+  "ap_physics_c_em|8.1": "42399fc3b63c339e4d25e4d0d3c963d5",
+  "ap_physics_c_mechanics|1.3": "a81ece6ff8396f0de4ae74f411d1621d",
+  "ap_physics_c_mechanics|2.10": "b7d7190350991f157ab3ed5db348a553",
+  "ap_physics_c_mechanics|7.4": "469b451700a8d404c8aafceb888aad66",
+  "ap_physics_2|Ohmic materials and the I–ΔV graph": "47c212ed4bdeb7f121ab0dec1522fa42",
+  "ap_physics_2|Total potential energy is a sum over pairs": "4d6dd7f360745f0cdc53bac9f5a064af",
+  "ap_physics_c_mechanics|Apparent weight": "e19fa9a4e4241eaebb4041bd5c28f4c4",
+  "ap_physics_c_mechanics|Solving motion under a resistive force": "ac7d664c4dd5a24aa93cf6f072e97c6f",
+  "ap_physics_c_mechanics|Terminal velocity": "3f2d2155eea0a5158208441643e965b3"
+ }
+}

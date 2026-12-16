@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0307 (2026-12-16): Physics source-defect fixes (12 worked examples, 5 Reference entries) applied to Development and Production
 - APPROVAL-0306 (2026-12-16): Cheat Sheet v3, AP Physics C: E&M (17 topics) applied to Development and Production
 - APPROVAL-0305 (2026-12-16): Cheat Sheet v3, AP Physics C: Mechanics (41 topics) applied to Development and Production
 - APPROVAL-0304 (2026-12-16): Cheat Sheet v3, AP Physics 2 (46 topics) applied to Development and Production
@@ -255,6 +256,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0307 — Physics source-defect fixes applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve fixing the physics source defects in dev and production".
+
+**Scope:** 17 published rows: 12 worked examples (Physics 2 9.4, 9.5, 9.6, 11.4, 11.6; Mechanics 1.3, 2.10, 7.4; E&M 8.1, 10.1, 10.3, 12.2) and 5 Reference entries. Defects in the six explainer fields were already replaced by v3.
+
+**Evidence:** guarded on before-hashes; read-back of all 17 rows equal to the expected hashes on both projects; v3 aggregates unchanged. Record: `APPROVAL-0307_PHYSICS_SOURCE_DEFECT_FIXES_DEV_AND_PRODUCTION_2026_12_16.md`.
 
 ## APPROVAL-0306 — Cheat Sheet v3: AP Physics C: E&M applied to Development and Production
 

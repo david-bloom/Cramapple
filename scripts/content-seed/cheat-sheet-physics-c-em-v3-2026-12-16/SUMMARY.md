@@ -73,3 +73,6 @@ About $4.67 for the subject: agents $4.58 (u8 1.79, u9 0.82, u10 0.94, u12 1.03)
 - No signed-in render and no human read.
 - No Development or Production apply; that needs a per-subject approval.
 - The Production source defects above are reported only.
+
+## Fixes applied (2026-12-16, APPROVAL-0307)
+The defects above that sat in the six explainer fields were replaced by the v3 apply. The worked-example and Reference defects still live were fixed in Development and Production; see `scripts/content-seed/physics-source-defect-fixes-2026-12-16/README.md` for the per-row list and what was left unchanged.
