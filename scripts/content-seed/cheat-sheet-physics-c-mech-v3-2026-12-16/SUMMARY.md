@@ -76,3 +76,6 @@ About $8.80 for the subject: agents $8.77 (u1 1.13, u2 2.21, u3 0.76, u4 0.91, u
 - No signed-in render and no human read. Render check: underscore subscripts, especially the comma subscript `F_f,s` in Unit 2.
 - No Development or Production apply; that needs a per-subject approval.
 - The Production source defects above are reported only.
+
+## Fixes applied (2026-12-16, APPROVAL-0307)
+The defects above that sat in the six explainer fields were replaced by the v3 apply. The worked-example and Reference defects still live were fixed in Development and Production; see `scripts/content-seed/physics-source-defect-fixes-2026-12-16/README.md` for the per-row list and what was left unchanged.

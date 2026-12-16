@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Physics source-defect fixes: 12 worked examples and 5 Reference entries corrected in Development, then Production (`APPROVAL-0307`)
 - 2026-12-16: Cheat Sheet v3: AP Physics 2 (46), Physics C: Mechanics (41) and Physics C: E&M (17) applied to Development, then Production (`APPROVAL-0304`-`0306`), guarded on snapshot md5s, read back equal on both. All ten published subjects now carry v3. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-16: Cheat Sheet v3: all 46 AP Physics 2, 41 AP Physics C: Mechanics and 17 AP Physics C: E&M topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summaries: `scripts/content-seed/cheat-sheet-physics-{2,c-mech,c-em}-v3-2026-12-16/SUMMARY.md`.
 - 2026-12-16: Cheat Sheet v3: AP Physics 1 (43), Calculus BC (111), Precalculus (58) and Biology (60) applied to Development, then Production (`APPROVAL-0299`-`0302`), guarded on snapshot md5s, read back equal on both; AB 1.12 row fixed (`APPROVAL-0303`). Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
@@ -395,6 +396,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Physics source-defect fixes (`APPROVAL-0307`)
+
+The Production source defects reported in the Physics 2, Physics C: Mechanics and Physics C: E&M `SUMMARY.md` files that were still live after the v3 apply were corrected: 12 worked examples and 5 Reference entries, 17 rows. Guarded on before-hashes; Development, then Production; read-back exact on both; v3 text unchanged. Three formula-only E&M Reference entries were left as they are (conditions carried in v3). Evidence: `scripts/content-seed/physics-source-defect-fixes-2026-12-16/`.
 
 ## 2026-12-16 — Cheat Sheet v3: Physics 2, Physics C: Mechanics and Physics C: E&M applied (`APPROVAL-0304`-`0306`)
 
