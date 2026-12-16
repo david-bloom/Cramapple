@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The equation, numerical substitution, and evaluation are collapsed into one equality chain rather than shown as separate visible steps, as required by the supplied scoring conventions.",
+          "evidence": "The draft writes “Φ_E = EA cos θ = (500 N/C)(0.2 m²)cos 60° = 50 N·m²/C” on one line. Separate these into equation, substitution, and evaluation lines. The physics and numerical result are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quantitative boundary is an accurate paraphrase, but the instructions require boundary statements to be quoted exactly.",
+          "evidence": "Replace the shortened “Only expected quantitatively” statement with: “AP Physics C: Electricity & Magnetism only expects students to quantitatively apply Gauss's law to point charges and charge distributions that have spherical, cylindrical, or planar symmetry.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numerical substitution and evaluation are combined in one equality chain rather than presented as separate visible steps.",
+          "evidence": "The draft writes “E = (4.0 × 10⁻⁹)(0.01)/((8.85 × 10⁻¹²)(0.03)) ≈ 150.7 N/C.” Put the substitution and evaluated answer on separate lines. The expression and its rounding are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; steps; answer_move; practice_bridge",
+          "issue": "Correct the source's blanket prohibition against using the Gaussian radius in enclosed-charge calculations. It applies to a Gaussian surface outside the charged shell, not to every charge distribution or observation location. The draft appropriately avoids this source error.",
+          "evidence": "The source repeatedly says enclosed charge must use fixed object dimensions, “never” the Gaussian radius. For a Gaussian sphere inside a uniformly volume-charged sphere, standard physics gives q_enc = ρ(4πr³/3). The draft correctly acknowledges this distinction with “inside a uniform ρ, the part within r.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

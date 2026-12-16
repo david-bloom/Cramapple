@@ -28,12 +28,12 @@
  },
  "5.4": {
   "title": "Rotational Inertia",
-  "core_idea": "- I = Σmᵢrᵢ² for point masses, ∫r² dm for a body; r from the axis.\n- I′ = I_cm + Md², d between parallel axes; I is least through the cm.\n- Farther mass, larger I: a hoop exceeds a solid disk of equal M, R.\n- Calculus only expected for thin rods, any density (axis ⊥ rod), and thin cylindrical shells, disks or bodies of coaxial rings or shells (central axis).",
+  "core_idea": "- I = Σmᵢrᵢ² or ∫r² dm, r from the axis.\n- I′ = I_cm + Md², d between parallel axes; of those, the cm axis has least I.\n- Farther mass, larger I: a hoop exceeds a solid disk of equal M, R.\n- Calculus derivations of I only expected for thin rods, any density (axis ⊥ rod), and thin cylindrical shells, disks or bodies of coaxial rings or shells (central axis).",
   "what_students_need_to_understand": "Write dm in the integration variable, then set limits from where the mass sits:\n\n| Body and axis | dm | Limits |\n| Uniform rod, axis at one end | (M/L) dx | 0 to L |\n| Uniform rod, axis at center | (M/L) dx | −L/2 to L/2 |\n| Nonuniform rod | λ(x) dx | the rod's ends |\n| Disk or annular ring, central axis | σ·2πr dr | inner to outer radius |",
   "how_this_becomes_points": "1. Fix the axis; choose Σmr² for discrete masses or ∫r² dm for a continuous body.\n2. Write dm in the integration variable (λ dx, σ dA) and r for that element.\n3. Set limits that cover the body as measured from the axis, then evaluate.",
   "common_point_loss": "Weak: “I = ML² because all of the mass is a distance L from the axis.” It skips step 2: it puts every mass element at r = L instead of at its own distance x.",
   "answer_move": "Full credit: (1) Axis through one end, x measured from it; the rod is continuous, so I = ∫r² dm. (2) Uniform rod: dm = (M/L) dx and r = x. (3) I = ∫₀ᴸ x²(M/L) dx = (M/L)(L³/3) = ML²/3, a third of the weak answer's ML².",
-  "practice_bridge": "5.6 needs I about the torque axis; when only I_cm is known, I′ = I_cm + Md² shifts it to that axis."
+  "practice_bridge": "5.6 needs I about the torque axis; from I_cm about a parallel axis, I′ = I_cm + Md² shifts it there."
  },
  "5.5": {
   "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
@@ -46,11 +46,11 @@
  },
  "5.6": {
   "title": "Newton's Second Law in Rotational Form",
-  "core_idea": "- α_sys = τ_net/I_sys, with τ_net and I_sys about the same axis.\n- Linear and rotational analyses may need to be done separately: ΣF = ma for the center of mass, Στ = Iα for the rotation.\n- A linear a links to α by a = rα only through a constraint: rolling without slipping, or a string that does not slip.",
+  "core_idea": "- α_sys = τ_net/I_sys, with τ_net and I_sys about the same axis.\n- Linear and rotational analyses may need to be done separately: ΣF = ma for the center of mass, Στ = Iα for the rotation.\n- A rolling body's a_cm, or the a of a string unwinding from it, equals rα only without slipping.",
   "what_students_need_to_understand": "Block of mass m hanging from a string wound on a pulley (radius R, inertia I), down positive:\n\n| Object | Equation |\n| Block | mg − T = ma |\n| Pulley, about its axle | TR = Iα |\n| String does not slip | a = Rα |\n\nSolve the three together; a is less than g.",
   "how_this_becomes_points": "1. Draw the forces and choose the rotation axis.\n2. Sum torques about that axis with signs, and use I about the same axis: α = τ_net/I.\n3. Add ΣF = ma for any translating object, and a = rα where no slipping justifies it; solve together.",
   "common_point_loss": "Weak: “α = T/m because tension is the force causing the motion.” It breaks step 2: it divides a force by mass instead of the net torque by I about the axle.",
   "answer_move": "Full credit: (1) Axis at the axle; the axle's force (and gravity, for a disk centered on the axle) acts through it, so only the tension has a torque. (2) With the string tangent at R, τ_net = RT, so α = τ_net/I = RT/I. Mass alone is not the rotational resistance; I about the axle is.",
-  "practice_bridge": "6.5 solves ΣF = ma and Στ = Iα together for rolling up an incline: static friction points up the slope and need not equal μₛF_N."
+  "practice_bridge": "6.5 solves ΣF = ma and Στ = Iα together for rolling up an incline under gravity alone: static friction points up the slope and need not equal μₛF_N."
  }
 }
