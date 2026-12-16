@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Cheat Sheet v3: AP Physics 2 (46), Physics C: Mechanics (41) and Physics C: E&M (17) applied to Development, then Production (`APPROVAL-0304`-`0306`), guarded on snapshot md5s, read back equal on both. All ten published subjects now carry v3. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-16: Cheat Sheet v3: all 46 AP Physics 2, 41 AP Physics C: Mechanics and 17 AP Physics C: E&M topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summaries: `scripts/content-seed/cheat-sheet-physics-{2,c-mech,c-em}-v3-2026-12-16/SUMMARY.md`.
 - 2026-12-16: Cheat Sheet v3: AP Physics 1 (43), Calculus BC (111), Precalculus (58) and Biology (60) applied to Development, then Production (`APPROVAL-0299`-`0302`), guarded on snapshot md5s, read back equal on both; AB 1.12 row fixed (`APPROVAL-0303`). Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-16: Cheat Sheet v3: all 91 AP Chemistry and 81 AP Calculus AB topics applied to Development, then Production (`APPROVAL-0297`, `APPROVAL-0298`), guarded on snapshot md5s, read back equal on both. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
@@ -394,6 +395,14 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Cheat Sheet v3: Physics 2, Physics C: Mechanics and Physics C: E&M applied (`APPROVAL-0304`-`0306`)
+
+- Owner: "I approve applying Physics 2 and Physics C to dev then production".
+- Both projects matched the snapshots before each write; 18 guarded blocks (one per draft folder) ran on Development, then Production; none raised.
+- Read-back on both: aggregates equal to the drafts for all three subjects, `quick_take` null on 104/104, 603 published explainers; the other seven subjects untouched.
+- All ten published subjects now carry v3 in Development and Production.
+- Open: signed-in render and human read (subscripts such as `F_f,s`); the owner decisions in the three SUMMARY files went out as drafted; Production source defects reported in the SUMMARY files are not edited; Lovable publish status of ap-prep-blueprint PR #67 unknown.
 
 ## 2026-12-16 — Cheat Sheet v3: AP Physics 2, Physics C: Mechanics and Physics C: E&M drafted (drafts only; no approval needed)
 

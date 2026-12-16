@@ -36,3 +36,17 @@ Same method as above: each project matched the snapshot before its write (Produc
 AB 1.12: the BC SUMMARY flagged the AB 1.12 table row "Piecewise boundary" as needing a fix before any AB apply; it went out with APPROVAL-0298. One guarded row (`ap_calculus_ab/fix_1_12.sql`, before `31010f5f62c4e5ec886938a0c90c9937`, after `c5c96ca6838276bb873e3378bd4c5171`) fixed it on both projects; AB's aggregate is now `03581d9fe8c98154bd26c897d0022ca6`. BC 1.12 already carried the fixed row.
 
 Not done: signed-in render and a human read for any of these subjects. Physics 1 uses underscore subscripts (`F_N` and similar); check they read well when rendered.
+
+# Third round: Physics 2, Physics C: Mechanics and Physics C: E&M (APPROVAL-0304 to 0306), 2026-12-16
+
+Owner, in chat: "I approve applying Physics 2 and Physics C to dev then production"
+
+| Subject | Rows | Blocks | Snapshot aggregate | Read-back aggregate (Dev and Prod) |
+| --- | --- | --- | --- | --- |
+| `ap_physics_2` | 46 | 7 | `cfe6d9b1a6478216c41df42b453ed402` | `db02c84f838115a3cebd1ce4cad91889` |
+| `ap_physics_c_mechanics` | 41 | 7 | `e520e73d0fe6e321b6b2b6a2331336a1` | `a361f4b364ff4768faa096690cec1e6b` |
+| `ap_physics_c_em` | 17 | 4 | `6e715cd9e0b61c19f2c3b31307a668ad` | `aee19057e582f7cd6bb4375a1337d9ca` |
+
+Same method: snapshot match before each write (Production rechecked just before), guarded blocks per draft folder, none raised, independent aggregate read-back. `quick_take` was already null on all 104 rows. All ten published subjects now carry v3; 603 published explainers.
+
+Not done: signed-in render and human read; underscore subscripts such as `F_f,s` (Mechanics Unit 2) need a look.

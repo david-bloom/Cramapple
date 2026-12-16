@@ -29,9 +29,9 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | `ap_calculus_bc` | 111 | 1-10 | 2026-12-15 (AB Learn text reused for 81 shared topics) | 2026-12-16 (APPROVAL-0300) |
 | `ap_precalculus` | 58 | 1-4 | 2026-12-15 | 2026-12-16 (APPROVAL-0301) |
 | `ap_biology` | 60 | 1-8 | 2026-12-15 | 2026-12-16 (APPROVAL-0302) |
-| `ap_physics_2` | 46 | 9-15 | 2026-12-16 | Not applied; needs owner approval |
-| `ap_physics_c_mechanics` | 41 | 1-7 | 2026-12-16 | Not applied; needs owner approval |
-| `ap_physics_c_em` | 17 | 8, 9, 10, 12 (11 and 13 unpublished) | 2026-12-16 | Not applied; needs owner approval |
+| `ap_physics_2` | 46 | 9-15 | 2026-12-16 | 2026-12-16 (APPROVAL-0304) |
+| `ap_physics_c_mechanics` | 41 | 1-7 | 2026-12-16 | 2026-12-16 (APPROVAL-0305) |
+| `ap_physics_c_em` | 17 | 8, 9, 10, 12 (11 and 13 unpublished) | 2026-12-16 | 2026-12-16 (APPROVAL-0306) |
 
 Every published subject has v3 drafts; each draft folder's `SUMMARY.md` holds the owner decisions and the Production source defects (reported, not edited). Apply evidence: `../cheat-sheet-v3-apply-2026-12-16/` (Statistics: `../cheat-sheet-statistics-v3-2026-12-15/`).
 
