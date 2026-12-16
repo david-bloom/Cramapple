@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“A point of the body always has a_T = rα” is too absolute. For a translating and rotating body, this describes the tangential component of acceleration relative to the translating rotation axis, not necessarily the point’s total tangential acceleration in the ground frame.",
+          "evidence": "Standard rigid-body kinematics gives a_point = a_cm + α × r + ω × (ω × r). Thus rα is the tangential rotational contribution relative to the center of mass; the center-of-mass acceleration can also contribute along that direction. Replace with: “For rotation about a fixed axis, a_T = rα; relative to a translating center of mass, rα is the tangential rotational contribution.” This qualification follows from standard physics rather than an additional source claim."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
