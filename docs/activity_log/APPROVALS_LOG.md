@@ -4,6 +4,8 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0298 (2026-12-16): Cheat Sheet v3, AP Calculus AB (81 topics) applied to Development and Production
+- APPROVAL-0297 (2026-12-16): Cheat Sheet v3, AP Chemistry (91 topics) applied to Development and Production
 - APPROVAL-0296 (2026-12-15): Cheat Sheet v3, AP Statistics (55 topics) applied to Production
 - APPROVAL-0295 (2026-12-15): Cheat Sheet v3 pilot, AP Statistics (55 topics) applied to Development only; Production not covered
 - APPROVAL-0294 (2026-12-15): store "Helpful?" ratings server-side in Production (`feedback_ratings` table + `feedback-rating` function)
@@ -245,6 +247,26 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0298 — Cheat Sheet v3: AP Calculus AB applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying AP chemistry and calc AB to dev then production". Scope: AP Calculus AB (this record) and AP Chemistry (APPROVAL-0297).
+
+**What changed:** 81 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot 81/81 before the write; read-back aggregate equal to the drafts on both; 0 other rows touched. Record: `APPROVAL-0298_CHEAT_SHEET_V3_CALCULUS_AB_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_calculus_ab/current.json`.
+
+## APPROVAL-0297 — Cheat Sheet v3: AP Chemistry applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying AP chemistry and calc AB to dev then production". Scope: AP Chemistry (this record) and AP Calculus AB (APPROVAL-0298).
+
+**What changed:** 91 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot 91/91 before the write; read-back aggregate equal to the drafts on both; 0 other rows touched. Record: `APPROVAL-0297_CHEAT_SHEET_V3_CHEMISTRY_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_chemistry/current.json`.
 
 ## APPROVAL-0296 — Cheat Sheet v3: AP Statistics applied to Production
 

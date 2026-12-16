@@ -1,0 +1,7 @@
+{
+ "hash": "md5(string_agg(topic_code || ':' || md5(concat_ws('|', core_idea, what_students_need_to_understand, how_this_becomes_points, answer_move, common_point_loss, practice_bridge, quick_take)), ',' order by topic_code collate \"C\")) over published rows",
+ "snapshot_aggregate": {"ap_chemistry": "4068bc510837a69dda2136df1182dddc", "ap_calculus_ab": "589aebacf146508429bb0c2b577509e7"},
+ "expected_aggregate": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"},
+ "development": {"before": "row-by-row 172/172 and aggregate = snapshot", "after": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"}, "quick_take_nonnull": 0, "published_total": 603, "other_subjects_updated": 0},
+ "production": {"before": "row-by-row 172/172 and aggregate = snapshot (rechecked right before the write)", "after": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"}, "quick_take_nonnull": 0, "published_total": 603, "other_subjects_updated": 0}
+}

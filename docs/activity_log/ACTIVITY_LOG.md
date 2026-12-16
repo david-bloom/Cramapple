@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Cheat Sheet v3: all 91 AP Chemistry and 81 AP Calculus AB topics applied to Development, then Production (`APPROVAL-0297`, `APPROVAL-0298`), guarded on snapshot md5s, read back equal on both. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-15: Cheat Sheet v3: all 55 AP Statistics topics applied to Production (`APPROVAL-0296`), guarded on snapshot md5s, read back 55/55. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/prod_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3 pilot: all 55 AP Statistics topics applied to Development only (`APPROVAL-0295`), guarded on snapshot md5s, read back 55/55; Production unchanged. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
@@ -391,6 +392,13 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Cheat Sheet v3: AP Chemistry and AP Calculus AB applied (`APPROVAL-0297`, `APPROVAL-0298`)
+
+- Owner: "I approve applying AP chemistry and calc AB to dev then production".
+- Both projects matched the snapshots on all 172 rows; 19 guarded blocks (one per draft folder) ran on Development, then Production; none raised.
+- Read-back on both: aggregates equal to the drafts, `quick_take` null on 172/172, 603 published explainers, 0 rows of other subjects touched.
+- Open: signed-in render and human read not yet done; Lovable publish status of ap-prep-blueprint PR #67 unknown.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Statistics applied to Production (`APPROVAL-0296`)
 
