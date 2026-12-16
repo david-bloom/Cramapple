@@ -1,0 +1,38 @@
+{
+ "4.1": {
+  "title": "Linear Momentum",
+  "core_idea": "- p = mv: a vector in the direction of v, in kg·m/s.\n- System momentum is the vector sum of its objects' momenta.\n- Collision model: forces between the objects are much larger than the net external force during the interaction, so only the states just before and just after need analysis.\n- Explosion model: internal forces push objects in the system apart.",
+  "what_students_need_to_understand": "How to add momenta for a system:\n\n| Motion | System total |\n| Along one line | choose a positive direction; add signed values mv |\n| In two dimensions | add Σp_x and Σp_y separately; magnitude √((Σp_x)² + (Σp_y)²) and direction come last |",
+  "how_this_becomes_points": "1. Choose axes: a positive x and y direction.\n2. Write each object's momentum as signed components, p_x = mv_x and p_y = mv_y.\n3. Sum each component, then combine into a magnitude and direction if asked.",
+  "common_point_loss": "Weak: “mv + mv = 2mv,” for equal pucks moving east and north at speed v. It skips step 2: the momenta are perpendicular, so adding magnitudes loses the direction and overstates the total.",
+  "answer_move": "Full credit: (1) East = +x, north = +y. (2) Puck 1: p_x = mv, p_y = 0; puck 2: p_x = 0, p_y = mv. (3) Total = mv î + mv ĵ, magnitude √((mv)² + (mv)²) = √2·mv, at 45° between east and north.",
+  "practice_bridge": "4.3 sets these component totals before an interaction equal to the totals after it, one equation per component."
+ },
+ "4.2": {
+  "title": "Change in Momentum and Impulse",
+  "core_idea": "- J = ∫ from t₁ to t₂ of F_net dt = Δp: a vector in the direction of the net force; 1 N·s = 1 kg·m/s.\n- F_net = dp/dt; only for constant mass does it reduce to m dv/dt = ma.\n- Variable-mass systems are in scope: keep F_net = dp/dt (for example (dm/dt)v when v is constant).",
+  "what_students_need_to_understand": "Read impulse and force from graphs:\n\n| Graph | Feature | Gives |\n| F_net vs t | signed area, ∫F_net dt | impulse J = Δp |\n| p vs t | slope, dp/dt | F_net |\n\nForce × time equals the area only for a constant force or a given average force; a force that varies with t needs the integral.",
+  "how_this_becomes_points": "1. Write J = ∫ from t₁ to t₂ of F_net(t) dt, with the interaction's actual limits.\n2. Evaluate the definite integral (the signed area under F-vs-t).\n3. State J with its direction, and set it equal to Δp if a velocity change is asked.",
+  "common_point_loss": "Weak: “J = F(T) × T = CT²” for F(t) = Ct from 0 to T. It skips step 1: final force times total time treats the triangle under the F-vs-t graph as a rectangle and doubles the impulse.",
+  "answer_move": "Full credit: (1) F varies with t, so J = ∫₀ᵀ Ct dt. (2) J = [½Ct²] from 0 to T = ½CT², the triangle's area. (3) J = ½CT² in the +x direction, equal to the cart's Δp.",
+  "practice_bridge": "6.3 is the rotational counterpart: angular impulse ∫τ dt = ΔL."
+ },
+ "4.3": {
+  "title": "Conservation of Linear Momentum",
+  "core_idea": "- Zero net external force on the chosen system: total momentum is constant, and so is v_cm = Σmᵢvᵢ/Σmᵢ.\n- Nonzero net external force: momentum transfers between the system and its environment.\n- Scope: quantitative analysis of collisions and interactions in one or two dimensions; three-dimensional collisions may be analyzed qualitatively.",
+  "what_students_need_to_understand": "Why a system total survives a collision:\n\n| System | Force from the other puck | Its momentum |\n| One puck alone | external | changes |\n| Both pucks | internal: equal and opposite impulses (Newton's third law) | constant if the external impulse is negligible |",
+  "how_this_becomes_points": "1. Name the system and say why the external impulse is zero or negligible during the interaction.\n2. Write one equation per component: Σp_x before = Σp_x after, Σp_y before = Σp_y after.\n3. Solve the component equations together for the unknowns.",
+  "common_point_loss": "Weak: “Initial momentum magnitude equals final momentum magnitude,” for a 2-D puck collision. It breaks step 2: one scalar equation replaces the separate x and y equations and loses a component constraint.",
+  "answer_move": "Full credit: (1) System: both pucks; the external impulse during the brief collision is negligible. (2) East = +x, puck 1 deflected above the line, puck 2 below: x: mv₀ = mv₁ cos θ₁ + mv₂ cos θ₂; y: 0 = mv₁ sin θ₁ − mv₂ sin θ₂.",
+  "practice_bridge": "4.4 keeps these equations for every collision type and decides whether a kinetic-energy equation may be added."
+ },
+ "4.4": {
+  "title": "Elastic and Inelastic Collisions",
+  "core_idea": "- Collision type is about kinetic energy: with negligible external impulse, momentum is conserved in every type.\n- Kinetic energy lost in a collision is transformed by nonconservative forces into other forms: internal or thermal energy, sound, deformation.",
+  "what_students_need_to_understand": "| Type | System K | Equations to solve with |\n| Elastic | after = before (each object's K can change) | momentum + K_before = K_after |\n| Inelastic | decreases | momentum only |\n| Perfectly inelastic (objects stick) | decreases | momentum + one shared final velocity |",
+  "how_this_becomes_points": "1. Check the external impulse is negligible, then write momentum conservation for the system.\n2. Identify the collision type from the prompt: stated elastic, or the objects stick.\n3. Add only that type's condition: K_before = K_after if elastic; one shared v_f if they stick.",
+  "common_point_loss": "Weak: “Both p and K equations hold, because without friction no energy leaves,” for carts that stick. It breaks step 2: no friction makes the external impulse negligible, but sticking makes the collision perfectly inelastic, so K is not conserved.",
+  "answer_move": "Full credit: (1) Two-cart system on a frictionless track: external impulse negligible, so m₁v₁ + m₂v₂ = (m₁ + m₂)v_f. (2) The carts stick: perfectly inelastic, so some K becomes internal energy, sound or thermal energy; K_before = K_after is not valid. (3) Shared velocity only: v_f = (m₁v₁ + m₂v₂)/(m₁ + m₂).",
+  "practice_bridge": "6.4 applies the same split to rotating collisions: angular momentum is conserved when the net external torque is zero, but kinetic energy only if the collision is elastic."
+ }
+}
