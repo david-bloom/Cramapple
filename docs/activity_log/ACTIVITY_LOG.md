@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Source-defect remediation: 63 worked examples and 18 Reference entries in seven subjects corrected in Development, then Production (`APPROVAL-0308`)
 - 2026-12-16: Physics source-defect fixes: 12 worked examples and 5 Reference entries corrected in Development, then Production (`APPROVAL-0307`)
 - 2026-12-16: Cheat Sheet v3: AP Physics 2 (46), Physics C: Mechanics (41) and Physics C: E&M (17) applied to Development, then Production (`APPROVAL-0304`-`0306`), guarded on snapshot md5s, read back equal on both. All ten published subjects now carry v3. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-16: Cheat Sheet v3: all 46 AP Physics 2, 41 AP Physics C: Mechanics and 17 AP Physics C: E&M topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summaries: `scripts/content-seed/cheat-sheet-physics-{2,c-mech,c-em}-v3-2026-12-16/SUMMARY.md`.
@@ -396,6 +397,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Source-defect remediation, seven subjects (`APPROVAL-0308`)
+
+The source defects in the published worked examples and Reference entries of Statistics, Physics 1, Calculus AB, Calculus BC, Precalculus, Biology and Chemistry were corrected: 81 rows, 94 edits. Guarded on before-hashes; Development, then Production; read-back exact on both; v3 text unchanged. Placeholder worked examples (Biology Units 5-8, AB Units 6-8) and a few items needing new content were left as they are. Evidence: `scripts/content-seed/source-defect-remediation-2026-12-16/`.
 
 ## 2026-12-16 — Physics source-defect fixes (`APPROVAL-0307`)
 

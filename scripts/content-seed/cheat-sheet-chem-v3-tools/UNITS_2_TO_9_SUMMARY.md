@@ -52,3 +52,7 @@ So the format is shorter only where the current text was long (Units 1 to 3). In
 
 ## Not done
 No render at desktop or 375px (tables, unicode, the merged Score card), no human read of any topic, no write to Development or Production. Needed before any apply: the two app changes (one merged Score card with Weak and Full-credit labels; no recap when `quick_take` is null), the Reference clean-up, per-subject approval records, a Development rehearsal, and `current.json` snapshots for rollback. Physics, Biology, Statistics, Calculus and Precalculus are untouched.
+
+
+## Fixes applied (2026-12-16, APPROVAL-0308)
+The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.

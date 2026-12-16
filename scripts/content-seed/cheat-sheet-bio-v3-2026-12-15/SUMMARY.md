@@ -184,3 +184,7 @@ Kimi is about 80% of it. The placeholder units needed new Score cards and more r
 - No Development rehearsal, no apply, no rollback snapshot. Each needs the per-subject APPROVAL record.
 - No render check in the app.
 - No human read.
+
+
+## Fixes applied (2026-12-16, APPROVAL-0308)
+The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.

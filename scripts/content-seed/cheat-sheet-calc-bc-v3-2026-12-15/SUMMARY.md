@@ -183,3 +183,7 @@ Before any apply:
 - a Development rehearsal guarded on the snapshot md5s;
 - rollback snapshots;
 - an independent read-back.
+
+
+## Fixes applied (2026-12-16, APPROVAL-0308)
+The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.
