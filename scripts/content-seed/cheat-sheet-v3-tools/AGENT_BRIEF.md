@@ -128,3 +128,252 @@ About $0.10 per topic across the runs. Do not run more rounds than the process n
 - **No exam statistics or frequency claims.** Several published `what_students_need_to_understand` fields claim exam frequency: 2.7 "a common AP context", 3.2 "a recurring experimental context", 3.5 "A heavily tested energetics topic", 7.2 "one of the most important AP Biology reasoning patterns", 7.5 "a high-yield quantitative topic", 7.12 "This is lower frequency". Do not carry any of them; report each as a SOURCE DEFECT (unsupported exam-frequency claim). Never add a mean, percentage, ranking, year or released-question reference.
 - **Known source patterns.** Units 1 to 4 have real, topic-specific worked examples and fields. **Units 5 to 8 (32 topics) are placeholders**: every worked example is the template "A free-response prompt asks you to explain an observed biological pattern using <title>. What should your answer make explicit?" with the weak answer "I would name the biology term and give a general statement.", and every `practice_bridge` is the boilerplate "Practice this topic by doing one focused item and checking whether your response includes the content, the evidence, and the point-earning connection for AP Biology Unit n, Topic n.m." For those topics, build the Score cards from the CED excerpt (section 10's Learning Objectives and Essential Knowledge) and the published core, steps and point-loss lines: write a concrete, CED-grounded Weak line and Full-credit answer for a specific situation (a cross, a pedigree, a Hardy-Weinberg calculation, a cladogram, a logistic-growth curve, a food-web disruption), labelling any numbers as illustrative and recomputing them, and write a real Link. Report the template worked example and the boilerplate `practice_bridge` once per topic as a SOURCE DEFECT (placeholder), not as an error in the science. The short Units 5 to 8 Know fields often have one-clause bullets; make Know carry the EK content the topic actually tests, within the caps.
 - **Specific published-field checks.** 2.1 core says the Golgi "fold[s], modif[ies], and package[s]" proteins: the CED says the Golgi "correctly folds and chemically modifies", so that is supported. 3.2 wsu describes competitive and noncompetitive inhibitors from the Reference entries: supported. The fact pack's section 4 topic map names 8.4 "Effect of Density of Populations" (the Production title), while section 10 writes "Effect of Density on Populations": keep the Production title and mention the mismatch in your report.
+
+## Subject notes: AP Physics 2 (`ap_physics_2`)
+- **Course and scope.** The Fall 2024 CED (used for 2026-27, with a Fall 2026 clarifications document): seven units, 46 topics. Production numbers them Units 9 to 15, continuing AP Physics 1's 1 to 8, with topic counts 6, 7, 8, 4, 4, 9 and 8. These match the fact pack's corrected topic map: Unit 14 has 9 topics, 14.1 to 14.9. Algebra-based: no derivatives, no integrals and no calculus notation anywhere. Rates are ratios of changes (I = Δq/Δt, |ℰ| = |ΔΦ_B/Δt|, Q/Δt), and work is the area under a P-V graph. **Fluids is not in this course** (it moved to AP Physics 1 Unit 8): never present buoyancy, fluid pressure or Bernoulli as Physics 2 content, and never point a Link at it. Optics is two units: Unit 13 is rays, mirrors and lenses; Unit 14 is waves, interference and diffraction. Keep Production titles. Two differ from the fact pack's section 3 topic map: 9.1 is "Kinetic Theory: Temperature and Pressure" (map: "Kinetic Theory of Temperature and Pressure"), and 10.2 is "Conservation of Electric Charge and the Process of Charging" (map: "... and Charge Distribution"; section 5 uses the Production title). Mention both in your report.
+- **Boundary statements are verbatim in the CED excerpt for each unit; quote their scope exactly, never broaden.**
+  - **9.1:** "AP Physics 2 only expects students to perform qualitative and quantitative analysis of collisions in one and two dimensions." Students "are not expected to know the functional form of the Maxwell-Boltzmann distribution" but should relate its features to temperature.
+  - **9.5:** specific heat is modelled as independent of temperature.
+  - **9.6:** "Only qualitative treatment of the second law".
+  - **10.1, 10.3, 10.4, 10.5:** force, field, potential energy and potential calculations involve four or fewer charges or particles. More are allowed "in situations of high symmetry" (10.1, 10.3, 10.5; the 10.4 statement has no such clause). Fields inside insulators are qualitative only (10.3).
+  - **10.6:** parallel-plate capacitors only; edge effects ignored unless stated.
+  - **11.2:** schematics use conventional current unless specified.
+  - **11.5:** effects of nonideal meters are qualitative only; batteries, wires and meters are ideal unless stated. "Circuits with batteries of different potential differences connected in parallel will not be assessed."
+  - **11.8:** RC charging and discharging is qualitative, plus the math of the initial and final states. Students are "not expected to mathematically model these behaviors with respect to time".
+  - **12.2:** F_B = qvB sin θ is quantitative only at 0°, 90° and 180°; other angles are qualitative. This limit is not repeated under 12.3, so do not extend it to F = IℓB sin θ.
+  - **13.2:** plane, convex spherical and concave spherical mirrors only.
+  - **14.4:** know the order of the spectrum, not exact wavelength ranges.
+  - **14.5:** the Doppler effect is qualitative only; the CED gives no equation, so never write one.
+  - **14.9:** quantitative thin-film analysis is at normal incidence only.
+  - **15.2:** energy levels only, with no orbitals, orbital shapes or probability functions.
+  - **15.3:** energy-level diagrams of single-electron atoms only.
+  - **15.5:** work functions are given; their values and causes are not memorized.
+  - **15.8:** no memorized isotope decay paths or half-lives. "Neutron emission and electron capture are not included." Neutrino types, neutrino/antineutrino distinctions and the weak force are out of scope.
+  - **15.6 is an inclusion, not an exclusion:** "full quantitative and qualitative treatments of conservation of momentum in two dimensions" (unlike Physics 1's semiquantitative 2-D). It is never a "Not tested" line.
+  - **No boundary statement:** 9.2, 9.3, 9.4, 10.2, 10.7, 11.1, 11.3, 11.4, 11.6, 11.7, 12.1, 12.3, 12.4, 13.1, 13.3, 13.4, 14.1, 14.2, 14.3, 14.6, 14.7, 14.8, 15.1, 15.4 and 15.7. Do not invent "Not tested" lines there.
+  - A "Not tested:" line in Know is allowed only where the CED excerpt states the exclusion, and only where a student would plausibly reach for the excluded thing.
+- **What readers score.**
+  - **Point by point, with follow-through.** A justification that agrees with an earlier wrong diagram or derivation still earns its point.
+  - **Derivations** start from a fundamental principle or a reference-sheet equation, which is its own point. A correct, isolated final expression earns the intermediate derivation points. Vector notation is not required.
+  - **Task verbs.** "Justify" needs conceptual reasoning beyond the algebra; a derivation alone does not earn it. "Indicate" is a bare selection, with no explanation. "Estimate" needs no shown steps.
+  - **Functional dependence** ("C = Q/ΔV, so graph Q against ΔV") is credited even if the coefficients are not simplified.
+  - **Scientific notation** must survive a slope calculation (×10⁻¹⁰ carried through).
+  - **Force diagrams:** each force is a separate arrow starting on, and pointing away from, the dot. Label forces, not pressures: P_gas·A, not P_gas. "F_piston" (an object pushing itself) is wrong, so name forces by what exerts them.
+  - **Graph claims** name the representation they rely on ("the PV graph in part (a) shows ...").
+  - **Defaults "unless otherwise stated":** inertial frame; no friction; ideal strings, springs, batteries, wires and meters; ohmic resistors and bulbs; monatomic ideal gases; V = 0 at infinity from an isolated point charge; conventional current; air-filled capacitors (κ = 1); small-angle approximation valid for slits.
+- **Notation.**
+  - **g = 9.8 m/s² (9.8 N/kg), not 10.** This differs from Physics 1. The Physics 2 reference sheet gives only 9.8, so never carry over Physics 1's "use 10" convention.
+  - **Unicode where it reads cleanly:** ΔU = Q + W, W = −PΔV, U = (3/2)nRT, PV = nRT = Nk_BT, Q = mcΔT, ×10⁻²³, °C, K, Ω, Ω·m, m³, ρℓ/A, I²R, (ΔV)²/R, ℰ, ℰ − Ir, τ = R_eq·C_eq, μF, ε₀, κ, μ₀, Φ_B = BA cos θ, θᵢ = θᵣ, 1/sᵢ + 1/sₒ = 1/f, |hᵢ/hₒ| = |sᵢ/sₒ|, n₁ sin θ₁ = n₂ sin θ₂, sin⁻¹(n₂/n₁), λ, ΔD = d sin θ, a(y_min/L) ≈ mλ, d(y_max/L) ≈ mλ, |f₁ − f₂|, E = hf, λ = h/p, K_max = hf − φ, λ_max = b/T, P = AσT⁴, Δλ = (h/(mₑc))(1 − cos θ), E = mc², N = N₀e^(−λt), β⁻, β⁺, e⁺, ν, ν̄, α, −3.4 eV.
+  - **Subscripts with no reliable Unicode form stay as written,** each an accepted WARN (say so): K_avg, k_B, v_rms, R_eq, C_eq, Φ_B, F_B, y_min, y_max, λ_max, K_max, ΔV_terminal. The same goes for complicated exponents such as e^(−λt).
+  - **ASCII forms in the published fields to convert** (not a source defect): `deltaV`, `deltaU`, `Delta V`, `Pdelta V`, `x10^-23`, `v_rms^2`, `(3/2)k_BT`, `degrees C`, `ohms`, `ohm*m`, `m^3`, `rho*ell/A`, `I^2R`, `R_eq*C_eq`, `emf`, `microfarad`, `epsilon_0`, `kappa`, `mu0`, `PhiB`, `theta_i`, `1/si + 1/so`, `|hi/ho|`, `lambda`, `phi`, `N0e^(-lambda t)`, `mc^2`, `k|q1q2|/r^2`, `sqrt(2)`, `--`. Also restore the dropped possessives: "Coulomb law", "Wien law", "Newton third-law".
+  - **Symbol clashes to keep apart in a card:** λ is a wavelength and also the decay constant (15.7). k is the Coulomb constant and also thermal conductivity, with k_B for Boltzmann. c is specific heat and also the speed of light. τ is the RC time constant (torque in Physics 1).
+  - **Never write a derivative** (dq/dt, dΦ/dt), even as shorthand.
+- **Sign and convention traps.**
+  - **W is work done ON the gas:** ΔU = Q + W with W = −PΔV. A compression has ΔV < 0 and W > 0. Q > 0 is energy into the system.
+  - **Field direction** is the force on a positive test charge. A negative charge feels force opposite to E, and the right-hand-rule force reverses for a negative charge.
+  - **Magnitudes vs signs:** Coulomb's law magnitude uses |q₁q₂|. U_E = kq₁q₂/r and ΔU_E = qΔV use signed charges. U_E sums over each unique pair; V adds as a scalar, while E and F add as vectors.
+  - **Lenz's law** opposes the change in flux, never simply "the external field's direction".
+  - **Kirchhoff:** fix a walking direction, then rises are + and drops are − relative to it. Current is not a vector.
+  - **Reflected pulses** are inverted when the wave enters a medium where its speed decreases. Frequency never changes at a boundary.
+  - **Thin films:** a 180° phase change on reflection off a higher-index medium, none off a lower-index one, and refraction never changes phase.
+  - **y is measured from the central maximum:** y_max to the mth maximum (double slit), and y_min to the mth minimum (single slit). The distance between two named fringes is a separate calculation.
+  - **Optics signs:** the CED gives 1/sᵢ + 1/sₒ = 1/f and magnification only as |M|, and does not spell out sign conventions. A signed f or sᵢ (negative for diverging or virtual) is standard and certain, but list it under NEW.
+  - **Energy levels** are negative in eV. A drop to a lower level emits a photon of exactly ΔE, and the ground state needs the most energy to ionize.
+  - **Compton:** the scattered photon still travels at c; its frequency and energy fall and its wavelength grows.
+  - **Gamma decay** changes neither A nor Z.
+  - **CED fractions are physics facts, not exam statistics:** "about 63%" and "about 37%" for τ (11.8) are CED content.
+- **Reference entries.** Units 9 to 11 have published Reference entries (27, 37 and 38 rows), covering nearly every formula and the definitions and conventions. A Know bullet that repeats one for the same job is redundant (guidelines section 8); prefer the mechanism or the decision. Units 12 to 15 have none, so a formula the topic needs may live in Know there: F_B = qvB sin θ, B = μ₀I/(2πr), F = IℓB sin θ, Φ_B = BA cos θ, ℰ = Bℓv, Snell's law, the critical angle, the mirror/lens equation, λ = v/f, the slit relations, |f₁ − f₂|, E = hf, λ = h/p, K_max = hf − φ, λ_max = b/T, P = AσT⁴, the Compton shift, E = mc², N = N₀e^(−λt) and λ = ln2/t½. No Physics 2 topic has a hook.
+- **No exam statistics.** The fact pack and the CED excerpt the checkers see both quote 2025 FRQ means and percentages. Never quote any of them:
+  - Q1 magnetism, mean 5.32/10, "the lowest-mean 2025 FRQ" (~78%, ~52%, ~76%, ~60%, ~27%, ~61%, ~44%, ~21%)
+  - Q2 thermodynamics, mean 8.19/12 (~75%, ~63%, ~55%, ~73%, ~43%)
+  - Q3 RC circuits, mean 7.22/10 (~63%, ~46%, ~90%, ~37%, 85-91%, and "C ≈ 0.8 F")
+  - Q4 double slit, mean 5.42/8 (~89%, ~78%, ~55%, ~73%, ~27%, ~76%)
+
+  Also never mention FRQ question numbers or years, the coverage claims (Unit 13 "zero FRQ items", which 2026 questions covered which unit) or MC weightings. Use the named error patterns only as the shape of a Weak answer, for example: pressure written in a force sum, doubling one plate's charge, q = It with an instantaneous current, Lenz's law read from the field direction, and y_max taken as the distance between two named fringes. Published fields that claim exam frequency or cite exam evidence must not be carried; report each as a SOURCE DEFECT:
+  - 9.1 wsu: "questions are built to catch students who assume it does"
+  - 9.4 wsu: "Nearly every quantitative Unit 9 free-response question is built around this law"
+  - 9.5 wsu: "tested constantly"
+  - 11.6 `practice_bridge`: "the single most common way to lose this point"
+  - 14.8 wsu: "The 2025 FRQ evidence flags ... real AP failure modes"
+- **Known source patterns.**
+  - **Links:** every published `practice_bridge` is a "Back to practice / Return to practice / Head to practice / In practice ..." habit line, not a link to another topic. Write a new Link to where the idea is used next. Unit 15 is the last unit; a Link may point back if it does a new job, for example 15.1 to 14.8 (double slit as evidence of wave behavior) or 15.3 to 14.4 (spectrum ordering).
+  - **Two authoring styles.** Units 9 and 11 have long fields and numeric worked examples. Units 10 and 12 to 15 have short fields and one-line conceptual worked examples with no numbers. There, a Full-credit answer that adds figures needs the illustrative-numbers label and recomputed arithmetic.
+  - **Unit 11 `am` template.** All eight open with the boilerplate "First name the quantity, structure, condition, or representation the prompt is really asking about; then ...". Do not carry it; report it once as a template pattern.
+  - **No placeholder worked examples.** All 46 are topic-specific, and the arithmetic in 9.1, 9.2, 9.4, 9.5, 11.1, 11.3 to 11.8 and 15.3 checks.
+  - **Source defects already found:**
+    - **9.5 strong:** credits "the water's much larger mass and specific heat", but the water is 0.30 kg against 0.50 kg of metal. Its heat capacity (mc = 1255.8 J/°C against 225 J/°C) is what is larger. T = 30.6 °C is correct.
+    - **14.7 wsu:** "y_min/L approximately equal to m lambda" drops the slit width. The CED has a(y_min/L) ≈ mλ.
+    - **9.1 core:** reads the "only expects ... collisions in one and two dimensions" limit as an inclusion ("This course does expect quantitative analysis of individual collisions ... using the same momentum- and energy-conservation tools as any other collision problem"). That broadens the boundary statement; quote it instead.
+    - **11.4 question:** says "Two identical 4.0 ohm resistors" but describes bulb A, bulb B and a third identical resistor. The setup wording is muddled; the numbers (36 W and 9.0 W) are right.
+  - **Terms not in the CED excerpt:** 15.4 wsu "for a fixed area and emissivity" (emissivity is not in the CED) and 9.2 core N = nN_A (N_A is not in the excerpt). These are standard; if you carry either, list it under NEW.
+  - **Excerpt truncation.** `ced_excerpt` caps at 16000 characters, whatever the third CLI argument says (that only limits printing). Every unit's own CED section is complete. Only the appended exam-wide conventions are cut: Unit 14 loses the last words of the scientific-notation bullet, and Unit 15 loses most of the functional-dependence bullet and all of the scientific-notation bullet. The subject note carries both, so the checkers still see them.
+
+## Subject notes: AP Physics C: E&M (`ap_physics_c_em`)
+- **Course and scope.** The "Effective Fall 2024" CED (used for 2026-27). It has six units, numbered 8 to 13 because they continue Physics C: Mechanics' Units 1 to 7. Production publishes only 17 topics: Unit 8 (6 topics: 8.1 to 8.6), Unit 9 (3: 9.1 to 9.3), Unit 10 (4: 10.1 to 10.4) and Unit 12 (4: 12.1 to 12.4). Those four units are complete against the fact pack's topic map. **Unit 11 (Electric Circuits, 11.1 to 11.8) and Unit 13 (Electromagnetic Induction, 13.1 to 13.6) are not published**, so 14 CED topics are absent: current, resistance and Ohm's law, power, Kirchhoff's rules, series/parallel resistors **and capacitors**, RC circuits, magnetic flux, Faraday's and Lenz's laws, induced currents, inductance, LR and LC circuits. Never point a Link at them, not even "see circuits" from 10.3 or "see induction" from 12.4. Unit 12 is the last published unit, so a Link from it points back to Units 8 to 10, as long as it does a new job (for example 12.1 → 8.6: electric versus magnetic closed-surface flux; 12.4 → 8.6: choosing a surface by symmetry). The course is **calculus-based**, so derivative and integral notation belongs in the drafts: dq, dV/dx, E_x = −dV/dx, ∫ from a to b, ∮ (closed surface or loop), dA, dl, ln(R₂/R₁). The checkers' unit excerpts do not say "calculus-based", but the subject note does. Do not cite Physics C: Mechanics topics as Links. Series/parallel capacitor rules live in Unit 11, not Unit 10. Do not state them in Unit 10, and do not write a "Not tested" line about them: the fact pack only notes where they live, and the CED makes no exclusion for them.
+- **Boundary statements: quote their scope exactly and never broaden them.** The CED states almost every limit as "only expects ...". Write those as scope lines, not as blanket "Not tested" lines. The statements a draft will touch:
+  - **8.1:** "only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry." Verified against the fact pack's verbatim CED quote. The published 8.1 fields over-state it: the core says "four or fewer interacting point charges (or systems)"; hp says credit requires "stopping at four charges"; am says "do not attempt this direct pairwise method for more than four charges or for continuous distributions". The CED limits the calculations expected. It forbids no method, says "charged objects or systems", not "point charges", and allows more charges with high symmetry. Use the CED wording and report the published lines as over-broadened.
+  - **8.4 (field) and 9.2 (potential):** calculus is expected only for "an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector". The published 8.4 core and am drop "or part of a semicircular arc"; the Unit 8 Reference list "Distributions requiring calculus for E" keeps it.
+  - **8.6:** Gauss's law is applied quantitatively only "to point charges and charge distributions that have spherical, cylindrical, or planar symmetry". The published 8.6 core leaves out "point charges".
+  - **10.3:** quantitative analysis only for "parallel-plate capacitors, concentric spherical capacitors, and coaxial cylindrical capacitors".
+  - **12.3:** quantitative Biot-Savart work only "at a location along the perpendicular bisector of a straight conductor, at a location along the central axis of a circular loop, or at the center of a segment of a circular loop".
+  - **12.4:** Ampère's law is quantitative only for symmetrical fields: "Long straight wires, long solenoids carrying currents, as well as conductive slabs or cylindrical conductors carrying a current density". The CED also says it "does not expect students to use Maxwell's fourth equation with a changing electric field. However, students should understand that a changing electric field generates a magnetic field". Keep both halves.
+  - **Pages with no boundary statements:** 12.1 and 12.2. Do not invent limits there.
+  - **Fact-pack summaries, not boxed CED statements:** 10.1 "tested conceptually, no formulas"; 10.4 "no microscopic/molecular-dipole derivation is in scope"; 12.2 Hall effect "qualitative-only, no equation given". These may shape Know, but not a quoted "Not tested:" line. A "Not tested:" or "Not expected:" line is allowed only for 12.4's changing-E-field statement, and only where a student would reach for it. Everywhere else, use "Only expected: ..." with the CED scope.
+- **What readers score** (fact pack cross-unit conventions; Units 8 to 10 and Unit 12 each get theirs in the excerpt):
+  - **Separate points.** The equation, the substitution and the evaluation are scored as separate points. Show them as separate visible steps (the Chief Reader Report advises not to integrate and substitute the limits in the same step). A correct equation written as a single line instead of "a multistep derivation" lost the point. Set up and solve Gauss's and Ampère's laws in this order: equation, ∮ evaluated on the chosen surface or loop, q_enc or I_enc, then solve.
+  - **Follow-through.** Work that is wrong earlier but consistent later still earns the later points.
+  - **"Vector notation is not required"** for setup points (Units 8 to 10 and Unit 12). For the 9.2-style ΔV-from-E point, "the sign of ΔV is not considered" for the substitution, and the limits "may be earned regardless of the order of the limits". These are specific point notes. Never generalize them to "signs don't matter": a final answer still needs its direction or sign.
+  - **The principle.** Credit depends on showing "which physical principles to apply". Name the law (Coulomb's law with superposition, Gauss's law with the symmetry, energy conservation) and the surface, loop or system.
+  - **Units.** Final numerical answers carry units.
+  - **Sketches.** Sketches are scored on separate sub-criteria (shape and trend, not exact endpoints).
+  - **OR-scoring.** A qualitative justification can earn the same point as a calculation (Units 11 to 13 conventions, in the Unit 12 excerpt).
+- **Notation.**
+  - **Unicode where it reads cleanly:** ε₀, μ₀, κ, λ, σ, ρ, π, Φ, ∮, ∫, Σ, √, ·, ×, r̂, Δ, q₁, q₂, R₁, R₂, σ₁, C₀, E₀, ½, x², 10⁻¹¹, N·m²/C, C/m², μC, nC, pF, Ω.
+  - **Subscripts with no reliable Unicode form stay as written:** Φ_E, q_enc, I_enc, U_E, U_C, F_B, F_E, V_f, V_i, K_i. Each is an accepted WARN; say so. A complicated exponent may stay as (x² + R²)^(3/2), also an accepted WARN.
+  - **Dot and cross products** go in plain form (E · dA, v × B, dl × r̂) without combining arrows; readers do not require vector notation. State directions in words.
+  - **Published ASCII to convert** (not a source defect): `k|q1q2|/r^2`, `epsilon0`, `Phi_E = E.A`, `integral of E.dA`, `pi*r^2`, `2*pi*r*l`, `sigma1`, `rho`, `lambda`, `kappa*epsilon0*A/d`, `deltaV`, `Delta V`, `mu0 I/(2 pi r)`, `q(v x B)`, `rhat`, `x10^-5`, `N.m^2/C`, `microC`, `(1/2)`.
+  - **Primes:** if one is needed (a source point r′), use the Unicode ′. The validator fails ASCII primes; "Gauss's" and "Ampère's" are not flagged.
+  - **Single-digit parentheses:** do not write a bare single-digit factor in parentheses, such as "(2)(8.85 × 10⁻¹²)", in a Full-credit answer. The validator reads "(2)" as a step label.
+  - **Titles:** keep the Production titles: 8.2 "Conservation of Electric Charge and Charge Distribution", 12.3 "Magnetic Fields of Current-Carrying Wires and the Biot-Savart Law", 12.4 "Ampere's Law" (the CED has "and the Charge Distribution", a shorter 12.3 title and "Ampère's Law"). Use "Ampère's law" in the text.
+- **Sign and convention traps.**
+  - Coulomb's law with absolute values gives a magnitude only. The direction comes from like/opposite signs along the line of separation. Add forces and fields as vectors (by components), and potentials as signed scalars.
+  - U = kq₁q₂/r and V = kq/r keep the sign of the charge. The zero is at infinite separation. Total U is a sum over pairs (three pairs for three charges).
+  - E_x = −dV/dx and ΔV = V_b − V_a = −∫ from a to b of E · dr. The field points toward decreasing potential. ΔU_E = qΔV, so the sign of q decides whether a drop in V raises or lowers U, and ΔK = −qΔV.
+  - Flux uses the angle from the outward normal, not from the surface's plane.
+  - Gauss's law: for a cylinder, ∮dA = 2πrl (never πr² or 4πr²). q_enc comes from the charged object's own radius and density type (σ versus ρ), not the Gaussian radius r.
+  - Connected conductors reach equal potential, not equal charge.
+  - A dielectric in an isolated capacitor keeps Q fixed; in a connected one, ΔV is fixed. Energy changes in opposite directions in the two cases. That is standard but not in the CED: list it as NEW if it is stated.
+  - F_B = q(v × B) is reversed for negative q. The wire law F = ∫I(dl × B) is for wires, not point charges. A force from a wire's field takes the right-hand rule twice (B from the wire, then v × B).
+  - Biot-Savart r̂ points from the current element to the field point.
+  - I_enc is the current piercing the Amperian loop (integrate J over the enclosed area), never double-counted.
+- **Reference entries.**
+  - **Unit 8:** 33 rows, including Coulomb's law, E = F/q, E by integration, both flux forms, Gauss's law, Q = ∫λ dl, ∫σ dA, ∫ρ dV, the five-item "Distributions requiring calculus for E" list, and the cylindrical-surface area and enclosed-charge convention.
+  - **Unit 9:** 16 rows, including U_E (twice: "two-charge system" and "two point charges" are near-duplicates), U_total over pairs, V of point charges, V by integration, E_x = −dV/dx, ΔV = −∫E · dr, ΔU_E = qΔV, and ΔK = −qΔV.
+  - **Unit 10:** 20 rows, including the six-item list of conductor-equilibrium properties, C = Q/ΔV, U_C = ½QΔV, E = Q/(ε₀A) = σ/ε₀, C = κε₀A/d, C = κC₀, and κ = ε/ε₀ = E₀/E = C/C₀.
+  - **In Units 8 to 10**, a Know bullet that repeats a Reference entry for the same job is redundant (guidelines section 8); prefer the mechanism or the decision.
+  - **Unit 12 has none**, so the formulas a topic needs may live in Know: ∮B · dA = 0, F_B = q(v × B), dB = (μ₀/4π) I(dl × r̂)/r², B = μ₀I/2R at a loop's center, B = μ₀I/2πr, B = μ₀nI, ∮B · dl = μ₀I_enc, I_enc = ∫J · dA.
+  - **Not in Reference:** the spherical and cylindrical capacitance and ΔV forms, and the ring-axis field. They appear only in published worked examples (10.3: C = 2πε₀κL/ln(R₂/R₁); 8.4: E = kQx/(x² + R²)^(3/2)), so they may be used for those topics.
+  - **Hooks:** no E&M topic has one.
+- **No exam statistics.** The CED excerpts are the fact pack's unit sections, so the checkers see exam figures. Never put any of the following in a draft:
+  - **Point means:** 2025 Q1 A1 = 0.80, A2 = 0.40, A3 = 0.34; B1 = 0.26, B2 = 0.21, B3 = 0.19 ("roughly a quarter of students"); Q4 mean 4.57/8 with A3 = 0.47, B2 = 0.45, C1 = 0.55, C2 = 0.48; and, for the unpublished units, Q3 7.37/10 and Q2 7.76/12 with their point means.
+  - **Sample scores:** 11/12 and 4/12.
+  - **Rankings:** "single lowest-scoring setup", "single-most-costly documented error", "lowest-scoring part of the exam", "lowest-scoring question", "high-frequency".
+  - **Question numbers** (2025 Q1 to Q4, 2026 Q1 and Q2) and **the MC unit weightings** (15-25% and so on).
+  - **Published lines that carry these, to report as SOURCE DEFECTS** (unsupported statistic or ranking): 8.6 core ("single lowest-scoring real exam setup ... mean scores 0.40 and 0.34 ... against 0.80"), 8.1 wsu and 8.3 wsu ("the single most common way"), 10.2 wsu ("the most common way this topic loses points"), 10.3 core ("The single most costly documented error"), 12.2 wsu ("The 2025 scoring notes identify ..."), and 12.4 hp ("The fact pack flags real scoring errors ...").
+  - **What may be used:** the named error patterns (disk or sphere area on a cylinder, Gaussian r in q_enc, σ/ρ swap, parallel-plate formula forced onto a coaxial capacitor, wire-force law used for a point charge, the right-hand rule applied once, I_enc = 2I, the wrong loop circumference) may shape a Weak answer.
+- **Known source patterns.**
+  - **practice_bridge habit lines.** Every published `practice_bridge` is a habit line ("Return to practice and ...", "Back to practice:", "Head back to practice and ...", "Back in practice, ...", "In practice, ..."), not a link to another topic. Write a new Link to a *published* topic where the idea is used next (for example 8.2 → 8.6 for density in q_enc, 9.2 → 10.3 for ΔV from a field integral, 8.6 → 12.4 for symmetry and enclosed amounts).
+  - **Unit 10 am boilerplate.** Every Unit 10 `am` opens with the boilerplate "First name the quantity, structure, condition, or representation the prompt is really asking about; then ... before doing arithmetic or writing the final sentence". Do not carry it.
+  - **Worked examples, recomputed.** The worked examples are real and topic-specific. Recomputed values that agree with the published ones:
+    - 8.1: 1.15 × 10⁻⁴ N (weak sum 1.56 × 10⁻⁴)
+    - 8.2: 3.30 × 10⁻¹¹ C
+    - 8.3: 899 N/C, then 1.80 × 10⁻³ N
+    - 8.4: 172.6 N/C (weak 337)
+    - 8.5: 50 N·m²/C (weak 86.6)
+    - 8.6: 150.7 N/C (weak 452)
+    - 10.2: 1.5 nC and 4.5 nC
+    - 10.3: 3.01 × 10⁻¹¹ F (weak 4.17 × 10⁻¹¹)
+    - 10.4: 2 V, and 4 × 10⁻⁹ J versus 1.6 × 10⁻⁸ J
+  - **Conceptual examples.** Units 9 and 12 are conceptual (9.3 gives only 80 V → 20 V). Label any figures added there and recompute them.
+  - **Spot-check while shortening.**
+    - 8.1 strong ends with a muddled clause ("partially work against combining in a single direction"): do not carry it.
+    - 10.1 strong adds a lightning rod (not in any source: NEW if kept), and the 10.1 core links sharp-point charge density to Faraday-cage shielding as "the same mechanism". Shielding follows from the zero interior field of a closed conducting shell (Reference "Electrostatic shielding"). Treat that link as unsupported and report it.
+    - 12.2 strong never states the force direction. If a draft does, upward v × rightward B on a positive charge is into the page (right = +x, up = +y, out of the page = +z).
+    - 10.3 hp says the force-fit "earns no credit". Hedge it ("does not earn the capacitance points").
+
+## Subject notes: AP Physics C: Mechanics (`ap_physics_c_mechanics`)
+- **Course and scope.** The CED "Effective Fall 2024" (with its clarifications document) is used for 2026-27. It has seven units and 41 topics. Production stores Units 1 to 7 with topic counts 5, 10, 5, 4, 6, 6 and 5, which match the fact pack's topic map. The course is **calculus-based**: instantaneous quantities are true derivatives (v = dx/dt, a = dv/dt, F_x = −dU/dx, P = dW/dt, F_net = dp/dt, ω = dθ/dt, α = dω/dt, τ_net = dL/dt), and accumulated quantities are integrals (Δx = ∫ v_x dt, W = ∫ F·dr, ΔU = −∫ F·dr, J = ∫ F dt = Δp, r_cm = ∫ r dm / ∫ dm, I = ∫ r² dm, W = ∫ τ dθ, ΔL = ∫ τ dt). SHM is written as d²x/dt² = −ω²x, and the physical pendulum as d²θ/dt² = −ω²θ. Write a definite integral as "∫ from 0 to 3 of 4t² dt" or "∫₀³ 4t² dt". Use the Unicode prime ′ (for example I′ = I_cm + Md²): the validator fails ASCII primes for physics too. There is **no Gravitation unit**: orbits and universal gravitation belong to 6.6, and Newton's law of gravitation, the field and the shell theorem are 2.6. Rotation is split across two units: kinematics, torque, I and Newton's laws are Unit 5; energy, angular momentum, rolling and orbits are Unit 6. Topic numbers do **not** match Physics 1 after 2.8. 2.9 is Resistive Forces (Physics C only), Circular Motion is 2.10, and 7.5 Simple and Physical Pendulums has no Physics 1 counterpart. The fact pack's line saying the two courses are "structured identically ... topic-for-topic" is wrong by its own topic map, so never take a Link target from Physics 1 numbering.
+- **Boundary statements are verbatim in the CED excerpt; quote their scope exactly, never broaden.**
+  - **The statements:**
+    - g ≈ 10 m/s², and 9.8 or 9.81 is not penalized (1.3).
+    - "Unless otherwise stated, the frame of reference of any problem may be assumed to be inertial" (1.4).
+    - "only expects students to quantitatively analyze the motion of an object in two dimensions" (1.5). The statement's sentence about qualitatively describing 3-D motion is an **E&M** expectation, not a Mechanics one.
+    - Free-body diagrams show forces, not components (2.2).
+    - Students are not expected "to mathematically prove or derive Newton's shell theorem" (2.6). The results, including the linear force F = −kr inside a uniform sphere, are usable.
+    - Effective spring constants are pure series or pure parallel only, not mixed (2.8).
+    - Kepler's first and second laws are not expected (2.10, which also bounds 6.6).
+    - Only the transfer of mechanical energy is analyzed, with awareness that it may be dissipated as thermal energy or sound by nonconservative forces (3.2, 3.4).
+    - Collisions are quantitative "in one or two dimensions"; "Three-dimensional collisions may be analyzed qualitatively" (4.3).
+    - The **directions of angular displacement, velocity and acceleration** are not assessed; they are described as CW or CCW about a given axis (5.1, 5.2).
+    - Calculus derivations of I are limited to thin rods (uniform or nonuniform density, axis perpendicular to the rod), thin cylindrical shells, disks and coaxial-ring bodies such as annular rings, about the axes the statement names; beyond that, a qualitative understanding of what affects I (mass farther from the axis gives larger I; a hoop exceeds a solid disk of the same mass and radius) (5.4).
+    - Students are not expected "to simultaneously analyze rotation in multiple planes" (5.5).
+    - "Rolling friction is beyond the scope" (6.5).
+    - Students need only know the solution of the SHM differential equation and identify SHM, without proving that the solution is correct (7.3).
+  - **Topics with no boundary statement:** 1.1, 1.2, 2.1, 2.3 to 2.5, 2.7, 2.9, 3.1, 3.3, 3.5, 4.1, 4.2, 4.4, 5.3, 5.6, 6.1 to 6.4, 6.6, 7.1, 7.2, 7.4 and 7.5. Do not invent "Not tested" lines there.
+  - **Physics 1 exclusions that do NOT apply here (all in scope):**
+    - 2-D relative velocity (1.4).
+    - Continuous center of mass with no particle-count cap (2.1).
+    - Tension varying along a massive string (2.3).
+    - Quantitative banked curves with friction (2.10).
+    - Variable-mass systems, F = dp/dt with dm/dt (4.2).
+    - 2-D collisions solved with simultaneous equations (4.3).
+    - Torque and angular momentum as cross-product vectors, τ = r × F and L = r × p, with right-hand-rule direction (5.3, 6.3).
+    - Quantitative rolling while slipping (6.5).
+  - **"Not tested:" lines.** A "Not tested:" line in Know is allowed only where the CED excerpt states the exclusion, and only where a student would plausibly reach for the excluded thing.
+- **What readers score.**
+  - **Follow-through:** credit is part by part, with consistency credit. A graphing point "may be earned independently of the response in part A", and a bar-chart point "regardless of the signs of either bar".
+  - **Governing equation first:** write it before substituting (energy conservation with every initial and final term listed; ΣF = ma and Στ = Iα as a system, with a = rα only where no-slip holds).
+  - **Calculus setup:** recognize when a calculus setup is needed (a variable force, torque or acceleration) and execute the definite integral with the interaction's real limits. The fact pack treats setup and execution as separately scorable skills: do not let a Full-credit answer stop at the setup.
+  - **Graph linearization:** plot the quantity that makes the relationship linear (v² against height, not v), then connect the slope to the target quantity (g or μ).
+  - **Vector diagrams:** force diagrams and momentum-vector diagrams use the same convention. Each vector is its own straight arrow, starting on and pointing away from the dot. Same-direction forces are drawn side by side. Components are not drawn.
+  - **Requested variable:** a sketch must show the variable asked for. A K-vs-t sketch is never negative and must show K, not x or v.
+- **Notation.**
+  - **Unicode where it reads cleanly:** Δx, v₀, x₀, m/s², ½mv², ½Iω², ½kA², √(m/k), d²x/dt², ∫, ·, ×, ≈, ≤, ω, α, θ, τ, λ, ρ, φ, Σ, μₖ and μₛ, î ĵ k̂ for unit vectors (3î + 4ĵ), and 37°. Derivative notation (dx/dt, dv/dt, dU/dx, dW/dt, dp/dt, dm/dt) is expected here, unlike Physics 1.
+  - **Accepted WARNs:** multi-letter or letter subscripts stay as written: v_x, a_x, v_x0, v_cm, a_cm, I_cm, F_N, F_g, k_eq, K_rot, U_g, P_inst, P_avg, E_total, r_cm. Say so in the report.
+  - **Vectors:** write vectors in words, in unit-vector components, or as r⃗ × F⃗ where direction is the point. A signed 1-D component needs no arrow.
+  - **Published ASCII forms:** the published fields write `r-vec`, `i-hat`, `A*i-hat`, `delta-x`, `m/s^2`, `(1/2)mv^2`, `1/2 I omega^2`, `sqrt(...)`, `~=`, `<=`, `d2x/dt2`, `d2theta/dt2`, `d^2U/dx^2`, `integral from 0 to 5 of ...`, `integral_0^T`, `F(r).dr`, `A.B`, `tau vector = r vector cross F vector`, `mu_k F_N`, `sum F_x`, `lambda(x) dx`, `37deg`. Convert them to Unicode in the draft; this is not a source defect. LaTeX stays in Reference.
+- **Sign conventions are the trap.**
+  - **Positive direction:** state it (or the axis, or the reference point) before signed arithmetic. Opposite 1-D directions take opposite signs. Do not assume a post-collision direction that the given information leaves open.
+  - **Built-in minus signs:** F_s = −kΔx, F_x = −dU/dx, ΔU = −∫ F·dr, a = −ω²x, and τ = −mgd sin θ ≈ −mgdθ (small angles only). Hooke's restoring force points toward equilibrium. Stable equilibrium is a local minimum of U; unstable is a local maximum.
+  - **Never-negative quantities:** U_s = ½k(Δx)² and K are never negative. Work and torque are signed.
+  - **Gravitational energy:** U_g = −Gm₁m₂/r takes its zero at infinite separation. It is a different model from ΔU_g = mgΔy. K = −½U and E = −GMm/2r hold **for circular orbits only**. In an elliptical orbit E and L are constant while K and U vary. Escape is total mechanical energy = 0, giving v_esc = √(2GM/r).
+  - **Static friction** is |F_f,s| ≤ μₛF_N, often below its maximum; it equals μₛF_N only at the slipping threshold. Kinetic friction is μₖF_N. For an object rolling up an incline, static friction points up the incline. In one net-force equation, gravity and friction terms carry opposite signs where they oppose.
+  - **Resistive force:** F_r = −kv opposes the velocity. Falling with down positive gives m dv/dt = mg − kv; terminal velocity is where the net force is 0.
+  - **Constant-mass shortcut:** F = dp/dt reduces to ma only for constant mass.
+  - **Rotation:**
+    - Torque and rotational inertia must be taken about the same axis.
+    - a_T = rα is tangential only; v²/r = rω² is the separate radial part.
+    - All points of a rigid body share ω and α but not v.
+    - In r × F and r × p, r comes first.
+  - **Rolling:** v_cm = rω holds only without slipping. Kinetic friction dissipates energy only while slipping.
+  - **Springs:** series and parallel are not interchangeable. Parallel: k_eq = Σkᵢ. Series: 1/k_eq = Σ1/kᵢ.
+  - **Oscillators:** mass changes T (T ∝ √m), but not E = ½kA² at a fixed k and A. Changing the amplitude does not change the period.
+- **Reference entries.**
+  - **Units 1 to 3** have published Reference entries in the snapshots: 32, 47 and 34 rows. Tags per topic (an entry can carry several codes):
+    - 1.1: 8, 1.2: 10, 1.3: 13, 1.4: 5, 1.5: 7.
+    - 2.1: 6, 2.2: 4, 2.3: 6, 2.4: 5, 2.5: 6, 2.6: 11, 2.7: 5, 2.8: 4, 2.9: 4, 2.10: 11.
+    - 3.1: 2, 3.2: 14, 3.3: 12, 3.4: 12, 3.5: 5.
+  - **Units 1 to 3 Know:** a Know bullet that repeats a Reference entry for the same job is redundant (guidelines section 8). Prefer the mechanism or the decision.
+  - **Units 4 to 7** have none, so a formula the topic needs may live in Know there. Examples: J = ∫ F dt = Δp, F = dp/dt, v_cm = Σmᵢvᵢ/Σmᵢ, ω = dθ/dt, v = rω, τ = rF sin θ, I = ∫ r² dm, I′ = I_cm + Md², K_rot = ½Iω², W = ∫ τ dθ, L = Iω, ΔL = ∫ τ dt, U = −GMm/r, v_esc = √(2GM/r), T = 2π/ω, T = 2π√(m/k), T = 2π√(ℓ/g), T = 2π√(I/mgd), x = A cos(ωt + φ), v_max = Aω, a_max = Aω², E = ½kA².
+  - **Two Reference entries to note:**
+    - The 3.2 entry "Energy dissipated by friction" reads E ≈ F_f·s with s the path length. The fact pack writes ΔE_mech = F_f d cos θ. Use the Reference form and do not merge the two.
+    - The 1.2 average-velocity entry uses Δr.
+  - **No unit has a hook** (every snapshot has `hooks: []`).
+- **No exam statistics.** The fact pack and every unit's CED excerpt quote 2025 outcomes. **Never quote any of these:**
+  - The global figures: 66,267 students, mean 3.30, and the score distribution 21.7 / 24.0 / 27.5 / 16.0 / 10.9%.
+  - The FRQ means: Q1 5.34/10, Q2 7.74/12, Q3 6.57/10, and Q4 2.30/8 ("the single lowest-scoring 2025 FRQ").
+  - Rates such as "~80%", "~60%", "~70%", "only about 25%", "about 85% ... did not perform the definite integral correctly", "Only 6%", "fewer than a third", "fewer than 15%", "less than half" and "about a quarter".
+  - Question numbers, and the released contexts: the box-and-cube resistive-force item, the F_max = (18/7)(...) expression, and the disk-versus-ring ramps.
+
+  Do not use the MC weighting percentages either. Use the named error patterns only as the shape of a Weak answer: static friction set equal to μₛF_N; v plotted instead of v²; a signed spring energy; parallel springs treated as series; one form of Newton's second law only; a assumed equal to g; a one-force-times-time impulse.
+
+  Several published `what_students_need_to_understand` fields carry exam-evidence or frequency claims. Do not carry any of them; report each as a SOURCE DEFECT:
+  - 1.3: "Nearly every free-response question in this unit".
+  - 1.5: "Almost every 2D motion question in this unit".
+  - 2.7: "The 2025 Mechanics guidance flags ... a real scoring failure".
+  - 3.4: "the single most tested idea in this unit".
+  - 4.2: "The 2025 Mechanics momentum FRQ showed ...".
+  - 7.4: "The 2025 Mechanics evidence flags ...".
+  - 7.5: "the fact pack notes no released-FRQ misconception evidence", which is internal meta-text.
+- **Known source patterns.**
+  - **practice_bridge:** all 41 published `practice_bridge` lines are habit lines ("Back in practice ...", "Return to practice ...", "In practice ..."), not links. Write a new Link to the topic where the idea is used next. Unit 7 is the last unit; a Link may point back if it does a new job.
+  - **Worked examples:** all 41 are real and topic-specific; none is a placeholder.
+    - **Numeric examples (1.1 to 1.5, 3.1 to 3.5):** spot-checked, and the arithmetic is correct (for example √40 ≈ 6.32 km, 36 m/s, 11.25 m, 75 J, F = −9 N, x ≈ 0.224 m, 40 W against 12 W). Recompute them anyway.
+    - **Conceptual or symbolic examples (Units 2 and 4 to 7):** correct as given. The 5.4 example sets up I = ∫₀ᴸ x²(M/L) dx but does not evaluate it. Evaluating it gives ML²/3, a derivation; name it in the report if you state it.
+  - **Published-field problems to report, not carry:**
+    - 1.5 core and pb: "three-dimensional motion may only be described qualitatively". This applies the E&M half of the boundary statement to Mechanics; the CED says only that Mechanics expects quantitative 2-D analysis.
+    - 3.3 core and pb: "not by reading a slope". The slope of a U-vs-x graph is −F_x, and the 3.3 `am` itself says "use slope or derivative relationships".
+    - 3.3 hp: "credit requires ... using the second derivative" is a scoring claim the sources do not make. The CED defines stable and unstable equilibrium as a local minimum and maximum of U.
+    - Unscored claims: 3.1 hp, "credit requires ... explicitly stating which observer's frame", and the 5.3 worked example, "the vector direction is the scored Physics C statement". Hedge them.
+    - All five Unit 3 `am` fields are the template "First name the quantity, structure, condition, or representation the prompt is really asking about; then ... before doing arithmetic or writing the final sentence." The Unit 3 `cpl` fields lack final periods.
+  - **Cross-course comparisons:** published core and wsu fields often compare the course with "the algebra-based course" or Physics 1 (1.3, 1.4, 3.3, 4.3, 5.3, 6.3). Keep the in-scope fact and drop the comparison unless it is the point of the card.

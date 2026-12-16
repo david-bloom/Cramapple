@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps, step 2",
+          "issue": "Zero potential difference along a path is not sufficient to classify a circuit as shorted. Ordinary ideal connecting wires also have zero potential difference. Identify the negligible-resistance connection that bypasses an element or directly connects the battery terminals.",
+          "evidence": "The table defines a short as a 'complete path with no change in potential difference,' and step 2 applies that criterion without specifying what is bypassed. This can make a student classify an ordinary closed resistor circuit as shorted merely because it contains ideal wire."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.2: core_idea; REFERENCE entries, Short circuit; CED excerpt, 11.2",
+          "issue": "The supplied short-circuit definition is itself underspecified and should be clarified alongside the draft.",
+          "evidence": "These source fields describe a short using charge flow with no potential-difference change, but omit the distinguishing negligible-resistance bypass. Standard circuit physics requires that distinction; zero potential difference across an ordinary connecting wire does not by itself make the circuit shorted."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.3",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.4",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

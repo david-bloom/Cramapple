@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "12.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Gauss's law for magnetism is incorrectly restricted to closed surfaces that enclose no magnet. The net magnetic flux is zero through every closed surface, including one enclosing all or part of a magnet or one through which a magnet passes. The restriction also conflicts with the draft's own worked example involving a surface around a magnet's north end.",
+          "evidence": "Source core_idea states zero net magnetic flux 'through any closed surface,' and practice_bridge explicitly says the flux is zero even when a magnet passes through the surface."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The stated cross product and the prose direction contradict each other. With right = +x, up = +y, and out of the page = +z, ŷ × x̂ = −ẑ correctly gives a direction into the page, not out of the page. The force on the positive sphere is therefore into the page.",
+          "evidence": "Using x̂ × ŷ = ẑ gives ŷ × x̂ = −ẑ. Since the draft defines +ẑ as out of the page, −ẑ is into the page."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The direction of r̂ in the Biot–Savart formula is reversed. In the formula as written, r̂ points from the current element (the source) to the field point, not from the field point to the current element. Reversing r̂ reverses dl × r̂ and thus the predicted dB direction. The SCORE steps and Full-credit answer later use the correct convention, leaving the draft internally inconsistent.",
+          "evidence": "Source steps and answer_move both direct students to point r̂ from the source element to the field point."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

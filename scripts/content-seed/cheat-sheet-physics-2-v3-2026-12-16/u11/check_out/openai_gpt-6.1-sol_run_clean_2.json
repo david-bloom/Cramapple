@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "11.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The rule τ = R_eq C_eq is missing its applicability condition. A general network containing multiple capacitors and resistors need not reduce to one RC time constant.",
+          "evidence": "The source reference explicitly limits this formula to “an RC circuit reducible to one equivalent resistance and capacitance.” Add that condition to the core rule and scope step 1 accordingly. The numerical worked example is a simple series RC circuit and is correct."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The charging statement needs the condition that the capacitor is initially uncharged. Otherwise, after one τ it has completed about 63% of the change from its initial charge to its final charge, not necessarily reached 63% of its final charge.",
+          "evidence": "The source defines the charging result as a rise “from zero to about 63% of its final asymptotic value.” Suggested correction: “For an initially uncharged capacitor, after one τ, charge is about 63% of its final value.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "No physics correction needed: the capacitance formula and its implications are correct standard physics, although the referenced topic 10.6 source was not supplied.",
+          "evidence": "For a parallel-plate capacitor, C = κε₀A/d. Increasing κ or decreasing d increases C and therefore increases τ at fixed resistance in the stated equivalent-RC model."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

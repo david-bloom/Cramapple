@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The Coulomb-force calculation is incorrect. The force is 0.60 N, not 0.18 N.",
+          "evidence": "(9.0 × 10⁹)(2.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(0.30)² = 0.054/0.090 = 0.60 N. The stated direction is correct."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "State the point-charge condition for using k|q₁q₂|/r². As written, the formula is presented as applying to charged objects generally, although an arbitrary extended charge distribution cannot be treated as a point charge.",
+          "evidence": "The reference entry defines the point-charge model as one in which physical size is negligible for the analysis. Standard physics also permits equivalent point-charge treatment in suitable symmetric situations. For point charges, r is their separation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The scope paraphrase preserves the boundary's meaning, but the authoring instructions request its exact wording.",
+          "evidence": "\"AP Physics 2 only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Friction or contact: electrons transfer; net charges change” makes charge transfer inevitable. Contact does not necessarily produce net charge transfer, and friction/contact within a chosen system does not change that system's total charge.",
+          "evidence": "The source what_to_understand says friction and contact “can move electrons between objects.” Replace with a conditional statement: friction or contact can transfer electrons between objects, changing their individual net charges while conserving the combined system's total charge."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The scope paraphrase preserves the boundary's meaning, but the authoring instructions request its exact wording.",
+          "evidence": "\"AP Physics 2 only expects students to make calculations of the electric field resulting from four or fewer charged objects or systems. Analysis of the electric field resulting from more charges is allowed in situations of high symmetry. Students will only be expected to perform qualitative analysis of electric fields within insulators.\""
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

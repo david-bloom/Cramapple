@@ -1,0 +1,232 @@
+{
+ "subject": "ap_physics_c_em",
+ "unit": 9,
+ "ex": [
+  {
+   "t": "9.1",
+   "unit": 9,
+   "title": "Electric Potential Energy",
+   "core": "Electric potential energy belongs to an interacting charge configuration, not to one isolated charge by itself. For a two-charge pair, U = k q1 q2 / r, so like charges have positive potential energy relative to infinite separation and opposite charges have negative potential energy relative to infinite separation.",
+   "wsu": "Students need to keep three details visible: the sign of q1 q2 matters, r is the separation between the two charges, and in a multi-charge system the total potential energy is the scalar sum over interacting pairs. Force directions do not get added into U.",
+   "hp": "Points usually come from showing the pair list and preserving signs. In a three-charge setup, there are three distinct pair energies, not one energy per charge and not a vector sum. A correct final number with missing pair accounting is fragile on FRQ scoring.",
+   "am": "Before calculating U, list the interacting charge pairs and write the sign of q1 q2 for each pair; then add pair energies as scalars, not as force vectors.",
+   "cpl": "Dropping the sign of q1 q2 and reporting every electric potential energy as positive.",
+   "pb": "Back in practice, write the sign of q1 q2 before substituting magnitudes. That one line prevents most potential-energy sign errors.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:35.380445+00:00",
+   "md5": "9ab3ce8d06d54decc7b01efb2e4f5c7f"
+  },
+  {
+   "t": "9.2",
+   "unit": 9,
+   "title": "Electric Potential",
+   "core": "Electric potential is a scalar, so direction does not enter the superposition step. A positive charge contributes positive kq/r, a negative charge contributes negative kq/r, and the total potential is the signed scalar sum. This is deliberately different from electric field, where components and directions must be added as vectors.",
+   "wsu": "Students need to separate two questions that often share the same diagram: what is the net electric field, and what is the electric potential? Equal-and-opposite field components can cancel while the scalar potentials from the same charges still add to a nonzero value.",
+   "hp": "Points are earned by using signed scalar terms for V, by setting up deltaV = - integral E dot dr when the prompt asks for a field-to-potential derivation, and by staying inside the course-approved direct-integration geometries for potential.",
+   "am": "First decide whether the prompt asks for field or potential: field needs vector components, but potential needs signed scalar terms added directly.",
+   "cpl": "Canceling electric potential because equal and opposite field components cancel at the point.",
+   "pb": "In practice, write a big \"scalar\" next to V before adding contributions. If you find yourself drawing arrows for potential, you have slipped back into field reasoning.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:35.380445+00:00",
+   "md5": "fe9d826af24b2817345269063c528e55"
+  },
+  {
+   "t": "9.3",
+   "unit": 9,
+   "title": "Conservation of Electric Energy",
+   "core": "A moving charge changes electric potential energy according to deltaU = q deltaV. Energy conservation then says any decrease in electric potential energy must appear as increased kinetic energy or another energy transfer if no external/nonconservative work is doing the accounting.",
+   "wsu": "Students need to include the sign of the moving charge. A positive charge moving to lower potential has negative deltaU and can speed up; a negative charge making the same move has positive deltaU and would not speed up unless some external work supplies the energy.",
+   "hp": "Points come from writing the energy equation before the conclusion. The safest setup is K_i + U_i = K_f + U_f, or deltaK = -deltaU when only electric potential energy and kinetic energy trade off, with deltaU = q(V_f - V_i).",
+   "am": "Write deltaU = q(V_f - V_i) before judging speed changes; the sign of the moving charge decides whether a given potential change raises or lowers electric potential energy.",
+   "cpl": "Saying lower electric potential always means lower electric potential energy, even for a negative charge.",
+   "pb": "Back in practice, do not reason from \"higher\" or \"lower\" potential alone. Multiply by the charge sign first, then decide how kinetic energy changes.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:35.380445+00:00",
+   "md5": "5ca3fdd5b2ca9eed5d00e6ae56741941"
+  }
+ ],
+ "w": [
+  {
+   "t": "9.1",
+   "q": "Two point charges, +q and -q, are separated by distance r. A student says the electric potential energy is positive because energy is stored in the pair. Evaluate the claim.",
+   "weak": "The student is right because energy cannot be negative; stored energy should be positive.",
+   "strong": "The claim is incorrect under the standard zero at infinite separation. For a two-charge pair, U = k q1 q2 / r. Here q1 q2 is negative because the charges have opposite signs, so U is negative. The negative sign does not mean energy is impossible; it means external work would be required to separate the attractive pair to infinity, where U is defined as zero."
+  },
+  {
+   "t": "9.2",
+   "q": "Two identical positive point charges sit symmetrically to the left and right of point P. At P, their horizontal electric-field components cancel. What is the electric potential at P relative to infinity?",
+   "weak": "The potential is zero because the fields cancel at P.",
+   "strong": "The electric field can be zero while the electric potential is positive. Field is a vector, so equal fields from the two positive charges point in opposite directions at P and cancel. Potential is a scalar, so the two contributions add: V_total = kq/r + kq/r = 2kq/r if both charges are distance r from P. Direction cancels for field, but not for potential."
+  },
+  {
+   "t": "9.3",
+   "q": "A positive charge is released from rest and moves from 80 V to 20 V with no nonconservative work. What happens to its kinetic energy? How would the sign change for a negative charge making the same potential change?",
+   "weak": "Both charges move to lower potential, so both lose potential energy and gain kinetic energy.",
+   "strong": "For the positive charge, deltaV = 20 V - 80 V = -60 V, so deltaU = q deltaV is negative. With energy conserved, deltaK = -deltaU is positive, so the positive charge gains kinetic energy. For a negative charge, q is negative, so q deltaV is positive for the same deltaV; its electric potential energy would increase, not decrease. It would not gain kinetic energy from that same motion unless another force or external work supplied energy."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "formula",
+   "title": "Electric potential energy of a two-charge system",
+   "body": "U_E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r} = \\frac{k\\,q_1 q_2}{r}",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Electric potential energy of two point charges",
+   "body": "U_E = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r} = \\frac{k q_1 q_2}{r}",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Total potential energy of a multi-charge system",
+   "body": "U_{total} = \\sum_{\\text{pairs}} \\frac{1}{4\\pi\\epsilon_0}\\frac{q_i q_j}{r_{ij}}",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Electric field from potential",
+   "body": "E_x = -\\frac{dV}{dx}",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Electric potential",
+   "body": "The electric potential energy per unit charge at a point in space.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Electric potential difference",
+   "body": "\\Delta V = \\frac{\\Delta U_E}{q}",
+   "items": [],
+   "codes": [
+    "9.2",
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Electric potential of a single point charge",
+   "body": "V = \\frac{1}{4\\pi\\epsilon_0}\\frac{q}{r}",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Equipotential line (isoline)",
+   "body": "A line of equal electric potential, also called an isoline of electric potential.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Field direction relative to potential",
+   "body": "An electric field vector points in the direction of decreasing potential.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Isolines are perpendicular to the electric field",
+   "body": "Isolines are perpendicular to electric field vectors, so there is no field component along an isoline, and either map can be constructed from the other.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Potential adds as a scalar; field adds as a vector",
+   "body": "Superpose electric potential by scalar addition (signs of charges matter, direction does not), unlike electric field, which requires vector addition.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Potential difference from field (line integral)",
+   "body": "\\Delta V = V_b - V_a = -\\int_a^b \\vec{E}\\cdot d\\vec{r}",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Potential from a charge distribution (integration)",
+   "body": "V = \\frac{1}{4\\pi\\epsilon_0}\\int \\frac{dq}{r}",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Potential of multiple point charges",
+   "body": "V = \\frac{1}{4\\pi\\epsilon_0}\\sum_i \\frac{q_i}{r_i}",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Change in potential energy of a charge moving through a potential difference",
+   "body": "\\Delta U_E = q\\,\\Delta V",
+   "items": [],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Energy conservation for a charge in a potential difference",
+   "body": "\\Delta K + \\Delta U_E = 0 \\quad\\Rightarrow\\quad \\Delta K = -q\\,\\Delta V",
+   "items": [],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  }
+ ],
+ "hooks": []
+}

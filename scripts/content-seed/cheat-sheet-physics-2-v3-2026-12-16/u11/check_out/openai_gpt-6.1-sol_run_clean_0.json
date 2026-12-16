@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "“Zero everywhere on a loop broken at any point” incorrectly generalizes the single-loop result to circuits with alternate paths. Elements shared with another complete loop can still carry current.",
+          "evidence": "The source worked example explicitly requires “a single loop with no other paths,” and the CED states that one element may belong to multiple loops. Revise to: “If opening the switch breaks the only charge-flow path, current is zero in every element of that series loop.” The Full-credit answer already includes the necessary condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea and REFERENCE convention on the I–ΔV graph",
+          "issue": "Clarify the source wording about obtaining resistance from a graph's slope. The draft correctly distinguishes resistance from its reciprocal.",
+          "evidence": "For I plotted vertically against ΔV horizontally, slope = 1/R; for ΔV plotted vertically against I horizontally, slope = R. The source core_idea's “read resistance directly from the slope” could suggest the wrong relationship. The draft's table is correct and should remain unchanged."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

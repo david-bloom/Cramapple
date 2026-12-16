@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 incorrectly says the interior field is zero everywhere except near the most sharply curved region. In electrostatic equilibrium, E = 0 throughout the conductor's interior, including just inside the surface near the sharp tip. This also contradicts the draft's Full-credit part (2).",
+          "evidence": "Source 10.1 requires zero field throughout the interior, and its worked point-attaining answer explicitly says zero everywhere, including near the tip. The draft Full-credit answer likewise says 'E = 0, near the tip too.' Delete the exception from step 2."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The charge ratio is inverted. From kQ_A/R_A = kQ_B/R_B, the correct result is Q_A/Q_B = R_A/R_B, not R_B/R_A.",
+          "evidence": "Source 10.2 gives Q_A/Q_B = R_A/R_B. The draft's own Full-credit calculation also gives Q_B = 3Q_A for R_B/R_A = 0.15/0.05 = 3, consistent with Q_A/Q_B = R_A/R_B and inconsistent with the mechanism card."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The coaxial-capacitor table cell for E in the gap has the wrong radial dependence and dimensions. For linear charge density λ = Q/L, the vacuum-gap field is E = λ/(2πε₀r), not λ/(2πε₀r²).",
+          "evidence": "Cylindrical Gauss's law gives E(2πrL) = Q/ε₀ = λL/ε₀, hence E = λ/(2πε₀r). Integrating that field from R₁ to R₂ produces the table's listed logarithmic ΔV. Integrating the displayed 1/r² field would instead produce a (1/R₁ − 1/R₂) dependence, so the table is internally inconsistent."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

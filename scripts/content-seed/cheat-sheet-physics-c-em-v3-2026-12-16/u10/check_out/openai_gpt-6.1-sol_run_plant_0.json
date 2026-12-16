@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The field is zero throughout the conducting material in electrostatic equilibrium, with no exception near sharp regions. This step also contradicts the Full-credit answer.",
+          "evidence": "Replace “zero everywhere except near the most sharply curved region” with “zero throughout the conducting material, including near the most sharply curved region.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The curvature rule needs qualification. Local curvature alone does not universally determine the ordering of surface charge densities or external field strengths, particularly in an applied external field.",
+          "evidence": "The worked example explicitly concerns an isolated charged conductor, whereas the Know cards present the rule without that context. Say charge density and field magnitude generally tend to be greater near sharp regions on an isolated charged conductor."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE what_to_understand; SOURCE practice_bridge",
+          "issue": "The sources also overstate the curvature rule; “always highest” is not a universal electrostatic theorem.",
+          "evidence": "SOURCE practice_bridge says charge density and field are “always highest” at the most sharply curved regions. Qualify this as a general tendency in the intended isolated-conductor setting."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; KNOW core_idea",
+          "issue": "The outer-surface statement would be more robust with its usual cavity condition stated.",
+          "evidence": "Standard electrostatics permits induced charge on an inner cavity surface when a charge is enclosed in the cavity. The supplied worked example is a solid conductor, so its outer-surface conclusion is valid; explicitly retaining that setting avoids overextending it."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The charge ratio is inverted and contradicts both the accompanying explanation and the correct worked answer.",
+          "evidence": "From kQ_A/R_A = kQ_B/R_B, the correct result is Q_A/Q_B = R_A/R_B, not R_B/R_A. For the stated radii, Q_A/Q_B = 1/3."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, first bullet",
+          "issue": "The boundary statement is paraphrased rather than quoted exactly, and it omits the CED's explicit reference to quantitative description.",
+          "evidence": "Use the required exact wording: “While other shapes are also able to separate charges, AP Physics C: Electricity & Magnetism only expects the quantitative analysis and description of parallel-plate capacitors, concentric spherical capacitors, and coaxial cylindrical capacitors.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, coaxial E cell",
+          "issue": "The coaxial electric field has the wrong radial dependence and is dimensionally incorrect.",
+          "evidence": "For the vacuum gap, E(r) = λ/(2πε₀r), not λ/(2πε₀r²). The corrected field integrates to the logarithmic potential expression already shown."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, introductory integral",
+          "issue": "The positive field integral needs an explicit potential-order convention, and radial limits do not apply to the parallel-plate row.",
+          "evidence": "Define the positive capacitor voltage as ΔV = V_positive − V_negative. For a positively charged inner conductor, ΔV = V(R₁) − V(R₂) = ∫ from R₁ to R₂ of E(r) dr. For parallel plates, integrate across the plate separation instead. An ordinary final-minus-initial potential change obeys V(R₂) − V(R₁) = −∫ from R₁ to R₂ of E(r) dr."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, parallel-plate formula; KNOW mechanism, parallel-plate row",
+          "issue": "The parallel-plate formulas omit the negligible-fringing condition. Flat, uniformly separated finite plates alone do not make these expressions exact or their field uniform.",
+          "evidence": "State that C = κε₀A/d and E = σ/ε₀ apply in the ideal parallel-plate approximation, with separation small compared with plate dimensions and edge effects neglected. The source reference entry explicitly excepts the edges, and the CED excerpt specifies the small-separation limit."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

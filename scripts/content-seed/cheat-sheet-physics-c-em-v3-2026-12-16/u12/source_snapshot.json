@@ -1,0 +1,90 @@
+{
+ "subject": "ap_physics_c_em",
+ "unit": 12,
+ "ex": [
+  {
+   "t": "12.1",
+   "unit": 12,
+   "title": "Magnetic Fields",
+   "core": "Magnetic fields do not start and stop on isolated magnetic charges. Field lines form closed loops, and Gauss's law for magnetism captures that with zero net magnetic flux through any closed surface.",
+   "wsu": "Students need to distinguish magnetic-field sources from electric-field sources. Electric flux can reveal enclosed charge; magnetic flux through a closed surface does not reveal an enclosed monopole because isolated magnetic poles are not part of the model. Dipoles and aligned material domains still create magnetic fields, but the field-line topology is loop-like.",
+   "hp": "Points come from drawing magnetic field lines consistently, explaining compass or dipole alignment from the local field, and using integral B dot dA = 0 for a closed surface rather than inventing a magnetic charge term.",
+   "am": "Start with the field map: magnetic field lines loop, so any flux entering a closed surface must also leave it.",
+   "cpl": "Treating a magnetic north pole like an isolated electric charge source with field lines beginning there and ending nowhere.",
+   "pb": "Back in practice, compare electric and magnetic Gauss-law reasoning deliberately. Magnetic closed-surface flux is zero even when a magnet passes through the surface.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:53.727399+00:00",
+   "md5": "4aaed68479e6d49768f0b39984398741"
+  },
+  {
+   "t": "12.2",
+   "unit": 12,
+   "title": "Magnetism and Moving Charges",
+   "core": "Magnetic force on a moving point charge is a cross-product force: F_B = q(v x B). Its direction is perpendicular to the plane of v and B for positive charge and reversed for negative charge.",
+   "wsu": "Students need to separate three similar-looking magnetic relationships. A point charge uses q(v x B). A current-carrying wire uses an integral over I dl x B. A current element making a field uses Biot-Savart. The 2025 scoring notes identify mixing the wire-force law into a point-charge situation as a real error pattern.",
+   "hp": "Points come from choosing the point-charge law, applying the right-hand rule, reversing for negative q, and combining magnetic and electric forces as vector forces when both fields are present.",
+   "am": "Use v cross B for a positive charge, then reverse the result if q is negative; only after direction is set should you compute magnitude.",
+   "cpl": "Using the current-carrying-wire force integral for a moving point charge.",
+   "pb": "In practice, identify the magnetic actor first: point charge, current element making a field, or current-carrying wire feeling a force. The formula follows from that choice.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:53.727399+00:00",
+   "md5": "6b9653eec35e53f389d4c152a8449edc"
+  },
+  {
+   "t": "12.3",
+   "unit": 12,
+   "title": "Magnetic Fields of Current-Carrying Wires and the Biot-Savart Law",
+   "core": "Biot-Savart turns each current element into a small contribution to magnetic field. The direction comes from dl x rhat, and the magnitude depends on current, distance squared, and geometry before integration.",
+   "wsu": "Students need to treat Biot-Savart as a geometry setup, not a memorized shortcut. AP Physics C:E&M limits quantitative Biot-Savart work to specific conductor cases such as points on the perpendicular bisector of a straight conductor, points on the central axis of a circular loop, or centers of circular-arc segments.",
+   "hp": "Points are earned by defining the source element, pointing rhat from source element to field point, using the cross-product direction, and reducing the integral using symmetry only when the geometry supports it. A correct derived field can earn credit even when vector notation is not fully written, but the geometry must be right.",
+   "am": "Draw the current element and point of interest, mark rhat from the element to the point, then apply dl x rhat before setting up the integral.",
+   "cpl": "Using B = mu0 I/(2 pi r) for every current geometry instead of checking whether the long-straight-wire symmetry applies.",
+   "pb": "Back in practice, label the geometry before writing a field formula. Long straight wire, circular loop, and arc center are different Biot-Savart setups.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:53.727399+00:00",
+   "md5": "81446f7fba6ec5c10ca6a94fcfbd34d0"
+  },
+  {
+   "t": "12.4",
+   "unit": 12,
+   "title": "Ampere's Law",
+   "core": "Ampere's law is useful when symmetry makes the line integral simple. The loop choice must match the magnetic-field symmetry, and I_enc means the current piercing the chosen loop surface, not automatically the total current in the physical object.",
+   "wsu": "Students need to combine symmetry and enclosed-current reasoning. Long straight wires and long solenoids lead to familiar derived fields, but conductive slabs or cylindrical conductors with current density require integrating J over the area actually enclosed. The displacement-current term is conceptual here; quantitative use of a changing electric field is outside the expected scope.",
+   "hp": "Points come from choosing a valid Amperian loop, evaluating integral B dot dl from the field behavior on that loop, and computing I_enc correctly. The fact pack flags real scoring errors from double-counting enclosed current and using the wrong loop circumference.",
+   "am": "Pick the loop after identifying symmetry; then compute I_enc for the current actually passing through the loop surface before solving for B.",
+   "cpl": "Substituting total current when only part of a distributed current is enclosed by the Amperian loop.",
+   "pb": "In practice, shade the area pierced by the Amperian loop before writing I_enc. That visual check catches most current-density mistakes.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:53.727399+00:00",
+   "md5": "2ea6e58972e342069d883cf14f595a1e"
+  }
+ ],
+ "w": [
+  {
+   "t": "12.1",
+   "q": "A closed Gaussian surface surrounds the north end of a bar magnet. What is the net magnetic flux through that closed surface?",
+   "weak": "The net flux is positive because field lines leave the north pole.",
+   "strong": "The net magnetic flux through the closed surface is zero. Magnetic field lines form closed loops, so any field lines leaving the surface also enter it somewhere else. Gauss's law for magnetism has no enclosed magnetic-monopole term."
+  },
+  {
+   "t": "12.2",
+   "q": "A positively charged sphere moves upward through a uniform magnetic field to the right. Which magnetic-force law should be used?",
+   "weak": "Use the wire formula integral I dl cross B because the moving charge is like current.",
+   "strong": "Use the point-charge law F_B = q(v x B). The object is a moving charged particle or sphere, not a current-carrying wire segment. The force direction comes from upward cross rightward, and the magnitude can be written qvB when velocity is perpendicular to B."
+  },
+  {
+   "t": "12.3",
+   "q": "A point is at the center of a circular loop carrying current counterclockwise as viewed from above. What direction is the magnetic field at the center?",
+   "weak": "The field points radially outward from the loop because the current goes around the circle.",
+   "strong": "Use the right-hand rule around the loop: curl fingers with the counterclockwise current as viewed from above, and the thumb points upward. The magnetic field at the center is along the loop axis, not radially outward in the plane of the loop."
+  },
+  {
+   "t": "12.4",
+   "q": "Inside a long cylindrical conductor with current density that varies with radius, a circular Amperian loop of radius r is drawn inside the conductor. What current belongs in Ampere's law?",
+   "weak": "Use the total current in the whole conductor because the wire carries that current.",
+   "strong": "Use only the current enclosed by the loop: I_enc = integral J dot dA over the circular area of radius r. If J varies with radius, that enclosed current must be integrated over the area inside the loop. The total current is used only for loops outside the full conductor."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

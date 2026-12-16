@@ -1,0 +1,496 @@
+{
+ "subject": "ap_physics_2",
+ "unit": 9,
+ "ex": [
+  {
+   "t": "9.1",
+   "unit": 9,
+   "title": "Kinetic Theory: Temperature and Pressure",
+   "core": "Temperature connects to atomic motion quantitatively through K_avg = (3/2)k_BT = (1/2)mv_rms^2, letting you convert between a gas's temperature and the average (root-mean-square) kinetic energy of its atoms. This course does expect quantitative analysis of individual collisions in one and two dimensions, using the same momentum- and energy-conservation tools as any other collision problem -- it only excludes the Maxwell-Boltzmann distribution's actual mathematical functional form, requiring just qualitative reading of its shape (peak location, spread, high-speed tail).",
+   "wsu": "Temperature and speed don't scale the same way -- because K_avg is proportional to T but proportional to v_rms^2, doubling the temperature does not double the typical atomic speed, and questions are built to catch students who assume it does.",
+   "hp": "Points come from correctly relating average kinetic energy to temperature using K_avg = (3/2)k_BT, recognizing that v_rms scales with the square root of temperature rather than temperature itself, and describing (never calculating) how a Maxwell-Boltzmann curve's peak and spread shift with temperature.",
+   "am": "When asked to compare two Maxwell-Boltzmann curves or describe how one changes with temperature, describe the shift and spread in words (peak moves to higher speed, curve flattens and widens) -- do not attempt to state or use a mathematical formula for the distribution itself, since this course only requires qualitative reading of its shape.",
+   "cpl": "Describing pressure as something that only exists 'at the walls' instead of throughout the gas, or treating a higher Maxwell-Boltzmann peak speed as the only thing that changes with temperature while ignoring the spread.",
+   "pb": "Back to practice: whenever a problem doubles or triples the temperature, remember speed scales with the square root of that factor, not the factor itself -- energy and speed do not move together in the same proportion.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "f40b39313f4f9aec142f79fff147d05d"
+  },
+  {
+   "t": "9.2",
+   "unit": 9,
+   "title": "The Ideal Gas Law",
+   "core": "The ideal gas law has two equivalent forms: PV = nRT (n = number of moles, R = universal gas constant) and PV = Nk_BT (N = number of atoms, k_B = Boltzmann constant) -- the same physical content written in two unit systems, related by N = nN_A. You should recognize both forms instantly and convert between them when a problem mixes moles and atom-count conventions.",
+   "wsu": "The ideal gas law only works with an absolute temperature scale, since it comes from a model where pressure and volume are directly tied to average atomic kinetic energy -- a scale that reads zero energy at a Celsius or Fahrenheit 'zero' would break the proportionality the law depends on.",
+   "hp": "Points require correctly solving the ideal gas law for an unknown variable with consistent units (temperature converted to kelvin before any substitution), reading values off pressure-volume, pressure-temperature, or volume-temperature graphs, and extrapolating a linear pressure-vs-temperature graph back to zero pressure to estimate absolute zero.",
+   "am": "When a pressure-vs-temperature graph is given and the question asks for the temperature at which pressure would reach zero, extend the straight-line trend down to the temperature axis rather than assuming the answer must be zero Celsius or reading only the plotted data range.",
+   "cpl": "Plugging a Celsius temperature directly into the ideal gas law instead of converting to kelvin first.",
+   "pb": "Return to practice and, before touching any P-V-T ratio, convert every temperature to kelvin first -- the ideal gas law's proportionalities only hold on an absolute scale.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "6d25cf5c4e2781e26eb5c58ac65513de"
+  },
+  {
+   "t": "9.3",
+   "unit": 9,
+   "title": "Thermal Energy Transfer and Equilibrium",
+   "core": "The direction of spontaneous energy transfer is a probability argument, not an absolute rule at the level of a single collision: at the interface between two objects in contact, a higher-energy atom is statistically more likely to hand energy to a lower-energy atom than the reverse, so across billions of random collisions the net flow of energy runs from the hotter system to the cooler one. Once both systems reach the same average kinetic energy per atom (thermal equilibrium), individual collisions still transfer energy in both directions -- it is only the net transfer that becomes zero.",
+   "wsu": "This is the conceptual foundation for heating/cooling problems and for why systems drift toward equilibrium -- an idea that resurfaces qualitatively when entropy and the second law are introduced later in the unit.",
+   "hp": "Points come from correctly identifying the direction of spontaneous energy transfer (hot to cold, never the reverse), naming or distinguishing the transfer mechanism appropriate to a scenario, and stating that thermal equilibrium means zero net energy transfer, not zero atomic motion or zero individual collisions.",
+   "am": "When asked to explain why two objects at different temperatures reach a common final temperature, frame it as the statistically most probable outcome of many random atomic collisions redistributing energy -- not as 'heat rising' or objects 'wanting' to equalize.",
+   "cpl": "Describing thermal equilibrium as a state where atoms stop moving, rather than a state where net energy transfer between the two systems has stopped.",
+   "pb": "Head to practice and, whenever a problem asks you to justify a hot-to-cold energy transfer, describe it as the statistically likely outcome of random collisions, not as heat physically 'wanting' or 'rising' toward equilibrium.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "fec9f2788d4d6f2c9b1796538799b6e7"
+  },
+  {
+   "t": "9.4",
+   "unit": 9,
+   "title": "The First Law of Thermodynamics",
+   "core": "For a monatomic ideal gas, internal energy is entirely kinetic: U = (3/2)nRT = (3/2)Nk_BT, with no internal potential energy term at all, because ideal-gas atoms are modeled as not interacting via conservative forces and as having no internal structure to store potential energy in. This means any change in a monatomic ideal gas's internal energy is fully accounted for by the first law, deltaU = Q + W, with nothing else to track.",
+   "wsu": "Nearly every quantitative Unit 9 free-response question is built around this law -- reading a PV diagram, identifying the process type, and tracking energy through heat, work, and internal energy is the core quantitative skill of the unit.",
+   "hp": "Points require correctly applying the sign conventions in the first law, computing work from a constant/average pressure and volume change (or the area under a P-V curve) for a given process, identifying which quantity is zero or constant for isovolumetric/isothermal/isobaric/adiabatic processes, and computing internal energy change for a monatomic ideal gas from U = (3/2)nRT.",
+   "am": "When a process is labeled adiabatic, immediately set the heat transfer to zero and get the internal energy change entirely from work -- do not try to estimate any thermal energy transfer for that step, since by definition none occurs.",
+   "cpl": "Forgetting the negative sign in the work-from-pressure-and-volume-change formula, so an expanding gas (doing positive work on its surroundings) is incorrectly recorded as gaining energy from work instead of losing it.",
+   "pb": "Back to practice: before computing work from pressure and volume change, write out deltaV = V_f - V_i with its actual sign first -- a compression gives a negative deltaV, and W = -Pdelta V then comes out positive on its own, without needing to guess the sign afterward.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "a10f61c1e5bebdfaa540eb86c0cd1cb3"
+  },
+  {
+   "t": "9.5",
+   "unit": 9,
+   "title": "Specific Heat and Thermal Conductivity",
+   "core": "The conductive heat-transfer rate is Q/deltat = kAdeltaT/L, where k is the material's thermal conductivity, A is the cross-sectional area the energy passes through, deltaT is the temperature difference across the material, and L is its thickness -- so a thicker or narrower conductor transfers thermal energy more slowly for the same temperature difference, all else equal.",
+   "wsu": "These equations let you move from the qualitative hot-to-cold picture in the previous topic to actual numbers -- how much energy transferred, or how quickly -- which is tested constantly in calorimetry and conduction-rate problems.",
+   "hp": "Points come from correctly using the specific-heat equation to find heat, mass, specific heat, or temperature change (including setting heat lost equal to heat gained in two-object mixing problems), using the conduction-rate equation Q/deltat = kAdeltaT/L to find conduction rate, and treating specific heat as constant across the whole temperature change in a problem.",
+   "am": "In any calorimetry problem, set the heat lost by the warmer object equal to the heat gained by the cooler object and solve -- do not average the two starting temperatures as a shortcut, since masses and specific heats can differ.",
+   "cpl": "Assuming specific heat changes as an object's temperature changes, instead of treating it as constant throughout the process as this course requires.",
+   "pb": "Return to practice and, in every calorimetry problem, set heat lost equal to heat gained and solve algebraically -- never average the two starting temperatures, since unequal masses and specific heats pull the equilibrium point away from the midpoint.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "d53bad9795ab0d8daa2b209c9d7774df"
+  },
+  {
+   "t": "9.6",
+   "unit": 9,
+   "title": "Entropy and the Second Law of Thermodynamics",
+   "core": "Entropy is a state function: it depends only on a system's current configuration, not on the history of how it got there, and maximum entropy occurs when a system reaches thermodynamic equilibrium. AP Physics 2 restricts entropy and the second law to qualitative treatment only -- no numeric entropy calculation is ever expected, only reasoning about whether total entropy increases, stays the same, or (for a non-isolated part of a larger system) can decrease.",
+   "wsu": "It is the conceptual explanation for why processes in this unit -- like heat flowing hot to cold -- only ever run one direction, tying together the whole unit's picture of energy spreading toward equilibrium.",
+   "hp": "Points come from qualitatively explaining why total entropy of an isolated system increases or stays the same for a given process, correctly identifying that a non-isolated (closed) system's entropy can decrease because energy crosses its boundary, and connecting maximum entropy to thermodynamic equilibrium -- all in words, with no quantitative entropy calculation expected.",
+   "am": "When asked to justify an entropy claim, explain it in terms of energy dispersal and probability (energy spreading among more possible configurations is far more likely than it spontaneously concentrating) -- never attempt a numeric entropy calculation, since this course tests entropy only qualitatively.",
+   "cpl": "Claiming a single closed (non-isolated) part of a larger system can never lose entropy, when only the total entropy of a fully isolated system is guaranteed not to decrease.",
+   "pb": "Head to practice and, whenever an entropy question isolates one small part of a larger system, check whether energy can cross that part's boundary -- only a genuinely isolated system's entropy is guaranteed never to decrease.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:46:54.671335+00:00",
+   "md5": "b44f9273138805ca4d307404d85e4c6f"
+  }
+ ],
+ "w": [
+  {
+   "t": "9.1",
+   "q": "A monatomic ideal gas is at 300 K. Find the average kinetic energy per atom (k_B = 1.38x10^-23 J/K), and describe how the Maxwell-Boltzmann speed distribution for this gas would change if the temperature were raised to 600 K.",
+   "weak": "K_avg at 300 K is (3/2)(1.38x10^-23 J/K)(300 K) = 6.21x10^-21 J. Raising T to 600 K doubles the average kinetic energy, so the Maxwell-Boltzmann curve's peak speed also doubles and shifts twice as far to the right.",
+   "strong": "K_avg at 300 K is (3/2)(1.38x10^-23 J/K)(300 K) = 6.21x10^-21 J. At 600 K, K_avg doubles to 1.242x10^-20 J since K_avg is proportional to T. But because K_avg is proportional to v_rms^2, the rms speed increases only by a factor of sqrt(2) (about 1.41), not 2 -- so the Maxwell-Boltzmann curve's peak shifts to a higher speed and the whole curve flattens and widens (more area under the high-speed tail), but the peak speed does not double just because the average energy did."
+  },
+  {
+   "t": "9.2",
+   "q": "A sealed rigid container holds an ideal gas at pressure 2.0x10^5 Pa and temperature 27 degrees C. The gas is heated at constant volume until its pressure reaches 3.0x10^5 Pa. Find the final temperature in degrees C.",
+   "weak": "At constant volume, P1/T1 = P2/T2, so 2.0x10^5/27 = 3.0x10^5/T2, giving T2 = 27(3.0x10^5/2.0x10^5) = 40.5 degrees C.",
+   "strong": "Convert to kelvin first: T1 = 27 + 273 = 300 K. At constant volume, P1/T1 = P2/T2, so T2 = T1(P2/P1) = (300 K)(3.0x10^5 Pa / 2.0x10^5 Pa) = 450 K. Converting back, T2 = 450 - 273 = 177 degrees C -- not 40.5 degrees C, which comes from plugging the Celsius value directly into a ratio the law only supports in kelvin."
+  },
+  {
+   "t": "9.3",
+   "q": "Block A at 80 degrees C and Block B at 20 degrees C are placed in contact inside an insulated container. Explain, using atomic-collision reasoning, why thermal energy transfers from A to B rather than the reverse, and describe what changes (or does not change) once the blocks reach a common final temperature.",
+   "weak": "Heat naturally rises from the hot block to the cold block until block A becomes cold and block B becomes hot; once they are both at the same temperature, the atoms inside them stop moving.",
+   "strong": "In any given atomic collision at the A-B interface, a higher-energy atom is statistically more likely to transfer energy to a lower-energy atom than the reverse, so with billions of random collisions the net flow of energy is from A (hotter, higher average kinetic energy) to B (cooler, lower average kinetic energy). This continues until both blocks reach the same average kinetic energy per atom -- their common final temperature. At that point, collisions still occur and still transfer energy in both directions, but the net transfer is zero (thermal equilibrium); the atoms do not stop moving."
+  },
+  {
+   "t": "9.4",
+   "q": "An ideal gas is compressed at a constant pressure of 1.5x10^5 Pa from a volume of 0.040 m^3 to 0.025 m^3, while releasing 900 J of thermal energy to its surroundings. Find the work done on the gas and the resulting change in its internal energy.",
+   "weak": "Since the gas is compressed, work on the surroundings is negative, so W = -Pdelta V = -(1.5x10^5 Pa)(0.015 m^3) = -2250 J done on the gas, and since 900 J leaves as heat, deltaU = Q + W = -900 J + (-2250 J) = -3150 J.",
+   "strong": "deltaV = V_f - V_i = 0.025 m^3 - 0.040 m^3 = -0.015 m^3 (volume decreases, since the gas is compressed). Work done on the gas is W = -Pdelta V = -(1.5x10^5 Pa)(-0.015 m^3) = +2250 J, positive because compression does positive work on the gas. Since 900 J of thermal energy leaves the gas, Q = -900 J. So deltaU = Q + W = -900 J + 2250 J = +1350 J: the gas's internal energy increases even though it released heat, because the work done on it during compression more than makes up for that loss."
+  },
+  {
+   "t": "9.5",
+   "q": "A 0.50 kg piece of metal at 90 degrees C (specific heat 450 J/(kg*degrees C)) is dropped into 0.30 kg of water at 20 degrees C (specific heat 4186 J/(kg*degrees C)) in an insulated container. Find the equilibrium temperature.",
+   "weak": "The equilibrium temperature is just the average of the two starting temperatures, so (90 + 20)/2 = 55 degrees C.",
+   "strong": "Set heat lost by the metal equal to heat gained by the water: m_metal*c_metal*(90 - T) = m_water*c_water*(T - 20). Substituting, (0.50)(450)(90 - T) = (0.30)(4186)(T - 20), so 225(90 - T) = 1255.8(T - 20). Expanding: 20250 - 225T = 1255.8T - 25116, so 45366 = 1480.8T, giving T = 30.6 degrees C -- far below the naive 55 degrees C average, because the water's much larger mass and specific heat mean it absorbs the metal's heat with a far smaller temperature swing."
+  },
+  {
+   "t": "9.6",
+   "q": "A cup of hot coffee (system: the coffee alone) sits on a table in a large room that is not sealed off from it. Over time the coffee cools to room temperature. Explain what happens to the entropy of the coffee alone, and what happens to the entropy of the coffee-plus-room system as a whole, and why these two claims are not in conflict.",
+   "weak": "Since the second law says entropy never decreases, both the coffee's entropy and the room's entropy must increase separately as the coffee cools.",
+   "strong": "The coffee alone is not an isolated system -- thermal energy leaves it and enters the room, so the coffee's own entropy actually decreases as it cools and its energy becomes concentrated within a smaller temperature range. But the coffee-plus-room system together is approximately isolated, and its total entropy increases, because the energy leaving the coffee spreads out among the far larger number of possible atomic configurations available in the much bigger room -- the room's entropy gain outweighs the coffee's entropy loss. This is consistent with the second law, which only guarantees non-decreasing entropy for a genuinely isolated system, not for every sub-part of it."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "formula",
+   "title": "Average kinetic energy and rms speed",
+   "body": "K_{avg} = \\frac{3}{2}k_BT = \\frac{1}{2}mv_{rms}^2",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Gas pressure (kinetic theory)",
+   "body": "The pressure a gas exerts on a surface is the sum of the perpendicular force components from its atoms' collisions with the surface divided by the surface area, and pressure exists throughout the gas, not just at the boundary.",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "diagram",
+   "title": "Maxwell–Boltzmann distribution (qualitative)",
+   "body": "A graph of the energies or speeds of atoms at a given temperature; students relate its features to temperature but need not know its functional form.",
+   "items": [
+    {
+     "label": "Horizontal axis",
+     "meaning": "Atomic speed or energy"
+    },
+    {
+     "label": "Vertical axis",
+     "meaning": "Relative number of atoms at each speed or energy"
+    },
+    {
+     "label": "Curve features",
+     "meaning": "Features of the curve are related to the gas temperature"
+    }
+   ],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Pressure on a surface",
+   "body": "P = \\frac{F_{\\perp}}{A}",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Temperature (atomic description)",
+   "body": "The temperature of a system is characterized by the average kinetic energy of the atoms within that system.",
+   "items": [],
+   "codes": [
+    "9.1"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Classical ideal gas model assumptions",
+   "body": "The four assumptions of the classical model of an ideal gas.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Instantaneous velocities of atoms are random"
+    },
+    {
+     "label": "2",
+     "meaning": "Volumes of the atoms are negligible compared to the total volume occupied by the gas"
+    },
+    {
+     "label": "3",
+     "meaning": "Atoms collide elastically"
+    },
+    {
+     "label": "4",
+     "meaning": "The only appreciable forces on the atoms are those that occur during collisions"
+    }
+   ],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Ideal gas law",
+   "body": "PV = nRT = Nk_BT",
+   "items": [],
+   "codes": [
+    "9.2",
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Zero-pressure temperature from a P–T graph",
+   "body": "The temperature at which an ideal gas has zero pressure is found by extrapolating a graph of pressure as a function of temperature.",
+   "items": [],
+   "codes": [
+    "9.2"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Direction of spontaneous thermal transfer",
+   "body": "Energy is transferred through thermal processes spontaneously from the higher-temperature system to the lower-temperature system, because in atomic collisions energy is most likely transferred from higher-energy to lower-energy atoms.",
+   "items": [],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Heating and cooling",
+   "body": "Heating is the transfer of energy into a system by thermal processes, and cooling is the transfer of energy out of a system by thermal processes.",
+   "items": [],
+   "codes": [
+    "9.3",
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Thermal contact",
+   "body": "Two systems are in thermal contact if they may transfer energy by thermal processes.",
+   "items": [],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Thermal equilibrium",
+   "body": "Thermal equilibrium is the condition in which no net energy is transferred by thermal processes between two systems in thermal contact with each other.",
+   "items": [],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Thermal processes of energy transfer",
+   "body": "The three thermal processes that transfer energy between systems at different temperatures.",
+   "items": [
+    {
+     "label": "Conduction",
+     "meaning": "Thermal energy transfer process"
+    },
+    {
+     "label": "Convection",
+     "meaning": "Thermal energy transfer process"
+    },
+    {
+     "label": "Radiation",
+     "meaning": "Thermal energy transfer process"
+    }
+   ],
+   "codes": [
+    "9.3"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "First law of thermodynamics",
+   "body": "\\Delta U = Q + W",
+   "items": [],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Ideal gas has no internal potential energy",
+   "body": "Atoms in an ideal gas do not interact via conservative forces and their internal structure is not considered, so an ideal gas has no internal potential energy and its internal energy is the sum of the atoms' kinetic energies.",
+   "items": [],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Internal energy",
+   "body": "The internal energy of a system is the sum of the kinetic energy of the objects that make up the system and the potential energy of the configuration of those objects.",
+   "items": [],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Internal energy of an ideal monatomic gas",
+   "body": "U = \\frac{3}{2}nRT = \\frac{3}{2}Nk_BT",
+   "items": [],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "diagram",
+   "title": "Pressure–volume (PV) diagram",
+   "body": "A graph of pressure versus volume that represents a thermodynamic process, where the area under the curve gives the absolute value of the work done on or by the gas.",
+   "items": [
+    {
+     "label": "Vertical axis",
+     "meaning": "Pressure P of the gas"
+    },
+    {
+     "label": "Horizontal axis",
+     "meaning": "Volume V of the gas"
+    },
+    {
+     "label": "Area under the curve",
+     "meaning": "Absolute value of the work done on the gas when it expands or compresses"
+    },
+    {
+     "label": "Isotherm",
+     "meaning": "A line of constant temperature on the PV diagram"
+    },
+    {
+     "label": "Isovolumetric process",
+     "meaning": "Constant volume"
+    },
+    {
+     "label": "Isobaric process",
+     "meaning": "Constant pressure"
+    },
+    {
+     "label": "Isothermal process",
+     "meaning": "Constant temperature"
+    },
+    {
+     "label": "Adiabatic process",
+     "meaning": "No energy transferred to or from the system through thermal processes"
+    }
+   ],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Special-case thermodynamic processes",
+   "body": "The named special cases of thermal processes.",
+   "items": [
+    {
+     "label": "Isovolumetric",
+     "meaning": "Constant volume"
+    },
+    {
+     "label": "Isothermal",
+     "meaning": "Constant temperature"
+    },
+    {
+     "label": "Isobaric",
+     "meaning": "Constant pressure"
+    },
+    {
+     "label": "Adiabatic",
+     "meaning": "No energy transferred to or from the system through thermal processes"
+    }
+   ],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Work done on a gas at constant pressure",
+   "body": "W = -P\\Delta V",
+   "items": [],
+   "codes": [
+    "9.4"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Energy to change temperature (specific heat)",
+   "body": "Q = mc\\Delta T",
+   "items": [],
+   "codes": [
+    "9.5"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "formula",
+   "title": "Rate of conductive energy transfer",
+   "body": "\\frac{Q}{\\Delta t} = \\frac{kA\\Delta T}{L}",
+   "items": [],
+   "codes": [
+    "9.5"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Specific heat and thermal conductivity as intrinsic properties",
+   "body": "Specific heat and thermal conductivity are intrinsic properties of a material that depend on the arrangement and interactions of its atoms.",
+   "items": [],
+   "codes": [
+    "9.5"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Entropy (qualitative)",
+   "body": "Entropy is qualitatively the tendency of energy to spread, or the unavailability of some of the system's energy to do work.",
+   "items": [],
+   "codes": [
+    "9.6"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Entropy as a state function; maximum at equilibrium",
+   "body": "Entropy depends only on the current state of a system, not how it got there, and is maximum when the system is in thermodynamic equilibrium.",
+   "items": [],
+   "codes": [
+    "9.6"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Isolated vs. closed system entropy",
+   "body": "The entropy of an isolated system never decreases, but the entropy of a closed system can decrease because energy can be transferred into or out of it.",
+   "items": [],
+   "codes": [
+    "9.6"
+   ],
+   "unit": 9
+  },
+  {
+   "kind": "convention",
+   "title": "Second law of thermodynamics",
+   "body": "The total entropy of an isolated system can never decrease and is constant only when all processes the system undergoes are reversible.",
+   "items": [],
+   "codes": [
+    "9.6"
+   ],
+   "unit": 9
+  }
+ ],
+ "hooks": []
+}

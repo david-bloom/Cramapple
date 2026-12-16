@@ -1,0 +1,110 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 7,
+ "ex": [
+  {
+   "t": "7.1",
+   "unit": 7,
+   "title": "Defining Simple Harmonic Motion (SHM)",
+   "core": "SHM is a dynamics claim before it is a graph shape. If displacement from equilibrium produces a restoring force proportional to that displacement and opposite in direction, Newton's second law becomes a second-order equation with acceleration proportional to -x.",
+   "wsu": "Students need to show why the motion is simple harmonic. Repetition alone is not enough. The selected coordinate must measure displacement from equilibrium, and the net force must reduce to a linear restoring form such as m d2x/dt2 = -k x or d2x/dt2 = -omega^2 x.",
+   "hp": "Points come from defining equilibrium, writing the net force or torque in terms of displacement, preserving the sign, and connecting that equation to SHM rather than simply naming it.",
+   "am": "Start from net force, express it in terms of displacement from equilibrium, and show it has the form m d2x/dt2 = -k x.",
+   "cpl": "Calling motion SHM because it repeats without proving the restoring force is linear in displacement.",
+   "pb": "Back in practice, underline the coordinate measured from equilibrium and look for a first-power displacement term with a minus sign.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:56.207865+00:00",
+   "md5": "c2eedf50c63c616d3707779bd9d12a81"
+  },
+  {
+   "t": "7.2",
+   "unit": 7,
+   "title": "Frequency and Period of SHM",
+   "core": "The period comes from the angular frequency in the equation of motion. Once the motion is written as d2x/dt2 = -omega^2 x, the period is T = 2 pi/omega and the frequency is f = 1/T.",
+   "wsu": "Students need to recognize that different oscillators hide omega in different places. For a spring, omega squared is k/m. For a small-angle simple pendulum, omega squared is g/L. In more complex systems, the ratio is often restoring constant over inertia, which is why period scales with a square root.",
+   "hp": "Points come from deriving or identifying omega, converting between omega, T, and f, and making proportional comparisons from the square-root dependence rather than from linear intuition.",
+   "am": "Reduce the equation of motion to SHM form first; then read omega squared and convert to period with T = 2 pi/omega.",
+   "cpl": "Treating period as directly proportional to mass instead of proportional to the square root of the inertia-to-restoring-constant ratio.",
+   "pb": "In practice, compare period by reading what is inside the square root. Most wrong answers skip that square-root step.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:56.207865+00:00",
+   "md5": "915e74e02d2d5fff43661c5d770cd3d3"
+  },
+  {
+   "t": "7.3",
+   "unit": 7,
+   "title": "Representing and Analyzing SHM",
+   "core": "A sinusoidal SHM function is a solution to the SHM differential equation. Position, velocity, and acceleration are phase-linked: acceleration is always opposite displacement, and velocity is zero at displacement extrema.",
+   "wsu": "Students need to connect representations. A graph gives amplitude and period; a function gives phase and angular frequency; derivatives give velocity and acceleration. Initial conditions determine whether sine, cosine, or a shifted form is the cleanest representation.",
+   "hp": "Points are earned by extracting amplitude and period from a graph, differentiating correctly when a function is given, identifying zeros and extrema, and matching signs to displacement from equilibrium.",
+   "am": "Use the given initial position and velocity to choose sine/cosine phase, then connect acceleration to -omega^2 x.",
+   "cpl": "Reading a position maximum as a velocity maximum instead of a turning point with zero velocity.",
+   "pb": "Back in practice, plug t = 0 into the proposed function and its derivative. Initial position and initial velocity should both match.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:56.207865+00:00",
+   "md5": "80278dc17c5479b40f72514fb46b8e9c"
+  },
+  {
+   "t": "7.4",
+   "unit": 7,
+   "title": "Energy of Simple Harmonic Oscillators",
+   "core": "Energy in ideal SHM is conserved while moving between kinetic and potential forms. Amplitude sets the total energy for a spring oscillator through E_total = 1/2 k A^2, while mass affects period but not that spring energy expression for a fixed amplitude and spring.",
+   "wsu": "Students need to separate timing from energy. The 2025 Mechanics evidence flags mass-dependence mistakes: changing mass changes spring-block period through sqrt(m), but it does not automatically make the oscillator energy larger if k and A are unchanged.",
+   "hp": "Points come from using K + U = constant, identifying K maximum at equilibrium and zero at turning points, using the correct potential-energy model, and comparing amplitude through A squared.",
+   "am": "Mark equilibrium and turning points; then write K + U = constant and use the correct spring or oscillator potential-energy expression.",
+   "cpl": "Saying a heavier mass has more oscillator energy just because the spring-block period changes with mass.",
+   "pb": "In practice, write the energy expression and the period expression separately. Mass appears in the spring period formula, not in 1/2 k A^2.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:56.207865+00:00",
+   "md5": "3c949284479b3ec9edba7900dad4e88d"
+  },
+  {
+   "t": "7.5",
+   "unit": 7,
+   "title": "Simple and Physical Pendulums",
+   "core": "A physical pendulum turns rotational dynamics into SHM. For small angles, gravitational torque about the pivot is approximately -mgd theta, so I d2theta/dt2 = -mgd theta and omega squared is mgd/I.",
+   "wsu": "Students need to know when the simple-pendulum formula is a special case and when a rigid body needs its rotational inertia. The pivot, center-of-mass distance d, and moment of inertia about the pivot all enter the physical-pendulum period. This topic is CED-verified, but the fact pack notes no released-FRQ misconception evidence for 7.5 in the checked sources.",
+   "hp": "Points are earned by choosing the pivot, writing the restoring torque, applying sin(theta) approximately theta only for small amplitudes, forming the angular SHM equation, and reading omega to get the period.",
+   "am": "Choose the pivot, write restoring torque, apply the small-angle approximation, then reduce to d2theta/dt2 = -omega^2 theta.",
+   "cpl": "Using the simple-pendulum period for every pendulum without checking rotational inertia and center-of-mass distance.",
+   "pb": "Back in practice, ask whether the oscillator is a point mass on a light string or a rigid body. Rigid body means physical pendulum and I about the pivot.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:56.207865+00:00",
+   "md5": "9b8c64626a07e8cb4afab53c5a55e39f"
+  }
+ ],
+ "w": [
+  {
+   "t": "7.1",
+   "q": "A mass moves back and forth, but the net force is proportional to -x^3 instead of -x. Can you identify the motion as SHM from that force law?",
+   "weak": "Yes, because the force points back toward equilibrium and the motion repeats.",
+   "strong": "No. A restoring direction is necessary but not sufficient for SHM. The force must be proportional to displacement itself, giving acceleration proportional to -x. A force proportional to -x^3 is restoring, but it does not produce the standard linear SHM differential equation."
+  },
+  {
+   "t": "7.2",
+   "q": "A spring-block oscillator has mass m and period T. If the mass becomes 9m and the spring is unchanged, how does the period change?",
+   "weak": "The period becomes 9T because the mass is nine times larger.",
+   "strong": "For a spring-block oscillator, T = 2 pi sqrt(m/k). Replacing m with 9m multiplies the square root by 3, so the period becomes 3T. The dependence is square-root, not linear."
+  },
+  {
+   "t": "7.3",
+   "q": "An oscillator is at x = +A at t = 0 and released from rest. Which starting form is natural for x(t)?",
+   "weak": "Use x = A sin(omega t) because SHM is sinusoidal.",
+   "strong": "Use x = A cos(omega t) for this phase choice. At t = 0, cosine gives x = A and velocity v = dx/dt = -A omega sin(omega t) = 0. A sine form without phase shift would start at x = 0, not at the positive turning point."
+  },
+  {
+   "t": "7.4",
+   "q": "A spring-block oscillator has the same spring and same amplitude, but the mass is doubled. Does the total spring-oscillator energy double?",
+   "weak": "Yes. A larger mass means larger energy because the period changes.",
+   "strong": "No. For a spring-block oscillator with the same spring and amplitude, E_total = 1/2 k A^2, so the total energy is unchanged. Doubling mass changes the period and maximum speed relationship, but not the total energy set by k and A."
+  },
+  {
+   "t": "7.5",
+   "q": "A uniform rod pivots about one end and oscillates with small amplitude. Why is T = 2 pi sqrt(L/g) not the right formula to use directly?",
+   "weak": "It is a pendulum, so every pendulum uses T = 2 pi sqrt(L/g).",
+   "strong": "A rod pivoting about one end is a physical pendulum, not a point-mass simple pendulum. Its period depends on the rod moment of inertia about the pivot and the center-of-mass distance from the pivot. The setup should begin with tau = I alpha and small-angle torque, then identify omega squared = mgd/I."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

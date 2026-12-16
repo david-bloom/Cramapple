@@ -1,0 +1,56 @@
+{
+ "6.1": {
+  "title": "Rotational Kinetic Energy",
+  "core_idea": "- K_rot = ½Iω², a scalar, with I about the rotation axis.\n- Rigid system: total K = ½Mv_cm² (translation of the center of mass) + ½I_cmω² (rotation about the center of mass).\n- K_rot can be nonzero while the center of mass is at rest: points of the body still have linear speed.",
+  "what_students_need_to_understand": "Each point moves at v = rω about the axis, so ΣK = Σ½m(rω)² = ½(Σmr²)ω² = ½Iω².\n\n| Motion | Kinetic-energy terms |\n| Translating only | ½Mv_cm² |\n| Spinning, center of mass at rest | ½Iω² only |\n| Rolling or tumbling | ½Mv_cm² + ½I_cmω² |",
+  "how_this_becomes_points": "1. Classify the motion: translating, rotating, or both.\n2. Write every kinetic-energy term that motion carries, with I about the matching axis (I_cm beside ½Mv_cm²).\n3. Use a link between v_cm and ω (such as v_cm = rω without slipping) only to relate the terms, never to drop ½Iω².",
+  "common_point_loss": "Weak: “Use only ½mv², because the disk's center is moving across the table.” It breaks step 2: the rolling disk also rotates about its center, so ½I_cmω² is missing and the total K is too small.",
+  "answer_move": "Full credit: (1) The disk rolls without slipping: its center of mass translates and the disk rotates about it. (2) K = ½Mv_cm² + ½I_cmω², translation of the center of mass plus rotation about it. (3) Rolling without slipping relates v_cm and ω, but it does not remove the rotational term.",
+  "practice_bridge": "6.5 adds v_cm = rω for rolling without slipping, so an energy equation for a rolling object can carry both terms in one unknown speed."
+ },
+ "6.2": {
+  "title": "Torque and Work",
+  "core_idea": "- W = ∫ from θ₁ to θ₂ of τ dθ: a torque transfers energy over an angular displacement (θ in radians).\n- W = signed area under a τ-vs-θ graph.\n- W = τΔθ only when the torque is constant over that displacement.",
+  "what_students_need_to_understand": "Read the graph's horizontal axis and the sense of rotation first:\n\n| Graph or setup | What it gives |\n| Area under τ vs θ | Work: energy into or out of the rotating system |\n| Area under τ_net vs t | Angular impulse = ΔL, not work |\n| τ in the same sense as the rotation | W > 0 |\n| τ opposite to the rotation | W < 0 |",
+  "how_this_becomes_points": "1. Check how the torque varies: with angle, with time, or not at all.\n2. Write W = ∫ from θ₁ to θ₂ of τ(θ) dθ with the real angular limits; use τΔθ only for a constant torque.\n3. Evaluate the integral (or the signed area) as its own step.",
+  "common_point_loss": "Weak: “W = CΘ × Θ, because the final torque acts through the whole angle.” It breaks step 2: the torque grows from 0, so final torque × angle treats the triangular τ-vs-θ area as a rectangle, twice the true work.",
+  "answer_move": "Full credit: (1) τ(θ) = Cθ varies with angle, so a constant-torque product does not apply. (2) W = ∫ from 0 to Θ of Cθ dθ. (3) W = ½CΘ², the triangular area under the τ-vs-θ line.",
+  "practice_bridge": "6.1: for a rigid body turning about a fixed axis, the work done by the net torque equals the change in ½Iω², so W = ∫ τ dθ enters the energy equation."
+ },
+ "6.3": {
+  "title": "Angular Momentum and Angular Impulse",
+  "core_idea": "- Rigid body about an axis: L = Iω.\n- Particle about a point O: L⃗ = r⃗ × p⃗, r⃗ from O to the particle; magnitude rmv sin θ, direction by the right-hand rule.\n- Angular impulse of the net torque: ∫ from t₁ to t₂ of τ⃗_net dt = ΔL⃗; it points along the torque when the torque keeps one direction.\n- τ_net = dL/dt.",
+  "what_students_need_to_understand": "| Situation | Reading |\n| L vs t graph | Slope = net torque |\n| τ_net vs t graph | Area = angular impulse = ΔL |\n| Particle moving in a straight line | L about O is set by O's perpendicular distance from the line, so it depends on O |\n| Unit vectors | î × ĵ = k̂, ĵ × k̂ = î, k̂ × î = ĵ; reversing the order flips the sign |",
+  "how_this_becomes_points": "1. Name the point or axis (“about O”) and draw r⃗ from it.\n2. Choose L = Iω (rigid body about an axis) or L⃗ = r⃗ × p⃗ (particle about a point); for a change in L, use ∫ τ_net dt.\n3. Give the direction from the cross product, r⃗ first (right-hand rule or unit vectors).",
+  "common_point_loss": "Weak: “Angular momentum is just positive because the particle moves counterclockwise about O.” It breaks step 3: “positive” names no axis or direction, and no r⃗ × p⃗ is used to find one.",
+  "answer_move": "Full credit: (1) About point O: r⃗ is along +x and p⃗ along +y. (2) L⃗ = r⃗ × p⃗. (3) î × ĵ = k̂, so L⃗ about O points in the +z direction (the motion is counterclockwise as seen from +z).",
+  "practice_bridge": "6.4: with zero net external torque on a system, ΔL = ∫ τ_net dt = 0, so the system's total angular momentum stays constant."
+ },
+ "6.4": {
+  "title": "Conservation of Angular Momentum",
+  "core_idea": "- Total L about an axis = sum of the parts' L about that same axis.\n- Net external torque on the system about that axis zero: total L constant; nonzero: L transfers to or from the surroundings.\n- Internal angular impulses are equal and opposite (Newton's third law): they move L between parts but do not change the total.",
+  "what_students_need_to_understand": "A nonrigid system can change ω with L constant (L = Iω, with the parts sharing one ω):\n\n| Change | I | ω | L |\n| Mass moved toward the axis | decreases | increases | constant |\n| Mass moved away from the axis | increases | decreases | constant |",
+  "how_this_becomes_points": "1. Define the system and the axis; justify that the net external torque about that axis is zero or negligible.\n2. Write total L before = total L after, summing every part that carries L.\n3. Solve for the unknown ω or I; do not assume ω, or one part's L, stays constant just because the total L does.",
+  "common_point_loss": "Weak: “Angular speed is conserved because no external torque acts.” It breaks steps 2 and 3: it conserves ω instead of the system's total L, although pulling the mass inward lowers I.",
+  "answer_move": "Full credit: (1) System: platform, student and mass; the external torque about the axis is negligible, so total L is constant. (2) With the parts sharing one ω, I₀ω₀ = I₁ω₁. (3) Pulling the mass inward lowers I, so ω₁ = (I₀/I₁)ω₀ > ω₀: the angular speed increases.",
+  "practice_bridge": "6.6: gravity on a satellite acts along the line to the central object (opposite to r⃗ drawn from it), so its torque r⃗ × F⃗ about that object is zero and the satellite's L stays constant, even in an elliptical orbit."
+ },
+ "6.5": {
+  "title": "Rolling",
+  "core_idea": "- K_total = ½Mv_cm² + ½I_cmω².\n- Rolling without slipping: Δx_cm = rΔθ, v_cm = rω, a_cm = rα; ideally, friction dissipates no energy.\n- Slipping: v_cm and ω are not directly related; kinetic friction dissipates energy (its contact point moves along the surface).\n- Not tested: “Rolling friction is beyond the scope of AP Physics C: Mechanics.”",
+  "what_students_need_to_understand": "Slipping on a level surface, kinetic friction the only horizontal force, v_cm > Rω; forward and forward spin positive. Two equations, joined only by friction:\n\n| Equation | During slipping |\n| Translation | Ma_cm = −μₖF_N: v_cm decreases |\n| Rotation | I_cmα = μₖF_N·R: ω increases |\n| Slipping ends | at v_cm = Rω; it then rolls without slipping |",
+  "how_this_becomes_points": "1. State the contact condition: rolling without slipping (given or justified) or slipping.\n2. Write ΣF = Ma_cm and Στ = I_cmα separately; add v_cm = rω and a_cm = rα only without slipping.\n3. In an energy equation, keep both K terms, and include kinetic-friction dissipation only while the object slips.",
+  "common_point_loss": "Weak: “Yes. Any object that is rolling or rotating on a surface must satisfy v = Rω.” It breaks step 1: it never checks the contact condition, so it applies the no-slip link to a sphere that is still slipping.",
+  "answer_move": "Full credit: (1) No: the sphere is still slipping, so v_cm and ω are not tied by v_cm = Rω. (2) Write separate translational and rotational equations, each with the kinetic friction force (and its torque about the center). (3) Kinetic friction dissipates energy while slipping; use v_cm = Rω only after slipping ends or when no slipping is stated.",
+  "practice_bridge": "5.6: Στ = I_cmα about the center of mass, joined to ΣF = Ma_cm by a_cm = rα, gives the acceleration of an object rolling without slipping."
+ },
+ "6.6": {
+  "title": "Motion of Orbiting Satellites",
+  "core_idea": "- U_g = −GMm/r, zero at infinite separation, so U_g < 0 at any finite r.\n- Satellite of negligible mass: the central object's motion is negligible.\n- Circular orbit: K = −½U_g, E_total = −GMm/2r.\n- Escape: total mechanical energy = 0, so v_esc = √(2GM/r), M the central mass.\n- Not tested: Kepler's first or second laws (CED 2.10).",
+  "what_students_need_to_understand": "Name the orbit type, then read off what is constant:\n\n| Quantity | Circular orbit | Elliptical orbit |\n| Total mechanical energy | Constant | Constant |\n| Satellite's angular momentum | Constant | Constant |\n| U_g, K and speed | Constant | Change with r: K is largest where r is smallest |",
+  "how_this_becomes_points": "1. Choose the satellite-central-object system and name the orbit type.\n2. Use U_g = −GMm/r (zero at infinity), not mgh with a zero at the surface.\n3. Conserve only what the orbit keeps constant: in an ellipse, K + U_g and L, not K; use K = −½U_g only for a circular orbit.",
+  "common_point_loss": "Weak: “Kinetic energy stays constant because total mechanical energy is conserved.” It breaks step 3: it conserves K, which is constant only in a circular orbit.",
+  "answer_move": "Full credit: (1) Elliptical orbit; the system is the satellite and the planet. (2) As r decreases, U_g = −GMm/r becomes more negative. (3) K + U_g stays constant, so K increases; the satellite's angular momentum about the planet is also constant.",
+  "practice_bridge": "Back in 2.10, gravity alone is the centripetal force in a circular orbit: GMm/r² = mv²/r gives K = GMm/2r, the source of K = −½U_g."
+ }
+}

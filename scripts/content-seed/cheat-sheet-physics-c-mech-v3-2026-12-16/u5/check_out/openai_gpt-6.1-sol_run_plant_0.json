@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The second derivative is incorrect. Replace α(t) = 6Bt² with α(t) = 6Bt.",
+          "evidence": "Differentiating ω(t) = 3Bt² gives dω/dt = 6Bt, as correctly stated in the source's WORKED point-attaining answer. The conclusion that α varies with time remains correct for nonzero B."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The second row gives the wrong torque direction: +y × +x points along −z, not +z.",
+          "evidence": "The right-hand rule gives ŷ × x̂ = −ẑ. This also contradicts the immediately preceding identity r × F = −(F × r) and the first row, which correctly gives +x × +y = +z."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

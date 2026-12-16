@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; LINK",
+          "issue": "Distinguish one torque's contribution from the net effect of all torques. A torque–time area equals that torque's angular impulse, but equals the total change in angular momentum only when it represents net torque. Likewise, one torque's work need not equal the change in rotational kinetic energy when other torques also do work.",
+          "evidence": "The table states “Area under τ vs t | Angular impulse = ΔL,” and the Link says “this work is the term that changes ½Iω².” Use ∫τ_net dt = ΔL and identify net rotational work as ΔK_rot for the rigid-body rotation being analyzed. These qualifications follow from standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The torque integrated to obtain the system's total change in angular momentum must be the net external torque about the selected reference point or axis. An individual torque's angular impulse is only its contribution to that change.",
+          "evidence": "The core states “∫ ... τ⃗ dt = ΔL⃗,” the table equates torque–time area with ΔL, and step 2 directs students to use ∫τ dt for a change in L without identifying net torque. Write ΔL⃗ = ∫τ⃗_net,ext dt, with torque and angular momentum evaluated about the same fixed reference point or axis. The Link already correctly specifies net external torque."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that angular impulse is “in the direction of the torque” needs a fixed-direction condition. If torque changes direction during the interval, its vector integral need not point along the torque at any particular instant.",
+          "evidence": "Angular impulse is ∫τ⃗ dt. For example, successive impulses in +x and +y produce a resultant between those directions. Say that angular impulse points along the torque when the torque maintains a fixed direction; otherwise determine the direction from the vector integral."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: CED EXCERPT, 6.3",
+          "issue": "The supplied excerpt itself states the angular-impulse direction rule without its necessary condition.",
+          "evidence": "“Angular impulse has the same direction as the exerted torque” is valid for torque maintaining a fixed direction, not for an arbitrary time-varying torque vector. Qualify this source statement as well."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

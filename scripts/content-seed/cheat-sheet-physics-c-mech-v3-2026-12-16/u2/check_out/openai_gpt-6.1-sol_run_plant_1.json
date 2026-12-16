@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "A taut ideal string joining two blocks directly does not, by itself, guarantee that their acceleration vectors are identical. State the straight-line, fixed-direction motion condition.",
+          "evidence": "Step (3) says the string 'gives both blocks the same acceleration.' Constant string length constrains relative motion along the string, but the string can rotate; two connected blocks rotating about their center of mass have different acceleration vectors. Replace with: 'For motion along the same fixed straight line, the taut, inextensible string gives both blocks the same acceleration along that line.' This qualification follows from standard physics rather than an explicit source statement."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The upward-acceleration row has the wrong sign and the wrong comparison with mg. The table also uses a inconsistently as a signed component and an acceleration magnitude.",
+          "evidence": "With upward positive, F_N − mg = ma_y gives F_N = m(g + a_y). For upward acceleration of magnitude a, the entry must be 'm(g + a), greater than mg,' not 'm(g − a), less than mg.' For downward acceleration of magnitude a, F_N = m(g − a) is correct. Label the table's a explicitly as a nonnegative magnitude, while using a_y in the signed force equation."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The inverse-square formulas need more precise applicability conditions: spherical shape alone is insufficient, and total mass cannot be used indiscriminately inside a spherical distribution.",
+          "evidence": "The core says 'outside spherical bodies,' but the point-mass replacement requires a spherically symmetric mass distribution. Step 2 gives g = GM/r² without restricting the field point to outside the distribution or defining M as enclosed mass for an interior point. State: outside a spherically symmetric distribution, use its total mass at its center; inside one, use g(r) = GM_enclosed(r)/r². The supplied shell-theorem results support this distinction."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Use the complete verbatim boundary statement to satisfy the request for exact scope wording. The current paraphrase preserves the substantive exclusion.",
+          "evidence": "CED boundary statement: \"AP Physics C: Mechanics does not expect students to mathematically prove or derive Newton's shell theorem.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt, 2.6 Gravitational Force",
+          "issue": "The source's weightlessness statement is incorrect; zero net force does not imply apparent weightlessness.",
+          "evidence": "The CED excerpt says 'weightlessness = zero net force, or gravity as the only net force.' A rider standing in a stationary elevator has zero net force but nonzero apparent weight. For the draft's scale-reading definition, apparent weightlessness means F_N = 0. The SOURCE 2.6 reference entry 'When a system appears weightless' instead correctly describes no forces or gravity as the only force."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — reference entry 'Apparent weight'; CED excerpt, 2.6 Gravitational Force",
+          "issue": "The source overgeneralizes when it says apparent weight differs from gravitational force whenever the system accelerates.",
+          "evidence": "Acceleration alone is insufficient: an object accelerating horizontally on a level surface can still have F_N = mg. In the elevator model, F_N differs from mg when the vertical acceleration is nonzero. The draft's vertical-elevator setup appropriately supplies this condition."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The spring-arrangement exclusion preserves the correct scope, but use the verbatim boundary statement to meet the request for exact quotation.",
+          "evidence": "CED: \"AP Physics C: Mechanics only expects students to find the effective spring constant of systems of springs that are arranged either in series or in parallel and does not expect students to find the effective spring constant of a system in which springs are arranged in both series and parallel.\""
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE reference entries — list_sequence, item 5; CED excerpt",
+          "issue": "The source overgeneralizes when it calls position, velocity, and acceleration exponential functions with asymptotes. Position during falling motion with linear drag includes a linear-in-time term and has no finite position asymptote. The draft correctly avoids this source error.",
+          "evidence": "For the draft's initial conditions, integrating its correct velocity gives x(t) = x(0) + (mg/k)t − (m²g/k²)(1 − e^(−kt/m)). Velocity approaches mg/k and acceleration approaches zero, but position continues increasing."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE reference entries — vocabulary: Terminal velocity; list_sequence, item 6",
+          "issue": "Calling terminal velocity the maximum speed requires an initial-condition qualification. An object initially moving downward faster than terminal speed slows toward it. The draft's net-force-zero definition is preferable and is not defective.",
+          "evidence": "For downward-positive linear drag, v(t) = mg/k + [v(0) − mg/k]e^(−kt/m). If v(0) > mg/k, the speed approaches terminal speed from above."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

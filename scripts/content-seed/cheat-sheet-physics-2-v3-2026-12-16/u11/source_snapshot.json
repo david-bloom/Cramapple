@@ -1,0 +1,631 @@
+{
+ "subject": "ap_physics_2",
+ "unit": 11,
+ "ex": [
+  {
+   "t": "11.1",
+   "unit": 11,
+   "title": "Electric Current",
+   "core": "Current is I = deltaq/deltat, the rate charge crosses a wire's cross-section. Though not a vector, current has an associated direction: conventional current follows the direction positive charge would move, even though in real wires it is actually electrons (negative carriers) moving the opposite way.",
+   "wsu": "Current having zero value in a wire section means the net charge-carrier motion there is zero -- not that individual charge carriers have stopped moving; carriers keep moving thermally, they just have no net drift when I = 0.",
+   "hp": "Points come from correctly computing charge or current using I = deltaq/deltat with consistent time units, stating conventional current's direction as the direction positive charge would move, and never adding or subtracting current values as if they had vector components.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then relate current to charge flow per time and describe conventional current direction without treating current as a vector before doing arithmetic or writing the final sentence.",
+   "cpl": "Adding currents like vector components rather than as scalar flow rates through circuit branches",
+   "pb": "Back to practice: whenever a current value is given, convert any time units to seconds before using I = deltaq/deltat, and keep straight that conventional current direction is a labeling convention, not the literal direction electrons move.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "a49a4eaf499331b5890d1dc18fddc53b"
+  },
+  {
+   "t": "11.2",
+   "unit": 11,
+   "title": "Simple Circuits",
+   "core": "A circuit is one or more closed loops of wires, batteries, resistors, and other elements. Closed circuits allow charge flow, open circuits block it, and a short circuit lets charge flow with no potential-difference change across that path. Per the CED, unless stated otherwise every schematic uses conventional current.",
+   "wsu": "A single circuit element can belong to more than one loop at once in a multi-loop circuit -- 'the loop' is not always the whole circuit, and later topics (11.6-11.7) depend on being able to isolate one loop at a time from a larger network.",
+   "hp": "Points come from correctly classifying a circuit as open, closed, or short based on whether and how charge can flow, translating between a physical circuit and its schematic using standard symbols, and applying the conventional-current assumption to any schematic that does not explicitly state otherwise.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then translate between physical circuits and schematics using conventional-current assumptions before doing arithmetic or writing the final sentence.",
+   "cpl": "Calling an open switch a closed current path",
+   "pb": "Return to practice and, before analyzing any circuit, trace the actual charge path first -- an open switch means zero current everywhere in that loop, not just at the switch itself.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "bd6e804bff227f4a0d4399501d3b06ca"
+  },
+  {
+   "t": "11.3",
+   "unit": 11,
+   "title": "Resistance, Resistivity, and Ohm's Law",
+   "core": "Resistance depends on both geometry and material: R = rho*ell/A, where rho (resistivity) is an intrinsic property that generally increases with temperature -- though an ideal ohmic resistor's resistivity is treated as temperature-independent. Ohm's law, I = deltaV/R, then lets you read resistance directly from the slope of a current-vs-potential-difference graph.",
+   "wsu": "An ohmic material's resistance is constant across different currents/voltages by definition -- resistivity in general can rise with temperature, but the ohmic idealization used throughout this course holds it fixed, and a resistor's own temperature can still rise from the energy it dissipates.",
+   "hp": "Points come from correctly applying R = rho*ell/A with matching units, using Ohm's law I = deltaV/R to solve for an unknown quantity, and reading resistance off the slope (or its reciprocal) of a current-vs-potential-difference graph.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then use R equals rho ell over A, Ohm's law, and graph slopes to connect material, geometry, current, and potential difference before doing arithmetic or writing the final sentence.",
+   "cpl": "Treating resistivity and resistance as the same quantity",
+   "pb": "Head to practice and keep rho (a material property) and R (a property of a specific object's shape) separate -- resistivity multiplies length and divides by area to give resistance, never the reverse.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "69e753cf9a0c9318094a0a05b8cafd5b"
+  },
+  {
+   "t": "11.4",
+   "unit": 11,
+   "title": "Electric Power",
+   "core": "Rate of energy transfer is P = IdeltaV, with two algebraically equivalent forms, P = I^2R and P = (deltaV)^2/R, useful depending on which quantities are held fixed. Because bulb brightness tracks power (not current or potential difference alone), comparing brightness requires computing power, not just reading off the larger current or voltage.",
+   "wsu": "Because P = I^2R = (deltaV)^2/R are algebraically equivalent to P = IdeltaV, which form is fastest depends on which two quantities a problem already gives you -- defaulting to the same formula every time often means extra unnecessary algebra.",
+   "hp": "Points come from computing power with whichever form of P = IdeltaV, I^2R, or (deltaV)^2/R fits the given quantities, and correctly comparing relative brightness by power rather than by current or potential difference alone.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then compare energy-transfer rates with P equals I Delta V and derived resistor power forms before doing arithmetic or writing the final sentence.",
+   "cpl": "Assuming the bulb with the greatest current is brightest without checking potential difference or power",
+   "pb": "Back to practice: before calling one branch 'brighter,' compute power directly -- do not assume equal resistance or equal current means equal brightness.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "4e801ea56b90a11eebb9e6e29c4411a8"
+  },
+  {
+   "t": "11.5",
+   "unit": 11,
+   "title": "Compound Direct Current (DC) Circuits",
+   "core": "Beyond reducing series (R_eq = sum of Ri) and parallel (1/R_eq = sum of 1/Ri) networks, a real (nonideal) battery's terminal potential difference falls below its emf as current flows: deltaV_terminal = emf - Ir, where r is the battery's internal resistance. Ideal ammeters (zero resistance, wired in series) and ideal voltmeters (infinite resistance, wired in parallel) are assumed unless a problem specifically says otherwise.",
+   "wsu": "Ideal ammeters (zero resistance) and ideal voltmeters (infinite resistance) are the default assumption unless a problem says otherwise -- a nonideal meter of either kind changes the very circuit it is trying to measure, which is why meter placement (series vs. parallel) matters.",
+   "hp": "Points come from correctly reducing series and parallel resistor combinations to an equivalent resistance, applying deltaV_terminal = emf - Ir when a battery's internal resistance is given, and placing ammeters in series and voltmeters in parallel with the element being measured.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then reduce series and parallel resistor networks and reason about ideal meters, wires, and battery terminal voltage before doing arithmetic or writing the final sentence.",
+   "cpl": "Treating parallel resistors as if the same current must pass through each branch",
+   "pb": "Return to practice and remember a battery's internal resistance reduces its own terminal voltage the moment current flows -- only a truly ideal battery keeps deltaV_terminal equal to the emf.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "723f5dbf8e16cf717bb5001c9281275f"
+  },
+  {
+   "t": "11.6",
+   "unit": 11,
+   "title": "Kirchhoff's Loop Rule",
+   "core": "Kirchhoff's loop rule, sum of deltaV = 0 around any closed loop, is a direct consequence of energy conservation (deltaU_E = q*deltaV for charge moving through a potential difference) -- if the sum were not zero, a charge completing the loop would gain or lose energy for free. Because potential is path-independent, you can also plot electric potential as a function of position while walking around a loop.",
+   "wsu": "The loop rule holds around any closed path, but the direction you choose to walk the loop is your choice -- what has to stay fixed once you pick it is treating every element's contribution (rise or drop) consistently relative to that chosen direction.",
+   "hp": "Points come from writing a loop equation that sums to zero with consistent sign conventions for potential rises and drops, and correctly solving that equation for an unknown current, resistance, or emf.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then write potential-difference changes around a closed loop that sum to zero before doing arithmetic or writing the final sentence.",
+   "cpl": "Losing sign consistency when moving across batteries and resistors in a loop equation",
+   "pb": "Head to practice and, before writing a loop equation, pick a walking direction and assign every rise and drop a consistent sign relative to it -- mixed-up signs are the single most common way to lose this point.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "e84f71083970b4c3c1dab4ccc5b50061"
+  },
+  {
+   "t": "11.7",
+   "unit": 11,
+   "title": "Kirchhoff's Junction Rule",
+   "core": "Kirchhoff's junction rule, sum of I_in = sum of I_out, follows from conservation of electric charge: charge cannot accumulate or vanish at a junction where wires meet, so every unit of charge entering per second must be matched by charge leaving per second, however many branches split off.",
+   "wsu": "The junction rule is really just conservation of charge applied to a single point -- current is not a substance that some circuit elements 'use up' before it reaches a junction; whatever charge per second enters a junction must leave it.",
+   "hp": "Points come from correctly summing currents entering and leaving a junction and setting them equal, and using that relationship to solve for an unknown branch current in a multi-branch circuit.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then apply charge conservation so current entering a junction equals current leaving before doing arithmetic or writing the final sentence.",
+   "cpl": "Assuming current is used up by circuit elements before reaching a junction",
+   "pb": "Back to practice: at every junction, add up the incoming currents and the outgoing currents separately, then set them equal -- current is conserved, not consumed.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "ecbc414f65d5a99bd450191734a2f5b8"
+  },
+  {
+   "t": "11.8",
+   "unit": 11,
+   "title": "Resistor-Capacitor (RC) Circuits",
+   "core": "An RC circuit's time constant, tau = R_eq*C_eq, sets the pace of charging/discharging: while charging, tau is the time to reach about 63% of final charge; while discharging, tau is the time to fall to about 37% of the initial charge. The CED limits you to qualitative charging/discharging descriptions plus initial- and final-state math -- not modeling charge or current as an explicit function of time.",
+   "wsu": "This course expects only qualitative charging/discharging descriptions plus initial- and final-state math -- you are never expected to write charge, current, or potential difference as an explicit function of time for an RC circuit.",
+   "hp": "Points come from correctly computing tau = R_eq*C_eq, describing an uncharged capacitor as acting like a wire immediately upon charging and like an open switch after a long time, and never using q = I*deltat with a single instantaneous current reading to find charge.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then describe initial, final, charging, and discharging states qualitatively using the time constant before doing arithmetic or writing the final sentence.",
+   "cpl": "Multiplying one instantaneous current reading by elapsed time to get capacitor charge during charging",
+   "pb": "Return to practice and remember tau = RC (not R/C), and that this course only asks you to describe initial and final RC states qualitatively, not model charge as a function of time.",
+   "qt": null,
+   "updated_at": "2026-08-22T22:04:35.81013+00:00",
+   "md5": "3a2d181c111c8a8f6c80d99ca479c956"
+  }
+ ],
+ "w": [
+  {
+   "t": "11.1",
+   "q": "A wire carries a current of 2.5 A. How much charge passes a cross-section of the wire in 4.0 minutes, and does that charge physically consist of positive charges moving forward or electrons moving backward?",
+   "weak": "Q = It = (2.5)(4.0) = 10 C, carried by positive charges flowing through the wire in the direction of the current.",
+   "strong": "deltat must be in seconds: 4.0 min = 240 s, so Q = Ideltat = (2.5 A)(240 s) = 600 C. This charge corresponds to the conventional (positive) current direction, but physically it is carried by electrons drifting in the opposite direction -- current direction is defined by how positive charge would move, not by the actual motion of the negative charge carriers."
+  },
+  {
+   "t": "11.2",
+   "q": "A single loop contains a battery, a resistor, and a switch in series. If the switch is opened partway through, what happens to the current everywhere else in the loop, and is the resulting configuration an open, closed, or short circuit?",
+   "weak": "Opening the switch only stops current in that branch of the loop; current in the rest of the loop keeps flowing normally.",
+   "strong": "Because this is a single loop with no other paths, every element shares the same current. Opening the switch breaks the only charge-flow path, making this an open circuit -- current drops to zero everywhere in the loop, not just at the switch, since there is no alternate path for charge to complete the loop."
+  },
+  {
+   "t": "11.3",
+   "q": "A wire of resistivity 1.7x10^-8 ohm*m has length 2.0 m and cross-sectional area 4.0x10^-7 m^2. Find its resistance, and if a potential difference of 6.0 V is applied across it, find the resulting current.",
+   "weak": "R = rho*A/ell = (1.7x10^-8)(4.0x10^-7)/2.0 ~ 3.4x10^-15 ohms, so I = deltaV/R comes out to an enormous, unreasonable current.",
+   "strong": "R = rho*ell/A = (1.7x10^-8 ohm*m)(2.0 m)/(4.0x10^-7 m^2) = 0.085 ohms -- resistivity multiplies length and divides by area, not the reverse. Then I = deltaV/R = 6.0 V/0.085 ohms ~ 71 A."
+  },
+  {
+   "t": "11.4",
+   "q": "Two identical 4.0 ohm resistors are connected: bulb A alone across a 12 V battery, and bulb B in series with an identical resistor across the same 12 V battery. Which bulb is brighter?",
+   "weak": "Both resistors are 4.0 ohms, so they must dissipate the same power and be equally bright.",
+   "strong": "Bulb A alone carries I = deltaV/R = 12 V/4.0 ohms = 3.0 A, so P = I^2R = (3.0 A)^2(4.0 ohms) = 36 W. Bulb B is in series with an identical resistor, so the pair's total resistance is 8.0 ohms, giving I = 12 V/8.0 ohms = 1.5 A and a potential difference across bulb B alone of (1.5 A)(4.0 ohms) = 6.0 V, so P = IdeltaV = (1.5 A)(6.0 V) = 9.0 W. Bulb A is brighter -- the same resistance does not mean the same power once the circuit configuration changes the current and voltage each resistor actually sees."
+  },
+  {
+   "t": "11.5",
+   "q": "A battery with emf 9.0 V and internal resistance 0.50 ohms is connected to an external resistor of 4.5 ohms. Find the current in the circuit and the battery's terminal potential difference.",
+   "weak": "I = emf/R = 9.0/4.5 = 2.0 A, and since the battery supplies its rated voltage, the terminal voltage equals the emf, so deltaV_terminal = 9.0 V.",
+   "strong": "The internal resistance is part of the total circuit resistance: I = emf/(R_ext + r) = 9.0 V/(4.5 ohms + 0.50 ohms) = 1.8 A. Terminal potential difference is then deltaV_terminal = emf - Ir = 9.0 V - (1.8 A)(0.50 ohms) = 8.1 V -- less than the 9.0 V emf, because some potential difference is used driving current through the battery's own internal resistance."
+  },
+  {
+   "t": "11.6",
+   "q": "A single loop contains a 12 V battery and two resistors in series, 2.0 ohms and 4.0 ohms. Use Kirchhoff's loop rule to find the current.",
+   "weak": "Going around the loop: 12 - I(2.0) - I(4.0) = 0, but treating the resistor drops as potential increases gives 12 + 6.0I = 0, so I comes out negative.",
+   "strong": "Walking the loop in the direction of assumed current: the battery is a potential rise (+12 V), and each resistor is a potential drop in the direction of current flow (-IR each). Summing to zero: 12 - I(2.0) - I(4.0) = 0, so 12 = 6.0I, giving I = 2.0 A. Keeping the sign of each element consistent with the walking direction -- rises positive, drops negative -- is what makes the loop sum actually equal zero."
+  },
+  {
+   "t": "11.7",
+   "q": "At a junction, one wire carries 5.0 A into the junction and splits into two outgoing wires. If one outgoing wire carries 3.0 A, find the current in the other.",
+   "weak": "Since current is used up as it splits through the junction, the two outgoing branches might carry less than 5.0 A combined -- for instance, 3.0 A and 1.0 A.",
+   "strong": "Charge conservation requires total current in to equal total current out: 5.0 A = 3.0 A + I2, so I2 = 2.0 A. Current is not consumed at a junction the way energy might be dissipated by a resistor -- every charge that enters a junction must leave it, so the two outgoing currents must sum to exactly the 5.0 A that entered."
+  },
+  {
+   "t": "11.8",
+   "q": "A 2.0 ohm resistor is in series with a 5.0 microfarad capacitor, charging from an ideal battery. What is the circuit's time constant, and what does the circuit look like (in terms of current and capacitor behavior) immediately after the switch closes, versus after a very long time?",
+   "weak": "tau = R/C = 2.0/(5.0x10^-6) = 4.0x10^5 s. Immediately after closing the switch, no current flows because the capacitor blocks it; after a long time, current flows freely as if the capacitor were not there.",
+   "strong": "tau = R_eq*C_eq = (2.0 ohms)(5.0x10^-6 F) = 1.0x10^-5 s -- resistance times capacitance, not resistance divided by capacitance. Immediately after the switch closes, the uncharged capacitor acts like a plain wire, so current is at its maximum value set by the resistor alone. After a long time (many tau), the capacitor reaches its maximum charge and potential difference, and branch current drops to zero -- the capacitor now behaves like an open switch, not a wire."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Direction of conventional current",
+   "body": "Conventional current is drawn in the direction positive charge would move, even though current in common circuits is actually due to moving electrons; schematics use conventional current unless otherwise specified.",
+   "items": [],
+   "codes": [
+    "11.1",
+    "11.2"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Electric current",
+   "body": "I = \\frac{\\Delta q}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "11.1"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Electromotive force (emf)",
+   "body": "Emf (\\mathcal{E}) is the electric potential difference that drives charge to move in a circuit; for a battery it is the potential difference the battery would supply if it were ideal, measured across its terminals when there is no current in the battery.",
+   "items": [],
+   "codes": [
+    "11.1",
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Zero current means zero net motion of charge carriers",
+   "body": "If the current in a section of wire is zero, the net motion of charge carriers is zero, although individual charge carriers still have nonzero speed.",
+   "items": [],
+   "codes": [
+    "11.1"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "diagram",
+   "title": "Circuit schematic symbols",
+   "body": "Standard symbols used to draw circuit schematics; a variable element has a diagonal strikethrough arrow across its standard symbol.",
+   "items": [
+    {
+     "label": "Battery",
+     "meaning": "Source of potential difference (emf)"
+    },
+    {
+     "label": "Bulb",
+     "meaning": "Lightbulb"
+    },
+    {
+     "label": "Switch",
+     "meaning": "Opens or closes a path for charge"
+    },
+    {
+     "label": "Capacitor",
+     "meaning": "Capacitor"
+    },
+    {
+     "label": "Resistor",
+     "meaning": "Resistor"
+    },
+    {
+     "label": "Ammeter (A)",
+     "meaning": "Measures current"
+    },
+    {
+     "label": "Voltmeter (V)",
+     "meaning": "Measures potential difference"
+    },
+    {
+     "label": "Variable element",
+     "meaning": "Standard symbol with a diagonal strikethrough arrow"
+    }
+   ],
+   "codes": [
+    "11.2",
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Closed circuit",
+   "body": "A closed circuit is one in which charges would be able to flow.",
+   "items": [],
+   "codes": [
+    "11.2"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Open circuit",
+   "body": "An open circuit is one in which charges would not be able to flow.",
+   "items": [],
+   "codes": [
+    "11.2"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Short circuit",
+   "body": "A short circuit is one in which charges would be able to flow with no change in potential difference.",
+   "items": [],
+   "codes": [
+    "11.2"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Ohm's law",
+   "body": "I = \\frac{\\Delta V}{R}",
+   "items": [],
+   "codes": [
+    "11.3"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Ohmic materials and the I–ΔV graph",
+   "body": "Ohmic materials have constant resistance for all currents, and the resistance of an ohmic element is found from the slope of its graph of current versus potential difference.",
+   "items": [],
+   "codes": [
+    "11.3"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Resistance",
+   "body": "Resistance is a measure of the degree to which an object opposes the movement of electric charge.",
+   "items": [],
+   "codes": [
+    "11.3"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Resistance of a uniform resistor",
+   "body": "R = \\frac{\\rho \\ell}{A}",
+   "items": [],
+   "codes": [
+    "11.3"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Resistivity",
+   "body": "Resistivity is a fundamental property of a material, depending on its atomic and molecular structure, that quantifies how strongly the material opposes the motion of electric charge; for a conductor it typically increases with temperature.",
+   "items": [],
+   "codes": [
+    "11.3"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Resistors convert electrical energy to thermal energy",
+   "body": "Resistors can convert electrical energy to thermal energy, which may change the temperature of the resistor and its environment.",
+   "items": [],
+   "codes": [
+    "11.3",
+    "11.4"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Bulb brightness follows power",
+   "body": "The brightness of a bulb increases with the power it dissipates, so compare powers to predict relative brightness.",
+   "items": [],
+   "codes": [
+    "11.4"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Electric power",
+   "body": "P = I\\,\\Delta V",
+   "items": [],
+   "codes": [
+    "11.4"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Power in a resistor (derived forms)",
+   "body": "P = I^{2}R = \\frac{(\\Delta V)^{2}}{R}",
+   "items": [],
+   "codes": [
+    "11.4"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Adding parallel paths lowers equivalent resistance",
+   "body": "When resistors are connected in parallel, the number of paths available to charges increases and the equivalent resistance of the group decreases.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Ammeter connection",
+   "body": "An ammeter measures current at a specific point and must be connected in series with the element being measured; an ideal ammeter has zero resistance.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Equivalent resistance in parallel",
+   "body": "\\frac{1}{R_{eq}} = \\sum_i \\frac{1}{R_i}",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Equivalent resistance in series",
+   "body": "R_{eq} = \\sum_i R_i",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Ideal batteries, wires, and meters",
+   "body": "Unless otherwise stated, batteries, wires, and meters are assumed ideal. Ideal batteries have negligible internal resistance, and ideal wires have negligible resistance, which may be neglected only if the circuit contains other elements that do have resistance.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Nonideal meters change the circuit (qualitative only)",
+   "body": "Nonideal ammeters and voltmeters change the properties of the circuit being measured, and AP Physics 2 expects only a qualitative discussion of how they affect measurements.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Parallel connection",
+   "body": "A parallel connection is one in which charges may flow through one of two or more paths, and the potential difference is the same across each path.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Series connection",
+   "body": "A series connection is one in which any charge passing through one circuit element must proceed through all elements in that connection and has no other path available, so the current in each element is the same.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Terminal potential difference of a nonideal battery",
+   "body": "\\Delta V_{terminal} = \\mathcal{E} - I r",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Voltmeter connection",
+   "body": "A voltmeter measures potential difference between two points and must be connected in parallel with the element being measured; an ideal voltmeter has infinite resistance so no charge flows through it.",
+   "items": [],
+   "codes": [
+    "11.5"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Energy change of a charge in a potential difference",
+   "body": "\\Delta U_E = q\\,\\Delta V",
+   "items": [],
+   "codes": [
+    "11.6"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "diagram",
+   "title": "Graph of electric potential versus position in a loop",
+   "body": "A graph showing the electric potential at points in a circuit as a function of position within a loop.",
+   "items": [
+    {
+     "label": "Horizontal axis",
+     "meaning": "Position within the loop"
+    },
+    {
+     "label": "Vertical axis",
+     "meaning": "Electric potential"
+    },
+    {
+     "label": "Changes along the graph",
+     "meaning": "Potential differences across each circuit element"
+    },
+    {
+     "label": "End of loop",
+     "meaning": "Net change in potential around the closed loop is zero"
+    }
+   ],
+   "codes": [
+    "11.6"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Kirchhoff's loop rule",
+   "body": "\\sum \\Delta V = 0",
+   "items": [],
+   "codes": [
+    "11.6"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Kirchhoff's junction rule",
+   "body": "\\sum I_{in} = \\sum I_{out}",
+   "items": [],
+   "codes": [
+    "11.7"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Capacitors in series carry equal charge",
+   "body": "By conservation of charge, each capacitor in series has the same magnitude of charge on each plate.",
+   "items": [],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Charging capacitor: initial to final state",
+   "body": "How an initially uncharged capacitor behaves from the moment it is placed in a circuit until steady state.",
+   "items": [
+    {
+     "label": "Immediately after connection",
+     "meaning": "Uncharged capacitor acts like a wire; charge flows easily to the plates"
+    },
+    {
+     "label": "While charging",
+     "meaning": "Capacitor potential difference, plate charge, and stored energy change over time and asymptotically approach steady state; branch current also changes"
+    },
+    {
+     "label": "After a long time (t >> τ)",
+     "meaning": "Fully charged, with maximum potential difference and zero current in the capacitor's branch"
+    }
+   ],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Discharging capacitor: initial to final state",
+   "body": "How a charged capacitor behaves from the start of discharge until steady state.",
+   "items": [
+    {
+     "label": "Immediately after discharge begins",
+     "meaning": "Charge on the plates and stored energy begin to decrease"
+    },
+    {
+     "label": "While discharging",
+     "meaning": "Capacitor charge, potential difference, and branch current all decrease toward steady state"
+    },
+    {
+     "label": "After a long time (t >> τ)",
+     "meaning": "Capacitor and its branch may be modeled with steady-state conditions"
+    }
+   ],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Equivalent capacitance in parallel",
+   "body": "C_{eq} = \\sum_i C_i",
+   "items": [],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "Equivalent capacitance in series",
+   "body": "\\frac{1}{C_{eq}} = \\sum_i \\frac{1}{C_i}",
+   "items": [],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "convention",
+   "title": "Meaning of one time constant",
+   "body": "Charging: in one time constant the capacitor's charge rises from zero to about 63% of its final asymptotic value. Discharging: in one time constant the charge falls from fully charged to about 37% of its initial value.",
+   "items": [],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  },
+  {
+   "kind": "formula",
+   "title": "RC time constant",
+   "body": "\\tau = R_{eq}C_{eq} \\quad\\text{for an RC circuit reducible to one equivalent resistance and capacitance}",
+   "items": [],
+   "codes": [
+    "11.8"
+   ],
+   "unit": 11
+  }
+ ],
+ "hooks": []
+}

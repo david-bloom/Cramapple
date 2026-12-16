@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "11.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“The terminal potential difference falls below ℰ whenever current flows” omits the nonideal-battery condition. For an ideal battery, terminal potential difference equals ℰ even while current flows.",
+          "evidence": "The source core_idea explicitly specifies “a real (nonideal) battery,” and the CED assumes ideal batteries unless otherwise stated. Revise to: “For a nonideal battery supplying current, internal resistance r is modeled in series with the external circuit, giving ΔV_terminal = ℰ − Ir < ℰ.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; SOURCE core_idea and practice_bridge",
+          "issue": "The source's own claim that current always reduces terminal potential difference also needs a discharging condition.",
+          "evidence": "Standard circuit physics: when a battery is being charged, current enters its positive terminal and its terminal potential difference is ℰ + Ir, with I defined as the positive charging-current magnitude. The proposed revision above avoids inheriting this source overgeneralization."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Two unknown branch currents do not by themselves guarantee that one loop equation and one junction equation suffice. The equations must be independent and must contain no additional unknown quantities.",
+          "evidence": "Standard circuit analysis: a loop equation might involve neither unknown branch current, or additional unknown currents or potential differences. Revise to: “11.7 supplies junction equations; combine enough independent loop and junction equations to solve for the unknown currents.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

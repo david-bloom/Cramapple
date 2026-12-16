@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that linear acceleration links to angular acceleration only through a no-slip constraint is too broad. A point on a rigid body always has tangential acceleration a_T = rα relative to the rotation axis, whether or not the body slips.",
+          "evidence": "CED 5.2 explicitly gives a_T = rα. A no-slip constraint is needed to identify a translating object's acceleration, such as a rolling body's center-of-mass acceleration or a string's acceleration, with Rα. Replace 'A linear a' with wording specifying those translational accelerations."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Static friction points up the incline for an object freely rolling uphill under gravity, but not for every object rolling uphill. State the force/torque conditions rather than treating the direction as universal.",
+          "evidence": "By standard rotational dynamics, an additional applied force or torque can change the required direction of static friction while the object continues rolling uphill without slipping. A suitable qualification is 'for an object freely rolling up an incline under gravity, with no applied driving or braking torque.' The statement that static friction need not equal μₛF_N is correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

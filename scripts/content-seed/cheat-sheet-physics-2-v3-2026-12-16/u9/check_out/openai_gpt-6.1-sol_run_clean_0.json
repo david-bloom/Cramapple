@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "The source's phrase “average (root-mean-square) kinetic energy” conflates two different averages. The draft correctly avoids this wording.",
+          "evidence": "K_avg is the mean kinetic energy; v_rms is the root-mean-square speed. Their relationship is K_avg = (1/2)m v_rms²."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The energy-balance rule needs an isolation condition. Energy lost by the hotter object equals energy gained by the cooler object only when no energy is exchanged with other objects or the surroundings and no other relevant energy transfers occur.",
+          "evidence": "The source worked example explicitly places the blocks “inside an insulated container.” Revise to: “For two objects exchanging energy only with each other, energy lost by the hotter object equals energy gained by the cooler one, which determines their common final temperature.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

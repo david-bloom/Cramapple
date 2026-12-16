@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The table needs to state its physical assumptions. The condition v_cm > Rω alone does not imply Ma_cm = −μₖF_N or I_cmα = μₖF_NR: other forces or torques may contribute. Likewise, reaching v_cm = Rω permits continued no-slip rolling only if the required static friction is available.",
+          "evidence": "These equations are standard derived physics, but require a stationary horizontal surface, kinetic friction as the only horizontal force and only torque about the center, and a rotational sign convention positive in the forward-rolling sense. For that friction-only setup, slipping ends and subsequent no-slip motion is valid. Add those assumptions to the table heading; otherwise use net-force and net-torque equations and check |f_s| ≤ μ_sF_N before imposing continued no-slip motion."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Use the complete CED boundary statement rather than quoting only “beyond the scope.” The draft's exclusion has the correct meaning, but the full quotation would satisfy the requested exact-scope presentation.",
+          "evidence": "CED: “Rolling friction is beyond the scope of AP Physics C: Mechanics.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

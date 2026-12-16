@@ -1,0 +1,785 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 2,
+ "ex": [
+  {
+   "t": "2.1",
+   "unit": 2,
+   "title": "Systems and Center of Mass",
+   "core": "System choice decides which interactions are internal and where the center-of-mass model applies. For continuous bodies, Physics C uses r_cm = integral r dm over integral dm, with dm built from a density function.",
+   "wsu": "Students need to decide whether the internal structure matters. If not, the system can be treated through its center of mass. For a nonuniform object, the center of mass is not automatically the geometric center; it follows the mass distribution.",
+   "hp": "Points come from defining the system, choosing a coordinate, writing dm in terms of density and the integration variable, and using total mass in the denominator. For particles, the same logic becomes a mass-weighted sum.",
+   "am": "Draw the system boundary first; then choose a particle sum or r_cm = integral r dm over integral dm based on whether the mass is discrete or continuous.",
+   "cpl": "Using a geometric midpoint as center of mass without checking the mass distribution.",
+   "pb": "Back in practice, write the system boundary and dm expression before doing any center-of-mass algebra.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "576591d1d65fb7eb0d95f069da174225"
+  },
+  {
+   "t": "2.2",
+   "unit": 2,
+   "title": "Forces and Free-Body Diagrams",
+   "core": "A free-body diagram represents real external forces exerted on one selected object or system. The arrows begin at the dot and point in the force direction; components are resolved later in equations, not drawn as extra forces.",
+   "wsu": "Students need to keep force diagrams tied to interactions. Gravity, normal force, tension, friction, spring force, and applied forces may appear, but motion arrows, acceleration arrows, or components are not additional forces on the FBD.",
+   "hp": "Points come from selecting the object, drawing every real external force once, labeling forces clearly, and then choosing axes that simplify the component equations. Same-direction forces should be drawn side by side rather than overlapping.",
+   "am": "Choose the object, then draw one arrow for each external force on it before resolving components in equations.",
+   "cpl": "Drawing component arrows on the FBD as if they were additional forces.",
+   "pb": "In practice, draw forces first in physical directions, then make a separate component equation table.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "e865a389c9fa2402c5bfd23a240b613e"
+  },
+  {
+   "t": "2.3",
+   "unit": 2,
+   "title": "Newton's Third Law",
+   "core": "Third-law forces are equal and opposite forces on two different objects. When both objects are inside the selected system, those forces are internal and cancel from the system net external force.",
+   "wsu": "Students need to avoid confusing third-law pairs with balanced forces on one object. A force on object A and the partner force on object B cannot both belong on A's free-body diagram. Physics C also permits reasoning about non-ideal strings where tension can vary along the string.",
+   "hp": "Points come from naming the interaction pair precisely, assigning each force to the object it acts on, and using system boundaries to decide whether the pair affects center-of-mass motion.",
+   "am": "Name both objects in the interaction pair: force by A on B and force by B on A. Then decide whether each force is internal or external to the chosen system.",
+   "cpl": "Putting both third-law forces on the same free-body diagram for one object.",
+   "pb": "Back in practice, say \"force of X on Y\" for every force. The object after \"on\" tells you which FBD receives the arrow.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "bf940425f14ad0af546754a62ffd5d6d"
+  },
+  {
+   "t": "2.4",
+   "unit": 2,
+   "title": "Newton's First Law",
+   "core": "Newton's first law is the zero-net-force condition for constant velocity in an inertial frame. Translational equilibrium is vector equilibrium: each component of net force that corresponds to zero acceleration must sum to zero.",
+   "wsu": "Students need to separate directions. An object can have no acceleration vertically while accelerating horizontally, so one force component equation can equal zero while another equals ma. The frame is assumed inertial unless a prompt says otherwise.",
+   "hp": "Points come from linking zero acceleration to sum F = 0 along the relevant axis and avoiding claims that motion at constant speed necessarily means no forces act. Balanced forces can still be present.",
+   "am": "Check each axis separately: if acceleration is zero along that axis, write sum F for that axis equals zero.",
+   "cpl": "Assuming an object moving at constant speed in one direction has zero net force in every direction.",
+   "pb": "In practice, write acceleration components before force equations. Zero acceleration in one component licenses equilibrium only in that component.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "1e978201597840eed4301aa57d4e82bf"
+  },
+  {
+   "t": "2.5",
+   "unit": 2,
+   "title": "Newton's Second Law",
+   "core": "Newton's second law connects the selected system net external force to center-of-mass acceleration. For constant mass in components, sum F_x = m a_x and sum F_y = m a_y.",
+   "wsu": "Students need to make every force equation refer to one object or one defined system. Constraints such as shared acceleration, pulley motion, or string length connect equations, but they do not let forces from different bodies be casually mixed.",
+   "hp": "Points come from drawing the FBD, selecting axes, summing forces component by component, using the correct mass for that equation, and stating any acceleration constraints separately.",
+   "am": "After the FBD, write sum F_x = m a_x and sum F_y = m a_y for the same object or system; keep constraints on separate lines.",
+   "cpl": "Mixing forces from different objects into one equation without defining a system.",
+   "pb": "Back in practice, write the equation subject in the margin, such as \"block A\" or \"two-block system,\" before summing forces.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "ad3aae5be555c3f89395b8d81c150d3e"
+  },
+  {
+   "t": "2.6",
+   "unit": 2,
+   "title": "Gravitational Force",
+   "core": "Gravity is an attractive interaction between masses. Near a surface it is often represented by weight mg; at larger scale it uses F = GMm/r^2 and field g = GM/r^2. Apparent weight is the normal force, not gravity itself.",
+   "wsu": "Students need to choose the model that matches the situation. Shell theorem results let spherical mass distributions act like point masses outside the sphere, give zero field inside a thin shell, and produce a linear restoring-force result inside a uniform sphere; proving the theorem is not required.",
+   "hp": "Points come from identifying the two masses and separation, choosing force versus field, distinguishing normal force from weight, and applying spherical shell results only when the mass distribution supports them.",
+   "am": "Identify whether the question asks for force, field, weight, or apparent weight; then choose mg, GMm/r^2, or a shell-theorem result accordingly.",
+   "cpl": "Treating apparent weight as always equal to gravitational force even when the object accelerates.",
+   "pb": "In practice, label F_g and F_N separately. If the prompt says scale reading or apparent weight, look for the normal force.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "a1252c7f39fe8821c1fbfb56b078ad15"
+  },
+  {
+   "t": "2.7",
+   "unit": 2,
+   "title": "Kinetic and Static Friction",
+   "core": "Kinetic friction has a fixed model while sliding, F_k = mu_k F_N. Static friction is adjustable, F_s <= mu_s F_N, and reaches mu_s F_N only at the threshold of slipping.",
+   "wsu": "Students need to infer direction and magnitude from motion or impending motion. The 2025 Mechanics guidance flags the max-static-friction assumption as a real scoring failure: static friction is often whatever value is needed up to its maximum.",
+   "hp": "Points come from identifying kinetic versus static contact, solving for static friction when there is no slipping, checking against the maximum, and using kinetic friction only after sliding occurs.",
+   "am": "Ask whether the surfaces slide. If not, solve for the static friction needed first, then compare it to mu_s F_N only as a limit.",
+   "cpl": "Setting F_s = mu_s F_N in every static-friction problem.",
+   "pb": "Back in practice, write \"needed static friction\" first, then compare it with \"maximum static friction.\"",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "299eb549e126946a26481b5d39d0c017"
+  },
+  {
+   "t": "2.8",
+   "unit": 2,
+   "title": "Spring Forces",
+   "core": "An ideal spring exerts a restoring force proportional to displacement from equilibrium: F_s = -k Delta x. Equivalent spring constants depend on whether springs share the same displacement in parallel or the same force in series.",
+   "wsu": "Students need to identify the arrangement before using formulas. Parallel springs add stiffness directly; series springs combine by reciprocal sum. Mixed series-and-parallel equivalent constants are outside the expected scope for this topic.",
+   "hp": "Points come from choosing the equilibrium displacement, assigning restoring direction, identifying pure series or pure parallel structure, and avoiding formula swapping between arrangements.",
+   "am": "Draw how the springs share force or displacement; then choose k_parallel = sum k_i or 1/k_series = sum 1/k_i.",
+   "cpl": "Treating parallel springs as if their equivalent constant follows the series reciprocal rule.",
+   "pb": "In practice, ask what is shared: same stretch points to parallel; same force through each spring points to series.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "fd7d96d1800eb8a3dea8e9f86035de75"
+  },
+  {
+   "t": "2.9",
+   "unit": 2,
+   "title": "Resistive Forces",
+   "core": "A resistive force depends on velocity and points opposite motion, so Newton's second law becomes a differential equation such as m dv/dt = mg - kv. The solution often approaches terminal velocity exponentially.",
+   "wsu": "Students need to abandon constant-acceleration shortcuts. Because the force changes as velocity changes, acceleration changes too. Separation of variables with correct limits is the point-earning route for many Physics C resistive-force prompts.",
+   "hp": "Points come from writing the force law with signs, forming the differential equation, separating variables, integrating over the actual initial and final values, and finding terminal velocity from net force zero.",
+   "am": "Start with sum F = m dv/dt including the velocity-dependent force; then separate variables instead of using constant-acceleration kinematics.",
+   "cpl": "Using constant-acceleration equations when the net force depends on velocity.",
+   "pb": "Back in practice, if a force contains v, write a differential equation before thinking about kinematics equations.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "a7ec9a8524671d374a9cba39037c9356"
+  },
+  {
+   "t": "2.10",
+   "unit": 2,
+   "title": "Circular Motion",
+   "core": "Circular motion requires inward centripetal acceleration v^2/r plus any tangential acceleration when speed changes. The inward net force is supplied by real forces or components of real forces, not by a separate centripetal force.",
+   "wsu": "Students need to choose radial and tangential axes. Banked curves, conical pendulums, vertical loops, and circular orbits all use the same radial-force idea, but the force supplying the radial net force changes by situation.",
+   "hp": "Points come from drawing the FBD, resolving real forces into radial and tangential components, writing sum F_radial = mv^2/r, and keeping Kepler first and second laws out of required reasoning.",
+   "am": "Choose inward as the radial positive direction, then write the radial net-force equation separately from any tangential equation.",
+   "cpl": "Calling centripetal force a new force instead of the inward net force from real interactions.",
+   "pb": "In practice, circle the real force or component that points inward before writing mv^2/r.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:11.734146+00:00",
+   "md5": "fa5b254b49f149e0e8e3a98c64b85565"
+  }
+ ],
+ "w": [
+  {
+   "t": "2.1",
+   "q": "A thin rod has linear density lambda(x) that increases toward the right end. Where should the center-of-mass setup begin?",
+   "weak": "Use the midpoint because a rod center of mass is always at L/2.",
+   "strong": "Use x_cm = integral x dm over integral dm with dm = lambda(x) dx. Because the density increases toward the right, the center of mass will be right of the geometric midpoint. The setup must follow mass distribution, not just shape."
+  },
+  {
+   "t": "2.2",
+   "q": "A block slides down a rough incline. Should the diagram include both gravity and the component of gravity down the ramp as separate arrows?",
+   "weak": "Yes. The component down the ramp is a force that helps the block move.",
+   "strong": "No. The FBD should show the gravitational force mg downward, plus normal and friction forces from the surface. Components of mg are mathematical parts used in the chosen axes; drawing them as additional forces double-counts gravity."
+  },
+  {
+   "t": "2.3",
+   "q": "A hand pulls a rope, and the rope pulls a cart. Where is the third-law partner to the rope-on-cart force?",
+   "weak": "It is the cart weight because both act on the cart in different directions.",
+   "strong": "The partner to the rope-on-cart force is the cart-on-rope force. The two forces act on different objects and are equal in magnitude and opposite in direction. The cart weight is a different interaction, between Earth and the cart."
+  },
+  {
+   "t": "2.4",
+   "q": "A cart accelerates horizontally while staying on a level track with no vertical motion. What should the vertical force equation say?",
+   "weak": "There should be no vertical forces because the cart is moving horizontally.",
+   "strong": "The vertical net force is zero, not the individual vertical forces. The normal force and weight can balance so sum F_y = 0 while the horizontal net force is nonzero and causes horizontal acceleration."
+  },
+  {
+   "t": "2.5",
+   "q": "Two blocks are connected by a light string. A student writes one equation using the pull on block A, friction on block B, and only the mass of block A. What is wrong?",
+   "weak": "Nothing, because all the forces are part of the connected-block situation.",
+   "strong": "A force equation must match a selected object or system. If the equation is for block A, use only forces on block A and mass A. If it is for both blocks as a system, use external forces on the two-block system and the total mass. Mixing forces from both blocks with one block mass breaks Newton's second law."
+  },
+  {
+   "t": "2.6",
+   "q": "A rider in an elevator accelerating upward says their apparent weight increased. Which force changed directly?",
+   "weak": "Gravity increased because the rider feels heavier.",
+   "strong": "The normal force from the floor increased. The rider's gravitational force is still approximately mg near Earth, but apparent weight is the normal-force magnitude, which changes when the elevator accelerates."
+  },
+  {
+   "t": "2.7",
+   "q": "A block rests on a rough horizontal surface while a small horizontal force P is applied and the block does not move. What is the static friction magnitude?",
+   "weak": "It is always mu_s F_N because the block is static.",
+   "strong": "The static friction magnitude is P, opposite the applied force, as long as P <= mu_s F_N. The expression mu_s F_N is the maximum possible static friction, not the value automatically present."
+  },
+  {
+   "t": "2.8",
+   "q": "Two identical springs pull on the same block side by side so both stretch by the same amount. What is the equivalent spring constant?",
+   "weak": "Use the series formula, so the equivalent constant is k/2.",
+   "strong": "The springs are in parallel because they share the same displacement and their forces add. The equivalent constant is k_eq = k + k = 2k. The reciprocal formula belongs to springs in series, where the same force passes through each spring."
+  },
+  {
+   "t": "2.9",
+   "q": "An object falls downward with resistive force magnitude kv upward. Why should constant-acceleration kinematics not be used for v(t)?",
+   "weak": "Because gravity is constant, the acceleration is constant, so kinematics works.",
+   "strong": "The net force is mg - kv, so as v changes the net force and acceleration change. The correct setup is m dv/dt = mg - kv, then separation of variables. Terminal velocity occurs when mg - kv = 0."
+  },
+  {
+   "t": "2.10",
+   "q": "A car moves around a flat circular track. What force provides the centripetal acceleration if the tires do not slip?",
+   "weak": "There is a centripetal force in addition to friction, pointing toward the center.",
+   "strong": "Static friction is the real horizontal force that points toward the center and supplies the radial net force. The equation is sum F_radial = f_s = mv^2/r, with f_s limited by mu_s F_N. Centripetal force is not an extra interaction."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "formula",
+   "title": "Center of mass of a continuous object",
+   "body": "\\vec{r}_{cm}=\\frac{\\int \\vec{r}\\,dm}{\\int dm}",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Center of mass of discrete masses",
+   "body": "x_{cm}=\\frac{\\sum_i m_i x_i}{\\sum_i m_i}",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Center of mass of symmetric objects",
+   "body": "For objects or systems with symmetrical mass distributions, the center of mass lies on lines of symmetry, and a system can be modeled as a single object located at its center of mass.",
+   "items": [],
+   "codes": [
+    "2.1",
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Linear mass density",
+   "body": "\\lambda=\\frac{dm}{d\\ell}",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "System treated as a single object",
+   "body": "If the properties or interactions of the constituent objects are not important to the behavior being modeled, the system can itself be treated as a single object.",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Total mass from a density function",
+   "body": "M_{total}=\\int \\rho\\,dV",
+   "items": [],
+   "codes": [
+    "2.1"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Centripetal acceleration",
+   "body": "a_c=\\frac{v^2}{r}",
+   "items": [],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Kepler's third law (circular orbit)",
+   "body": "T^2=\\frac{4\\pi^2}{GM}R^3",
+   "items": [],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Minimum speed at top of a vertical loop",
+   "body": "v=\\sqrt{gr}",
+   "items": [],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Period and frequency in uniform circular motion",
+   "body": "T=\\frac{1}{f},\\qquad T=\\frac{2\\pi r}{v}",
+   "items": [],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Sources of centripetal force in named cases",
+   "body": "In each named case, identify which force or force components supply the centripetal acceleration toward the center of the circular path.",
+   "items": [
+    {
+     "label": "Top of a vertical loop (minimum speed)",
+     "meaning": "Gravity is the only force causing the centripetal acceleration, which gives v = \\sqrt{gr}."
+    },
+    {
+     "label": "Banked surface",
+     "meaning": "Components of the static friction force and the normal force contribute to the net force producing centripetal acceleration."
+    },
+    {
+     "label": "Conical pendulum",
+     "meaning": "A component of the tension contributes to the net force producing centripetal acceleration."
+    },
+    {
+     "label": "Satellite in circular orbit",
+     "meaning": "Gravitational attraction alone causes the centripetal acceleration."
+    }
+   ],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Tangential and net acceleration",
+   "body": "Tangential acceleration is the rate at which speed changes and is tangent to the circular path; the net acceleration is the vector sum of the centripetal and tangential accelerations.",
+   "items": [],
+   "codes": [
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Contact force",
+   "body": "A contact force describes the interaction of an object or system touching another and is a macroscopic effect of interatomic electric forces.",
+   "items": [],
+   "codes": [
+    "2.2"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Force",
+   "body": "A force is a vector quantity describing an interaction between two objects or systems; an object or system cannot exert a net force on itself.",
+   "items": [],
+   "codes": [
+    "2.2",
+    "2.3"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "diagram",
+   "title": "Free-body diagram",
+   "body": "A diagram of a single object or system showing every force exerted on it by the environment.",
+   "items": [
+    {
+     "label": "Dot",
+     "meaning": "Represents the center of mass; all force vectors originate here"
+    },
+    {
+     "label": "Force arrows",
+     "meaning": "Each force exerted by the environment is drawn as its own straight arrow pointing in the direction of the force"
+    },
+    {
+     "label": "Same-direction forces",
+     "meaning": "Drawn side by side, not overlapping"
+    },
+    {
+     "label": "Coordinate axis",
+     "meaning": "One axis chosen parallel to the direction of acceleration (e.g., along an incline)"
+    }
+   ],
+   "codes": [
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Ideal string and ideal pulley",
+   "body": "Model assumptions for strings and pulleys, with the contrast for a massive string.",
+   "items": [
+    {
+     "label": "Ideal string",
+     "meaning": "Negligible mass and does not stretch under tension"
+    },
+    {
+     "label": "Tension in ideal string",
+     "meaning": "Same at all points within the string"
+    },
+    {
+     "label": "String with nonnegligible mass",
+     "meaning": "Tension may not be the same at all points"
+    },
+    {
+     "label": "Ideal pulley",
+     "meaning": "Negligible mass; rotates about an axle through its center of mass with negligible friction"
+    }
+   ],
+   "codes": [
+    "2.3"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Internal forces and the center of mass",
+   "body": "Interactions between objects within a system (internal forces) do not influence the motion of the system's center of mass.",
+   "items": [],
+   "codes": [
+    "2.3",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Newton's third law",
+   "body": "\\vec{F}_{A\\ on\\ B}=-\\vec{F}_{B\\ on\\ A}",
+   "items": [],
+   "codes": [
+    "2.3"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Tension",
+   "body": "Tension is the macroscopic net result of the forces that infinitesimal segments of a string, cable, chain, or similar system exert on each other in response to an external force.",
+   "items": [],
+   "codes": [
+    "2.3",
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Balanced in one dimension, unbalanced in another",
+   "body": "Forces may be balanced in one dimension and unbalanced in another, and the velocity changes only in the direction of the unbalanced force.",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Inertial reference frame",
+   "body": "An inertial reference frame is one from which an observer would verify Newton's first law of motion.",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Net force and translational equilibrium",
+   "body": "\\vec{F}_{net}=\\sum_i \\vec{F}_i = 0",
+   "items": [],
+   "codes": [
+    "2.4",
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Newton's first law",
+   "body": "If the net force exerted on a system is zero, the velocity of that system remains constant.",
+   "items": [],
+   "codes": [
+    "2.4"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Newton's second law",
+   "body": "\\vec{a}_{sys}=\\frac{\\sum\\vec{F}}{m_{sys}}=\\frac{\\vec{F}_{net}}{m_{sys}}",
+   "items": [],
+   "codes": [
+    "2.5",
+    "2.9",
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "When the center-of-mass velocity changes",
+   "body": "The velocity of a system's center of mass changes only if a nonzero net external force is exerted on the system.",
+   "items": [],
+   "codes": [
+    "2.5"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Apparent weight",
+   "body": "The magnitude of a system's apparent weight is the magnitude of the normal force exerted on it, which differs from the gravitational force when the system accelerates.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Equivalence principle",
+   "body": "An observer in a noninertial reference frame cannot distinguish between an object's apparent weight and the gravitational force exerted on it by a gravitational field.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Gravitational field strength",
+   "body": "|\\vec{g}|=\\frac{|\\vec{F}_g|}{m}=\\frac{GM}{r^2}",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Inertial mass vs. gravitational mass",
+   "body": "Inertial mass (inertia) determines how much an object's motion resists change when interacting with another object; gravitational mass is related to the attractive force between two systems with mass; the two are experimentally verified to be equivalent.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Newton's law of universal gravitation",
+   "body": "F_g=\\frac{G m_1 m_2}{r^2}",
+   "items": [],
+   "codes": [
+    "2.6",
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Newton's shell theorem results",
+   "body": "Net gravitational force from a uniform spherical shell or sphere on an object, depending on location (the theorem need not be proved).",
+   "items": [
+    {
+     "label": "Inside a thin spherical shell",
+     "meaning": "Net gravitational force is zero"
+    },
+    {
+     "label": "Outside a thin spherical shell",
+     "meaning": "Treat the shell as a single mass at its center"
+    },
+    {
+     "label": "Inside a uniform sphere",
+     "meaning": "Only the partial mass at distance less than or equal to the object's distance from the center contributes"
+    }
+   ],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Partial mass and force inside a uniform sphere",
+   "body": "m_{partial}=\\rho\\,\\tfrac{4}{3}\\pi r_{partial}^3,\\qquad F_{g,partial}=-k\\,r_{partial}",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Weight",
+   "body": "\\text{Weight}=F_g=mg",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "When a system appears weightless",
+   "body": "A system appears weightless when no forces are exerted on it or when the force of gravity is the only force exerted on it.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "When gravitational force is constant",
+   "body": "If the gravitational force between two systems' centers of mass changes negligibly as their relative position changes, it can be treated as constant between the initial and final positions.",
+   "items": [],
+   "codes": [
+    "2.6"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Direction and dependence of kinetic friction",
+   "body": "Kinetic friction opposes each surface's motion relative to the other, and does not depend on the contact surface area; the coefficient depends on the surface materials.",
+   "items": [],
+   "codes": [
+    "2.7"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Kinetic friction magnitude",
+   "body": "F_{f,k}=\\mu_k F_N",
+   "items": [],
+   "codes": [
+    "2.7"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Normal force",
+   "body": "The normal force is the perpendicular component of the force a surface exerts on an object in contact with it, directed away from the surface.",
+   "items": [],
+   "codes": [
+    "2.7",
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Static friction (inequality and maximum)",
+   "body": "F_{f,s}\\le \\mu_s F_N,\\qquad F_{f,s,max}=\\mu_s F_N",
+   "items": [],
+   "codes": [
+    "2.7",
+    "2.10"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "convention",
+   "title": "Static versus kinetic coefficient",
+   "body": "The coefficient of static friction is typically greater than the coefficient of kinetic friction for a given pair of surfaces.",
+   "items": [],
+   "codes": [
+    "2.7"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Hooke's law",
+   "body": "\\vec{F}_s=-k\\,\\Delta\\vec{x}",
+   "items": [],
+   "codes": [
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Ideal spring",
+   "body": "An ideal spring has negligible mass and exerts a force proportional to the change in its length from its relaxed length; a nonideal spring has nonnegligible mass or a force not proportional to that change.",
+   "items": [],
+   "codes": [
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Springs in parallel",
+   "body": "k_{eq}=\\sum_i k_i=k_1+k_2+\\cdots",
+   "items": [],
+   "codes": [
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Springs in series",
+   "body": "\\frac{1}{k_{eq}}=\\sum_i\\frac{1}{k_i}=\\frac{1}{k_1}+\\frac{1}{k_2}+\\cdots",
+   "items": [],
+   "codes": [
+    "2.8"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "formula",
+   "title": "Resistive force",
+   "body": "\\vec{F}_r=-k\\vec{v}",
+   "items": [],
+   "codes": [
+    "2.9"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Solving motion under a resistive force",
+   "body": "Steps for finding velocity, position, and acceleration of an object under a resistive force such as F_r = -kv.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Apply Newton's second law to the object with the resistive force, which gives a differential equation for velocity."
+    },
+    {
+     "label": "2",
+     "meaning": "Use separation of variables to solve for the velocity."
+    },
+    {
+     "label": "3",
+     "meaning": "Integrate over the proper limits of integration."
+    },
+    {
+     "label": "4",
+     "meaning": "With velocity known as a function of time, use initial conditions and calculus to get position or acceleration."
+    },
+    {
+     "label": "5",
+     "meaning": "Check the result: for F_r = -kv, position, velocity, and acceleration are exponential in time, with asymptotes set by the initial conditions and the forces exerted."
+    },
+    {
+     "label": "6",
+     "meaning": "For terminal velocity, the maximum speed under a constant force and an opposing resistive force, set the net force equal to zero."
+    }
+   ],
+   "codes": [
+    "2.9"
+   ],
+   "unit": 2
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Terminal velocity",
+   "body": "Terminal velocity is the maximum speed achieved by an object under a constant force and an opposing resistive force, reached when the net force on the object is zero.",
+   "items": [],
+   "codes": [
+    "2.9"
+   ],
+   "unit": 2
+  }
+ ],
+ "hooks": []
+}

@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "12.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; LINK",
+          "issue": "The supplied CED's dipole-only description is overbroad. Distinguish magnetic dipoles from the fields of individual moving charges and long straight currents; those fields are not themselves dipole fields.",
+          "evidence": "Source field: CED 12.1, 'Fields are produced by magnetic dipoles or dipole combinations, never by monopoles.' The draft follows that framing, so this is a source-level clarification rather than a draft defect. Standard physics: absence of magnetic monopoles does not require every magnetic-field source to be a dipole. A clearer Link is: '12.2 and 12.3 examine magnetic fields and forces associated with moving charges and electric currents.'"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "12.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The magnitude formulas need |q|, or an explicit statement that q denotes charge magnitude. As written, the table gives a negative force magnitude and an impossible upper bound for a negative charge.",
+          "evidence": "The draft explicitly includes negative charges but labels qvB as the maximum magnitude and places other magnitudes 'Between 0 and qvB.' Use F_B = |q|vB sin θ, maximum |q|vB, and bounds from 0 to |q|vB. The worked example is unaffected because its charge is positive."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source clarification",
+          "issue": "Clarify the charge-magnitude convention in the supplied sources as well.",
+          "evidence": "Source fields: SOURCE 12.2 core_idea and CED 12.2 both give qvB sin θ as a magnitude without explicitly defining q as |q|. Standard physics requires a nonnegative magnitude; either define q accordingly or write |q|."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "State the conditions for F = IℓB sin θ: a straight wire segment of length ℓ in a uniform external magnetic field, with θ measured between conventional current and B. The unrestricted wording suggests that one field value and one angle always determine the total force on any wire.",
+          "evidence": "The draft says, 'A wire in an external field feels F = IℓB sin θ,' without specifying straightness or field uniformity. Standard physics: curved wires or spatially varying fields generally require combining forces on separate segments. The supplied CED 12.3 equation is similarly abbreviated; its conditions should also be clarified."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "9.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The adiabatic row has the wrong sign.",
+          "evidence": "With ΔU = Q + W and Q = 0, the result is ΔU = W, not ΔU = −W."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "Qualify W = −PΔV as using constant pressure or the appropriate average external pressure.",
+          "evidence": "The CED explicitly specifies constant/average external pressure. Using an arbitrary pressure for a variable-pressure process is incorrect; alternatively, determine the work magnitude from the P–V area and assign its sign."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The mixing formula and heat-lost-equals-heat-gained procedure omit their necessary system assumptions.",
+          "evidence": "These results require no energy exchange with the surroundings, negligible heat absorbed by the container, and no phase changes or other energy transfers. The source worked example specifies an insulated container, but the draft presents the procedure as unconditional."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Doubling the thickness halves the conduction rate; it does not double it.",
+          "evidence": "Q/Δt = kAΔT/L implies that replacing L with 2L multiplies the rate by 1/2."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The emitted-power formula needs a blackbody condition.",
+          "evidence": "As standard physics beyond the supplied topic sources, P = AσT⁴ applies to a blackbody. A general object's emitted power includes emissivity: P = εAσT⁴."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Use the requested verbatim CED boundary statement rather than a paraphrase.",
+          "evidence": "\"AP Physics 2 will model specific heat as independent of temperature.\" The draft's physical meaning is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 9.5 — WORKED point-attaining answer",
+          "issue": "Correct the source's claim that the water has a larger mass. The draft already avoids this source error.",
+          "evidence": "The water has mass 0.30 kg versus the metal's 0.50 kg. It is the water's larger heat capacity mc, not a larger mass, that draws the equilibrium temperature closer to 20 °C."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 incorrectly makes energy exchange alone the criterion for identifying a closed system.",
+          "evidence": "A closed system exchanges no matter with its surroundings, though it may exchange energy. An isolated system exchanges neither matter nor energy. An open system can also exchange energy, so energy crossing the boundary does not establish that the system is closed."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Use the requested verbatim CED boundary statement rather than a paraphrase.",
+          "evidence": "\"Only qualitative treatment of the second law of thermodynamics is within the scope of AP Physics 2.\" The draft's scope claim is otherwise correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 9.6 — WORKED point-attaining answer; SCORE full credit",
+          "issue": "Sharpen the source's entropy explanation: cooling does not mean that energy becomes concentrated within a smaller temperature range, and room size is not what establishes the sign of the total entropy change.",
+          "evidence": "The source contains the misleading 'smaller temperature range' explanation, which the draft correctly omits. For the draft's justification, emphasize that energy transfers from hotter coffee to cooler surroundings; the cooler surroundings gain more entropy than the hotter coffee loses. This is standard qualitative thermodynamics and does not require numerical entropy calculations."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

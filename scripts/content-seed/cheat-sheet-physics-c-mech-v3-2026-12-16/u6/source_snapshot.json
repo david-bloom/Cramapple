@@ -1,0 +1,130 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 6,
+ "ex": [
+  {
+   "t": "6.1",
+   "unit": 6,
+   "title": "Rotational Kinetic Energy",
+   "core": "Rotational kinetic energy is the energy of motion about an axis: K_rot = 1/2 I omega^2. For a rigid system whose center of mass moves, total kinetic energy can include both 1/2 mv_cm^2 and 1/2 I_cm omega^2.",
+   "wsu": "Students need to identify the axis for I and the motion represented by omega. A rigid body rolling down a ramp is not just a point mass; its center of mass translates while its material points also rotate about the center of mass.",
+   "hp": "Points come from including every required kinetic-energy term and using constraints such as v_cm = r omega only when the object rolls without slipping. Missing K_rot makes energy conservation predict the wrong speed or height.",
+   "am": "Before applying energy conservation, split the kinetic energy into translational and rotational terms and check whether a constraint connects v and omega.",
+   "cpl": "Dropping the rotational kinetic-energy term for a rigid object that is translating and rotating.",
+   "pb": "Back in practice, write K_trans and K_rot as separate placeholders before substituting numbers or constraints.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "fdd43502c7e2df9426a801cecae6af27"
+  },
+  {
+   "t": "6.2",
+   "unit": 6,
+   "title": "Torque and Work",
+   "core": "Rotational work is the accumulated energy transfer by torque over angular displacement. In Physics C, W = integral from theta1 to theta2 of tau(theta) dtheta, so a variable torque requires calculus or graph area.",
+   "wsu": "Students need to distinguish torque-angle area from torque-time area. Torque integrated over angle gives work and changes rotational energy; torque integrated over time gives angular impulse and changes angular momentum.",
+   "hp": "Points come from writing the correct integral with angular limits, evaluating signed area under a torque-vs-theta graph, and using constant-torque shortcuts only when the prompt supports them.",
+   "am": "Write W = integral tau(theta) dtheta when torque varies with angle; use tau Delta theta only after confirming torque is constant.",
+   "cpl": "Multiplying the final torque by the full angular displacement when torque changes with angle.",
+   "pb": "In practice, check whether the horizontal axis is angle or time. Torque-angle area is work; torque-time area is angular impulse.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "efda81c0f8f4966bb49e6951fe16c28a"
+  },
+  {
+   "t": "6.3",
+   "unit": 6,
+   "title": "Angular Momentum and Angular Impulse",
+   "core": "Angular momentum is a vector measured about a selected point or axis. For a rigid rotating object L can be I omega about the axis; for a particle about a point, L vector = r vector cross p vector. Angular impulse is integral tau dt = Delta L.",
+   "wsu": "Students need to track the reference point and vector direction. Physics C does not use the Physics 1 magnitude-only boundary here: right-hand-rule direction and torque/angular-momentum vector relationships are in scope.",
+   "hp": "Points come from choosing the point or axis, using the correct angular-momentum expression, applying cross-product direction when needed, and integrating torque over time if torque changes.",
+   "am": "State the reference point or axis first, then decide whether the situation calls for I omega, r cross p, or an angular-impulse integral.",
+   "cpl": "Using only the magnitude rmv sin(theta) and omitting the vector direction or reference point in a Physics C angular-momentum response.",
+   "pb": "Back in practice, write \"about ___\" and then draw r and p before deciding on the sign or vector direction.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "d034831cc1b8e946fb8061b90fac340c"
+  },
+  {
+   "t": "6.4",
+   "unit": 6,
+   "title": "Conservation of Angular Momentum",
+   "core": "Angular momentum conservation is a system statement: total L about a chosen axis stays constant when the net external torque about that axis is zero. Internal torques can exchange angular momentum among parts but cannot change the system total.",
+   "wsu": "Students need to avoid conserving the wrong quantity. If rotational inertia changes, angular speed may change even though total angular momentum remains constant. In collisions or shape changes, the system boundary and external-torque check decide whether conservation applies.",
+   "hp": "Points come from defining the system, choosing the axis, stating why external torque is zero or negligible, and writing total initial angular momentum equal to total final angular momentum. The equation should include all rotating or orbiting parts that carry L.",
+   "am": "Write the external-torque test before the conservation equation; if tau_ext is zero, equate total initial and final angular momentum for the system.",
+   "cpl": "Conserving angular speed or one object angular momentum instead of total system angular momentum.",
+   "pb": "In practice, underline \"system\" in the prompt or define one yourself. Conservation applies to the system total, not automatically to each part.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "53dfd2ea714cfd0410fd1cd2371e7c2f"
+  },
+  {
+   "t": "6.5",
+   "unit": 6,
+   "title": "Rolling",
+   "core": "Rolling combines translation of the center of mass and rotation about the center. Rolling without slipping gives v_cm = r omega and a_cm = r alpha; slipping requires separate translational and rotational analysis and can dissipate energy through kinetic friction.",
+   "wsu": "Students need to decide whether the no-slip constraint is physically valid. In ideal rolling without slipping, friction need not dissipate energy. During slipping, kinetic friction acts at a contact point that moves relative to the surface, so mechanical energy can decrease. Physics C can still ask for quantitative force/torque relationships during slipping.",
+   "hp": "Points come from separating force and torque equations, adding the no-slip constraint only when valid, and including friction work or energy loss when kinetic friction acts through slipping motion.",
+   "am": "Label the rolling condition first; then decide whether to use v_cm = r omega, write separate a_cm and alpha equations, or include kinetic-friction work.",
+   "cpl": "Applying no-slip constraints to a slipping object or assuming friction never dissipates energy in rolling situations.",
+   "pb": "Back in practice, write one line for translation and one for rotation before adding constraints. Constraints come from contact conditions, not from the word \"rolling\" alone.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "507f4b9325cdb9d5858f5d32be240d66"
+  },
+  {
+   "t": "6.6",
+   "unit": 6,
+   "title": "Motion of Orbiting Satellites",
+   "core": "Orbiting satellites are analyzed with gravitational potential energy, kinetic energy, total mechanical energy, and angular momentum for the satellite-central-object system. The zero of gravitational potential energy is at infinite separation.",
+   "wsu": "Students need to distinguish circular from elliptical orbits. In circular orbit, K, U, total energy, and angular momentum are constant, with K = -1/2 U and E_total = -GMm/2r. In elliptical orbit, total energy and angular momentum stay constant while K and U vary with position.",
+   "hp": "Points come from choosing the right system, using U = -GMm/r, applying circular-orbit relationships only for circular motion, and using total energy equal to zero for escape-speed reasoning.",
+   "am": "Identify circular versus elliptical orbit first; then choose constants, energy equations, and angular-momentum reasoning that match that orbit type.",
+   "cpl": "Using surface-level gravitational potential energy or assuming kinetic energy is constant for every bound orbit.",
+   "pb": "In practice, write the orbit type beside the energy equation. Circular-orbit shortcuts should not silently migrate into elliptical-orbit reasoning.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:07.872123+00:00",
+   "md5": "0386475981fb901c9312922ecdeea1d7"
+  }
+ ],
+ "w": [
+  {
+   "t": "6.1",
+   "q": "A disk rolls without slipping across a table. What kinetic-energy terms should be included in the total kinetic energy?",
+   "weak": "Use only 1/2 mv^2 because the disk center is moving across the table.",
+   "strong": "Use both 1/2 mv_cm^2 and 1/2 I_cm omega^2. The first term describes translation of the center of mass; the second describes rotation about the center. Rolling without slipping can relate v_cm and omega, but it does not remove the rotational energy."
+  },
+  {
+   "t": "6.2",
+   "q": "A torque on a wheel varies with angle as tau(theta) = C theta from theta = 0 to theta = Theta. What expression gives the work done?",
+   "weak": "The work is CTheta times Theta because the final torque acts through the whole angle.",
+   "strong": "The work is W = integral_0^Theta C theta dtheta = (1/2)CTheta^2. The torque grows with angle, so final torque times total angle treats the triangular torque-angle area as a rectangle."
+  },
+  {
+   "t": "6.3",
+   "q": "A particle has position vector in the +x direction from point O and momentum in the +y direction. What is the direction of its angular momentum about O?",
+   "weak": "Angular momentum is just positive because the particle is moving counterclockwise about O.",
+   "strong": "Use L vector = r vector cross p vector. With r in +x and p in +y, the right-hand rule gives L in the +z direction about point O. The reference point and vector direction are part of the Physics C answer."
+  },
+  {
+   "t": "6.4",
+   "q": "A rotating platform-student system has negligible external torque. The student pulls a mass inward toward the axis. What is conserved, and what can change?",
+   "weak": "Angular speed is conserved because no external torque acts.",
+   "strong": "Total angular momentum of the selected system is conserved. The angular speed can change because the rotational inertia changes when the mass moves inward. If I decreases, omega increases so total L remains constant."
+  },
+  {
+   "t": "6.5",
+   "q": "A sphere is sliding and rotating on a rough surface but is not yet rolling without slipping. Should v_cm = R omega be used immediately?",
+   "weak": "Yes. Any object that is rolling or rotating on a surface must satisfy v = R omega.",
+   "strong": "No. While the sphere is slipping, center-of-mass motion and rotation are not tied by v_cm = R omega. Write separate translational and rotational equations using kinetic friction, and use the no-slip relation only after the slipping condition ends or is explicitly stated."
+  },
+  {
+   "t": "6.6",
+   "q": "A satellite in an elliptical orbit moves closer to the planet. What happens to kinetic energy if total mechanical energy is conserved?",
+   "weak": "Kinetic energy stays constant because total mechanical energy is conserved.",
+   "strong": "Kinetic energy increases. As r decreases, U = -GMm/r becomes more negative. Total mechanical energy remains constant, so K must increase to compensate. Angular momentum is also conserved for the orbiting system in the absence of external torque."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

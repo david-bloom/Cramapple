@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The instruction not to hold angular speed or one part's angular momentum constant is too absolute. Either can be constant when the physical conditions justify it.",
+          "evidence": "The source's common_point_loss warns against conserving the wrong quantity instead of total system angular momentum, not against ever treating those quantities as constant. Replace with: “Do not assume ω or one part's L is constant merely because total system L is conserved.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The stated direction of gravity relative to the position vector is reversed. With r⃗ measured from the central object to the satellite, gravity is antiparallel to r⃗, not directed along r⃗ toward the central object.",
+          "evidence": "Standard central-force physics: F⃗ = −GMm r⃗/r³. Replace with “gravity points opposite r⃗, toward the central object.” The zero-torque and angular-momentum-conservation conclusions are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, Rotation row",
+          "issue": "For a forward-moving sphere whose forward-rolling spin satisfies v_cm > Rω, kinetic friction increases its forward-rolling angular speed, rather than decreasing it.",
+          "evidence": "Using forward-rolling rotation as positive, I_cmα = μₖF_NR gives α > 0, so ω increases while v_cm decreases. The table's “ω decreases” contradicts its own equation. This added quantitative example is judged by standard force-and-torque physics."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, introduction and table conditions",
+          "issue": "The friction-only equations need explicit physical conditions. Slipping alone does not imply Ma_cm = −μₖF_N or that friction is the only coupling between translation and rotation.",
+          "evidence": "The table is valid for a sphere on a stationary horizontal surface with no other horizontal forces or applied torques, using forward-rolling rotation as positive. On an incline, for example, translation also includes gravity's component along the surface. State the intended conditions and restrict “joined only by the friction force” to that example."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea, Not tested line",
+          "issue": "Use the complete boundary quotation to preserve its explicitly requested course scope.",
+          "evidence": "The supplied CED wording is: “Rolling friction is beyond the scope of AP Physics C: Mechanics.” The draft's substantive exclusion is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, Circular orbit bullet",
+          "issue": "The circular-orbit total mechanical energy is missing a factor of 1/2.",
+          "evidence": "The source what_to_understand and CED give E_total = −GMm/(2r). Combining the draft's correct K = −U_g/2 with E_total = K + U_g also gives E_total = U_g/2 = −GMm/(2r), not −GMm/r."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know core_idea",
+          "issue": "The boundary statement is paraphrased rather than quoted exactly, contrary to the supplied boundary-statement requirement.",
+          "evidence": "Use the exact CED wording: \"AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric field resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.\""
+        },
+        {
+          "severity": "defect",
+          "card": "Know mechanism",
+          "issue": "The cancellation table needs a charge-symmetry condition. Geometric symmetry alone does not establish the listed surviving components.",
+          "evidence": "For example, a nonuniformly charged ring can produce a transverse field on its axis, and a nonuniform finite line can produce a component parallel to the line at a point on its perpendicular bisector. State that the table assumes uniform charge distributions, or distributions whose charge density preserves the relevant symmetry. This is a standard-physics qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "Score full credit",
+          "issue": "The worked solution states the integrated result without displaying an integral, so it does not visibly perform the calculus required by step 3.",
+          "evidence": "After the axial differential contribution, show E_x = ∫[kx/(x² + R²)^(3/2)] dq = kQx/(x² + R²)^(3/2), followed by the numerical substitution and evaluation. The existing arithmetic, including 172.6 N/C, is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source answer_move",
+          "issue": "The source's instruction to \"Only attempt direct calculus integration\" for the listed geometries is stronger than the CED's statement of what students are expected to do.",
+          "evidence": "The CED establishes an assessment scope, not a general prohibition on using integration for other distributions. The draft appropriately avoids repeating that prohibition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know core_idea; Score steps",
+          "issue": "The complementary-angle rule is stated without the condition needed to preserve the sign of flux.",
+          "evidence": "The usual unsigned angle α between a field and a plane does not identify which side of the chosen normal the field points toward. The field-normal angle can be 90° − α or 90° + α. For example, θ = 120° corresponds to a 30° angle with the plane and gives negative flux. Restrict the conversion to the outward-pointing case or explicitly determine the sign from the chosen normal. This is a standard-physics qualification; the worked example's 60° normal angle and 50 N·m²/C answer are correct."
+        },
+        {
+          "severity": "defect",
+          "card": "Link",
+          "issue": "The size-independence claim omits the requirement that the enclosed net charge remain unchanged.",
+          "evidence": "The draft says the flux equals q_enc/ε₀ \"whatever the surface's size.\" The source reference explicitly qualifies size independence with \"if the enclosed charge is constant.\" Enlarging a surface can enclose additional charge and change its net flux."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source core_idea",
+          "issue": "The source also states the complementary-angle rule without distinguishing the chosen normal's direction.",
+          "evidence": "An unsigned angle from the plane determines the magnitude of the normal component, but not its sign. Qualify the source rule in the same way as the draft."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know core_idea",
+          "issue": "The quantitative-scope statement quotes only a fragment instead of reproducing the required boundary statement exactly.",
+          "evidence": "Use: \"AP Physics C: Electricity & Magnetism only expects students to quantitatively apply Gauss's law to point charges and charge distributions that have spherical, cylindrical, or planar symmetry.\""
+        },
+        {
+          "severity": "defect",
+          "card": "Know mechanism; Score steps",
+          "issue": "The instruction that enclosed charge uses the object's own radius, \"not the Gaussian r,\" incorrectly generalizes the exterior thin-shell example.",
+          "evidence": "Inside a uniformly volume-charged cylinder of radius R, a coaxial Gaussian cylinder with r < R encloses q_enc = ρπr²l. Inside a uniformly volume-charged sphere, q_enc = ρ(4πr³/3). The Gaussian radius therefore can determine the enclosed charged volume. Restrict the fixed-radius warning to the exterior thin-shell example and state the general rule as integrating the actual charge density over the enclosed charged region. These counterexamples are standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "Link",
+          "issue": "The magnetic circulation equation needs its magnetostatic applicability condition.",
+          "evidence": "∮B · dl = μ₀I_enc is the applicable form for steady-current cases without a changing electric-flux contribution. A changing electric field can generate magnetic circulation even when no conduction current pierces the loop. Qualify the link as applying to the symmetric steady-current cases in 12.4; no Maxwell correction term needs to be introduced."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source what_to_understand; steps; answer_move; practice_bridge",
+          "issue": "These source fields themselves overgeneralize the fixed-shell-radius rule.",
+          "evidence": "Their instructions to use fixed object dimensions and never the Gaussian radius are correct for the supplied exterior cylindrical-shell example, but not for Gaussian surfaces lying inside volume-charged objects. Correcting this generalization in the draft would correct the source rather than contradict valid physics."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

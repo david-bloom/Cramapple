@@ -1,0 +1,130 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 5,
+ "ex": [
+  {
+   "t": "5.1",
+   "unit": 5,
+   "title": "Rotational Kinematics",
+   "core": "Rotational kinematics is calculus-based angular motion about a chosen axis. Angular velocity is d theta/dt and angular acceleration is d omega/dt, so graphs and functions of time can be differentiated or integrated just like in translational kinematics.",
+   "wsu": "Students need to choose a rotation axis and positive direction before interpreting signs. For rotational kinematics quantities, this course keeps direction descriptions to clockwise and counterclockwise relative to the chosen axis, even though later torque direction uses full cross-product reasoning.",
+   "hp": "Points come from connecting angular position, angular velocity, and angular acceleration through derivatives or integrals; using radians; and reserving constant-alpha equations for cases where alpha is actually constant.",
+   "am": "Set the rotation axis and sign convention first; then treat omega as the derivative of theta and alpha as the derivative of omega before choosing equations.",
+   "cpl": "Using constant-alpha kinematics when alpha varies with time, instead of differentiating or integrating the given angular function.",
+   "pb": "Back in practice, inspect the prompt first: a function of time points toward calculus; a stated constant alpha licenses the rotational kinematics equations.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "88eca92dde89521507b9872f78cd3329"
+  },
+  {
+   "t": "5.2",
+   "unit": 5,
+   "title": "Connecting Linear and Rotational Motion",
+   "core": "A rigid body shares angular motion across its points, but each point has linear motion set by its own distance from the axis. The relationships Delta s = r Delta theta, v = r omega, and a_T = r alpha are point-specific.",
+   "wsu": "Students need to separate tangential quantities from total acceleration. The equation a_T = r alpha gives the tangential component only; radial or centripetal acceleration is a different component tied to v^2/r or r omega^2 when circular motion is present.",
+   "hp": "Points come from identifying the point radius, using the same omega or alpha for all points in the rigid body, and then calculating each point linear quantity with its own r. A response should not imply that every point has the same speed.",
+   "am": "Choose the point on the rigid body before using any r relationship; the radius belongs to that point, not to the whole object generically.",
+   "cpl": "Giving every point on a rotating object the same linear speed because the rigid body has one angular speed.",
+   "pb": "In practice, write shared quantities in one column and point-specific quantities in another before substituting radii.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "99192ceffc3c3eaf43395a4d93fb3e5f"
+  },
+  {
+   "t": "5.3",
+   "unit": 5,
+   "title": "Torque",
+   "core": "Torque is the rotational effect of a force about an axis, and in Physics C: Mechanics it is a vector cross product: tau vector = r vector cross F vector. Its magnitude is rF sin(theta), and its direction follows the right-hand rule.",
+   "wsu": "Students need to track both magnitude and direction. The lever-arm shortcut is useful for magnitude, but a cross-product prompt can also ask for direction perpendicular to the plane defined by r and F. This is an in-scope Physics C distinction from AP Physics 1.",
+   "hp": "Points come from drawing r from the axis to the point where the force is applied, using the perpendicular force component or lever arm for magnitude, and applying the right-hand rule or sign convention for direction.",
+   "am": "Draw r from the axis to the force point, resolve the perpendicular part of F, then use the right-hand rule for the torque vector direction.",
+   "cpl": "Treating torque as only clockwise or counterclockwise and ignoring the vector direction required by a cross product.",
+   "pb": "Back in practice, write r cross F before using a lever arm. That keeps both magnitude and direction visible.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "ef1f1e8a88b3fff1e8465facc1c33212"
+  },
+  {
+   "t": "5.4",
+   "unit": 5,
+   "title": "Rotational Inertia",
+   "core": "Rotational inertia depends on how mass is distributed relative to an axis. Discrete systems use sums of m r^2, while continuous systems use I = integral r^2 dm with a mass element chosen from the geometry.",
+   "wsu": "Students need to build the integral from the axis outward. The same object can have different rotational inertia about different axes. For a continuous body, dm must be written in terms of the integration variable, such as lambda dx for a uniform rod or sigma dA for a lamina.",
+   "hp": "Points come from defining the axis, expressing r in the integral, replacing dm with a density expression, setting correct limits, and evaluating or comparing the result. Qualitative answers should still explain whether mass is closer to or farther from the axis.",
+   "am": "Start with the axis, then choose point-mass summation or I = integral r^2 dm based on whether the mass distribution is discrete or continuous.",
+   "cpl": "Using total mass times one radius squared without deriving how each mass element is distributed around the axis.",
+   "pb": "In practice, draw the axis and a tiny mass element. Label its distance from the axis before writing dm.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "a101619d2846a435499e95d2815f98b0"
+  },
+  {
+   "t": "5.5",
+   "unit": 5,
+   "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "core": "Rotational equilibrium requires zero net torque, which means angular velocity is constant. Translational equilibrium requires zero net force. Rigid-body statics often requires both, but they are different equations with different physical meanings.",
+   "wsu": "Students need to choose the torque axis strategically. If a force has an unknown magnitude and its line of action passes through the chosen axis, it produces zero torque about that axis and can drop out of the torque equation. That can make equilibrium problems solvable without unnecessary algebra.",
+   "hp": "Points come from stating both equilibrium conditions when both are needed, choosing an axis, assigning torque signs or vector directions, and setting the sum of torques equal to zero. The course does not expect simultaneous rotation in multiple planes.",
+   "am": "Write translational and rotational equilibrium as separate conditions: sum F = 0 for center-of-mass motion and sum tau = 0 for angular motion.",
+   "cpl": "Assuming zero net force automatically means zero net torque.",
+   "pb": "Back in practice, write sum F and sum tau on separate lines. If the prompt says equilibrium, decide whether it means translational, rotational, or both.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "cfd50d5135b3aba6a96dce2d5b7fbe36"
+  },
+  {
+   "t": "5.6",
+   "unit": 5,
+   "title": "Newton's Second Law in Rotational Form",
+   "core": "Net torque produces angular acceleration according to alpha_sys = tau_net/I_sys for the relevant rigid system and axis. The torque and rotational inertia must be calculated about the same axis.",
+   "wsu": "Students need to combine rotational dynamics with translational dynamics carefully. A rolling object, pulley, or unwinding string can require sum F = ma for translation, sum tau = I alpha for rotation, and a constraint such as a = r alpha to connect them.",
+   "hp": "Points come from drawing the forces, choosing the rotation axis, summing torques with signs or directions, using the correct I for that axis, and only then linking alpha to linear acceleration through a valid no-slip or string constraint.",
+   "am": "After the force diagram, write a torque equation about the rotation axis, then use alpha = tau_net/I and add constraint equations only when the geometry justifies them.",
+   "cpl": "Dividing net torque by mass or mixing torque about one axis with rotational inertia about another axis.",
+   "pb": "In practice, check that every torque and every rotational inertia term refers to the same chosen axis before solving for alpha.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:45:04.811547+00:00",
+   "md5": "09697367074d669aab3449018a263144"
+  }
+ ],
+ "w": [
+  {
+   "t": "5.1",
+   "q": "A disk has angular position theta(t) = Bt^3. What should be done to find angular velocity and angular acceleration at time t?",
+   "weak": "Use the constant-angular-acceleration equations because the object is rotating.",
+   "strong": "Differentiate the given function. Angular velocity is omega(t) = d theta/dt = 3Bt^2, and angular acceleration is alpha(t) = d omega/dt = 6Bt. Since alpha changes with time, constant-alpha kinematics are not justified."
+  },
+  {
+   "t": "5.2",
+   "q": "Two sensors on a spinning disk are at radii R and 3R. The disk has angular speed omega and angular acceleration alpha. Compare their tangential speeds and tangential accelerations.",
+   "weak": "They are the same because the disk is rigid and shares one omega and one alpha.",
+   "strong": "The points share omega and alpha, but their linear quantities differ. The outer sensor has v = 3R omega and a_T = 3R alpha, while the inner sensor has v = R omega and a_T = R alpha. The outer values are three times larger because r is three times larger."
+  },
+  {
+   "t": "5.3",
+   "q": "A force F points in the +y direction at a point whose position vector from the axis is in the +x direction. What is the direction of the torque vector?",
+   "weak": "The torque is simply counterclockwise, so no vector direction is needed.",
+   "strong": "Use tau vector = r vector cross F vector. With r in +x and F in +y, the right-hand rule gives torque in the +z direction. Counterclockwise may describe the rotation as viewed from +z, but the vector direction is the scored Physics C statement."
+  },
+  {
+   "t": "5.4",
+   "q": "A uniform thin rod of length L rotates about an axis through one end, perpendicular to the rod. What is the setup idea for finding I if no formula is supplied?",
+   "weak": "Use I = ML^2 because all of the mass is length L from the axis.",
+   "strong": "Use I = integral r^2 dm. For a uniform rod, choose x measured from the axis and dm = (M/L) dx, so I = integral from 0 to L of x^2 (M/L) dx. Each bit of mass has its own distance x from the axis, not the same distance L."
+  },
+  {
+   "t": "5.5",
+   "q": "A horizontal beam has upward and downward forces whose vector sum is zero, but the forces act at different distances from a pivot. Is zero net force enough to prove rotational equilibrium?",
+   "weak": "Yes. If the forces sum to zero, the beam cannot rotate.",
+   "strong": "No. Zero net force proves translational equilibrium, not rotational equilibrium. The torques may fail to cancel if the forces have different lever arms. Rotational equilibrium requires sum tau = 0 about the chosen axis in addition to any needed force-balance equations."
+  },
+  {
+   "t": "5.6",
+   "q": "A light string wrapped around a disk pulls with tension T at radius R. The disk rotates about a fixed axle with rotational inertia I. What equation gives the angular acceleration?",
+   "weak": "Use alpha = T/m because tension is the force causing the motion.",
+   "strong": "The torque from the tension is tau = RT if the string is tangent to the disk. About the axle, Newton's second law in rotational form gives alpha = tau_net/I = RT/I. Mass alone is not the rotational resistance; the relevant quantity is I about the axle."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "15.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Being bound does not generally make a system's linear momentum take only discrete values.",
+          "evidence": "Bound-state energies are quantized in the atomic systems considered here, but a bound electron need not have a definite momentum, and its possible momentum measurements need not form a discrete set. Replace the bullet with 'Bound atomic systems have discrete allowed energy states.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt 15.1",
+          "issue": "The source's statement that bound-system 'energy/momentum values are discrete' also needs correction or qualification.",
+          "evidence": "Quantization of bound-state energy does not imply general quantization of linear momentum. Angular momentum can be quantized, but it is a different quantity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The electric-force equation needs charge magnitudes when equated to the positive centripetal-force magnitude.",
+          "evidence": "For an electron and a positive nucleus, signed charges give q₁q₂ < 0, whereas mv²/r > 0. Write k|q₁q₂|/r² = mv²/r, or explicitly define q₁ and q₂ as charge magnitudes."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt 15.2",
+          "issue": "The source's scalar electric-force expression has the same sign ambiguity.",
+          "evidence": "The quoted F_e = kq₁q₂/r² should use absolute values when F_e denotes a magnitude, or explicitly define the charges as magnitudes."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The exact-level-gap absorption rule needs to be restricted to bound-to-bound transitions.",
+          "evidence": "An atom can also absorb an ionizing photon whose energy exceeds the ionization threshold; excess energy becomes kinetic energy of the separated particles. Replace the opening with 'For a transition between two bound states, the absorbed or emitted photon energy equals the level difference.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — core_idea and CED excerpt 15.3",
+          "issue": "The sources' exact-gap wording should explicitly distinguish bound-to-bound transitions from photoionization.",
+          "evidence": "The source's what_to_understand field already calls for this distinction. The unrestricted wording in core_idea and the CED excerpt can obscure absorption into continuum states."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "'Toward the violet end' needs a visible-spectrum condition.",
+          "evidence": "A larger gap always gives a shorter photon wavelength, but atomic transitions are not restricted to visible light. Say 'Within the visible spectrum, a larger gap shifts the wavelength toward violet'; otherwise retain only the shorter-wavelength comparison."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "The added wavelength calculation is correct as standard physics; it is not supplied by the worked-example source.",
+          "evidence": "hc ≈ 1240 eV·nm is valid, the photon energy is 1.9 eV, and 1240/1.9 ≈ 652.6 nm rounds to approximately 650 nm at two significant figures. No numerical correction is needed."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

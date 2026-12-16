@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "5.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The calculus boundary is compressed enough to obscure its exact scope: it concerns derivations of rotational inertia and includes rigid bodies made up of coaxial rings or shells, not merely individual rings or shells. Use the exact boundary statement.",
+          "evidence": "CED: \"AP Physics C: Mechanics only expects students to use calculus in the derivations of the rotational inertia of thin rods of uniform or nonuniform density about an arbitrary axis perpendicular to the rod, as well as derivations of the rotational inertia of a thin cylindrical shell, disk, or rigid bodies that can be considered to be made up of coaxial rings or shells about an axis that passes through their centers (e.g., annular rings).\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The mechanism unconditionally uses ΣF = 0, and step 2 unconditionally requires both equilibrium equations. These instructions need the condition that both translational and rotational equilibrium apply; otherwise they contradict step 1 and can impose a false force-balance condition on a system in rotational equilibrium only.",
+          "evidence": "The draft correctly states that a system can have either equilibrium without the other. The source steps require stating both equilibrium conditions \"when both are needed.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "The numerical counterexample is correct, but its numbered parts do not track the three listed steps. Reorganize the worked answer or adapt the steps to this conceptual question; there is no unknown force to eliminate here.",
+          "evidence": "Full-credit part (1) states the equilibrium distinction, while part (2) combines axis/sign choice and numerical evaluation. Listed step 3 instead asks students to eliminate an unknown force."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion preserves the source meaning, but use the exact boundary wording as requested.",
+          "evidence": "CED: \"AP Physics C: Mechanics does not expect students to simultaneously analyze rotation in multiple planes.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "Clarify which linear acceleration appears in a = rα and what constraint establishes it. For a point of a rigid body rotating about a fixed axis, a_T = rα holds without a no-slip or string condition. Relating a translating object's acceleration to another object's angular acceleration requires the appropriate geometry and constraints; a merely taut string is not sufficient.",
+          "evidence": "CED 5.2 explicitly gives a_T = rα as the tangential-acceleration relation. The supplied 5.6 source calls for a valid no-slip or string constraint, not tautness alone. This clarification follows standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The statement that static friction supplies the torque about the center is overgeneralized to rolling objects generally. Restrict it to rolling cases where static friction is the relevant torque-producing force; rolling may also involve applied torques, other forces producing torque, or zero friction.",
+          "evidence": "The draft says \"for a rolling object, where static friction supplies the torque about the center\" without a condition. Standard physics does not require static friction to supply the torque in every rolling situation."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numerical direction is incorrect. The velocity is 53.1° north of east, not 36.9° north of east.",
+          "evidence": "arctan(4/3) ≈ 53.1°. The complementary angle, 36.9°, is east of north. The source worked answer gives the correct direction."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The scope statement does not explicitly identify Mechanics and does not preserve the requested verbatim boundary wording. Replace it with the Mechanics-specific sentence.",
+          "evidence": "The CED states: \"AP Physics C: Mechanics only expects students to quantitatively analyze the motion of an object in two dimensions.\" The draft instead attributes the restriction broadly to \"the CED,\" although the supplied boundary separately addresses E&M."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The maximum-height formula is missing a factor of 2 in the denominator.",
+          "evidence": "Maximum height above launch is H = v_y0²/(2g), not v_y0²/g. This follows from 0 = v_y0² − 2gH and agrees with the source worked example and the draft's full-credit answer."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "Range does not use only the horizontal axis, and solving one axis alone is not sufficient for every non-resultant quantity. The vertical motion determines flight time, which is then used in the horizontal displacement equation.",
+          "evidence": "The range expression shown, v_x0 × 2v_y0/g, itself contains the vertically determined flight time. Revise the range row to say \"Both: vertical for flight time, horizontal for displacement\" and allow step 3 to transfer the shared time between axis equations. This is standard projectile physics."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.5 core_idea; practice_bridge",
+          "issue": "These source fields incorrectly imply that qualitative three-dimensional motion is a Mechanics expectation.",
+          "evidence": "The supplied CED boundary assigns qualitative three-dimensional particle motion specifically to AP Physics C: Electricity and Magnetism. The draft correctly avoids repeating that source claim."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.5 common_point_loss; answer_move",
+          "issue": "The source guidance should distinguish sharing time correctly from mixing axis-specific quantities incorrectly, and should not classify range as a resultant requiring final vector recombination.",
+          "evidence": "Both axes describe the same elapsed time. Using a vertically determined flight time in a horizontal displacement equation is necessary and valid. Range is a horizontal displacement, not a vector magnitude formed by recombining horizontal and vertical displacements."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

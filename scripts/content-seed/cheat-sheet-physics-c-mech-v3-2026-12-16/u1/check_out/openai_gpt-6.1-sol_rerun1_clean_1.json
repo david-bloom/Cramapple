@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“An average over an interval uses only the values at its two ends” is overgeneralized. Average velocity uses endpoint positions, and average acceleration uses endpoint velocities; averages in general do not depend only on endpoint values.",
+          "evidence": "For example, average speed depends on total distance traveled, which endpoint positions do not determine. Replace with: “Average velocity is Δx/Δt, and average acceleration is Δv/Δt, using the corresponding endpoint values.” This distinction is standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked unit never states the position function being differentiated, leaving its central calculation unsupported within the draft.",
+          "evidence": "The source question supplies x(t) = 2t³ − 6t² + 4t, but neither the draft steps nor its Weak or Full-credit render supplies it. Add that given function, with x in meters and t in seconds. With that input restored, both derivatives, all evaluations, and the numbered step correspondence are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; CED EXCERPT 1.2",
+          "issue": "The source's contrast between true derivatives and limits of averages is mathematically misleading. Using derivative notation does not exclude the limit definition of a derivative.",
+          "evidence": "Instantaneous velocity satisfies v(t) = lim[Δt→0] [x(t + Δt) − x(t)]/Δt. Describe the course distinction as requiring explicit calculus rather than denying this equivalence. The draft correctly uses derivatives and need not adopt the source's wording."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move; practice_bridge",
+          "issue": "The source incorrectly restricts average-rate formulas to working from two data points rather than continuous functions.",
+          "evidence": "Average velocity over an interval is [x(t₂) − x(t₁)]/(t₂ − t₁), including when x(t) is explicitly given. The draft's table correctly shows this and should be retained; revise the source guidance to make the requested quantity, not the input format, determine the method."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

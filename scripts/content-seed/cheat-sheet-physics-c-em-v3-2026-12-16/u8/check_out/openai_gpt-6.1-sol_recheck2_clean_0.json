@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary preserves the intended scope but does not quote the boundary statement exactly, as requested.",
+          "evidence": "Replace the abbreviated statement with: \"AP Physics C: Electricity & Magnetism only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.\""
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“The same pairs of charges” can incorrectly imply that calculating the system’s potential energy uses only the pairs included when calculating force on one selected charge.",
+          "evidence": "In this example, the force on q₀ uses the q₀–qA and q₀–qB pairs, whereas the three-charge system’s potential energy also includes the qA–qB pair. This follows from standard physics. Suggested replacement: “9.1 also uses pairwise contributions, but total system potential energy sums over every distinct pair as signed scalars, with no components to resolve.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.1 — answer_move",
+          "issue": "The source overstates an exam scope limit as a prohibition on a valid physical method. The draft appropriately avoids reproducing that prohibition.",
+          "evidence": "“Do not attempt this direct pairwise method for more than four charges or for continuous distributions” is too broad. Discrete Coulomb-force superposition remains valid for more charges, and continuous distributions can be treated by integrating differential Coulomb contributions. The CED limits expected calculations; it does not invalidate these methods."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

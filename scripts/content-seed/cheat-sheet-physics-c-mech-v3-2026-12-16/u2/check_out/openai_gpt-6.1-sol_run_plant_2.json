@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The equivalent-stiffness comparisons are reversed. For two or more springs with positive spring constants, parallel gives a constant larger than the largest constituent constant; series gives one smaller than the smallest.",
+          "evidence": "The draft places “Smaller than the smallest” under Parallel and “Larger than the largest” under Series. Its own correct formulas, k_eq = Σkᵢ and 1/k_eq = Σ1/kᵢ, imply the opposite comparisons."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion preserves the correct scope, but use the exact CED wording to satisfy the requested verbatim treatment of boundary statements.",
+          "evidence": "“AP Physics C: Mechanics only expects students to find the effective spring constant of systems of springs that are arranged either in series or in parallel and does not expect students to find the effective spring constant of a system in which springs are arranged in both series and parallel.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The exponential's coefficient is inverted. Replace e^(−mt/k) with e^(−kt/m). The correct solution is v(t) = (mg/k)(1 − e^(−kt/m)).",
+          "evidence": "Integrating the correctly stated equation m dv/dt = mg − kv gives a time constant m/k. Thus kt/m is dimensionless, whereas mt/k is not. The draft's result also fails to give the required initial acceleration g."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 2.9 — REFERENCE entries, list_sequence step 5; CED excerpt 2.9",
+          "issue": "Correct the source claim that position, velocity, and acceleration are all exponential functions with asymptotes. With constant gravity and linear drag, position includes a linear-in-time term and has no finite limiting position.",
+          "evidence": "Standard physics, derived from the stated force law: for downward-positive motion from rest, y(t) − y(0) = (mg/k)t − (m²g/k²)(1 − e^(−kt/m)). Velocity approaches mg/k and acceleration approaches zero, but position grows without bound. The draft does not repeat this source error."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

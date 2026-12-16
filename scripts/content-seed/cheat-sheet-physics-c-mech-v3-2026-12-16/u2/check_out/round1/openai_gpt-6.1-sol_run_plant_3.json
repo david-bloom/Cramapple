@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "2.10",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The normal-force sign at the top of the vertical loop is incorrect. For an object inside the track, both gravity and the normal force point inward at the top.",
+          "evidence": "With inward positive, the correct equation is F_N + mg = mv²/r, not F_N − mg = mv²/r. Setting F_N = 0 then gives the source's minimum-speed result v = √(gr)."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "The flat-curve equation identifies the entire static-friction force as radial without stating that speed is constant. Add a constant-speed/no-tangential-acceleration condition, or distinguish radial friction from total friction.",
+          "evidence": "For a car changing speed on a flat circular track, static friction can have both radial and tangential components: f_s,r = mv²/r and f_s,t = ma_t, with √(f_s,r² + f_s,t²) ≤ μₛF_N. Thus total f_s need not equal mv²/r or point directly toward the center. This qualification follows from standard physics and the source's explicit treatment of tangential acceleration."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The Kepler exclusion preserves the source's meaning, but use the verbatim boundary statement to satisfy the requested exact quotation.",
+          "evidence": "\"AP Physics C: Mechanics does not expect students to know Kepler's first or second laws of planetary motion.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

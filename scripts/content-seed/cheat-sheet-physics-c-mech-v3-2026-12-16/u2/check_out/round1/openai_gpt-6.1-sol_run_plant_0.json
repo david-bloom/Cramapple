@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "2.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Discrete particles row",
+          "issue": "“Nearer the larger masses” is not a general rule for an arbitrary collection of particles. Several smaller masses can collectively outweigh a larger individual mass and pull the center of mass toward their end.",
+          "evidence": "The formula Σmᵢxᵢ/Σmᵢ is correct, but the location description needs qualification. For example, a 3 kg particle at x = 0 and two 2 kg particles at x = L give x_cm = 4L/7, nearer the smaller particles. Replace with “Determined by the mass-weighted positions; for two particles, nearer the more massive particle.” This counterexample follows standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The statement that each force arrow becomes “one term” in either the x or y equation incorrectly suggests a one-to-one correspondence between arrows and scalar-equation terms.",
+          "evidence": "A force angled to both axes contributes a component to each equation. The worked answer itself uses the single gravitational force to supply both mg sin θ and mg cos θ. Replace with “Topic 2.5 resolves each force into its contributions to ΣF_x = ma_x and ΣF_y = ma_y; treating a component as an additional force double-counts it.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.3",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "The numbered answer correctly performs steps 1 and 2 but does not demonstrate step 3, choosing a system boundary and classifying the pair as internal or external. The source question itself does not require that extra analysis, so this is an instructional alignment suggestion rather than a physics defect.",
+          "evidence": "To demonstrate all three listed steps, add: “(3) For a system containing both rope and cart, this pair is internal and makes no net contribution to the system’s center-of-mass acceleration.”"
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

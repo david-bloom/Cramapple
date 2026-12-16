@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "2.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.8",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "Clarify the distinction between a spring's extension from its relaxed length and an object's displacement from the equilibrium of the complete system. These coincide in the horizontal worked example, but not generally for a vertically loaded spring.",
+          "evidence": "The source core_idea uses 'displacement from equilibrium,' whereas the source REFERENCE entry defining an ideal spring correctly specifies change in length 'from its relaxed length.' For an individual spring, F_s = −kΔx uses extension from relaxed length; for a vertical mass–spring oscillator, −kx with x measured from the loaded equilibrium is the net restoring force, including gravity. This is a standard-physics clarification of the source wording, not an error in the parallel-spring calculation."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The unconditional statement that constant-acceleration equations do not apply needs a condition. A velocity-dependent resistive force does not rule out constant acceleration when velocity remains constant, notably at terminal velocity.",
+          "evidence": "The draft itself identifies terminal velocity by mg − kv = 0, giving constant acceleration a = 0. Standard constant-acceleration kinematics is valid for motion maintained at that velocity. Revise to say that during the transient, while velocity and therefore the net force change, acceleration is not constant and constant-acceleration equations cannot describe that interval."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

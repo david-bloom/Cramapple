@@ -1,0 +1,462 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 3,
+ "ex": [
+  {
+   "t": "3.1",
+   "unit": 3,
+   "title": "Translational Kinetic Energy",
+   "core": "Kinetic energy stays purely scalar throughout the course: K = (1/2)mv^2. But because v depends on which reference frame you measure it in, different observers in different inertial frames may correctly measure different K for the same object at the same instant.",
+   "wsu": "Kinetic energy is frame-dependent because velocity itself is frame-dependent -- energy-conservation problems later in this unit require picking one consistent frame at the start of the problem and using it throughout, rather than mixing velocities measured from different frames.",
+   "hp": "Credit requires computing K=(1/2)mv^2 using the correct frame's velocity, explicitly stating which observer's frame that velocity is measured in whenever more than one observer appears, and never assigning kinetic energy a sign.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then compute kinetic energy as a scalar and keep reference-frame dependence in mind before doing arithmetic or writing the final sentence.",
+   "cpl": "Assigning a sign to kinetic energy because velocity has a sign",
+   "pb": "Return to practice and, for any kinetic energy question, first establish whose reference frame the velocity is measured in -- then treat K = (1/2)mv^2 as a strictly non-negative scalar, never signed.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:21:55.882122+00:00",
+   "md5": "24530c4078b17130b0af20479faf97f8"
+  },
+  {
+   "t": "3.2",
+   "unit": 3,
+   "title": "Work",
+   "core": "The general definition of work is the line integral W = integral from a to b of F(r).dr, where A.B = AB*cos(theta). The familiar W = Fd*cos(theta) is only the special case where the force is constant -- a derived equation, not the definition itself -- and work also equals the area under an F-parallel-vs-displacement graph.",
+   "wsu": "Every energy problem in this unit and beyond ultimately traces back to work, and because this course defines work as the general line integral rather than only the constant-force case, you are expected to recognize when a force varies with position and set up an integral (or read area under a graph) instead of reaching for W = Fd*cos(theta).",
+   "hp": "Credit requires recognizing when a force is constant (justifying W = F_parallel*d) versus a function of position (requiring W = integral of F(r).dr or the area under an F-vs-x graph), and setting up that calculation before evaluating -- a final numeric answer with no visible integral or area-under-graph work is not full credit when the force varies.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then set up work as a dot product or line integral and reduce to F parallel times displacement when force is constant before doing arithmetic or writing the final sentence.",
+   "cpl": "Using constant-force work formulas for a variable force without integrating or using graph area",
+   "pb": "Back to practice: whenever force is given as a function of position, set up the integral (or find the area under the F-vs-x graph) rather than plugging a single force value into W = Fd.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:21:55.882122+00:00",
+   "md5": "61137ae26ec0ebbeb542408dd8fd678d"
+  },
+  {
+   "t": "3.3",
+   "unit": 3,
+   "title": "Potential Energy",
+   "core": "Potential energy is defined by the line integral delta-U = -(integral from a to b of F_cf(r).dr) for a conservative force, and force is recovered from potential energy by a true derivative, F_x = -dU(x)/dx -- not by \"reading a slope\" the way an algebra-based course would. Stable equilibrium is a local minimum of U; unstable equilibrium is a local maximum.",
+   "wsu": "Potential energy is what turns work into a state function you can track through a system, and because this course defines the force-from-potential relationship as a true derivative, you are expected to differentiate an explicit U(x) function to find force and to locate equilibrium points as its local minima and maxima.",
+   "hp": "Credit requires differentiating a given U(x) to find F_x = -dU/dx (or integrating F to find delta-U), and correctly classifying an equilibrium point as a local minimum (stable) or local maximum (unstable) of U using the second derivative -- not just stating a force value without the derivative step.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then connect conservative-force work to changes in potential energy and use slope or derivative relationships when appropriate before doing arithmetic or writing the final sentence.",
+   "cpl": "Treating spring potential energy as negative when a spring is compressed",
+   "pb": "Return to practice and, whenever potential energy is given as a function U(x), find force by differentiating (F_x = -dU/dx), not by evaluating U itself or reading a slope by eye.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:21:55.882122+00:00",
+   "md5": "da111126316b99b786c28f962aaee180"
+  },
+  {
+   "t": "3.4",
+   "unit": 3,
+   "title": "Conservation of Energy",
+   "core": "Mechanical energy is K+U for a system with internally conservative interactions. Any energy change within the chosen system is balanced by another internal change or by a transfer across the system boundary -- and, per this course's own boundary statement, mechanical energy can be dissipated as thermal energy or sound by nonconservative forces, so a full energy accounting must include that term when friction or another nonconservative force is present.",
+   "wsu": "Conservation of energy is the single most tested idea in this unit, and because mechanical energy can be dissipated as thermal energy or sound by nonconservative forces, every conservation equation you write must explicitly account for every energy term present in both the initial and final states, including any that leave the mechanical-energy total.",
+   "hp": "Credit requires listing every energy term present in the initial state and every term present in the final state -- including thermal energy dissipated by nonconservative forces -- before substituting into a single conservation equation; a correct-looking final number reached by silently skipping a term is not full credit.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then identify all energy terms in initial and final states before substituting into a conservation equation before doing arithmetic or writing the final sentence.",
+   "cpl": "Omitting one spring, gravitational, or kinetic term from the selected system's energy equation",
+   "pb": "Head back to practice and, before writing any conservation equation, list every energy term present in the initial state and every term present in the final state -- including thermal energy dissipated by nonconservative forces -- so nothing gets silently dropped.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:21:55.882122+00:00",
+   "md5": "04c1389152fa662046645850134f41b6"
+  },
+  {
+   "t": "3.5",
+   "unit": 3,
+   "title": "Power",
+   "core": "Average power is P_avg = delta-E/delta-t = W/delta-t, but instantaneous power is a true derivative, P_inst = dW/dt -- not just the constant-force special case P = F_parallel*v = Fv*cos(theta), which is a derived equation, not the definition itself.",
+   "wsu": "Power connects work to time, and because this course defines instantaneous power as a true derivative rather than only the derived constant-force case, you are expected to differentiate an explicit W(t) function when a question asks for the power at one specific moment rather than averaged over an interval.",
+   "hp": "Credit requires differentiating an explicit W(t) to get P_inst = dW/dt (or recognizing P_inst = Fv*cos(theta) for the constant-force special case), and explicitly distinguishing an instantaneous-power request from an average-power request -- the two are graded as distinct calculations.",
+   "am": "First name the quantity, structure, condition, or representation the prompt is really asking about; then use average power as energy per time and instantaneous power as dW/dt or force dot velocity before doing arithmetic or writing the final sentence.",
+   "cpl": "Using average power when the question asks for instantaneous power at a specific moment",
+   "pb": "Return to practice and, whenever work or energy is given as an explicit function of time, differentiate to get instantaneous power -- don't substitute the average-power formula W/t for a single-moment question.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:21:55.882122+00:00",
+   "md5": "fd4ba0a6730a6912a007f4150bc826d7"
+  }
+ ],
+ "w": [
+  {
+   "t": "3.1",
+   "q": "Two observers analyze a 2 kg ball. Observer A stands on the ground and measures the ball moving at 6 m/s. Observer B rides alongside in a cart moving at 4 m/s in the same direction and measures the ball's velocity relative to herself. Find the kinetic energy of the ball as measured by each observer.",
+   "weak": "Kinetic energy is a property of the ball itself, so both observers must calculate the same 36 J regardless of their own motion.",
+   "strong": "Observer A measures v = 6 m/s, so K_A = (1/2)(2)(6)^2 = 36 J. Observer B measures the ball's velocity relative to her own frame: v_rel = 6 - 4 = 2 m/s, so K_B = (1/2)(2)(2)^2 = 4 J. Kinetic energy is frame-dependent because velocity itself is frame-dependent -- the two observers correctly disagree."
+  },
+  {
+   "t": "3.2",
+   "q": "A block is pulled along a horizontal surface by a force that varies with position as F(x) = (10 + 2x) N, where x is in meters, and the force stays parallel to the displacement. Find the work done as the block moves from x = 0 to x = 5 m.",
+   "weak": "The force at the start is F(0) = 10 N, so W = Fd = 10(5) = 50 J.",
+   "strong": "Because F(x) is not constant, integrate: W = integral from 0 to 5 of (10 + 2x) dx = [10x + x^2] from 0 to 5 = 50 + 25 = 75 J. This matches the area under the F-vs-x graph, a trapezoid from F=10 N to F=20 N over 5 m: (10+20)/2 * 5 = 75 J -- not the 50 J from using only the starting force."
+  },
+  {
+   "t": "3.3",
+   "q": "A particle moves along the x-axis where its potential energy is U(x) = x^3 - 3x (joules, x in meters, x > 0). Find the force on the particle at x = 2 m, and determine whether x = 1 m is a position of stable or unstable equilibrium.",
+   "weak": "Since U(x) = x^3 - 3x, I would just plug x = 2 directly into U(x) to get the force: F = U(2) = 8 - 6 = 2 N.",
+   "strong": "Differentiate: F_x = -dU/dx = -(3x^2 - 3) = 3 - 3x^2. At x = 2 m: F_x = 3 - 3(4) = -9 N. To classify x = 1 m, confirm dU/dx = 0 there (3(1)^2 - 3 = 0, yes), then check the second derivative d^2U/dx^2 = 6x; at x = 1 this is +6 > 0, a local minimum of U, so x = 1 m is a stable equilibrium -- not found by evaluating U itself, as the weak answer does."
+  },
+  {
+   "t": "3.4",
+   "q": "A 0.5 kg block starts at rest at height h = 3 m at the top of a frictionless curved ramp, slides down, then crosses a rough horizontal surface (mu_k = 0.25) for 2 m before compressing a spring (k = 500 N/m). Using g = 10 m/s^2, find the maximum compression of the spring.",
+   "weak": "Since energy is conserved, mgh = (1/2)kx^2 directly: 15 = 250x^2, so x^2 = 0.06 and x ~= 0.245 m.",
+   "strong": "Choose the block-earth-spring system and list every term: initial gravitational PE = mgh = (0.5)(10)(3) = 15 J; final spring PE = (1/2)(500)x^2; thermal energy dissipated by friction = mu_k*m*g*d = (0.25)(0.5)(10)(2) = 2.5 J. Conservation gives 15 = (1/2)(500)x^2 + 2.5, so x^2 = 0.05 and x ~= 0.224 m -- dropping the friction term (as the weak answer does) overstates the compression."
+  },
+  {
+   "t": "3.5",
+   "q": "The work done on an object is W(t) = 4t^3 - 2t^2 (joules, t in seconds) for t >= 0. Find the instantaneous power delivered at t = 2 s, and compare it to the average power delivered from t = 0 to t = 2 s.",
+   "weak": "Average power is W/t, so instantaneous power at t = 2 s is also W(2)/2 = 24/2 = 12 W.",
+   "strong": "Differentiate: P_inst(t) = dW/dt = 12t^2 - 4t, so P_inst(2) = 12(4) - 4(2) = 40 W. Average power uses total work over total time: W(2) = 4(8) - 2(4) = 24 J, so P_avg = (24 - 0)/2 = 12 W. The instantaneous value (40 W) differs sharply from the average (12 W) because power is still increasing at t = 2 s -- unlike the weak answer, which incorrectly treats the average-power formula as valid for a single-moment request."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Kinetic energy is a scalar and depends on reference frame",
+   "body": "Translational kinetic energy is a scalar, and different observers may measure different values of K for the same object depending on their frame of reference.",
+   "items": [],
+   "codes": [
+    "3.1"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Translational kinetic energy",
+   "body": "K = \\tfrac{1}{2} m v^{2}",
+   "items": [],
+   "codes": [
+    "3.1",
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Boundary: mechanical energy only",
+   "body": "AP Physics C: Mechanics only expects analysis of the transfer of mechanical energy, though mechanical energy may be dissipated as thermal energy or sound by nonconservative forces.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Conservative force work",
+   "body": "The work done by a conservative force is path-independent, depends only on the initial and final configurations, and is zero if the system returns to its initial configuration.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Dot product magnitude",
+   "body": "\\vec{A}\\cdot\\vec{B} = AB\\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Energy dissipated by friction",
+   "body": "E_{\\text{dissipated}}\\approx F_{f}\\,s,\\quad s=\\text{length of the path over which the force is exerted}",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Nonconservative force work",
+   "body": "The work done by a nonconservative force is path-dependent, and the most common nonconservative forces are friction and air resistance, whereas the work done by a conservative force depends only on the initial and final configurations and is zero if the system returns to its initial configuration.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Only the parallel force component changes the system's energy",
+   "body": "Only the component of the force parallel to the displacement of the point of application of the force changes the system's total energy. A component perpendicular to the direction of the displacement of the system's center of mass can change the direction of the system's motion without changing its kinetic energy.",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Potential energy only for conservative forces",
+   "body": "Potential energies are associated only with conservative forces.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Work",
+   "body": "Work is the amount of energy transferred into or out of a system by a force exerted on that system over a distance.",
+   "items": [],
+   "codes": [
+    "3.2",
+    "3.4",
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Work as area under an F∥ vs. displacement graph",
+   "body": "Work equals the area under the curve of a graph of F∥ as a function of displacement.",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work by a force with constant parallel component",
+   "body": "W=F_{\\parallel}\\,d=Fd\\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work done by a variable force (line integral)",
+   "body": "W=\\int_a^b \\vec{F}\\cdot d\\vec{r}",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Work is a scalar with sign",
+   "body": "Work is a scalar quantity that may be positive, negative, or zero.",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Work–energy theorem",
+   "body": "\\Delta K=\\sum_i W_i",
+   "items": [],
+   "codes": [
+    "3.2"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Elastic potential energy of an ideal spring",
+   "body": "U_{s} = \\tfrac{1}{2} k (\\Delta x)^{2}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Force from potential energy",
+   "body": "F_{x} = -\\frac{dU(x)}{dx}",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "General gravitational potential energy",
+   "body": "U_g=-G\\frac{m_1m_2}{r}",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Gravitational potential energy near a planet's surface",
+   "body": "\\Delta U_g=mg\\,\\Delta y",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Potential energy change from a conservative force",
+   "body": "\\Delta U = -\\int_{a}^{b} \\vec{F}_{cf}\\cdot d\\vec{r}",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Potential energy of a system",
+   "body": "A system of two or more objects has potential energy if the objects interact only through conservative forces, and it is a scalar associated with the positions of objects in the system.",
+   "items": [],
+   "codes": [
+    "3.3",
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Potential energy of multi-object systems",
+   "body": "U_{\\text{total}}=\\sum_{\\text{pairs}}U_{ij}",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Stable equilibrium",
+   "body": "Stable equilibrium is a location at which a small displacement results in a force opposite to the displacement, accelerating the object back toward equilibrium; it occurs at a local minimum of U(x).",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Unstable equilibrium",
+   "body": "Unstable equilibrium is a location at which a small displacement results in a force in the same direction as the displacement, accelerating the object away from equilibrium; it occurs at a local maximum of U(x).",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Zero of potential energy is a choice",
+   "body": "The definition of zero potential energy for a system is a decision made by the observer to simplify or assist analysis.",
+   "items": [],
+   "codes": [
+    "3.3"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Boundary: dissipation by nonconservative forces",
+   "body": "Students must know that mechanical energy can be dissipated as thermal energy or sound by nonconservative forces.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Energy balance within and across system boundaries",
+   "body": "Any change to one type of energy in a system must be balanced by an equivalent change in other types within the system or by a transfer of energy between the system and its surroundings.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Mechanical energy",
+   "body": "E_{\\text{mech}} = K + U",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "System choice determines whether energy changes",
+   "body": "If the work done on the selected system is zero and there are no nonconservative interactions within it, total mechanical energy is constant; if the work is nonzero, energy is transferred between the system and the environment.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "convention",
+   "title": "Which systems can have which energies",
+   "body": "A system of a single object can only have kinetic energy, while a system with objects interacting via conservative forces or that can change shape reversibly may have both kinetic and potential energies.",
+   "items": [],
+   "codes": [
+    "3.4"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Average power",
+   "body": "P_{\\text{avg}} = \\frac{\\Delta E}{\\Delta t} = \\frac{W}{\\Delta t}",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Instantaneous power",
+   "body": "P_{\\text{inst}} = \\frac{dW}{dt}",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "formula",
+   "title": "Instantaneous power from a constant force",
+   "body": "P_{\\text{inst}} = F_{\\parallel} v = F v\\cos\\theta",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Power",
+   "body": "Power is the rate at which energy changes with respect to time, either by transfer into or out of a system or by conversion from one type to another within a system.",
+   "items": [],
+   "codes": [
+    "3.5"
+   ],
+   "unit": 3
+  }
+ ],
+ "hooks": []
+}

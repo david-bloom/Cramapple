@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The gravitational-energy row confuses a state's potential energy with a change in potential energy.",
+          "evidence": "mgΔy gives ΔU_g, not U_g for an individual state. Because the table is explicitly a checklist for each state, use U_g = mgy relative to a chosen zero, or relabel the expression as ΔU_g = mgΔy. Near Earth's surface is also the condition for this expression."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The dissipation row incorrectly treats any friction acting along a traveled path as dissipating approximately F_f s.",
+          "evidence": "Static friction in ideal rolling on a stationary surface need not dissipate energy, as the draft's own Link recognizes. For sliding against a stationary surface, E_diss = f_k s requires constant kinetic-friction magnitude; otherwise use ∫f_k ds. These conditions follow from standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The general energy-balance instruction omits energy transferred into the system.",
+          "evidence": "Step 2 gives only 'initial energy = final energy + energy dissipated (or transferred out).' This fails for a system receiving positive external work unless inward transfer is explicitly represented as a negative outward term. The source's energy-balance convention includes transfers in either direction. Use E_mech,i + E_in = E_mech,f + E_diss + E_out, with terms defined to avoid double counting."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Average and instantaneous power can agree even when power is not constant.",
+          "evidence": "'The two agree only when power is constant' incorrectly makes a sufficient condition necessary. For example, P(t) = P₀ + A sin(2πt/T) has average power P₀ over 0 to T and instantaneous power P(T) = P₀, despite varying during the interval. This is a standard calculus consequence."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Power increasing at the end of an interval does not guarantee that its final instantaneous value exceeds the interval average.",
+          "evidence": "Earlier power could have been much larger. For example, P(t) = (t − 1)² W, with t measured in seconds, is increasing at t = 1.1 s, but its final value is 0.01 W while its average over 0 to 1.1 s is approximately 0.303 W. A sufficient condition is that power increases throughout the interval. This is a standard calculus result, not an additional source claim."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

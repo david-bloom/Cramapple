@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link states conservation without its necessary condition. Component totals before and after are equal only when the net external impulse on the chosen system is zero, or approximately equal when it is negligible.",
+          "evidence": "Draft: “sets these component totals before an interaction equal to the totals after it.” Source 4.3 explicitly requires an isolated system or zero/negligible external impulse. Add that condition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Impulse does not generally have the direction of the instantaneous net force when that force changes direction during the interval. It points along the momentum change, equivalently the time-averaged net force.",
+          "evidence": "The draft calls J “a vector in the direction of the net force” without a fixed-direction condition. The vector integral can have a direction different from the instantaneous force."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.2 / CED EXCERPT",
+          "issue": "The supplied CED excerpt's statement that impulse has the same direction as net force needs a fixed-force-direction qualification.",
+          "evidence": "For a force whose direction varies, J = ∫F_net dt points along the vector integral, not necessarily any instantaneous force. This is a standard-physics qualification to the supplied source."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Variable-mass systems ... keep F_net = dp/dt” is not a generally valid rule for the external force on an open, mass-exchanging system. Momentum carried across the system boundary must be included.",
+          "evidence": "Although d(mv)/dt = m dv/dt + v dm/dt is an algebraic identity, identifying that derivative with net external force requires an appropriate system definition and momentum balance. Constant v alone does not establish F_net = v dm/dt for an arbitrary variable-mass object."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.2 core_idea; CED EXCERPT 4.2",
+          "issue": "Retain variable-mass coverage, but clarify the source's system-boundary assumptions rather than presenting the product derivative as a universal external-force law.",
+          "evidence": "The excerpt presents F_net = dp/dt = (dm/dt)v and invokes a truck losing sand. Standard open-system mechanics requires accounting for the momentum flux of the entering or leaving material; the stated equality is not general."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak / SCORE full credit",
+          "issue": "Restore the worked example's initial conditions: identical pucks, one initially moving east at v₀ and the other initially at rest. Without them, the displayed equations are not justified for the generic “2-D puck collision” stated in the draft.",
+          "evidence": "The source worked-example question supplies these conditions. The draft uses the same mass m for both pucks and initial components mv₀ and zero without stating those premises."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The worked answer demonstrates steps 1 and 2 but not step 3. Since the source question asks only for conservation equations before solving, explicitly identify this as a setup-only example or adapt the steps accordingly.",
+          "evidence": "Step 3 says to solve the component equations together, while the full-credit rendering appropriately stops after writing the two equations requested by the source question."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Write “absolute difference of the magnitudes” for oppositely directed vectors to make the nonnegative magnitude explicit.",
+          "evidence": "By standard vector algebra, |A + B| = ||A| − |B|| when the vectors point in opposite directions. The angle-dependent table is a standard-physics addition to the sources and is otherwise correct."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The acceleration function has an incorrect exponent and is inconsistent with its subsequent numerical evaluation. Replace a(t) = 12t² − 12 with a(t) = 12t − 12.",
+          "evidence": "Differentiating v(t) = 6t² − 12t + 4 gives a(t) = 12t − 12, as the source worked answer states. The printed function would give a(2) = 36 m/s², not the stated 12 m/s²."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“An average over an interval uses only the values at its two ends” is overgeneralized. Restrict this statement to average velocity using endpoint positions and average acceleration using endpoint velocities.",
+          "evidence": "The sources establish v_avg = Δx/Δt and a_avg = Δv/Δt, not this rule for every average. For example, average speed requires total distance traveled, which endpoint positions do not determine."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.2 answer_move and practice_bridge",
+          "issue": "Correct the source claim that average-rate formulas apply only when working from two data points rather than a continuous function. The draft appropriately avoids that restriction.",
+          "evidence": "Average velocity can be calculated from a continuous position function as [x(t₂) − x(t₁)]/(t₂ − t₁), exactly as the draft table states."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.2 what_to_understand",
+          "issue": "Remove the mathematical contrast between true derivatives and limits of averages. The draft correctly uses derivatives without making that contrast.",
+          "evidence": "A derivative is defined by a limit of difference quotients; instantaneous velocity is the limit of average velocity as the time interval approaches zero. Calculus notation distinguishes the course treatment, but these are not competing definitions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Quadratic in t row",
+          "issue": "The midpoint-value method is not exact for a genuinely quadratic acceleration. Remove “or the midpoint value × Δt” from this row.",
+          "evidence": "The source worked example and the draft's own worked unit give a(t) = 4t² on [0, 3 s]: integration yields Δv = 36 m/s, whereas the midpoint method yields 27 m/s."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Any other function of t row",
+          "issue": "The claim that the midpoint value times Δt is wrong for every other function is false. Include a linear-acceleration row and state that the midpoint method is not generally exact for other functions.",
+          "evidence": "By standard calculus, for a(t) = αt + β, ∫ from t₁ to t₂ of a(t) dt equals a((t₁ + t₂)/2)(t₂ − t₁) exactly. Some nonlinear functions also satisfy this equality on particular intervals, so categorical rejection is unwarranted."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

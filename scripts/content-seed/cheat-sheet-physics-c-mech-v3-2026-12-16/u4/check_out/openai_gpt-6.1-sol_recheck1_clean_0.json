@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Variable-mass systems … start from dp/dt, not ma” presents F_net = dp/dt as a general force law for an open system without accounting for momentum carried across its boundary. That would mislead students applying it to rockets or leaking trucks.",
+          "evidence": "For a system exchanging mass through one stream, momentum balance gives F_ext = m dv/dt + (v − u) dm/dt, where u is the entering or leaving material's inertial-frame velocity and dm/dt is signed. F_ext = d(mv)/dt follows only under additional conditions, such as u = 0. The conveyor example is correct standard physics if the incoming material has zero horizontal velocity and the conveyor maintains constant horizontal velocity; it does not justify the general rule. Replace the rule with an instruction to account for momentum entering or leaving the selected system."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 4.2 core_idea; CED EXCERPT 4.2 variable-mass treatment",
+          "issue": "The supplied sources need a variable-mass qualification.",
+          "evidence": "SOURCE 4.2 core_idea implies that checking mass behavior alone suffices before using F_net = dp/dt. The CED excerpt presents F_net = dp/dt = (dm/dt)v without stating constant velocity or addressing momentum flux. Even algebraically, d(mv)/dt = m dv/dt + v dm/dt; interpreting that derivative as the external force on an open system additionally requires the appropriate boundary-flow conditions."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

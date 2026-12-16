@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "7.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "In the “m doubled” row, the E_total cell says “×2.” With k and A held fixed, the total energy must remain unchanged (×1), not double.",
+          "evidence": "For a spring-object oscillator, E_total = ½kA² contains no mass dependence. Doubling m gives T_new = √2 T_old and v_max,new = v_max,old/√2, but leaves E_total unchanged when k and A are unchanged. This also agrees with the source worked example and the draft’s own Full-credit card, so the table contradicts both."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final period for the end-pivoted uniform rod is algebraically wrong: it is printed as T = 2π√(3L/(2g)) instead of T = 2π√(2L/(3g)).",
+          "evidence": "The preceding derived result ω² = 3g/(2L) is correct, so T = 2π/ω = 2π√(2L/(3g)). Equivalently, direct substitution into the standard physical-pendulum formula gives I/(Mgd) = (ML²/3)/(MgL/2) = 2L/(3g). The draft has inverted the factor inside the square root."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

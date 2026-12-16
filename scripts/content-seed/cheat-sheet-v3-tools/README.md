@@ -29,9 +29,9 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | `ap_precalculus` | 58 | 1-4 | Applied to Development and Production 2026-12-16 (APPROVAL-0301) |
 | `ap_statistics` | 55 | 1-5 | Drafted and checked (2026-12-15); applied to Development (APPROVAL-0295) and Production (APPROVAL-0296), 2026-12-15 |
 | `ap_physics_1` | 43 | 1-8 | Applied to Development and Production 2026-12-16 (APPROVAL-0299) |
-| `ap_physics_2` | 46 | 9-15 | Not started (no `quick_take` in Production; v3 retires it anyway) |
-| `ap_physics_c_mechanics` | 41 | 1-7 | Not started (no `quick_take`) |
-| `ap_physics_c_em` | 17 | 8, 9, 10, 12 | Not started (no `quick_take`; Units 11 and 13 have no published topics) |
+| `ap_physics_2` | 46 | 9-15 | Drafted and checked (2026-12-16), not applied |
+| `ap_physics_c_mechanics` | 41 | 1-7 | Drafted and checked (2026-12-16), not applied |
+| `ap_physics_c_em` | 17 | 8, 9, 10, 12 | Drafted and checked (2026-12-16; Units 11 and 13 have no published topics), not applied |
 
 Unit numbers are the ones Production stores. Physics 2 continues Physics 1's numbering (Units 9-15), and Physics C: E&M continues Physics C: Mechanics' numbering (Units 8-13). Use those numbers, not 1-n.
 

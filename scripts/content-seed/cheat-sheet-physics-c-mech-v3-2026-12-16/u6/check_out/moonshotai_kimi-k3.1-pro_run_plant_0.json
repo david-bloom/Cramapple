@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "6.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The rotation row gives the wrong change in angular speed. For the stated sphere sliding forward faster than it spins, v_cm decreases while omega increases in the forward-rolling sense; omega does not decrease.",
+          "evidence": "This is an added standard-physics example, not a statement from the sources. With the sign convention implied by v_cm = R omega, the condition v_cm > R omega means the contact point slides forward, so kinetic friction acts backward. That friction's torque about the center spins the sphere up in the forward-rolling direction until v_cm = R omega. The row's positive torque equation, I_cm alpha = mu_k F_N R, also contradicts its claim that omega decreases under that convention."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The circular-orbit total mechanical energy is missing a factor of 1/2. It should be E_total = -GMm/(2r), not E_total = -GMm/r.",
+          "evidence": "The 6.6 source and CED excerpt give E_total = (1/2)U_g = -GMm/(2r). This also follows from the draft's correct relations K = -(1/2)U_g and U_g = -GMm/r: E_total = K + U_g = (1/2)U_g = -GMm/(2r). The stated value instead equals U_g itself."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

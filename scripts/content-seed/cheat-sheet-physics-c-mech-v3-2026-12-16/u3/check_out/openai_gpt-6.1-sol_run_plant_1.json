@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The gravitational-energy row labels a change in potential energy as a state energy and makes changing height a condition for including gravitational potential energy.",
+          "evidence": "mgΔy is ΔU_g near Earth's surface, not generally U_g for one state. Write U_g = mg(y − y_ref) for state bookkeeping, or explicitly use ΔU_g = mgΔy in a change-based equation. Gravitational potential energy can be nonzero even when height does not change."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The dissipation row incorrectly implies that any friction acting along an object's path dissipates approximately F_f s.",
+          "evidence": "Static friction during ideal rolling need not dissipate energy, as the draft's own Link recognizes. For constant kinetic friction between sliding surfaces, E_diss = f_k s_relative; for varying friction, integrate over the relative sliding distance. These conditions follow from standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The prescribed energy equation omits energy transferred into the system and is therefore not a general energy-accounting rule.",
+          "evidence": "Step 2 says only 'initial energy = final energy + energy dissipated (or transferred out).' An external agent can do positive work on the chosen system. For mechanical-energy bookkeeping, use E_mech,i + energy transferred in = E_mech,f + energy dissipated + energy transferred out, with no double counting."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The numerical substitution reverses the sign of the friction loss, producing the wrong compression and contradicting the preceding conservation equation.",
+          "evidence": "From 15 = 250x² + 2.5, the next line must be 15 − 2.5 = 250x². Thus x² = 0.050 m² and x ≈ 0.224 m, not 0.070 m² and 0.265 m. The draft's answer even exceeds the frictionless compression identified in the Weak answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Average and instantaneous power can agree even when power is not constant.",
+          "evidence": "The statement 'The two agree only when power is constant' is false. For example, P(t) = P₀ + A sin(2πt/T) has average power P₀ over 0 to T and instantaneous power P(T) = P₀, despite varying during the interval. Constant power guarantees agreement but is not necessary. This follows from standard calculus."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Power increasing at the end of an interval does not by itself establish that its endpoint value exceeds its interval average.",
+          "evidence": "The endpoint trend alone gives no bound on earlier power values. A sufficient condition is that power is nondecreasing throughout the interval and is genuinely lower over some earlier portion. The source example supports the numerical comparison for its particular function, not the draft's general rule."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The derivative is incorrect, and the worked calculation contradicts the reported instantaneous power.",
+          "evidence": "For the source's W(t) = 4t³ − 2t², dW/dt = 12t² − 4t, not 12t² − 2t. Consequently P_inst(2) = 48 − 8 = 40 W. The draft's intermediate 44 W is wrong, although its final 40 W and average power of 12 W are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea / SOURCE core_idea, steps, and REFERENCE instantaneous-power formula",
+          "issue": "The sources unnecessarily restrict the force–velocity power relation to a constant-force or constant-parallel-component case.",
+          "evidence": "Standard physics gives P(t) = F(t)·v(t) instantaneously even when the force varies, by differentiating W = ∫F·dr. The draft follows the supplied sources, so this is a source-level correction suggestion rather than a draft defect. Presenting the general relation would avoid suggesting that variable forces require a different instantaneous-power law."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

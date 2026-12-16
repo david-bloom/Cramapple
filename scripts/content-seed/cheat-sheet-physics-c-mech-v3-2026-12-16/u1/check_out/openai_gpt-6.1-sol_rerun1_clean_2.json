@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The nonlinear-function row is too absolute: the midpoint shortcut is not generally exact for nonlinear acceleration, but it can be exact. Integration is the general method, not the only possible way to determine the change in velocity.",
+          "evidence": "As a standard mathematical counterexample, a(t) = A + B(t − t_m)^3 on an interval symmetric about t_m has average acceleration A = a(t_m), despite being nonlinear. Replace the row with “∫ a dt; midpoint value × Δt is not generally exact.” The worked result for a(t) = 4t² remains correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE: WORKED point-attaining answer",
+          "issue": "The source’s explanation can also suggest incorrectly that nonlinearity alone proves the midpoint shortcut fails.",
+          "evidence": "For this particular function, the average acceleration is 36/3 = 12 m/s², whereas the midpoint acceleration is 9 m/s². Use that comparison to justify the failure here, and say that midpoint evaluation is guaranteed to be exact for linear acceleration, not that it is necessarily wrong for every nonlinear function."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

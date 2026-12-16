@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The worked direction is wrong. For 3î + 4ĵ m/s, the angle north of east is arctan(4/3) ≈ 53.1°, not 36.9°. The 5 m/s magnitude is correct.",
+          "evidence": "The source worked answer gives 53.1° north of east. Here 36.9° = arctan(3/4), which is the angle east of north, not north of east."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The maximum-height cell omits the factor of 2: H = v_y0²/(2g), not v_y0²/g.",
+          "evidence": "At the peak, 0 = v_y0² − 2gH. For the worked launch, H = 225/20 = 11.25 m, as the Full-credit card itself correctly calculates."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism / SCORE steps",
+          "issue": "The range guidance is too absolute in calling range horizontal-only and in directing students to solve one axis alone. For equal launch and landing heights, vertical motion supplies the flight time t = 2v_y0/g, and horizontal motion then supplies R = v_x0t. The displayed range formula is correct, but the axis label and procedure obscure this required shared-time connection.",
+          "evidence": "The source core_idea says the component motions are linked by shared time, and its answer_move calls for separate axis equations before combining results for a quantity such as range."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

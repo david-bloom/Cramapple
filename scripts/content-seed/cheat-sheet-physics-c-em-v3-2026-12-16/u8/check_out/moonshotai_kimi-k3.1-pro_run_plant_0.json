@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The scope statement changes the CED rule and broadens it into a ban. It narrows the scope from interacting charged objects or systems to point charges, omits the high-symmetry allowance, and falsely says larger systems are never analyzed.",
+          "evidence": "The CED states: \"AP Physics C: Electricity & Magnetism only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The final table row uses the wrong distance scaling. Doubling the distance from a point charge multiplies E by 1/4, not 1/2; with the placed charge q unchanged, F = qE is also multiplied by 1/4.",
+          "evidence": "For a point charge, E = kQ/r², so E(2r)/E(r) = r²/(2r)² = 1/4. Both × ½ entries in that row should therefore be × ¼."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

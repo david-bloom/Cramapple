@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement incorrectly excludes larger systems entirely, omits charged systems, and is not the required exact quotation.",
+          "evidence": "Replace the third bullet with: \"AP Physics C: Electricity & Magnetism only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "\"Never as magnitudes\" is too absolute: adding magnitudes is valid when all contributing forces point in the same direction.",
+          "evidence": "The mechanism table correctly gives F₁ + F₂ for same-direction forces. Say that forces add vectorially and that magnitudes cannot generally be added directly."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) reports pairwise force values without showing the Coulomb-law equation or numerical substitutions. The worked unit also omits q₀'s charge, so the reader cannot reproduce those values from the draft.",
+          "evidence": "Include q₀ = +5 nC and show F_A = k|q₀q_A|/r_A², its substitution, and its evaluation; do likewise for F_B. The stated force values and final magnitude are correct for the source's q₀ = +5 nC."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.1 answer_move",
+          "issue": "The source itself overstates the methodological restriction.",
+          "evidence": "Its instruction not to attempt direct pairwise methods for more than four charges omits the high-symmetry exception. Its assertion that continuous distributions require a field or Gauss's-law approach also overlooks direct integration of differential Coulomb forces. Use the exact CED scope rather than a general physics prohibition."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The enclosed-charge example omits the conditions needed for q_enc = σ(2πR₁l).",
+          "evidence": "This expression assumes uniform surface charge density and that the Gaussian surface encloses the shell's charged lateral surface over length l. A coaxial Gaussian surface inside the shell does not enclose that charge. State these conditions."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.2 core_idea",
+          "issue": "The source's claim that total charge is \"never read off directly\" is unnecessarily absolute; the draft appropriately allows multiplication for uniform density.",
+          "evidence": "As standard physics, Q = λL, σA, or ρV directly evaluates the corresponding integral for a uniform distribution. Writing an unevaluated integral is not a physical prerequisite for determining Q."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The distance-scaling row is incorrect in both result columns.",
+          "evidence": "For a point charge, E ∝ 1/r². Doubling r makes E one quarter as large and, for fixed test charge, makes F one quarter as large. Replace both instances of × ½ with × ¼."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The point-charge formula does not distinguish a nonnegative magnitude from a signed radial component.",
+          "evidence": "With signed Q, E = kQ/r² is negative for a negative source, although this bullet otherwise supplies direction separately. Write |E| = k|Q|/r² with the stated direction rule, or write the vector expression E⃗ = (kQ/r²)r̂. This is a sign-definition issue, not a requirement for vector notation at setup."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.3 practice_bridge",
+          "issue": "The source's instruction to multiply by the test charge's magnitude needs a direction qualification; the draft correctly uses signed q and reverses the force for negative q.",
+          "evidence": "Multiplying |q| by |E| yields force magnitude only. The vector relation is F⃗ = qE⃗, with the force opposite E⃗ when q is negative."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
