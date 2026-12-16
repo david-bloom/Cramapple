@@ -1,0 +1,371 @@
+{
+ "1.1": {
+  "answer_move": "When asked for a resultant vector, add or subtract the components in each direction separately before recombining, and keep each component's sign tied to its assigned axis direction throughout.",
+  "common_point_loss": "Combining vector magnitudes directly (like adding lengths) instead of adding matching components separately.",
+  "core_idea": "A scalar has magnitude only (speed, distance); a vector has magnitude and direction, written as r-vec = A*i-hat + B*j-hat + C*k-hat. Resultant vectors add component-by-component: C-vec = A-vec + B-vec = (Ax+Bx)*i-hat + (Ay+By)*j-hat, never by adding magnitudes.",
+  "how_this_becomes_points": "Credit requires resolving each given vector into its i-hat/j-hat (and k-hat, when 3D) components, adding or subtracting matching components separately, and only then recombining into a magnitude or direction -- a final answer with no visible component work is not full credit.",
+  "practice_bridge": "Head back to practice and, on every vector-addition item, resolve each vector into i-hat/j-hat components first -- only add matching components, never raw magnitudes.",
+  "quick_take": null,
+  "what_students_need_to_understand": "The rest of Unit 1 -- displacement, velocity, and acceleration -- is defined using this same unit-vector language, so component-by-component vector algebra isn't a one-time skill; it's the notation every later equation in the course is written in."
+ },
+ "1.2": {
+  "answer_move": "When a position or velocity function is given as an explicit expression in time, differentiate it directly to get instantaneous velocity or acceleration -- do not fall back on average-rate formulas, which only apply when you're working from two data points, not a continuous function.",
+  "common_point_loss": "Using the average velocity or average acceleration formula when the question actually asks for an instantaneous value at a specific time.",
+  "core_idea": "Average velocity and acceleration use delta over a finite interval, but instantaneous velocity and acceleration are true derivatives: v = dr/dt and a = dv/dt. Per EK 1.2.C.2, position, velocity, and acceleration can all be found from one another by differentiating or integrating.",
+  "how_this_becomes_points": "Points come from correctly differentiating (or integrating) a given function of time, and from clearly identifying whether the question wants an average value over an interval or an instantaneous value at one moment -- the two are graded as distinct calculations, not interchangeable ones.",
+  "practice_bridge": "Back to practice: whenever position or velocity is given as an explicit function of t, differentiate directly rather than reaching for an average-rate formula meant for two data points.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Because this course defines instantaneous quantities as true derivatives (not as limits of an average), every later unit -- forces, energy, momentum -- eventually comes back to differentiating or integrating a position, velocity, or acceleration function."
+ },
+ "1.3": {
+  "answer_move": "Before choosing a method, check whether acceleration is stated or shown to be constant; if it is not constant, set up the correct integral with the correct time bounds instead of reaching for the constant-acceleration equations, which do not apply.",
+  "common_point_loss": "Applying the constant-acceleration kinematic equations to a situation where acceleration is explicitly given as a function of time.",
+  "core_idea": "The three constant-acceleration equations apply only when a is constant. When a(t) varies, use the calculus definitions instead: delta-x = integral of v_x(t) dt and delta-v_x = integral of a_x(t) dt. As on the algebra-based exam, g ~= 10 m/s^2 is standard, and 9.8 or 9.81 m/s^2 is not penalized.",
+  "how_this_becomes_points": "Points require first identifying whether acceleration is constant (justifying the three kinematic equations) or time-varying (requiring delta-x = integral of v_x dt or delta-v_x = integral of a_x dt), then correctly executing the algebra or the integral with the right limits.",
+  "practice_bridge": "Return to practice and check first whether acceleration is constant or a function of time -- if it's a function of time, set up the correct integral with the correct limits instead of reaching for the three kinematic equations.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Nearly every free-response question in this unit rewards recognizing which regime you're in -- constant acceleration versus acceleration as a function of time -- before choosing between the three kinematic equations and setting up an integral."
+ },
+ "1.4": {
+  "answer_move": "For a relative-velocity problem, write the vector equation linking the two frames component-by-component (including both dimensions when the scenario is 2D, such as a boat-and-current problem) rather than adding or subtracting speeds directly.",
+  "common_point_loss": "Adding relative velocities as plain numbers instead of as vectors, which drops the perpendicular component of motion entirely.",
+  "core_idea": "Velocity measured in one inertial frame converts to another by vector addition; acceleration is the same in every inertial frame. Unlike the algebra-based course, this course does not cap relative-velocity addition to one dimension -- full two-dimensional cases, like a boat crossing a river, are in scope.",
+  "how_this_becomes_points": "Points come from writing a correct vector equation linking an object's velocity in one frame to its velocity in another and resolving it by components -- in two dimensions when the scenario calls for it -- not from combining speeds as if they were scalars.",
+  "practice_bridge": "Head to practice and, for every relative-motion item, write the frame-conversion equation component-by-component first -- this course expects you to handle the two-dimensional case, not just the one-dimensional shortcut.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Relative-motion problems test whether velocities are treated as vectors that add and subtract across reference frames -- and because this course doesn't cap that addition to one dimension, a scenario like a boat crossing a river is genuinely fair game, not just a one-dimensional walkway case."
+ },
+ "1.5": {
+  "answer_move": "Set up separate equations for each axis using that axis's own acceleration and initial velocity before solving, and only combine the two results at the very last step when a single resultant quantity (like speed or range) is requested.",
+  "common_point_loss": "Letting the acceleration or time used in one direction's equation leak into the other direction's calculation instead of keeping the two axes fully separate.",
+  "core_idea": "2D motion splits into independent 1D components per axis, linked only by a shared time -- projectile motion is zero acceleration horizontally plus constant g vertically. This course's quantitative ceiling is two dimensions; three-dimensional motion may only be described qualitatively, not calculated.",
+  "how_this_becomes_points": "Points require explicitly separating motion into components along each axis, applying the correct kinematic or integral relationship independently to each axis, and only recombining components at the final step when a single resultant quantity is requested.",
+  "practice_bridge": "Return to practice and, on every 2D motion item, resolve into components before solving anything -- this course only requires quantitative work in two dimensions, so keep three-dimensional cases to qualitative description only.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Almost every 2D motion question in this unit -- projectiles, launched objects, curved paths -- is really two separate 1D kinematics problems solved in parallel along independent axes, and this course holds you to quantitative work only up to two dimensions."
+ },
+ "2.1": {
+  "answer_move": "Draw the system boundary first; then choose a particle sum or r_cm = integral r dm over integral dm based on whether the mass is discrete or continuous.",
+  "common_point_loss": "Using a geometric midpoint as center of mass without checking the mass distribution.",
+  "core_idea": "System choice decides which interactions are internal and where the center-of-mass model applies. For continuous bodies, Physics C uses r_cm = integral r dm over integral dm, with dm built from a density function.",
+  "how_this_becomes_points": "Points come from defining the system, choosing a coordinate, writing dm in terms of density and the integration variable, and using total mass in the denominator. For particles, the same logic becomes a mass-weighted sum.",
+  "practice_bridge": "Back in practice, write the system boundary and dm expression before doing any center-of-mass algebra.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to decide whether the internal structure matters. If not, the system can be treated through its center of mass. For a nonuniform object, the center of mass is not automatically the geometric center; it follows the mass distribution."
+ },
+ "2.10": {
+  "answer_move": "Choose inward as the radial positive direction, then write the radial net-force equation separately from any tangential equation.",
+  "common_point_loss": "Calling centripetal force a new force instead of the inward net force from real interactions.",
+  "core_idea": "Circular motion requires inward centripetal acceleration v^2/r plus any tangential acceleration when speed changes. The inward net force is supplied by real forces or components of real forces, not by a separate centripetal force.",
+  "how_this_becomes_points": "Points come from drawing the FBD, resolving real forces into radial and tangential components, writing sum F_radial = mv^2/r, and keeping Kepler first and second laws out of required reasoning.",
+  "practice_bridge": "In practice, circle the real force or component that points inward before writing mv^2/r.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to choose radial and tangential axes. Banked curves, conical pendulums, vertical loops, and circular orbits all use the same radial-force idea, but the force supplying the radial net force changes by situation."
+ },
+ "2.2": {
+  "answer_move": "Choose the object, then draw one arrow for each external force on it before resolving components in equations.",
+  "common_point_loss": "Drawing component arrows on the FBD as if they were additional forces.",
+  "core_idea": "A free-body diagram represents real external forces exerted on one selected object or system. The arrows begin at the dot and point in the force direction; components are resolved later in equations, not drawn as extra forces.",
+  "how_this_becomes_points": "Points come from selecting the object, drawing every real external force once, labeling forces clearly, and then choosing axes that simplify the component equations. Same-direction forces should be drawn side by side rather than overlapping.",
+  "practice_bridge": "In practice, draw forces first in physical directions, then make a separate component equation table.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to keep force diagrams tied to interactions. Gravity, normal force, tension, friction, spring force, and applied forces may appear, but motion arrows, acceleration arrows, or components are not additional forces on the FBD."
+ },
+ "2.3": {
+  "answer_move": "Name both objects in the interaction pair: force by A on B and force by B on A. Then decide whether each force is internal or external to the chosen system.",
+  "common_point_loss": "Putting both third-law forces on the same free-body diagram for one object.",
+  "core_idea": "Third-law forces are equal and opposite forces on two different objects. When both objects are inside the selected system, those forces are internal and cancel from the system net external force.",
+  "how_this_becomes_points": "Points come from naming the interaction pair precisely, assigning each force to the object it acts on, and using system boundaries to decide whether the pair affects center-of-mass motion.",
+  "practice_bridge": "Back in practice, say \"force of X on Y\" for every force. The object after \"on\" tells you which FBD receives the arrow.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to avoid confusing third-law pairs with balanced forces on one object. A force on object A and the partner force on object B cannot both belong on A's free-body diagram. Physics C also permits reasoning about non-ideal strings where tension can vary along the string."
+ },
+ "2.4": {
+  "answer_move": "Check each axis separately: if acceleration is zero along that axis, write sum F for that axis equals zero.",
+  "common_point_loss": "Assuming an object moving at constant speed in one direction has zero net force in every direction.",
+  "core_idea": "Newton's first law is the zero-net-force condition for constant velocity in an inertial frame. Translational equilibrium is vector equilibrium: each component of net force that corresponds to zero acceleration must sum to zero.",
+  "how_this_becomes_points": "Points come from linking zero acceleration to sum F = 0 along the relevant axis and avoiding claims that motion at constant speed necessarily means no forces act. Balanced forces can still be present.",
+  "practice_bridge": "In practice, write acceleration components before force equations. Zero acceleration in one component licenses equilibrium only in that component.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to separate directions. An object can have no acceleration vertically while accelerating horizontally, so one force component equation can equal zero while another equals ma. The frame is assumed inertial unless a prompt says otherwise."
+ },
+ "2.5": {
+  "answer_move": "After the FBD, write sum F_x = m a_x and sum F_y = m a_y for the same object or system; keep constraints on separate lines.",
+  "common_point_loss": "Mixing forces from different objects into one equation without defining a system.",
+  "core_idea": "Newton's second law connects the selected system net external force to center-of-mass acceleration. For constant mass in components, sum F_x = m a_x and sum F_y = m a_y.",
+  "how_this_becomes_points": "Points come from drawing the FBD, selecting axes, summing forces component by component, using the correct mass for that equation, and stating any acceleration constraints separately.",
+  "practice_bridge": "Back in practice, write the equation subject in the margin, such as \"block A\" or \"two-block system,\" before summing forces.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to make every force equation refer to one object or one defined system. Constraints such as shared acceleration, pulley motion, or string length connect equations, but they do not let forces from different bodies be casually mixed."
+ },
+ "2.6": {
+  "answer_move": "Identify whether the question asks for force, field, weight, or apparent weight; then choose mg, GMm/r^2, or a shell-theorem result accordingly.",
+  "common_point_loss": "Treating apparent weight as always equal to gravitational force even when the object accelerates.",
+  "core_idea": "Gravity is an attractive interaction between masses. Near a surface it is often represented by weight mg; at larger scale it uses F = GMm/r^2 and field g = GM/r^2. Apparent weight is the normal force, not gravity itself.",
+  "how_this_becomes_points": "Points come from identifying the two masses and separation, choosing force versus field, distinguishing normal force from weight, and applying spherical shell results only when the mass distribution supports them.",
+  "practice_bridge": "In practice, label F_g and F_N separately. If the prompt says scale reading or apparent weight, look for the normal force.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to choose the model that matches the situation. Shell theorem results let spherical mass distributions act like point masses outside the sphere, give zero field inside a thin shell, and produce a linear restoring-force result inside a uniform sphere; proving the theorem is not required."
+ },
+ "2.7": {
+  "answer_move": "Ask whether the surfaces slide. If not, solve for the static friction needed first, then compare it to mu_s F_N only as a limit.",
+  "common_point_loss": "Setting F_s = mu_s F_N in every static-friction problem.",
+  "core_idea": "Kinetic friction has a fixed model while sliding, F_k = mu_k F_N. Static friction is adjustable, F_s <= mu_s F_N, and reaches mu_s F_N only at the threshold of slipping.",
+  "how_this_becomes_points": "Points come from identifying kinetic versus static contact, solving for static friction when there is no slipping, checking against the maximum, and using kinetic friction only after sliding occurs.",
+  "practice_bridge": "Back in practice, write \"needed static friction\" first, then compare it with \"maximum static friction.\"",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to infer direction and magnitude from motion or impending motion. The 2025 Mechanics guidance flags the max-static-friction assumption as a real scoring failure: static friction is often whatever value is needed up to its maximum."
+ },
+ "2.8": {
+  "answer_move": "Draw how the springs share force or displacement; then choose k_parallel = sum k_i or 1/k_series = sum 1/k_i.",
+  "common_point_loss": "Treating parallel springs as if their equivalent constant follows the series reciprocal rule.",
+  "core_idea": "An ideal spring exerts a restoring force proportional to displacement from equilibrium: F_s = -k Delta x. Equivalent spring constants depend on whether springs share the same displacement in parallel or the same force in series.",
+  "how_this_becomes_points": "Points come from choosing the equilibrium displacement, assigning restoring direction, identifying pure series or pure parallel structure, and avoiding formula swapping between arrangements.",
+  "practice_bridge": "In practice, ask what is shared: same stretch points to parallel; same force through each spring points to series.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to identify the arrangement before using formulas. Parallel springs add stiffness directly; series springs combine by reciprocal sum. Mixed series-and-parallel equivalent constants are outside the expected scope for this topic."
+ },
+ "2.9": {
+  "answer_move": "Start with sum F = m dv/dt including the velocity-dependent force; then separate variables instead of using constant-acceleration kinematics.",
+  "common_point_loss": "Using constant-acceleration equations when the net force depends on velocity.",
+  "core_idea": "A resistive force depends on velocity and points opposite motion, so Newton's second law becomes a differential equation such as m dv/dt = mg - kv. The solution often approaches terminal velocity exponentially.",
+  "how_this_becomes_points": "Points come from writing the force law with signs, forming the differential equation, separating variables, integrating over the actual initial and final values, and finding terminal velocity from net force zero.",
+  "practice_bridge": "Back in practice, if a force contains v, write a differential equation before thinking about kinematics equations.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to abandon constant-acceleration shortcuts. Because the force changes as velocity changes, acceleration changes too. Separation of variables with correct limits is the point-earning route for many Physics C resistive-force prompts."
+ },
+ "3.1": {
+  "answer_move": "First name the quantity, structure, condition, or representation the prompt is really asking about; then compute kinetic energy as a scalar and keep reference-frame dependence in mind before doing arithmetic or writing the final sentence.",
+  "common_point_loss": "Assigning a sign to kinetic energy because velocity has a sign",
+  "core_idea": "Kinetic energy stays purely scalar throughout the course: K = (1/2)mv^2. But because v depends on which reference frame you measure it in, different observers in different inertial frames may correctly measure different K for the same object at the same instant.",
+  "how_this_becomes_points": "Credit requires computing K=(1/2)mv^2 using the correct frame's velocity, explicitly stating which observer's frame that velocity is measured in whenever more than one observer appears, and never assigning kinetic energy a sign.",
+  "practice_bridge": "Return to practice and, for any kinetic energy question, first establish whose reference frame the velocity is measured in -- then treat K = (1/2)mv^2 as a strictly non-negative scalar, never signed.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Kinetic energy is frame-dependent because velocity itself is frame-dependent -- energy-conservation problems later in this unit require picking one consistent frame at the start of the problem and using it throughout, rather than mixing velocities measured from different frames."
+ },
+ "3.2": {
+  "answer_move": "First name the quantity, structure, condition, or representation the prompt is really asking about; then set up work as a dot product or line integral and reduce to F parallel times displacement when force is constant before doing arithmetic or writing the final sentence.",
+  "common_point_loss": "Using constant-force work formulas for a variable force without integrating or using graph area",
+  "core_idea": "The general definition of work is the line integral W = integral from a to b of F(r).dr, where A.B = AB*cos(theta). The familiar W = Fd*cos(theta) is only the special case where the force is constant -- a derived equation, not the definition itself -- and work also equals the area under an F-parallel-vs-displacement graph.",
+  "how_this_becomes_points": "Credit requires recognizing when a force is constant (justifying W = F_parallel*d) versus a function of position (requiring W = integral of F(r).dr or the area under an F-vs-x graph), and setting up that calculation before evaluating -- a final numeric answer with no visible integral or area-under-graph work is not full credit when the force varies.",
+  "practice_bridge": "Back to practice: whenever force is given as a function of position, set up the integral (or find the area under the F-vs-x graph) rather than plugging a single force value into W = Fd.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Every energy problem in this unit and beyond ultimately traces back to work, and because this course defines work as the general line integral rather than only the constant-force case, you are expected to recognize when a force varies with position and set up an integral (or read area under a graph) instead of reaching for W = Fd*cos(theta)."
+ },
+ "3.3": {
+  "answer_move": "First name the quantity, structure, condition, or representation the prompt is really asking about; then connect conservative-force work to changes in potential energy and use slope or derivative relationships when appropriate before doing arithmetic or writing the final sentence.",
+  "common_point_loss": "Treating spring potential energy as negative when a spring is compressed",
+  "core_idea": "Potential energy is defined by the line integral delta-U = -(integral from a to b of F_cf(r).dr) for a conservative force, and force is recovered from potential energy by a true derivative, F_x = -dU(x)/dx -- not by \"reading a slope\" the way an algebra-based course would. Stable equilibrium is a local minimum of U; unstable equilibrium is a local maximum.",
+  "how_this_becomes_points": "Credit requires differentiating a given U(x) to find F_x = -dU/dx (or integrating F to find delta-U), and correctly classifying an equilibrium point as a local minimum (stable) or local maximum (unstable) of U using the second derivative -- not just stating a force value without the derivative step.",
+  "practice_bridge": "Return to practice and, whenever potential energy is given as a function U(x), find force by differentiating (F_x = -dU/dx), not by evaluating U itself or reading a slope by eye.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Potential energy is what turns work into a state function you can track through a system, and because this course defines the force-from-potential relationship as a true derivative, you are expected to differentiate an explicit U(x) function to find force and to locate equilibrium points as its local minima and maxima."
+ },
+ "3.4": {
+  "answer_move": "First name the quantity, structure, condition, or representation the prompt is really asking about; then identify all energy terms in initial and final states before substituting into a conservation equation before doing arithmetic or writing the final sentence.",
+  "common_point_loss": "Omitting one spring, gravitational, or kinetic term from the selected system's energy equation",
+  "core_idea": "Mechanical energy is K+U for a system with internally conservative interactions. Any energy change within the chosen system is balanced by another internal change or by a transfer across the system boundary -- and, per this course's own boundary statement, mechanical energy can be dissipated as thermal energy or sound by nonconservative forces, so a full energy accounting must include that term when friction or another nonconservative force is present.",
+  "how_this_becomes_points": "Credit requires listing every energy term present in the initial state and every term present in the final state -- including thermal energy dissipated by nonconservative forces -- before substituting into a single conservation equation; a correct-looking final number reached by silently skipping a term is not full credit.",
+  "practice_bridge": "Head back to practice and, before writing any conservation equation, list every energy term present in the initial state and every term present in the final state -- including thermal energy dissipated by nonconservative forces -- so nothing gets silently dropped.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Conservation of energy is the single most tested idea in this unit, and because mechanical energy can be dissipated as thermal energy or sound by nonconservative forces, every conservation equation you write must explicitly account for every energy term present in both the initial and final states, including any that leave the mechanical-energy total."
+ },
+ "3.5": {
+  "answer_move": "First name the quantity, structure, condition, or representation the prompt is really asking about; then use average power as energy per time and instantaneous power as dW/dt or force dot velocity before doing arithmetic or writing the final sentence.",
+  "common_point_loss": "Using average power when the question asks for instantaneous power at a specific moment",
+  "core_idea": "Average power is P_avg = delta-E/delta-t = W/delta-t, but instantaneous power is a true derivative, P_inst = dW/dt -- not just the constant-force special case P = F_parallel*v = Fv*cos(theta), which is a derived equation, not the definition itself.",
+  "how_this_becomes_points": "Credit requires differentiating an explicit W(t) to get P_inst = dW/dt (or recognizing P_inst = Fv*cos(theta) for the constant-force special case), and explicitly distinguishing an instantaneous-power request from an average-power request -- the two are graded as distinct calculations.",
+  "practice_bridge": "Return to practice and, whenever work or energy is given as an explicit function of time, differentiate to get instantaneous power -- don't substitute the average-power formula W/t for a single-moment question.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Power connects work to time, and because this course defines instantaneous power as a true derivative rather than only the derived constant-force case, you are expected to differentiate an explicit W(t) function when a question asks for the power at one specific moment rather than averaged over an interval."
+ },
+ "4.1": {
+  "answer_move": "Choose axes first, write each object's momentum as a signed component or vector, then sum components before applying any collision model.",
+  "common_point_loss": "Adding momentum magnitudes or speeds directly instead of adding vector components.",
+  "core_idea": "Momentum is a vector state quantity: p = mv. In Physics C: Mechanics, the vector language matters because collision and explosion problems often move quickly from one-dimensional signed motion into two-dimensional component equations.",
+  "how_this_becomes_points": "Points come from defining axes, writing p_x and p_y components for each object when needed, and summing by component. A scalar momentum magnitude by itself rarely proves conservation or gives a complete system equation.",
+  "practice_bridge": "Back in practice, write momentum in components before adding. If two objects move in different directions, magnitude addition is almost always the trap.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to treat each object's momentum as a vector contribution to a system total. Momentum is useful because a short interaction can be analyzed from initial and final states when internal forces are much larger than external forces during the interaction."
+ },
+ "4.2": {
+  "answer_move": "If force varies with time, write J = integral from t_i to t_f of F_net(t) dt before substituting; do not replace the whole interaction with one force value unless an average force is actually given.",
+  "common_point_loss": "Using one force value times total time for a time-varying force instead of integrating F(t).",
+  "core_idea": "Impulse is the accumulated effect of net force over time, J = integral F_net dt, and it equals delta p. The reverse relationship is F_net = dp/dt, so a momentum-time graph has force as its slope. Physics C also keeps variable-mass systems in scope, so dp/dt cannot always be simplified blindly to ma without checking mass behavior.",
+  "how_this_becomes_points": "Points come from writing the correct integral, using the actual bounds of the interaction, carrying vector signs, and evaluating before equating to delta p. A correct idea without the definite integral can miss the scored mathematical routine.",
+  "practice_bridge": "In practice, sketch the force-time graph before integrating. If the force ramps, the area is not final force times total time.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to use calculus when force or momentum varies continuously. The 2025 Mechanics momentum FRQ showed that many students recognized an integral was needed but did not execute the definite integral correctly; the setup and limits matter."
+ },
+ "4.3": {
+  "answer_move": "Draw the system boundary, then write p_x before = p_x after and p_y before = p_y after separately; solve the component equations rather than collapsing a 2-D collision into one scalar equation.",
+  "common_point_loss": "Writing one momentum equation for a two-dimensional collision and losing a component constraint.",
+  "core_idea": "Momentum conservation is applied component by component. For an isolated two-dimensional collision, total p_x and total p_y are each conserved separately; those two equations can be solved together for unknown final velocity components or magnitudes/directions.",
+  "how_this_becomes_points": "Points are earned by naming the system, stating why external impulse is negligible or zero, and writing separate conservation equations for each component before solving. One scalar equation cannot replace two component equations in 2-D.",
+  "practice_bridge": "Back in practice, make a two-line conservation setup for every 2-D collision: one x equation and one y equation. That habit keeps the vector nature visible.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to distinguish the Physics C scope from the algebra-based boundary. Two-dimensional quantitative collisions and simultaneous equations are allowed here, while only three-dimensional collisions are qualitative."
+ },
+ "4.4": {
+  "answer_move": "Set up the momentum equations first; only add K_before = K_after if the prompt identifies an elastic collision or asks you to test for one.",
+  "common_point_loss": "Using kinetic-energy conservation in an inelastic collision because momentum is conserved.",
+  "core_idea": "Collision type is about kinetic energy, not about whether momentum is conserved. In an isolated system, momentum conservation can hold for elastic, inelastic, and perfectly inelastic collisions; only elastic collisions also conserve total kinetic energy.",
+  "how_this_becomes_points": "Points come from using the right pair of equations for the stated collision type. For a two-object elastic collision, momentum conservation plus kinetic-energy conservation can determine final speeds; for a sticking collision, only momentum conservation plus the shared-final-velocity condition applies.",
+  "practice_bridge": "In practice, ask two separate questions: Is external impulse negligible for momentum? Is the collision explicitly elastic for kinetic energy? Only the second question licenses K conservation.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to decide when an energy equation is permitted. If the collision is perfectly inelastic, the shared final velocity comes from momentum conservation, and kinetic energy decreases. If the collision is elastic, momentum and kinetic energy equations are both available."
+ },
+ "5.1": {
+  "answer_move": "Set the rotation axis and sign convention first; then treat omega as the derivative of theta and alpha as the derivative of omega before choosing equations.",
+  "common_point_loss": "Using constant-alpha kinematics when alpha varies with time, instead of differentiating or integrating the given angular function.",
+  "core_idea": "Rotational kinematics is calculus-based angular motion about a chosen axis. Angular velocity is d theta/dt and angular acceleration is d omega/dt, so graphs and functions of time can be differentiated or integrated just like in translational kinematics.",
+  "how_this_becomes_points": "Points come from connecting angular position, angular velocity, and angular acceleration through derivatives or integrals; using radians; and reserving constant-alpha equations for cases where alpha is actually constant.",
+  "practice_bridge": "Back in practice, inspect the prompt first: a function of time points toward calculus; a stated constant alpha licenses the rotational kinematics equations.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to choose a rotation axis and positive direction before interpreting signs. For rotational kinematics quantities, this course keeps direction descriptions to clockwise and counterclockwise relative to the chosen axis, even though later torque direction uses full cross-product reasoning."
+ },
+ "5.2": {
+  "answer_move": "Choose the point on the rigid body before using any r relationship; the radius belongs to that point, not to the whole object generically.",
+  "common_point_loss": "Giving every point on a rotating object the same linear speed because the rigid body has one angular speed.",
+  "core_idea": "A rigid body shares angular motion across its points, but each point has linear motion set by its own distance from the axis. The relationships Delta s = r Delta theta, v = r omega, and a_T = r alpha are point-specific.",
+  "how_this_becomes_points": "Points come from identifying the point radius, using the same omega or alpha for all points in the rigid body, and then calculating each point linear quantity with its own r. A response should not imply that every point has the same speed.",
+  "practice_bridge": "In practice, write shared quantities in one column and point-specific quantities in another before substituting radii.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to separate tangential quantities from total acceleration. The equation a_T = r alpha gives the tangential component only; radial or centripetal acceleration is a different component tied to v^2/r or r omega^2 when circular motion is present."
+ },
+ "5.3": {
+  "answer_move": "Draw r from the axis to the force point, resolve the perpendicular part of F, then use the right-hand rule for the torque vector direction.",
+  "common_point_loss": "Treating torque as only clockwise or counterclockwise and ignoring the vector direction required by a cross product.",
+  "core_idea": "Torque is the rotational effect of a force about an axis, and in Physics C: Mechanics it is a vector cross product: tau vector = r vector cross F vector. Its magnitude is rF sin(theta), and its direction follows the right-hand rule.",
+  "how_this_becomes_points": "Points come from drawing r from the axis to the point where the force is applied, using the perpendicular force component or lever arm for magnitude, and applying the right-hand rule or sign convention for direction.",
+  "practice_bridge": "Back in practice, write r cross F before using a lever arm. That keeps both magnitude and direction visible.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to track both magnitude and direction. The lever-arm shortcut is useful for magnitude, but a cross-product prompt can also ask for direction perpendicular to the plane defined by r and F. This is an in-scope Physics C distinction from AP Physics 1."
+ },
+ "5.4": {
+  "answer_move": "Start with the axis, then choose point-mass summation or I = integral r^2 dm based on whether the mass distribution is discrete or continuous.",
+  "common_point_loss": "Using total mass times one radius squared without deriving how each mass element is distributed around the axis.",
+  "core_idea": "Rotational inertia depends on how mass is distributed relative to an axis. Discrete systems use sums of m r^2, while continuous systems use I = integral r^2 dm with a mass element chosen from the geometry.",
+  "how_this_becomes_points": "Points come from defining the axis, expressing r in the integral, replacing dm with a density expression, setting correct limits, and evaluating or comparing the result. Qualitative answers should still explain whether mass is closer to or farther from the axis.",
+  "practice_bridge": "In practice, draw the axis and a tiny mass element. Label its distance from the axis before writing dm.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to build the integral from the axis outward. The same object can have different rotational inertia about different axes. For a continuous body, dm must be written in terms of the integration variable, such as lambda dx for a uniform rod or sigma dA for a lamina."
+ },
+ "5.5": {
+  "answer_move": "Write translational and rotational equilibrium as separate conditions: sum F = 0 for center-of-mass motion and sum tau = 0 for angular motion.",
+  "common_point_loss": "Assuming zero net force automatically means zero net torque.",
+  "core_idea": "Rotational equilibrium requires zero net torque, which means angular velocity is constant. Translational equilibrium requires zero net force. Rigid-body statics often requires both, but they are different equations with different physical meanings.",
+  "how_this_becomes_points": "Points come from stating both equilibrium conditions when both are needed, choosing an axis, assigning torque signs or vector directions, and setting the sum of torques equal to zero. The course does not expect simultaneous rotation in multiple planes.",
+  "practice_bridge": "Back in practice, write sum F and sum tau on separate lines. If the prompt says equilibrium, decide whether it means translational, rotational, or both.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to choose the torque axis strategically. If a force has an unknown magnitude and its line of action passes through the chosen axis, it produces zero torque about that axis and can drop out of the torque equation. That can make equilibrium problems solvable without unnecessary algebra."
+ },
+ "5.6": {
+  "answer_move": "After the force diagram, write a torque equation about the rotation axis, then use alpha = tau_net/I and add constraint equations only when the geometry justifies them.",
+  "common_point_loss": "Dividing net torque by mass or mixing torque about one axis with rotational inertia about another axis.",
+  "core_idea": "Net torque produces angular acceleration according to alpha_sys = tau_net/I_sys for the relevant rigid system and axis. The torque and rotational inertia must be calculated about the same axis.",
+  "how_this_becomes_points": "Points come from drawing the forces, choosing the rotation axis, summing torques with signs or directions, using the correct I for that axis, and only then linking alpha to linear acceleration through a valid no-slip or string constraint.",
+  "practice_bridge": "In practice, check that every torque and every rotational inertia term refers to the same chosen axis before solving for alpha.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to combine rotational dynamics with translational dynamics carefully. A rolling object, pulley, or unwinding string can require sum F = ma for translation, sum tau = I alpha for rotation, and a constraint such as a = r alpha to connect them."
+ },
+ "6.1": {
+  "answer_move": "Before applying energy conservation, split the kinetic energy into translational and rotational terms and check whether a constraint connects v and omega.",
+  "common_point_loss": "Dropping the rotational kinetic-energy term for a rigid object that is translating and rotating.",
+  "core_idea": "Rotational kinetic energy is the energy of motion about an axis: K_rot = 1/2 I omega^2. For a rigid system whose center of mass moves, total kinetic energy can include both 1/2 mv_cm^2 and 1/2 I_cm omega^2.",
+  "how_this_becomes_points": "Points come from including every required kinetic-energy term and using constraints such as v_cm = r omega only when the object rolls without slipping. Missing K_rot makes energy conservation predict the wrong speed or height.",
+  "practice_bridge": "Back in practice, write K_trans and K_rot as separate placeholders before substituting numbers or constraints.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to identify the axis for I and the motion represented by omega. A rigid body rolling down a ramp is not just a point mass; its center of mass translates while its material points also rotate about the center of mass."
+ },
+ "6.2": {
+  "answer_move": "Write W = integral tau(theta) dtheta when torque varies with angle; use tau Delta theta only after confirming torque is constant.",
+  "common_point_loss": "Multiplying the final torque by the full angular displacement when torque changes with angle.",
+  "core_idea": "Rotational work is the accumulated energy transfer by torque over angular displacement. In Physics C, W = integral from theta1 to theta2 of tau(theta) dtheta, so a variable torque requires calculus or graph area.",
+  "how_this_becomes_points": "Points come from writing the correct integral with angular limits, evaluating signed area under a torque-vs-theta graph, and using constant-torque shortcuts only when the prompt supports them.",
+  "practice_bridge": "In practice, check whether the horizontal axis is angle or time. Torque-angle area is work; torque-time area is angular impulse.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to distinguish torque-angle area from torque-time area. Torque integrated over angle gives work and changes rotational energy; torque integrated over time gives angular impulse and changes angular momentum."
+ },
+ "6.3": {
+  "answer_move": "State the reference point or axis first, then decide whether the situation calls for I omega, r cross p, or an angular-impulse integral.",
+  "common_point_loss": "Using only the magnitude rmv sin(theta) and omitting the vector direction or reference point in a Physics C angular-momentum response.",
+  "core_idea": "Angular momentum is a vector measured about a selected point or axis. For a rigid rotating object L can be I omega about the axis; for a particle about a point, L vector = r vector cross p vector. Angular impulse is integral tau dt = Delta L.",
+  "how_this_becomes_points": "Points come from choosing the point or axis, using the correct angular-momentum expression, applying cross-product direction when needed, and integrating torque over time if torque changes.",
+  "practice_bridge": "Back in practice, write \"about ___\" and then draw r and p before deciding on the sign or vector direction.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to track the reference point and vector direction. Physics C does not use the Physics 1 magnitude-only boundary here: right-hand-rule direction and torque/angular-momentum vector relationships are in scope."
+ },
+ "6.4": {
+  "answer_move": "Write the external-torque test before the conservation equation; if tau_ext is zero, equate total initial and final angular momentum for the system.",
+  "common_point_loss": "Conserving angular speed or one object angular momentum instead of total system angular momentum.",
+  "core_idea": "Angular momentum conservation is a system statement: total L about a chosen axis stays constant when the net external torque about that axis is zero. Internal torques can exchange angular momentum among parts but cannot change the system total.",
+  "how_this_becomes_points": "Points come from defining the system, choosing the axis, stating why external torque is zero or negligible, and writing total initial angular momentum equal to total final angular momentum. The equation should include all rotating or orbiting parts that carry L.",
+  "practice_bridge": "In practice, underline \"system\" in the prompt or define one yourself. Conservation applies to the system total, not automatically to each part.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to avoid conserving the wrong quantity. If rotational inertia changes, angular speed may change even though total angular momentum remains constant. In collisions or shape changes, the system boundary and external-torque check decide whether conservation applies."
+ },
+ "6.5": {
+  "answer_move": "Label the rolling condition first; then decide whether to use v_cm = r omega, write separate a_cm and alpha equations, or include kinetic-friction work.",
+  "common_point_loss": "Applying no-slip constraints to a slipping object or assuming friction never dissipates energy in rolling situations.",
+  "core_idea": "Rolling combines translation of the center of mass and rotation about the center. Rolling without slipping gives v_cm = r omega and a_cm = r alpha; slipping requires separate translational and rotational analysis and can dissipate energy through kinetic friction.",
+  "how_this_becomes_points": "Points come from separating force and torque equations, adding the no-slip constraint only when valid, and including friction work or energy loss when kinetic friction acts through slipping motion.",
+  "practice_bridge": "Back in practice, write one line for translation and one for rotation before adding constraints. Constraints come from contact conditions, not from the word \"rolling\" alone.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to decide whether the no-slip constraint is physically valid. In ideal rolling without slipping, friction need not dissipate energy. During slipping, kinetic friction acts at a contact point that moves relative to the surface, so mechanical energy can decrease. Physics C can still ask for quantitative force/torque relationships during slipping."
+ },
+ "6.6": {
+  "answer_move": "Identify circular versus elliptical orbit first; then choose constants, energy equations, and angular-momentum reasoning that match that orbit type.",
+  "common_point_loss": "Using surface-level gravitational potential energy or assuming kinetic energy is constant for every bound orbit.",
+  "core_idea": "Orbiting satellites are analyzed with gravitational potential energy, kinetic energy, total mechanical energy, and angular momentum for the satellite-central-object system. The zero of gravitational potential energy is at infinite separation.",
+  "how_this_becomes_points": "Points come from choosing the right system, using U = -GMm/r, applying circular-orbit relationships only for circular motion, and using total energy equal to zero for escape-speed reasoning.",
+  "practice_bridge": "In practice, write the orbit type beside the energy equation. Circular-orbit shortcuts should not silently migrate into elliptical-orbit reasoning.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to distinguish circular from elliptical orbits. In circular orbit, K, U, total energy, and angular momentum are constant, with K = -1/2 U and E_total = -GMm/2r. In elliptical orbit, total energy and angular momentum stay constant while K and U vary with position."
+ },
+ "7.1": {
+  "answer_move": "Start from net force, express it in terms of displacement from equilibrium, and show it has the form m d2x/dt2 = -k x.",
+  "common_point_loss": "Calling motion SHM because it repeats without proving the restoring force is linear in displacement.",
+  "core_idea": "SHM is a dynamics claim before it is a graph shape. If displacement from equilibrium produces a restoring force proportional to that displacement and opposite in direction, Newton's second law becomes a second-order equation with acceleration proportional to -x.",
+  "how_this_becomes_points": "Points come from defining equilibrium, writing the net force or torque in terms of displacement, preserving the sign, and connecting that equation to SHM rather than simply naming it.",
+  "practice_bridge": "Back in practice, underline the coordinate measured from equilibrium and look for a first-power displacement term with a minus sign.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to show why the motion is simple harmonic. Repetition alone is not enough. The selected coordinate must measure displacement from equilibrium, and the net force must reduce to a linear restoring form such as m d2x/dt2 = -k x or d2x/dt2 = -omega^2 x."
+ },
+ "7.2": {
+  "answer_move": "Reduce the equation of motion to SHM form first; then read omega squared and convert to period with T = 2 pi/omega.",
+  "common_point_loss": "Treating period as directly proportional to mass instead of proportional to the square root of the inertia-to-restoring-constant ratio.",
+  "core_idea": "The period comes from the angular frequency in the equation of motion. Once the motion is written as d2x/dt2 = -omega^2 x, the period is T = 2 pi/omega and the frequency is f = 1/T.",
+  "how_this_becomes_points": "Points come from deriving or identifying omega, converting between omega, T, and f, and making proportional comparisons from the square-root dependence rather than from linear intuition.",
+  "practice_bridge": "In practice, compare period by reading what is inside the square root. Most wrong answers skip that square-root step.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to recognize that different oscillators hide omega in different places. For a spring, omega squared is k/m. For a small-angle simple pendulum, omega squared is g/L. In more complex systems, the ratio is often restoring constant over inertia, which is why period scales with a square root."
+ },
+ "7.3": {
+  "answer_move": "Use the given initial position and velocity to choose sine/cosine phase, then connect acceleration to -omega^2 x.",
+  "common_point_loss": "Reading a position maximum as a velocity maximum instead of a turning point with zero velocity.",
+  "core_idea": "A sinusoidal SHM function is a solution to the SHM differential equation. Position, velocity, and acceleration are phase-linked: acceleration is always opposite displacement, and velocity is zero at displacement extrema.",
+  "how_this_becomes_points": "Points are earned by extracting amplitude and period from a graph, differentiating correctly when a function is given, identifying zeros and extrema, and matching signs to displacement from equilibrium.",
+  "practice_bridge": "Back in practice, plug t = 0 into the proposed function and its derivative. Initial position and initial velocity should both match.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to connect representations. A graph gives amplitude and period; a function gives phase and angular frequency; derivatives give velocity and acceleration. Initial conditions determine whether sine, cosine, or a shifted form is the cleanest representation."
+ },
+ "7.4": {
+  "answer_move": "Mark equilibrium and turning points; then write K + U = constant and use the correct spring or oscillator potential-energy expression.",
+  "common_point_loss": "Saying a heavier mass has more oscillator energy just because the spring-block period changes with mass.",
+  "core_idea": "Energy in ideal SHM is conserved while moving between kinetic and potential forms. Amplitude sets the total energy for a spring oscillator through E_total = 1/2 k A^2, while mass affects period but not that spring energy expression for a fixed amplitude and spring.",
+  "how_this_becomes_points": "Points come from using K + U = constant, identifying K maximum at equilibrium and zero at turning points, using the correct potential-energy model, and comparing amplitude through A squared.",
+  "practice_bridge": "In practice, write the energy expression and the period expression separately. Mass appears in the spring period formula, not in 1/2 k A^2.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to separate timing from energy. The 2025 Mechanics evidence flags mass-dependence mistakes: changing mass changes spring-block period through sqrt(m), but it does not automatically make the oscillator energy larger if k and A are unchanged."
+ },
+ "7.5": {
+  "answer_move": "Choose the pivot, write restoring torque, apply the small-angle approximation, then reduce to d2theta/dt2 = -omega^2 theta.",
+  "common_point_loss": "Using the simple-pendulum period for every pendulum without checking rotational inertia and center-of-mass distance.",
+  "core_idea": "A physical pendulum turns rotational dynamics into SHM. For small angles, gravitational torque about the pivot is approximately -mgd theta, so I d2theta/dt2 = -mgd theta and omega squared is mgd/I.",
+  "how_this_becomes_points": "Points are earned by choosing the pivot, writing the restoring torque, applying sin(theta) approximately theta only for small amplitudes, forming the angular SHM equation, and reading omega to get the period.",
+  "practice_bridge": "Back in practice, ask whether the oscillator is a point mass on a light string or a rigid body. Rigid body means physical pendulum and I about the pivot.",
+  "quick_take": null,
+  "what_students_need_to_understand": "Students need to know when the simple-pendulum formula is a special case and when a rigid body needs its rotational inertia. The pivot, center-of-mass distance d, and moment of inertia about the pivot all enter the physical-pendulum period. This topic is CED-verified, but the fact pack notes no released-FRQ misconception evidence for 7.5 in the checked sources."
+ }
+}
