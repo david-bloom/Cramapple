@@ -1,0 +1,90 @@
+{
+ "subject": "ap_physics_c_mechanics",
+ "unit": 4,
+ "ex": [
+  {
+   "t": "4.1",
+   "unit": 4,
+   "title": "Linear Momentum",
+   "core": "Momentum is a vector state quantity: p = mv. In Physics C: Mechanics, the vector language matters because collision and explosion problems often move quickly from one-dimensional signed motion into two-dimensional component equations.",
+   "wsu": "Students need to treat each object's momentum as a vector contribution to a system total. Momentum is useful because a short interaction can be analyzed from initial and final states when internal forces are much larger than external forces during the interaction.",
+   "hp": "Points come from defining axes, writing p_x and p_y components for each object when needed, and summing by component. A scalar momentum magnitude by itself rarely proves conservation or gives a complete system equation.",
+   "am": "Choose axes first, write each object's momentum as a signed component or vector, then sum components before applying any collision model.",
+   "cpl": "Adding momentum magnitudes or speeds directly instead of adding vector components.",
+   "pb": "Back in practice, write momentum in components before adding. If two objects move in different directions, magnitude addition is almost always the trap.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:40.504021+00:00",
+   "md5": "98294348aa42809a59b272527f7e3780"
+  },
+  {
+   "t": "4.2",
+   "unit": 4,
+   "title": "Change in Momentum and Impulse",
+   "core": "Impulse is the accumulated effect of net force over time, J = integral F_net dt, and it equals delta p. The reverse relationship is F_net = dp/dt, so a momentum-time graph has force as its slope. Physics C also keeps variable-mass systems in scope, so dp/dt cannot always be simplified blindly to ma without checking mass behavior.",
+   "wsu": "Students need to use calculus when force or momentum varies continuously. The 2025 Mechanics momentum FRQ showed that many students recognized an integral was needed but did not execute the definite integral correctly; the setup and limits matter.",
+   "hp": "Points come from writing the correct integral, using the actual bounds of the interaction, carrying vector signs, and evaluating before equating to delta p. A correct idea without the definite integral can miss the scored mathematical routine.",
+   "am": "If force varies with time, write J = integral from t_i to t_f of F_net(t) dt before substituting; do not replace the whole interaction with one force value unless an average force is actually given.",
+   "cpl": "Using one force value times total time for a time-varying force instead of integrating F(t).",
+   "pb": "In practice, sketch the force-time graph before integrating. If the force ramps, the area is not final force times total time.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:40.504021+00:00",
+   "md5": "39f7f3d3dc58fa6c84d5eb4ff4ddef52"
+  },
+  {
+   "t": "4.3",
+   "unit": 4,
+   "title": "Conservation of Linear Momentum",
+   "core": "Momentum conservation is applied component by component. For an isolated two-dimensional collision, total p_x and total p_y are each conserved separately; those two equations can be solved together for unknown final velocity components or magnitudes/directions.",
+   "wsu": "Students need to distinguish the Physics C scope from the algebra-based boundary. Two-dimensional quantitative collisions and simultaneous equations are allowed here, while only three-dimensional collisions are qualitative.",
+   "hp": "Points are earned by naming the system, stating why external impulse is negligible or zero, and writing separate conservation equations for each component before solving. One scalar equation cannot replace two component equations in 2-D.",
+   "am": "Draw the system boundary, then write p_x before = p_x after and p_y before = p_y after separately; solve the component equations rather than collapsing a 2-D collision into one scalar equation.",
+   "cpl": "Writing one momentum equation for a two-dimensional collision and losing a component constraint.",
+   "pb": "Back in practice, make a two-line conservation setup for every 2-D collision: one x equation and one y equation. That habit keeps the vector nature visible.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:40.504021+00:00",
+   "md5": "cc50841355e301855af1431f3e0ba907"
+  },
+  {
+   "t": "4.4",
+   "unit": 4,
+   "title": "Elastic and Inelastic Collisions",
+   "core": "Collision type is about kinetic energy, not about whether momentum is conserved. In an isolated system, momentum conservation can hold for elastic, inelastic, and perfectly inelastic collisions; only elastic collisions also conserve total kinetic energy.",
+   "wsu": "Students need to decide when an energy equation is permitted. If the collision is perfectly inelastic, the shared final velocity comes from momentum conservation, and kinetic energy decreases. If the collision is elastic, momentum and kinetic energy equations are both available.",
+   "hp": "Points come from using the right pair of equations for the stated collision type. For a two-object elastic collision, momentum conservation plus kinetic-energy conservation can determine final speeds; for a sticking collision, only momentum conservation plus the shared-final-velocity condition applies.",
+   "am": "Set up the momentum equations first; only add K_before = K_after if the prompt identifies an elastic collision or asks you to test for one.",
+   "cpl": "Using kinetic-energy conservation in an inelastic collision because momentum is conserved.",
+   "pb": "In practice, ask two separate questions: Is external impulse negligible for momentum? Is the collision explicitly elastic for kinetic energy? Only the second question licenses K conservation.",
+   "qt": null,
+   "updated_at": "2026-08-26T12:44:40.504021+00:00",
+   "md5": "485321aeb59797b9e72569dced47080a"
+  }
+ ],
+ "w": [
+  {
+   "t": "4.1",
+   "q": "Two pucks have equal masses. One moves east at speed v and the other moves north at speed v. A student says the total momentum magnitude is 2mv because both pucks have momentum mv. What is missing?",
+   "weak": "The student just needs to add the two momentum magnitudes: mv + mv = 2mv.",
+   "strong": "The two momenta are perpendicular vectors. If east is x and north is y, the system momentum is mv in the x direction plus mv in the y direction. Its magnitude is sqrt((mv)^2 + (mv)^2) = sqrt(2)mv, not 2mv, and its direction is 45 degrees between east and north. Adding magnitudes loses vector direction information."
+  },
+  {
+   "t": "4.2",
+   "q": "A net force on a cart is F(t) = Ct in the +x direction from t = 0 to t = T. What impulse is delivered?",
+   "weak": "The impulse is F(T) times T, so J = CT^2 in the +x direction.",
+   "strong": "Because the force changes with time, impulse is the area under F(t): J = integral_0^T Ct dt = (1/2)CT^2 in the +x direction. Multiplying the final force CT by the full time treats the whole triangle under the force-time graph as a rectangle and doubles the impulse."
+  },
+  {
+   "t": "4.3",
+   "q": "A puck moving east collides with an identical puck initially at rest, and afterward the two pucks move off at angles above and below the original eastward line. What conservation equations should be written before solving?",
+   "weak": "Use one equation: initial momentum magnitude equals final momentum magnitude.",
+   "strong": "Momentum is conserved as a vector, so write separate component equations. In the x direction, the initial eastward momentum equals the sum of the final x components of both pucks. In the y direction, the initial momentum is zero, so the final y components must sum to zero. These two equations are the starting point; a single magnitude equation loses the direction information needed for a 2-D collision."
+  },
+  {
+   "t": "4.4",
+   "q": "Two carts stick together after a collision on a frictionless track. A student writes both p_before = p_after and K_before = K_after to solve for the shared final speed. Identify the error.",
+   "weak": "Both equations are valid because friction is absent, so no energy leaves the system.",
+   "strong": "The momentum equation is valid for the two-cart system because the external impulse is negligible. The kinetic-energy equation is not valid because sticking together makes the collision perfectly inelastic; some kinetic energy is transformed into internal energy, sound, deformation, or thermal energy. The shared final speed should be found from momentum conservation and the condition that both carts have the same final velocity, not from K_before = K_after."
+  }
+ ],
+ "ref": [],
+ "hooks": []
+}

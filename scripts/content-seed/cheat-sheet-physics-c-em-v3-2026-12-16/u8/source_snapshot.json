@@ -1,0 +1,499 @@
+{
+ "subject": "ap_physics_c_em",
+ "unit": 8,
+ "ex": [
+  {
+   "t": "8.1",
+   "unit": 8,
+   "title": "Electric Charge and Electric Force",
+   "core": "Coulomb's law is bounded by an explicit course limit: this exam only expects direct pairwise-summation force calculations for four or fewer interacting point charges (or systems), and analyzing the resulting force from more charges is allowed only in situations of high symmetry. Force is a vector -- k|q1q2|/r^2 gives only magnitude, so each pairwise force must be resolved into components before multiple forces on the same charge are combined.",
+   "wsu": "The four-charges-or-fewer boundary tells you when direct Coulomb's-law summation is even the right tool, and forgetting that every pairwise force is a vector -- not summing magnitudes -- is the single most common way this topic loses points once more than one source charge is involved.",
+   "hp": "Credit requires computing each pairwise force with correct magnitude and sign, resolving each into components along a consistent axis system before combining forces from multiple source charges, and stopping at four charges (or invoking symmetry) rather than continuing pairwise summation indefinitely.",
+   "am": "For a system of four or fewer point charges, compute each pairwise Coulomb force as a vector, break into components along a chosen axis system, and sum components separately before combining; do not attempt this direct pairwise method for more than four charges or for continuous distributions -- that requires a field or Gauss's-law approach instead.",
+   "cpl": "Adding force magnitudes directly instead of resolving each pairwise force into components before summing.",
+   "pb": "Return to practice and, whenever more than one source charge acts on the same object, resolve each pairwise force into x- and y-components before combining -- never add force magnitudes directly just because both forces act on the same charge.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "03f917275eab31de4ab9c800e2c85eeb"
+  },
+  {
+   "t": "8.2",
+   "unit": 8,
+   "title": "Conservation of Electric Charge and Charge Distribution",
+   "core": "Charge conservation guarantees total charge in an isolated system never changes, but total charge from a continuous distribution is never read off directly -- it is recovered by integrating the matching density over the object: Q = integral of rho dV for a volume, and by the same logic Q = integral of sigma dA for a surface and Q = integral of lambda dl for a line, even when that density is uniform.",
+   "wsu": "Every field or Gauss's-law calculation later in this unit starts from correctly identifying whether the charge lives on a line, surface, or volume and writing the matching integral -- matching the wrong density type to the object's actual dimensionality breaks every downstream step even if the arithmetic that follows is otherwise correct.",
+   "hp": "Credit requires naming the correct density type for the object's actual dimensionality, writing the differential element consistent with that choice (dl, dA, or dV), and integrating only over that dimensionality -- never inventing an extra dimension (like a thickness) that the object does not have.",
+   "am": "Before integrating, identify whether the charge lives on a line, surface, or volume, name the matching density type, and write the differential element consistent with that choice -- this sets up correctly every later integral in the unit.",
+   "cpl": "Using the wrong density type for the dimensionality of the object, such as treating a surface charge as if it were a volume charge.",
+   "pb": "Back to practice: before writing any charge integral, name whether the object is a line, surface, or volume and use only that matching density type and differential element -- never invent a thickness to force a surface charge into a volume integral.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "d255201d4863449c23c42d89c5eacdfb"
+  },
+  {
+   "t": "8.3",
+   "unit": 8,
+   "title": "Electric Fields",
+   "core": "The field is defined strictly as force per unit (positive test) charge, E = F/q -- a property of space at that point, existing whether or not any charge is actually placed there. Because of that definition, the magnitude of whatever test charge you imagine placing at a point never changes E itself; only the force that particular charge would feel scales with its own q.",
+   "wsu": "Field problems test whether you keep the field (a property of space) and the force on a particular charge (which depends on that charge's own magnitude) conceptually separate -- treating E as if it depends on the test charge used is the single most common way this topic's definition is misapplied.",
+   "hp": "Credit requires stating or using E = F/q with the field's magnitude and direction independent of any test charge's magnitude, and, when a force is requested, computing it as a separate step (F = qE) only after E itself is already known.",
+   "am": "When asked to describe or sketch a field, treat the field as existing at the point itself, independent of any test charge, and use field-line density (not just direction) to communicate relative field strength.",
+   "cpl": "Describing the field as if it only exists when a test charge is physically present at that point, rather than as a property of space itself.",
+   "pb": "Return to practice and always compute E itself first, as a property of the point in space set entirely by the source charge and distance -- only afterward multiply by whatever test charge's magnitude the question actually asks about.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "5cd964d7cccc108a2d3f89e0680218a6"
+  },
+  {
+   "t": "8.4",
+   "unit": 8,
+   "title": "Electric Fields of Charge Distributions",
+   "core": "This course only expects calculus-based field derivation for five named geometries -- an infinitely long, uniformly charged wire or cylinder at a distance from its axis, a thin ring of charge on its axis, a semicircular arc at its center, and a finite line charge collinear with it or on its perpendicular bisector -- and no other shape. For the ring specifically, symmetry cancels every field component perpendicular to the axis before you integrate, so only the along-axis component of each charge element's field needs to survive the sum.",
+   "wsu": "Setting up one of these five integrals correctly starts with recognizing which field component survives the distribution's symmetry before you integrate -- skipping that step and instead treating the whole distribution as if it collapsed to a single point charge at the axial distance produces a field that is wrong even though the arithmetic looks clean.",
+   "hp": "Credit requires identifying which field component survives the ring's symmetry, setting up dE for that component alone using the actual element-to-point distance (not the axial distance alone) and its cosine projection, and carrying the integral to the closed-form result -- not substituting total charge into a bare point-charge field formula.",
+   "am": "Only attempt direct calculus integration for one of the five specified geometries -- an infinite charged wire/cylinder at a distance from its axis, a ring of charge on its axis, a semicircular arc at its center, or a finite line charge collinear with it or on its perpendicular bisector; for any other shape, this integral is not the intended tool.",
+   "cpl": "Trying to integrate a full field vector when symmetry cancels one component, instead of first identifying which component survives and integrating only that one.",
+   "pb": "Head back to practice and, before integrating any of the five permitted geometries, first identify which field component survives by symmetry -- then use the actual distance from each charge element to the field point (not the axial or perpendicular distance alone), including any cosine projection that geometry requires; never shortcut to the point-charge formula for an extended distribution.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "bdad7e8823f2206c283ad0024937bf6a"
+  },
+  {
+   "t": "8.5",
+   "unit": 8,
+   "title": "Electric Flux",
+   "core": "Flux depends on the field component along the surface's outward normal, not along the surface itself: Phi_E = E.A for a uniform field through a flat surface, or the general surface integral Phi_E = integral of E.dA when the field or surface is not uniform or flat. The angle that belongs in cos(theta) is measured from the normal vector, not from the surface's own plane -- an angle from the plane and an angle from the normal are complementary, not the same number.",
+   "wsu": "The hardest habit in this topic is correctly identifying the outward normal direction and measuring the angle from that normal, not from the visible edge or plane of the surface, before multiplying field by area -- using the wrong reference direction produces a flux that is off by a cosine-versus-sine swap even when every other number in the problem is correct.",
+   "hp": "Credit requires identifying the outward normal direction for the surface in question, measuring the angle between the field and that normal (not the surface's plane), and applying Phi_E = EA cos(theta) with theta measured that way -- or setting up the full surface integral when the field or surface is not uniform or flat.",
+   "am": "Identify the direction of the area vector (outward normal) for the surface in question, then use the field component along that normal direction (or the full integral for non-uniform cases) rather than just multiplying field by area without accounting for orientation.",
+   "cpl": "Computing flux as field times area without checking whether the field is actually perpendicular to the surface.",
+   "pb": "Return to practice and, before multiplying field by area, draw the outward normal vector explicitly and confirm the angle you are using is measured from that normal -- never from the surface's own visible plane or edge.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "9a0caf651fdf53d999b885617a0fed67"
+  },
+  {
+   "t": "8.6",
+   "unit": 8,
+   "title": "Gauss's Law",
+   "core": "Gauss's law, the closed-surface integral of E.dA equal to q_enc/epsilon0, is only tested quantitatively for spherical, cylindrical, or planar symmetry -- and the single lowest-scoring real exam setup in this content (a coaxial cylindrical shell, mean scores 0.40 and 0.34 out of a possible 1 each, against 0.80 for the equation-writing step alone) comes almost entirely from three specific substitution errors after the equation itself is written correctly: using a disk's or sphere's area formula (pi*r^2 or 4*pi*r^2) instead of the cylinder's actual curved lateral area 2*pi*r*l; substituting the Gaussian surface's own variable radius r into the enclosed-charge calculation instead of the charged shell's fixed radius; and conflating a surface charge density sigma with a volume charge density rho.",
+   "wsu": "Writing the closed-surface integral of E.dA = q_enc/epsilon0 is the easy point -- the two application points that actually separate strong from weak responses are picking the correct area formula for the Gaussian surface's shape and computing enclosed charge from the charged object's own fixed dimensions, never from the Gaussian surface's variable radius.",
+   "hp": "Credit requires the correct closed-surface flux setup for the chosen symmetry, the matching area formula (2*pi*r*l for a cylinder, never pi*r^2 or 4*pi*r^2), and enclosed charge computed from the actual charged object's fixed radius or dimensions -- not the Gaussian surface's own radius, and not switching between sigma and rho for the wrong dimensionality of charge.",
+   "am": "Only use Gauss's law quantitatively when the charge distribution has spherical, cylindrical, or planar symmetry; for a cylindrical setup specifically, use the curved lateral surface area (never a disk's or sphere's area formula), and compute enclosed charge from the charged object's own fixed radius, not the Gaussian-surface radius.",
+   "cpl": "For a cylindrical Gaussian surface, using a sphere's or disk's area formula instead of the cylinder's lateral area, or plugging the Gaussian surface's own radius into the enclosed-charge calculation instead of the charged object's actual radius.",
+   "pb": "Head back to practice and, on every cylindrical Gauss's-law setup, use the curved lateral area 2*pi*r*l (never a disk's or sphere's formula) and compute enclosed charge strictly from the charged object's own fixed radius -- never from the Gaussian surface's variable radius r, even though r appears on both sides of the equation before it is substituted correctly.",
+   "qt": null,
+   "updated_at": "2026-08-22T21:49:10.474769+00:00",
+   "md5": "85bf2f2f8a3503afaa2c52b58274065f"
+  }
+ ],
+ "w": [
+  {
+   "t": "8.1",
+   "q": "A charge q0 = +5 nC sits at the origin. A second charge qA = +2 nC sits 0.03 m to the right of q0 along the x-axis. A third charge qB = -2 nC sits 0.04 m directly above q0 along the y-axis. Find the magnitude of the net electric force on q0.",
+   "weak": "The force from qA has magnitude k(5nC)(2nC)/(0.03)^2 = 9.99x10^-5 N and the force from qB has magnitude k(5nC)(2nC)/(0.04)^2 = 5.62x10^-5 N, so the net force is just their sum: 9.99x10^-5 + 5.62x10^-5 = 1.56x10^-4 N.",
+   "strong": "qA repels q0 (both positive) in the -x direction with magnitude 9.99x10^-5 N; qB attracts q0 (opposite signs) in the +y direction with magnitude 5.62x10^-5 N. These are perpendicular components, not magnitudes to add directly: net force = sqrt((9.99x10^-5)^2 + (5.62x10^-5)^2) = 1.15x10^-4 N -- smaller than the weak answer's incorrect straight sum because the two forces partially work against combining in a single direction."
+  },
+  {
+   "t": "8.2",
+   "q": "A thin, uniformly charged annular (washer-shaped) surface has inner radius 0.02 m and outer radius 0.05 m, with uniform surface charge density sigma = 5x10^-9 C/m^2. Find the total charge on the annulus.",
+   "weak": "Since sigma is a density, I would multiply it by a small assumed thickness to turn it into a volume charge: Q = sigma x (thickness) x (area), treating this like a volume charge with rho = sigma / thickness.",
+   "strong": "The charge lives on a 2D surface with no thickness to integrate over, so use Q = integral of sigma dA with sigma constant: Q = sigma x (pi R2^2 - pi R1^2) = (5x10^-9 C/m^2) x pi x (0.05^2 - 0.02^2 m^2) = (5x10^-9) x pi x (0.0021) = 3.30x10^-11 C, about 0.033 nC -- no thickness or volume ever enters, because a surface charge has no third dimension."
+  },
+  {
+   "t": "8.3",
+   "q": "A point charge Q = +4 nC sits at the origin. Find the electric field at a point 0.2 m away. Then find the force that a separate test charge of +2 microC would feel if placed at that point.",
+   "weak": "The field depends on which test charge you use, so you would need to know the magnitude of a charge actually placed at that point before you could state E; only then could you find E = F/q from the resulting force.",
+   "strong": "E is a property of the point itself, set only by the source charge and distance: E = kQ/r^2 = (8.99x10^9)(4x10^-9)/(0.2)^2 = 899 N/C, directed radially outward, before any test charge is considered. Only afterward is the force on the +2 microC charge found as a separate step: F = qE = (2x10^-6)(899) = 1.80x10^-3 N -- the field itself never depended on that 2 microC value."
+  },
+  {
+   "t": "8.4",
+   "q": "A thin ring of radius R = 0.3 m carries a uniformly distributed total charge Q = 6 nC. Find the electric field on the ring's axis at a distance x = 0.4 m from the ring's center.",
+   "weak": "Treat the ring as if all its charge were concentrated at the center and use the point-charge formula at the axial distance: E = kQ/x^2 = (8.99x10^9)(6x10^-9)/(0.4)^2 = 337 N/C.",
+   "strong": "By symmetry, only the axial component of each charge element's field survives; every element is actually a distance sqrt(x^2+R^2) = 0.5 m away, and only the cos(theta) = x/sqrt(x^2+R^2) = 0.8 projection of each element's field points along the axis. Integrating around the ring gives the standard result E = kQx/(x^2+R^2)^(3/2) = (8.99x10^9)(6x10^-9)(0.4)/(0.25)^(1.5) = 172.6 N/C -- noticeably less than the weak answer's 337 N/C because it wrongly used the axial distance x instead of the true element-to-point distance and skipped the cosine projection entirely."
+  },
+  {
+   "t": "8.5",
+   "q": "A uniform electric field of magnitude 500 N/C passes through a flat square surface of area 0.2 m^2. The surface is tilted so that its outward normal makes a 60-degree angle with the field direction. Find the electric flux through the surface.",
+   "weak": "The surface itself is tilted 60 degrees away from being face-on to the field, so I would use the 30-degree angle between the field and the surface's own plane: Phi_E = EA cos(30 deg) = (500)(0.2)(0.866) = 86.6 N.m^2/C.",
+   "strong": "Flux uses the angle from the outward normal, which is given directly as 60 degrees: Phi_E = EA cos(theta) = (500 N/C)(0.2 m^2) cos(60 deg) = (500)(0.2)(0.5) = 50 N.m^2/C -- the weak answer's 86.6 comes from measuring the angle from the surface's own plane instead of its normal, exactly the complementary (sine-versus-cosine) angle."
+  },
+  {
+   "t": "8.6",
+   "q": "A long, thin cylindrical shell of radius R1 = 0.01 m carries a uniform surface charge density sigma1 = +4.0x10^-9 C/m^2. Using Gauss's law, find the magnitude of the electric field at a radial distance r = 0.03 m from the central axis (outside the shell, no other charge present).",
+   "weak": "Using a Gaussian cylinder of radius r and length l, the enclosed charge is q_enc = sigma1*(2*pi*r*l), since that is the charge \"inside\" the Gaussian surface at radius r. So E*(2*pi*r*l) = sigma1*(2*pi*r*l)/epsilon0, and the r*l cancels: E = sigma1/epsilon0 = (4.0x10^-9)/(8.85x10^-12) = 452 N/C, the same at every radius outside the shell.",
+   "strong": "The Gaussian surface (radius r) is a mathematical construct, not the charged object -- the actual charge lives only on the shell at its own fixed radius R1. Enclosed charge is q_enc = sigma1*(2*pi*R1*l), using R1 = 0.01 m, not r. Gauss's law gives E*(2*pi*r*l) = sigma1*(2*pi*R1*l)/epsilon0, so E = sigma1*R1/(epsilon0*r) = (4.0x10^-9 * 0.01)/(8.85x10^-12 * 0.03) = 150.7 N/C -- correctly falling off as 1/r with distance, unlike the weak answer's constant, radius-independent field."
+  }
+ ],
+ "ref": [
+  {
+   "kind": "convention",
+   "title": "Charge as a scalar",
+   "body": "Charge is a scalar quantity described as positive or negative, so its sign (not a direction) determines whether forces are attractive or repulsive.",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Conductor vs. insulator",
+   "body": "Conductors are made of electrically conducting materials in which charge carriers move easily; insulators are made of nonconducting materials in which charge carriers cannot move easily.",
+   "items": [],
+   "codes": [
+    "8.1",
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Coulomb's law (magnitude of electrostatic force)",
+   "body": "|\\vec F_E|=\\frac{1}{4\\pi\\epsilon_0}\\frac{|q_1q_2|}{r^2}=k\\frac{|q_1q_2|}{r^2}",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Direction of the electrostatic force",
+   "body": "The force is along the line of separation between the objects: like signs repel, opposite signs attract.",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Electric permittivity",
+   "body": "Electric permittivity is a measure of the degree to which a material or medium is polarized in the presence of an electric field; free space has a constant permittivity \\epsilon_0, and matter's permittivity differs from it because of the matter's composition and arrangement.",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Electric polarization",
+   "body": "Electric polarization is modeled as the induced rearrangement of electrons by an external electric field, resulting in a separation of positive and negative charges within a material or medium.",
+   "items": [],
+   "codes": [
+    "8.1",
+    "8.2"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Electric vs. gravitational force",
+   "body": "Electrostatic forces can be attractive or repulsive while gravitational forces are always attractive; between two charged masses the gravitational force is usually much smaller, but gravity dominates at large scales because large systems tend to be electrically neutral.",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Elementary charge and charges of particles",
+   "body": "The elementary charge e is the magnitude of the charge of a single electron or proton and can be considered to be the smallest indivisible amount of charge; an electron has charge -e, a proton has charge +e, and a neutron has no electric charge.",
+   "items": [],
+   "codes": [
+    "8.1"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Point charge",
+   "body": "A point charge is a model in which the physical size of a charged object or system is negligible in the context of the situation being analyzed.",
+   "items": [],
+   "codes": [
+    "8.1",
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Conservation of charge",
+   "body": "Any change in a system's net charge is due to a transfer of charge (typically electrons) between the system and its surroundings; otherwise the net charge stays constant.",
+   "items": [],
+   "codes": [
+    "8.2"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Grounding",
+   "body": "Grounding is electrically connecting a charged object to a much larger, approximately neutral system such as Earth.",
+   "items": [],
+   "codes": [
+    "8.2"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Induced charge separation",
+   "body": "Induced charge separation occurs when the electrostatic force between two systems alters the distribution of charges within them, polarizing one or both, and it can occur in neutral systems.",
+   "items": [],
+   "codes": [
+    "8.2"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Conductor in electrostatic equilibrium",
+   "body": "In electrostatic equilibrium, the excess charge of a conductor lies on its surface, the electric field within the conductor is zero, and the field at the surface is perpendicular to the surface.",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Definition of electric field",
+   "body": "\\vec E=\\frac{\\vec F_E}{q}",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Direction of the electric field and force",
+   "body": "The field points away from isolated positive charges and toward isolated negative charges, and the force on a positive test charge is in the direction of the field.",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "diagram",
+   "title": "Electric field map and field line diagram",
+   "body": "Field maps use vectors to show field magnitude and direction at many locations; field line diagrams are simplified models giving relative magnitude and direction at any position.",
+   "items": [
+    {
+     "label": "Field map vectors",
+     "meaning": "arrow direction and length show direction and magnitude at many locations"
+    },
+    {
+     "label": "Field lines",
+     "meaning": "line direction shows field direction, and the relative magnitude can be read from the diagram"
+    }
+   ],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Field outside a spherically symmetric charge",
+   "body": "The electric field outside an isolated sphere with spherically symmetric charge distribution is the same as that of a point charge with the sphere's net charge located at its center.",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Insulator in electrostatic equilibrium",
+   "body": "In electrostatic equilibrium, the excess charge of an insulator is distributed throughout its interior as well as at its surface, and the electric field within the insulator may be nonzero.",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Superposition of electric fields",
+   "body": "The net electric field at a location is the vector sum of the individual fields created by nearby charged objects.",
+   "items": [],
+   "codes": [
+    "8.3",
+    "8.4"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Test charge",
+   "body": "A test charge is a point charge small enough in magnitude that its presence does not significantly affect the electric field in its vicinity.",
+   "items": [],
+   "codes": [
+    "8.3"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "list_sequence",
+   "title": "Distributions requiring calculus for E",
+   "body": "The charge distributions and locations for which calculus-based field derivations are expected.",
+   "items": [
+    {
+     "label": "1",
+     "meaning": "Infinitely long, uniformly charged wire or cylinder, at a distance from its central axis"
+    },
+    {
+     "label": "2",
+     "meaning": "Thin ring of charge, at a location along the axis of the ring"
+    },
+    {
+     "label": "3",
+     "meaning": "Semicircular arc or part of one, at its center"
+    },
+    {
+     "label": "4",
+     "meaning": "Finite wire or line charge, at a point collinear with the line charge"
+    },
+    {
+     "label": "5",
+     "meaning": "Finite wire or line charge, at a location along its perpendicular bisector"
+    }
+   ],
+   "codes": [
+    "8.4"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Electric field of a charge distribution by integration",
+   "body": "\\vec E=\\frac{1}{4\\pi\\epsilon_0}\\int\\frac{dq}{r^2}\\,\\hat r",
+   "items": [],
+   "codes": [
+    "8.4"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Use symmetry to simplify field analysis",
+   "body": "Symmetry of a charge distribution can simplify finding the electric field it produces.",
+   "items": [],
+   "codes": [
+    "8.4",
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Area vector direction and sign of flux",
+   "body": "The area vector is perpendicular to the surface's plane and points outward from a closed surface, and the sign of the flux comes from the dot product of E and A.",
+   "items": [],
+   "codes": [
+    "8.5",
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Electric flux, general surface integral",
+   "body": "\\Phi_E=\\int\\vec E\\cdot d\\vec A",
+   "items": [],
+   "codes": [
+    "8.5",
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Electric flux, uniform field",
+   "body": "\\Phi_E=\\vec E\\cdot\\vec A",
+   "items": [],
+   "codes": [
+    "8.5",
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Flux",
+   "body": "Flux describes the amount of a given quantity that passes through a given area.",
+   "items": [],
+   "codes": [
+    "8.5"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Area and enclosed charge for a cylindrical Gaussian surface",
+   "body": "For cylindrical symmetry the flux goes through the curved lateral area 2πrl (not πr² or 4πr²), and the enclosed charge uses the charged shell's actual radius with the correct density type (σ for surface, ρ for volume).",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "convention",
+   "title": "Choosing a Gaussian surface",
+   "body": "Construct the surface so the enclosed charge's field is perpendicular or parallel to each region of the surface, simplifying the surface integral, and apply it quantitatively only for spherical, cylindrical, or planar symmetry.",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Gauss's law",
+   "body": "\\oint\\vec E\\cdot d\\vec A=\\frac{q_{\\text{enc}}}{\\epsilon_0}",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Gaussian surface",
+   "body": "A Gaussian surface is a three-dimensional, closed surface, and the total flux through it does not depend on its size if the enclosed charge is constant.",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "vocabulary",
+   "title": "Maxwell's equations",
+   "body": "Maxwell's equations are the collection of equations that fully describe electromagnetism, and Gauss's law is Maxwell's first equation.",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  },
+  {
+   "kind": "formula",
+   "title": "Total charge from a charge density",
+   "body": "Q=\\int\\lambda\\,d\\ell\\;(\\text{1D}),\\qquad Q=\\int\\sigma\\,dA\\;(\\text{2D}),\\qquad Q=\\int\\rho\\,dV\\;(\\text{3D})",
+   "items": [],
+   "codes": [
+    "8.6"
+   ],
+   "unit": 8
+  }
+ ],
+ "hooks": []
+}
