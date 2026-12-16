@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "7.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The required final form covers translational SHM only, although step 2 explicitly permits torque and the mechanism table includes a pendulum. Allow the rotational equivalent: I d²θ/dt² = −κθ, or d²θ/dt² = −ω²θ, with θ measured from stable equilibrium.",
+          "evidence": "The CED 7.5 excerpt gives the small-angle pendulum chain τ = −mgdθ = Iα → d²θ/dt² = −ω²θ. Requiring every torque-based argument to reduce to m d²x/dt² = −kx would incorrectly exclude a valid angular-SHM demonstration."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, small-angle pendulum row",
+          "issue": "The period dependencies are reversed. Put √ℓ under “T grows with” and √g under “T shrinks with.”",
+          "evidence": "T = 2π√(ℓ/g), so increasing length increases the period, while increasing gravitational acceleration decreases it. The source and the draft's core-idea formula both give this dependence."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "7.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, second bullet",
+          "issue": "The acceleration expression is missing a minus sign. Replace a = dv/dt = ω²x with a = dv/dt = −ω²x.",
+          "evidence": "Differentiating v = −Aω sin(ωt + φ) gives a = −Aω² cos(ωt + φ) = −ω²x, as correctly stated elsewhere in this draft and in the CED."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, fourth bullet",
+          "issue": "“Only expected” can imply that knowing the solution and identifying SHM are the topic's only assessed skills, excluding the differentiation and representation analysis required elsewhere. Quote the boundary statement exactly, preserving its differential-equation scope.",
+          "evidence": "The supplied boundary states: \"AP Physics C: Mechanics only expects students to know the solution to the second-order differential equation that describes SHM, as well as be able to identify SHM. AP Physics C: Mechanics does not expect students to mathematically prove that the solution is correct.\" The source also explicitly expects students to differentiate position to determine velocity and acceleration."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

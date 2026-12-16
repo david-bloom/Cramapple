@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The resistance-increase/decrease rules need to specify adding a resistor with finite, positive resistance, rather than adding any element. This matters because the same table explicitly includes ideal meters.",
+          "evidence": "Adding an ideal ammeter (zero resistance) in series does not increase equivalent resistance; adding an ideal voltmeter (infinite resistance) in parallel does not decrease it. These are standard-physics consequences of the ideal-meter properties stated in the sources. Change the row label to 'Adding a finite, positive resistance in this arrangement.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

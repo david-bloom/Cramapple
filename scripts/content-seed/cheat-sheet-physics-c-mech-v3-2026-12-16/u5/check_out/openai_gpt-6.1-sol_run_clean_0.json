@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The tangential acceleration's size is r|α|, not rα when α is signed. Either use r|α| in the Size column or explicitly state that α denotes a magnitude in this table.",
+          "evidence": "Standard physics: a_T = rα can describe a signed tangential component, but its magnitude is |a_T| = r|α|. Topic 5.1 explicitly introduces signed angular quantities, so the distinction matters here."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The parenthetical 'steady spin' overstates what α = 0 establishes at one instant. Replace it with 'instantaneously zero angular acceleration,' or state that α = 0 throughout an interval gives steady spin over that interval.",
+          "evidence": "Standard calculus-based physics: α(t₀) = 0 does not imply that ω is constant over an interval. For example, ω(t) = ω₀ + Ct² has α(0) = 0 despite a changing angular velocity around that instant."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

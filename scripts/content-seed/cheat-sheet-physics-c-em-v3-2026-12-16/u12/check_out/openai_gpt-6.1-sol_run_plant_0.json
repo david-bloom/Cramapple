@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "12.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The condition “that encloses no magnet” incorrectly restricts Gauss’s law for magnetism. The law applies to every closed surface, including surfaces enclosing an entire magnet or intersecting one.",
+          "evidence": "The source core_idea states “zero net magnetic flux through any closed surface.” Replace the first bullet with “Gauss’s law for magnetism: ∮B · dA = 0 through every closed surface.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The claim that Ampère’s law finds the field’s magnitude needs a symmetry condition. Its integral form does not generally allow B to be extracted from the enclosed current.",
+          "evidence": "The CED limits quantitative Ampère’s-law applications to symmetrical magnetic fields. A suitable revision is: “Gauss’s law for magnetism does not determine B’s magnitude on its own; with sufficient symmetry, 12.4’s Ampère’s law, ∮B · dl = μ₀I_enc, can.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) correctly calculates ŷ × x̂ = −ẑ but incorrectly calls that direction out of the page. With the stated coordinates, the positive sphere’s force is into the page.",
+          "evidence": "The draft defines out of the page as +z. Therefore −ẑ is into the page. This is a cross-product direction error, evaluated using standard physics; the source does not explicitly supply the final into/out-of-page direction."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The definition of r̂ is reversed. In the displayed Biot–Savart law, r̂ must point from the current element to the field point. The stated definition would reverse the predicted magnetic field.",
+          "evidence": "The source steps specify “pointing rhat from source element to field point.” The draft’s own SCORE step 1 also gives the correct direction."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quantitative-scope bullet does not quote the boundary statement exactly and drops the explicit restriction to quantitative analysis using the Biot–Savart law. As written, it can be read as restricting all quantitative work in this topic, including the separately listed wire-force law.",
+          "evidence": "Use the exact boundary statement: “AP Physics C: Electricity & Magnetism only expects students to perform quantitative analysis of certain cases of current-carrying conductors using the Biot-Savart law, such as at a location along the perpendicular bisector of a straight conductor, at a location along the central axis of a circular loop, or at the center of a segment of a circular loop.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The proposed criterion for choosing Biot–Savart is false. The obstacle is not that no Amperian loop has constant B along it; it is that the available symmetry does not make Ampère’s law sufficient to determine the desired field.",
+          "evidence": "As a standard-physics counterexample, a circular current loop has rotational symmetry, so B has constant magnitude around coaxial circles, yet that does not make Ampère’s law a useful way to calculate its center field. Replace the criterion with “Use Biot–Savart when symmetry does not let Ampère’s law determine B directly.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Make the integration setup explicit before substituting the circumference. The existing result is correct, but displaying the integral would better demonstrate the calculus-based step being taught.",
+          "evidence": "For example: B = (μ₀I/4πR²)∮dl; then B = (μ₀I/4πR²)(2πR); finally B = μ₀I/(2R), upward."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The equation, numerical substitution, and evaluation are combined into one line rather than shown as separate visible steps.",
+          "evidence": "Step (3) presents “Φ_E = EA cos θ = (500 N/C)(0.2 m²)cos 60° = 50 N·m²/C.” The physics and arithmetic are correct, but the requested scoring presentation requires these stages to be visibly separate."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quantitative boundary is substantively correct but does not reproduce the required boundary statement verbatim.",
+          "evidence": "Replace the abbreviated “Only expected quantitatively” line with: “AP Physics C: Electricity & Magnetism only expects students to quantitatively apply Gauss's law to point charges and charge distributions that have spherical, cylindrical, or planar symmetry.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The field equation, numerical substitution, and evaluation are collapsed into one line instead of separate visible steps.",
+          "evidence": "Step (3) combines “E = σ₁R₁/(ε₀r),” the numerical substitution, and “≈ 150.7 N/C.” Separate these stages. The algebra, arithmetic, and displayed rounding are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 8.6: what_to_understand, answer_move, practice_bridge",
+          "issue": "These source fields overgeneralize the instruction never to use the Gaussian radius in enclosed charge. Restrict that instruction to a Gaussian surface outside the charged shell.",
+          "evidence": "For a Gaussian surface inside a uniformly volume-charged cylinder, q_enc = ρπr²l legitimately depends on the Gaussian radius. This is standard physics. The draft correctly distinguishes the exterior-shell case from an interior uniform-density case and should retain that correction."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

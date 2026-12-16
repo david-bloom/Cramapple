@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The potential-energy column incorrectly gives an inverse-square distance dependence.",
+          "evidence": "The 'Distance r' cell must say 'enters as 1/r', since U_E = kq₁q₂/r. The force column correctly says 1/r²."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The calculus boundary incorrectly expands the arc geometry to any arc at any axial point, and the required boundary quotation is not verbatim.",
+          "evidence": "Replace the boundary statement with the supplied exact wording: \"AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric potential resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The stated field direction is reversed.",
+          "evidence": "E_x = −dV/dx is correct, but 'E points toward higher V' contradicts both that equation and the source convention. A nonzero electric field points toward decreasing potential."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The continuous-distribution route and the instruction to reference potential to infinity need a qualification for infinite wires and cylinders.",
+          "evidence": "As standard physics, the integral ∫k dq/r for an infinitely long, nonzero uniformly charged wire diverges, and its potential cannot be assigned a finite zero at infinity. Use a finite reference radius and calculate a potential difference using −∫E · dr. Restrict the infinity-reference instruction and direct absolute-potential integral to distributions for which they are valid."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) contains an arithmetic error and contradicts the potential change used in step (2).",
+          "evidence": "20 V − 80 V = −60 V, not −40 V. Step (2) correctly uses −60 V."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The conditions for ΔK = −ΔU_E are stated imprecisely in the core card and omitted from the procedural rule.",
+          "evidence": "The source steps limit this equation to situations 'when only electric potential energy and kinetic energy trade off.' State that condition in SCORE step 3. As standard physics, the equation requires zero net work from other forces; saying it holds 'only when no external or nonconservative work acts' is unnecessarily absolute because other work contributions can cancel."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that a charge released from rest gains kinetic energy only when ΔU_E < 0 lacks the electric-only energy-transfer condition.",
+          "evidence": "As standard physics, external work can increase both K and U_E, so a charge starting from rest can gain kinetic energy while ΔU_E > 0. Qualify the first clause with 'when only electric potential energy and kinetic energy trade off'; distinguish that case from motion supplied with energy by other work."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

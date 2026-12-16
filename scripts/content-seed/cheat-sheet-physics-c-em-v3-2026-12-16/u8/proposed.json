@@ -1,0 +1,56 @@
+{
+  "8.1": {
+    "title": "Electric Charge and Electric Force",
+    "core_idea": "- Force is a vector: k|q₁q₂|/r² gives each pairwise force's magnitude only; its direction is along the line of separation, set by the signs.\n- Forces on one charge add as vectors, by components.\n- Only expected: force calculations for \"four or fewer interacting charged objects or systems\"; more charges are allowed \"in situations of high symmetry\".",
+    "what_students_need_to_understand": "How two forces on the same charge combine:\n\n| Directions of F₁ and F₂ | Net force magnitude |\n| Same direction | F₁ + F₂ |\n| Opposite directions | larger minus smaller |\n| Perpendicular | √(F₁² + F₂²) |\n| Any other angle | add x- and y-components separately, then √(Fx² + Fy²) |",
+    "how_this_becomes_points": "1. For each source charge, find the force magnitude from Coulomb's law and its direction from the signs (repel or attract).\n2. Resolve each force into components on one axis system.\n3. Sum each component separately, then combine them into the net magnitude (and direction, if asked).",
+    "common_point_loss": "Weak: \"Net force = 9.99 × 10⁻⁵ N + 5.62 × 10⁻⁵ N = 1.56 × 10⁻⁴ N.\" It skips step 2: the two forces are perpendicular, so their magnitudes cannot simply be added.",
+    "answer_move": "Full credit: (1) F_A = k|q₀qA|/r² = (8.99 × 10⁹)(5 × 10⁻⁹)(2 × 10⁻⁹)/(0.03)² ≈ 9.99 × 10⁻⁵ N, repulsive, so −x; F_B, the same with 0.04 m ≈ 5.62 × 10⁻⁵ N, attractive (qB negative), so +y. (2) Fx = −9.99 × 10⁻⁵ N, Fy = +5.62 × 10⁻⁵ N. (3) |F| = √((9.99 × 10⁻⁵)² + (5.62 × 10⁻⁵)²) ≈ 1.15 × 10⁻⁴ N.",
+    "practice_bridge": "9.1 sums electric potential energy over the same pairs of charges, but as signed scalars, with no components to resolve."
+  },
+  "8.2": {
+    "title": "Conservation of Electric Charge and Charge Distribution",
+    "core_idea": "- An isolated system's net charge does not change; a change means charge (typically electrons) moved to or from the surroundings.\n- An extended object's charge comes from the density that matches its dimensionality: Q = ∫λ dl, ∫σ dA or ∫ρ dV.\n- A uniform density still needs the object's own length, area or volume (Q = σA for a uniform surface).",
+    "what_students_need_to_understand": "Match the density to where the charge lives:\n\n| Charge lives on | Density (unit) | Element |\n| A line: thin wire, rod, ring, arc | λ (C/m) | dl |\n| A surface: thin sheet, disk, annulus, shell | σ (C/m²) | dA |\n| A volume: solid sphere, solid cylinder | ρ (C/m³) | dV |",
+    "how_this_becomes_points": "1. Name where the charge lives (line, surface or volume) and the matching density.\n2. Write Q = ∫(density)(element) with that element only; never add a dimension the object does not have.\n3. Integrate over the object's real extent (for a uniform density, multiply by its length, area or volume).",
+    "common_point_loss": "Weak: \"Treat σ like a volume charge: Q = σ × (assumed thickness) × (area).\" It skips step 1: the annulus is a surface, so σ multiplies area alone (σ × thickness × area is not even a charge).",
+    "answer_move": "Full credit: (1) The charge lives on a flat surface, so use σ with dA. (2) Q = ∫σ dA = σ∫dA, since σ is constant. (3) Q = σπ(R₂² − R₁²) = (5 × 10⁻⁹ C/m²)π(0.05² − 0.02²) m² = (5 × 10⁻⁹)π(0.0021) ≈ 3.30 × 10⁻¹¹ C.",
+    "practice_bridge": "8.6 uses the same matching density for q_enc: a Gaussian cylinder that encloses length l of a cylindrical shell of radius R₁ holds σ(2πR₁l)."
+  },
+  "8.3": {
+    "title": "Electric Fields",
+    "core_idea": "- E = F/q is a property of the point, set by the source charges; it exists whether or not a test charge is there.\n- A charge q placed there feels F = qE: along E if q is positive, opposite E if q is negative.\n- Point charge: E = k|Q|/r², away from +Q and toward −Q.\n- Field-line density shows relative field strength.",
+    "what_students_need_to_understand": "One point source Q; change one thing at a time:\n\n| Change | E at the point | F on the charge placed there |\n| Double the test charge q | unchanged | doubles |\n| Flip the sign of q | unchanged | reverses |\n| Double the source charge Q | doubles | doubles |\n| Double r from a point charge | × ¼ | × ¼ |",
+    "how_this_becomes_points": "1. Find E at the point from the source charges alone, with its direction.\n2. Then find the force on the named charge as a separate step, F = qE, along E for positive q and opposite E for negative q.",
+    "common_point_loss": "Weak: \"E depends on which test charge is used, so it cannot be stated until a charge is placed there and the force is known.\" It skips step 1: E is set by the source charge and the distance alone.",
+    "answer_move": "Full credit: (1) E = k|Q|/r² = (8.99 × 10⁹)(4 × 10⁻⁹)/(0.2)² ≈ 899 N/C, directed radially outward from +Q. (2) F = qE = (2 × 10⁻⁶ C)(899 N/C) ≈ 1.80 × 10⁻³ N, outward, along E because q is positive; E did not depend on the 2 μC.",
+    "practice_bridge": "8.4 builds E for an extended charge by adding point-charge fields of magnitude dE = k|dq|/r², component by component."
+  },
+  "8.4": {
+    "title": "Electric Fields of Charge Distributions",
+    "core_idea": "- Only expected with calculus: an infinitely long, uniformly charged wire or cylinder (at a distance from its axis); a thin ring (on its axis); a semicircular arc or part of one (at its center); a finite line charge (collinear, or on its perpendicular bisector).\n- Use symmetry first: drop the components that cancel, then integrate the one that survives.",
+    "what_students_need_to_understand": "Uniform charge; what symmetry leaves:\n\n| Distribution, point | Surviving component |\n| Ring, on its axis | along the axis |\n| Semicircular arc, at its center | along its symmetry axis |\n| Finite line, bisector point | perpendicular to the line |\n| Finite line, collinear point | along the line (none cancel) |\n| Infinite wire, from its axis | radial |",
+    "how_this_becomes_points": "1. Name the geometry and the field component that survives by symmetry.\n2. Write dE = k dq/r² with the true element-to-point distance, times the projection onto that component.\n3. Integrate over the charge, then substitute values as a separate step.",
+    "common_point_loss": "Weak: \"Put all the charge at the center: E = kQ/x² = 337 N/C.\" It skips step 2: each element is √(x² + R²) away, not x, and only the axial projection x/√(x² + R²) of its field survives.",
+    "answer_move": "Full credit: (1) Ring, point on its axis: the perpendicular components cancel; only the axial component survives. (2) Each element is r = √(0.4² + 0.3²) = 0.5 m away, with axial projection cos θ = x/r = 0.8, so the axial part is k dq·x/(x² + R²)^(3/2). (3) E = ∫kx dq/(x² + R²)^(3/2) = kQx/(x² + R²)^(3/2) = (8.99 × 10⁹)(6 × 10⁻⁹)(0.4)/(0.25)^(3/2) ≈ 172.6 N/C, along the axis.",
+    "practice_bridge": "9.2 uses the same listed geometries for V by integration, but V is a scalar, so no components cancel and no projection is needed."
+  },
+  "8.5": {
+    "title": "Electric Flux",
+    "core_idea": "- Uniform field, flat surface: Φ_E = EA cos θ; otherwise Φ_E = ∫E · dA.\n- θ is measured from the area vector (the normal, outward for a closed surface), not from the surface's plane; with E on the normal's side, the two angles are complementary.\n- The sign of the flux comes from the dot product: positive where E has a component out of a closed surface.",
+    "what_students_need_to_understand": "The angle from the normal sets the flux:\n\n| E relative to the surface | θ from the normal | Φ_E |\n| Along the outward normal (face-on) | 0° | EA |\n| Tilted from the normal | θ | EA cos θ |\n| Parallel to the surface (grazing) | 90° | 0 |\n| Against the outward normal | 180° | −EA |",
+    "how_this_becomes_points": "1. Find the area vector's direction (outward for a closed surface).\n2. Measure θ between E and that normal; an angle α from the plane gives θ = 90° − α when E crosses on the normal's side.\n3. Compute Φ_E = EA cos θ, or set up ∫E · dA if E or the surface varies; units N·m²/C.",
+    "common_point_loss": "Weak: \"Use the 30° angle between E and the surface's plane: Φ_E = (500)(0.2)cos 30° = 86.6 N·m²/C.\" It skips step 2: θ must be measured from the normal, not from the plane.",
+    "answer_move": "Full credit: (1) The area vector is the outward normal. (2) The normal makes θ = 60° with E, as given. (3) Φ_E = EA cos θ = (500 N/C)(0.2 m²)cos 60° = 50 N·m²/C.",
+    "practice_bridge": "8.6 takes the flux over a closed surface: the net outward flux equals q_enc/ε₀, whatever the surface's size, as long as the enclosed charge is the same."
+  },
+  "8.6": {
+    "title": "Gauss's Law",
+    "core_idea": "- ∮E · dA = q_enc/ε₀: the net outward flux through a closed surface depends only on the charge enclosed.\n- Only expected quantitatively: \"point charges and charge distributions that have spherical, cylindrical, or planar symmetry\".\n- Choose the surface so E is perpendicular or parallel to each part of it.",
+    "what_students_need_to_understand": "q_enc is the charge inside: outside a shell, its own R₁ and σ (not r); inside a uniform ρ, the part within r.\n\n| Symmetry | Gaussian surface | ∮E · dA |\n| Point or spherical | sphere, radius r | E(4πr²) |\n| Cylindrical | coaxial cylinder, radius r, length l | E(2πrl); ends carry none |\n| Planar, thin sheet | pillbox, face area A | E(2A), EA per face |",
+    "how_this_becomes_points": "1. Write ∮E · dA = q_enc/ε₀ and name the symmetry and the Gaussian surface.\n2. Evaluate the flux on that surface (cylinder: E(2πrl), never πr² or 4πr²).\n3. Find q_enc, the charge actually inside the surface, from the object's own dimensions and density type, then solve for E.",
+    "common_point_loss": "Weak: \"q_enc = σ₁(2πrl), so E = σ₁/ε₀ = 452 N/C at every radius outside the shell.\" It skips step 3: the charge sits only on the shell at R₁, so q_enc uses R₁, not the Gaussian radius r.",
+    "answer_move": "Full credit: (1) ∮E · dA = q_enc/ε₀, with a coaxial Gaussian cylinder of radius r = 0.03 m and length l. (2) Flux: E(2πrl); the flat ends carry none. (3) q_enc = σ₁(2πR₁l), so E = σ₁R₁/(ε₀r). Then E = (4.0 × 10⁻⁹)(0.01)/((8.85 × 10⁻¹²)(0.03)) ≈ 150.7 N/C, falling off as 1/r.",
+    "practice_bridge": "12.4 repeats this setup for steady currents: a symmetric Amperian loop, ∮B · dl = μ₀I_enc, with I_enc the current actually piercing the loop."
+  }
+}

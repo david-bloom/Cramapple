@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "5.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The instruction to use ΣF = 0 to find the remaining force needs the condition that the system is also in translational equilibrium. Rotational equilibrium alone does not justify force balance.",
+          "evidence": "The draft says “ΣF = 0 then gives that force” without a condition, whereas the source explicitly distinguishes the two equilibrium conditions. Add “If translational equilibrium also holds” before this instruction."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The steps prescribe both equilibrium equations unconditionally and require eliminating an unknown, although the worked conceptual question does not require solving for an unknown. Consequently, the Full-credit answer does not demonstrate step 3.",
+          "evidence": "Step 1 correctly asks which equilibrium conditions are needed, but step 2 then always instructs students to write both equations. Step 3 says to put the axis through an unknown force and solve; the Full-credit example instead supplies both force magnitudes and calculates a nonzero net torque. Make step 2 conditional on the equilibrium being tested and step 3 conditional on needing to solve for an unknown, or tailor the steps to this conceptual example."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

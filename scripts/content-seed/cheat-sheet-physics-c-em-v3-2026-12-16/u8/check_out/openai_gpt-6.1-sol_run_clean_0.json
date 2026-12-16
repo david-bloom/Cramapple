@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "8.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Never as magnitudes” is too absolute. Magnitudes can be added when all the forces point in the same direction, as the mechanism table correctly shows.",
+          "evidence": "Replace with: “Add forces vectorially; add their magnitudes directly only when they point in the same direction.” This qualification follows standard vector addition."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary preserves the scope but does not reproduce the boundary statement exactly, as requested.",
+          "evidence": "Use the supplied wording: “AP Physics C: Electricity & Magnetism only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) reports the two force magnitudes without showing the Coulomb-law equation or numerical substitutions. The combined Weak/Full-credit unit also never specifies q₀ = +5 nC, so readers cannot reproduce those magnitudes from the published example.",
+          "evidence": "The source worked question supplies q₀ = +5 nC. Show, for example, F_A = k|q₀q_A|/r_A², then substitute (8.99 × 10⁹)(5 × 10⁻⁹)(2 × 10⁻⁹)/(0.03)², then evaluate to 9.99 × 10⁻⁵ N. Do the equivalent for F_B. The reported component values and final magnitude are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "The source's instruction not to use direct pairwise summation for more than four charges is broader than the stated course boundary and could be mistaken for a mathematical prohibition.",
+          "evidence": "Pairwise superposition remains physically valid for larger systems; the supplied CED limits expected calculations and allows more charges in high-symmetry situations. The draft appropriately avoids repeating this source prohibition."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE WORKED point-attaining answer",
+          "issue": "The explanation that perpendicular forces “partially work against” combining in one direction is misleading.",
+          "evidence": "These forces have no opposing components. Their resultant is smaller than the sum of their magnitudes because they are perpendicular, not because they partially cancel. The draft correctly omits this explanation."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The weak answer no longer explicitly demonstrates an incorrect total-charge calculation. Although its wording inconsistently says to multiply by thickness and then defines ρ by dividing by thickness, ρ = σ/t is itself a valid equivalent uniform-slab model for calculating total charge: integrating it over thickness t returns Q = σA.",
+          "evidence": "Unlike the source weak answer, the draft omits the explicitly incorrect equation Q = σtA. Restore that equation as the error and explain that σ must multiply area, not volume; σtA also has incorrect units for charge. This makes the named density/dimensionality error unambiguous."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The enclosed-charge expression needs the condition that the Gaussian surface encloses the charged shell segment. Merely specifying the shell's radius does not establish that q_enc = σ(2πR₁l).",
+          "evidence": "For a uniform, long cylindrical shell and a coaxial Gaussian cylinder of length l, q_enc = σ(2πR₁l) when its radius r > R₁; q_enc = 0 when r < R₁ and no other charge is enclosed. These are standard-physics conditions on the sourced example."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "“Total charge from a continuous distribution is never read off directly” is too absolute.",
+          "evidence": "For uniform density, Q = λL, σA, or ρV can be used directly. The draft correctly gives both the integral formulation and the uniform-density simplification. Its annulus arithmetic, 3.30 × 10⁻¹¹ C, is correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“E = kQ/r²” mixes a signed source charge with a field magnitude while assigning direction separately. For negative Q, it gives a negative magnitude.",
+          "evidence": "Write the magnitude as E = k|Q|/r², with direction away from positive Q and toward negative Q; alternatively use the vector expression E⃗ = (kQ/r²)r̂, with r̂ directed from the source to the field point. The supplied CED confirms the vector formulation."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The source-charge scaling rows need an explicit single-point-source, fixed-geometry condition. Doubling one source charge does not generally double the net field from several sources, and doubling distance from one charge does not generally quarter that net field.",
+          "evidence": "Introduce the table with: “For a fixed point source Q and a negligible test charge q, with all other quantities unchanged in each row.” For the distance row, specify moving along the same radial ray if the entries describe vectors rather than magnitudes. These are standard-physics conditions on the added scaling table."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The differential field expression has the same signed-charge/magnitude ambiguity as the point-charge formula.",
+          "evidence": "Use dE⃗ = k(dq/r²)r̂ before resolving and integrating components, or explicitly call dE = k|dq|/r² a magnitude. Vector notation is not required for scoring setup, but the expression still needs an unambiguous magnitude or directional interpretation."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

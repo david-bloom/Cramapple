@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 3",
+          "issue": "The zero-current rule omits the single-path condition. Breaking one loop in a multiloop circuit does not necessarily stop current in its remaining elements, which may belong to other complete paths.",
+          "evidence": "The draft says 'zero everywhere on a loop broken at any point.' The worked example correctly restricts this conclusion to a single loop with no other path. Revise the step to preserve that restriction."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps, step 2",
+          "issue": "Zero potential difference along a path is not sufficient to identify a short circuit. Every ordinary ideal connecting wire has zero potential difference across it; this does not make every circuit containing a wire short-circuited.",
+          "evidence": "The instruction 'short if a path has no change in potential difference' would misclassify ordinary circuits. Identify a short as a negligible-resistance connection between nodes that bypasses an element or provides a negligible-resistance path across a source. This clarification follows standard circuit physics."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.2 core_idea and REFERENCE vocabulary: Short circuit",
+          "issue": "The source definition of a short circuit needs clarification; its zero-potential-difference wording also describes ordinary ideal connecting wires.",
+          "evidence": "Both source fields define a short using charge flow with no potential-difference change, without identifying the unintended negligible-resistance connection or bypass. The supplied CED excerpt repeats this simplified wording."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, first table row",
+          "issue": "For an I-versus-ΔV graph, the slope gives 1/R, not R.",
+          "evidence": "From I = ΔV/R, slope = ΔI/Δ(ΔV) = 1/R, with units A/V = Ω⁻¹. Change the first row's result to '1/R; take the reciprocal to obtain R.' The ΔV-versus-I row is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.3 core_idea",
+          "issue": "Clarify 'read resistance directly from the slope' to distinguish resistance from conductance.",
+          "evidence": "For current on the vertical axis and potential difference on the horizontal axis, resistance is the reciprocal of the slope. The source's steps field already correctly allows 'the slope (or its reciprocal).'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

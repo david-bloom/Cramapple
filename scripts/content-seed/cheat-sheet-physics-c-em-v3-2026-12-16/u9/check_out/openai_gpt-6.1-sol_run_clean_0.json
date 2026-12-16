@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The calculus-scope statement paraphrases the boundary rather than quoting it exactly, as required.",
+          "evidence": "Replace the 'Only expected (calculus for V)' bullet with the supplied verbatim statement: \"AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric potential resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The direct-integration route is overgeneralized to every listed distribution. An infinitely long uniformly charged wire or cylinder does not have a finite potential referenced to infinity.",
+          "evidence": "The row 'A listed continuous distribution | V = ∫k dq/r' includes the infinite distributions named immediately above. Their integral with zero at infinity diverges; use a finite reference radius and calculate ΔV = −∫E · dr instead. This qualification follows from standard physics. SOURCE 9.2's reference entry 'Potential from a charge distribution (integration)' also needs this qualification when applied to these infinite distributions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The from-rest rule omits the condition that kinetic and electric potential energy are the only energy terms exchanging. External work can produce a kinetic-energy gain even when electric potential energy increases.",
+          "evidence": "The bullet says, 'From rest, a charge gains K only on a move with ΔU_E < 0.' State explicitly that this assumes only electric potential energy and kinetic energy trade off. More generally, ΔK + ΔU_E = W_other, so sufficiently positive other work permits both ΔK > 0 and ΔU_E > 0. SOURCE 9.3 steps supplies the needed 'when only electric potential energy and kinetic energy trade off' condition."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The 'only when' condition on ΔK = −ΔU_E is too restrictive and does not express the actual energy condition.",
+          "evidence": "The equality requires zero net work by forces other than the electrostatic force being represented by U_E. Other forces can individually do nonzero work that cancels, and another conservative interaction can change K if its energy is omitted. Replace 'only when no external or nonconservative work acts' with 'when the net work by all other forces is zero.' This is a standard-physics qualification."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "id": "6.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "6.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The integral is evaluated incorrectly: the result contains Θ³ instead of Θ².",
+          "evidence": "∫₀^Θ Cθ dθ = ½CΘ², consistent with the source worked answer and the triangular area ½(Θ)(CΘ). Replace W = ½CΘ³ with W = ½CΘ²."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The torque-time row equates an individual torque's angular impulse with the entire change in angular momentum without specifying net torque.",
+          "evidence": "The general relationship is ∫τ_net dt = ΔL, or net external torque for a system's total angular momentum. An individual torque contributes angular impulse but need not account for all of ΔL. This qualification follows standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link implies that work by any torque necessarily equals the change in rotational kinetic energy.",
+          "evidence": "For a rigid body rotating about a fixed axis, net rotational work equals Δ(½Iω²). Work by one torque need not equal that change if other torques also do work. For translating and rotating systems, the energy accounting also requires care. State the fixed-axis, net-work condition rather than applying this claim to any rotating system."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 6.2 what_to_understand",
+          "issue": "Qualify the source's work-energy and angular-impulse statements so they do not encourage the same overgeneralizations.",
+          "evidence": "Specify net torque when equating angular impulse with ΔL, and identify net rotational work and the applicable rigid-body rotation setup when equating work with a change in rotational kinetic energy."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "6.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final angular-momentum direction has the wrong sign and contradicts the cross product immediately preceding it.",
+          "evidence": "With r⃗ along +x and p⃗ along +y, î × ĵ = k̂ gives +z, not −z. Counterclockwise motion as viewed from +z also corresponds to +z. The source worked answer correctly gives +z."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism; SCORE steps",
+          "issue": "The angular-impulse relationships omit the requirement to integrate net torque when finding the total change in angular momentum.",
+          "evidence": "Use ΔL⃗ = ∫τ⃗_net dt, with net external torque for a system. The core equation, torque-time table row, and instruction to use ∫τ dt for a change in L should identify this condition. A single applied torque need not supply the entire change."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that angular impulse is 'in the direction of the torque' is overgeneralized for a torque whose direction varies during the interval.",
+          "evidence": "Angular impulse points along the vector integral ∫τ⃗ dt. It shares the torque's direction when that direction remains fixed throughout the interval; otherwise there need not be one torque direction to assign. This is a standard vector-integration qualification."
+        },
+        {
+          "severity": "suggestion",
+          "card": "CED EXCERPT 6.3; SOURCE 6.3 core_idea",
+          "issue": "The supplied references should clarify the same angular-impulse conditions.",
+          "evidence": "The CED excerpt's sentence 'Angular impulse has the same direction as the exerted torque' needs a fixed-direction condition. The source core_idea's ∫τ dt = ΔL should identify net torque, or net external torque for a system."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

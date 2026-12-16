@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "15.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Constant temperature alone does not imply that emitted power equals absorbed radiation power. Restore the equilibrium condition.",
+          "evidence": "The CED says, “if in equilibrium at constant temperature, it must emit energy at the same rate.” A blackbody maintained at constant temperature by an electric heater can emit more radiation than it absorbs."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps, step 3",
+          "issue": "State that frequency is held fixed when increasing intensity. “Never” affecting electron energy is too absolute without that condition.",
+          "evidence": "For fixed above-threshold frequency, increasing intensity increases photon arrival rate without changing K_max. If frequency also changes, K_max = hf − φ can change. The table row should say “Higher intensity at fixed above-threshold f,” and step 3 should use the same condition. This qualification follows from standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "State that the free electron is initially at rest, and qualify the energy decrease as applying to nonzero scattering angles.",
+          "evidence": "As standard physics, the stated Compton-shift formula assumes an initially stationary free electron; a moving electron can instead transfer energy to the photon. Also, the draft's own θ = 0° table entry gives Δλ = 0, so “lower energy, lower f, longer λ” is not unconditional. A suitable setup is: “For a free electron initially at rest, a photon scattered through a nonzero angle loses energy and gains wavelength.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 15.6 core_idea and what_to_understand; CED excerpt 15.6",
+          "issue": "The supplied source descriptions should also make the initial-rest assumption and zero-angle exception explicit.",
+          "evidence": "These fields describe wavelength increase and photon energy loss without qualification, while the supplied formula gives zero shift at θ = 0°. The initial-rest condition is also needed for that formula."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

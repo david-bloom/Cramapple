@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The string forces do not necessarily cancel for a system consisting only of the two blocks. The string arrangement needs a stated condition.",
+          "evidence": "“The string forces are internal and cancel” holds for a direct, straight, ideal connection, but not generally when a pulley redirects the string. For two hanging blocks on opposite sides of a fixed pulley, both string forces on the blocks point upward. Specify the straight-string arrangement, or define a system that includes the relevant connecting apparatus and account for its external forces."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit, step (3)",
+          "issue": "A taut ideal string alone does not guarantee that the blocks have equal acceleration magnitudes.",
+          "evidence": "“Both blocks share one acceleration magnitude (taut ideal string)” omits the geometry condition. Moving-pulley arrangements can produce unequal acceleration magnitudes despite a taut, inextensible string. State a direct connection or a single fixed pulley, or derive the appropriate constraint from the string length. This is standard physics beyond the supplied worked example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, upward-acceleration row",
+          "issue": "The upward-acceleration row has the wrong sign and reverses the apparent-weight change.",
+          "evidence": "With upward positive, F_N − mg = ma gives F_N = m(g + a), greater than mg for upward acceleration of magnitude a. The table instead gives m(g − a), less than mg, contradicting both its governing equation and the Full-credit answer."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps, step 2",
+          "issue": "The instruction supplies force formulas for both force and gravitational field.",
+          "evidence": "“For force or field, use mg or GMm/r²” would give a force, not a field. Distinguish F_g = mg or GMm/r² from g = F_g/m = GM/r², using enclosed mass where appropriate inside a spherically symmetric distribution."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The center-of-mass direction and inverse-square model need conditions on the mass distributions.",
+          "evidence": "“Gravity is attractive, along the line between centers of mass” is not generally true for arbitrary extended bodies. Likewise, using Gm₁m₂/r² merely because the scale is larger is insufficient. State that the center-to-center inverse-square model applies to point masses, suitable point-mass approximations, or nonoverlapping spherically symmetric bodies. Interior spherical-distribution problems require the appropriate shell-theorem result."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source: CED EXCERPT, topic 2.6",
+          "issue": "The source's unconditional center-of-mass-line wording also needs qualification.",
+          "evidence": "The parenthetical “always attractive, along the center-of-mass line, treated as acting at the system's center of mass” overgeneralizes the point-mass or spherical-body model. For arbitrary extended mass distributions, the resultant gravitational force need not follow the line between centers of mass, and gravity can exert a torque about a body's center of mass."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

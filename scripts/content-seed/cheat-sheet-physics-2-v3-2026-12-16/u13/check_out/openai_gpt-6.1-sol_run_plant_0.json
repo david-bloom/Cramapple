@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "13.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 gives the wrong conversion from an angle measured from the surface to an angle measured from the normal.",
+          "evidence": "Replace “180° minus that angle” with “90° minus that angle.” The surface and normal are perpendicular. The Full-credit answer correctly calculates 90° − 30° = 60°, contradicting the steps card."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The focal point of a spherical mirror is not at its center of curvature.",
+          "evidence": "The CED places the focal point approximately midway between the mirror's surface and its center of curvature, on the principal axis. Replace the bullet with that statement; equivalently, the focal-length magnitude is approximately half the radius of curvature."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 describes rays through the focal point and center of curvature without distinguishing convex mirrors, whose corresponding points are behind the mirror.",
+          "evidence": "For a convex mirror with an object in front, the incident principal rays are directed toward the focal point or center of curvature behind the mirror; they do not actually pass through those points. Distinguish rays passing through accessible points from rays directed toward virtual points. This correction follows standard ray geometry."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The scope is substantively correct, but the requested verbatim boundary statement has been paraphrased.",
+          "evidence": "Use the exact CED wording requested: “AP Physics 2 limits the study of mirrors to plane mirrors, convex spherical mirrors, and concave spherical mirrors.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The lower-index-to-higher-index row reverses the bending direction.",
+          "evidence": "Replace “away from the normal” with “toward the normal.” Snell's law gives a smaller transmitted angle when n₂ > n₁. At normal incidence there is no direction change, as the table's separate normal-incidence row correctly states."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

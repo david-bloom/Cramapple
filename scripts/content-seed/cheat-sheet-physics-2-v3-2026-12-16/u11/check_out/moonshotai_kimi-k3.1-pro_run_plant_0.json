@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The first graph row incorrectly says that the slope of an I-versus-ΔV graph gives R. That slope gives 1/R, so resistance is the reciprocal of the slope. The second row is correct: the slope of a ΔV-versus-I graph gives R.",
+          "evidence": "From Ohm's law, I = (1/R)ΔV. Therefore, with I on the vertical axis and ΔV on the horizontal axis, the straight-line slope is 1/R, not R."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.3 core_idea; REFERENCE entry 'Ohmic materials and the I–ΔV graph'",
+          "issue": "Correct or clarify the source wording that resistance can be read directly from the slope of a current-versus-potential-difference graph. Specify the reciprocal of the slope for I versus ΔV, or specify a ΔV-versus-I graph for a slope equal to R.",
+          "evidence": "The draft's incorrect first row repeats the source's misleading wording. SOURCE 11.3 steps already indicates the necessary distinction by mentioning the slope 'or its reciprocal'."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

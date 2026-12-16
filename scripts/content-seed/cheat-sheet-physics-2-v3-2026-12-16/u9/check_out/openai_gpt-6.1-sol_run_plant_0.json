@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "9.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The ×2 temperature row incorrectly gives ×2 for rms speed. Replace that cell with ×√2 (approximately ×1.41).",
+          "evidence": "For the same gas, v_rms ∝ √T, so doubling the kelvin temperature multiplies v_rms by √2. The draft's steps and Full-credit answer correctly state this relationship."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea",
+          "issue": "Correct the source phrase “average (root-mean-square) kinetic energy” to “average kinetic energy.” Root-mean-square describes the speed in this equation, not the kinetic energy.",
+          "evidence": "K_avg = ½m⟨v²⟩ = ½mv_rms² is the arithmetic mean kinetic energy. The draft correctly avoids the source's terminology error."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The final Celsius conversion is incorrect: replace 187 °C with 177 °C.",
+          "evidence": "450 − 273 = 177, as correctly calculated in the source's WORKED point-attaining answer."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The hot object's energy loss equals the cool object's energy gain only when the pair exchanges no energy with its surroundings and no other energy changes need accounting for. State that condition rather than presenting this as an unconditional rule.",
+          "evidence": "This added claim is assessed using standard physics: conservation of energy requires accounting for all participating systems and transfers. For example, write “For an isolated hot–cold pair with no work or other energy changes, energy lost by the hotter object equals energy gained by the cooler one.” The source worked example explicitly places the blocks inside an insulated container."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "A taut ideal string alone does not guarantee that two blocks have the same acceleration magnitude. The pulley arrangement must also support that constraint.",
+          "evidence": "Step (3) states that 'both blocks share one acceleration magnitude (taut ideal string).' Standard physics permits different acceleration magnitudes in movable-pulley arrangements. Specify a direct connection or a single fixed pulley, or say to derive the acceleration constraint from the string-length equation."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The cancellation of the string forces requires a stated geometry or an appropriately defined system.",
+          "evidence": "The table calls the string forces on the two-block system 'internal' and says they cancel. For two blocks connected over a pulley, those forces need not be opposite vectors and therefore need not cancel in the vector force sum. For the simple straight-string arrangement, state that condition; otherwise define the system and account for external pulley interactions consistently."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 2 offers force formulas for a question asking for gravitational field.",
+          "evidence": "'For force or field, use mg or GMm/r²' conflates force with field. Use F_g = mg or GMm/r² for force, and g = F_g/m or GM/r² for field, subject to the appropriate mass-distribution conditions."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The center-to-center direction and inverse-square model are presented without their necessary mass-distribution conditions.",
+          "evidence": "The statements 'along the line between centers of mass' and 'Gm₁m₂/r², r between centers, at larger scale' are not generally valid for arbitrary extended bodies. Standard physics supports these forms for point masses and for nonoverlapping spherically symmetric bodies. For a point inside a spherical distribution, the enclosed mass must be used rather than the total mass. Larger scale alone is not the deciding condition."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE / CED excerpt, topic 2.6",
+          "issue": "The supplied source material also needs qualifications on its gravitational-force and weightlessness statements.",
+          "evidence": "The CED excerpt's blanket 'along the center-of-mass line' statement requires point-mass or suitable symmetry assumptions. Its 'weightlessness = zero net force' statement is incorrect: a rider supported at rest has zero net force but nonzero apparent weight, while a freely falling rider can have nonzero net gravitational force and zero apparent weight. The draft's free-fall elevator row correctly avoids the latter error."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

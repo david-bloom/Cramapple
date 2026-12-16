@@ -1,0 +1,88 @@
+{
+  "items": [
+    {
+      "id": "4.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The total momentum magnitude is evaluated incorrectly.",
+          "evidence": "√((mv)² + (mv)²) = √2 mv, not 2mv. The stated components and 45° direction are correct. The source worked answer gives √2 mv."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The conservation statement omits the external-impulse condition.",
+          "evidence": "Component totals before and after an interaction are equal only when the corresponding net external impulse is zero, or approximately equal when it is negligible. Otherwise, Δp = J_external."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Impulse does not necessarily point in the direction of the instantaneous net force throughout an interaction.",
+          "evidence": "Impulse points along Δp and is the vector integral of net force. The stated direction rule requires a fixed net-force direction during the interval; a force whose direction changes need not align with the resulting impulse."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The variable-mass instruction presents F_net = dp/dt as an unconditional rule for an open system.",
+          "evidence": "By standard variable-mass mechanics, momentum carried across the system boundary must be accounted for. Although d(mv)/dt = (dm/dt)v when v is constant, identifying that derivative with the external net force on an arbitrary mass-exchanging system is not generally valid. State the system definition and account for momentum flux."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) integrates Ct incorrectly and contradicts step (3).",
+          "evidence": "The antiderivative is ½Ct², so J = [½Ct²]₀ᵀ = ½CT². The displayed CT² is the rectangle's area, not the triangle's area. Step (3) has the correct result but does not repair the erroneous calculation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — CED excerpt, 4.2",
+          "issue": "Qualify the source's impulse-direction statement.",
+          "evidence": "“Impulse is a vector, same direction as net force” needs a fixed-force-direction condition. In general, impulse is directed along the accumulated vector integral and Δp."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE — core_idea and CED excerpt, 4.2",
+          "issue": "Clarify the system assumptions behind the variable-mass formulas.",
+          "evidence": "Variable-mass systems are in scope, but an open system generally requires momentum-flux accounting. Also, dp/dt = (dm/dt)v alone requires constant velocity; the general product derivative includes m dv/dt."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "4.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Zero net external work is incorrectly given as the condition for momentum conservation.",
+          "evidence": "Replace “work” with “force” for momentum to remain constant throughout the interval. Zero net external impulse establishes equal initial and final momentum. Zero external work alone does not conserve momentum; uniform circular motion provides a counterexample."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“For every collision type” makes the conservation equations unconditional.",
+          "evidence": "Elastic, inelastic, and perfectly inelastic collisions all conserve the chosen system's momentum only when net external impulse is zero or negligible. Collision type alone does not establish that condition."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps / SCORE full credit",
+          "issue": "The worked answer supplies steps (1) and (2), but does not demonstrate step (3).",
+          "evidence": "The source question asks only for conservation equations before solving, so stopping at the two equations is appropriate. Make step (3) conditional on being asked to solve, or provide a separate example with sufficient information to demonstrate solving."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea — Scope",
+          "issue": "Use the verbatim boundary statement requested rather than a paraphrase.",
+          "evidence": "The draft preserves the physics scope. The exact statement is: “AP Physics C: Mechanics only expects students to quantitatively analyze collisions and interactions in one or two dimensions. Three-dimensional collisions may be analyzed qualitatively.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

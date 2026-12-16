@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (2) calculates the Coulomb-force magnitude incorrectly, so the model answer is not actually full-credit correct.",
+          "evidence": "The numerator is (9.0 × 10⁹)(2.0 × 10⁻⁶)(3.0 × 10⁻⁶) = 0.054 N·m², and (0.30 m)² = 0.090 m². Therefore |F_E| = 0.054/0.090 = 0.60 N, not 0.18 N. The stated 0.18 N results from dividing by 0.30 rather than by 0.30²."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

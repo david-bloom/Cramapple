@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "11.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The shared-current row reverses the resistance–power relationship. Replace “the smaller R” with “the larger R.”",
+          "evidence": "At fixed current, P = I²R, so power increases with resistance. Both the source formula and the draft’s displayed formula contradict this table cell."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Falls below ℰ whenever current flows” needs the conditions that the battery has nonzero internal resistance and is supplying current, rather than being charged.",
+          "evidence": "An ideal battery has r = 0 and terminal potential difference equal to ℰ even while supplying current. For a nonideal battery being charged, the terminal potential difference exceeds ℰ. These qualifications follow from standard circuit physics; the charging case is not discussed in the supplied sources."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The terminal potential difference is 8.1 V, not 8.6 V.",
+          "evidence": "Ir = (1.8 A)(0.50 Ω) = 0.90 V, so ℰ − Ir = 9.0 V − 0.90 V = 8.1 V. The source worked answer gives the correct result."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.5: core_idea and practice_bridge",
+          "issue": "Qualify the source’s statements that current necessarily reduces a battery’s terminal potential difference.",
+          "evidence": "The stated decrease applies to a nonideal battery supplying current. The source’s wording does not distinguish discharging from charging; an ideal battery also has no internal voltage drop."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Walking through a resistor against the current produces a potential rise, not a drop. Replace that row with “rises by IR.”",
+          "evidence": "Potential decreases in the direction of conventional current through a resistor. Therefore ΔV = −IR when walking with the current and ΔV = +IR when walking against it. This is standard resistor physics consistent with the source’s requirement for consistent loop signs."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "One loop equation plus one junction equation is sufficient only when they are independent and contain just the two unknown currents. Two unknown branch currents alone do not guarantee this.",
+          "evidence": "For two resistors in parallel across a known battery, the junction equation is I_total = I₁ + I₂. Unless I_total is already known, it introduces another unknown; one loop equation and this junction equation do not determine both branch currents. This qualification follows from standard circuit analysis rather than an explicit statement in the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

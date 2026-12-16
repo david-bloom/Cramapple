@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "12.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link overstates what Ampère’s law can determine without specifying suitable symmetry. Zero closed-surface magnetic flux does not determine a field magnitude by itself, but Ampère’s law does not generally determine it by itself either.",
+          "evidence": "The 12.4 boundary limits quantitative applications to symmetrical magnetic fields. Standard physics requires enough symmetry to extract the desired field from the circulation integral. Revise to: “Gauss’s law for magnetism does not determine B’s magnitude by itself. With suitable symmetry, 12.4’s Ampère’s law, ∮B · dl = μ₀I_enc, can determine it.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "12.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The scope line quotes shortened fragments rather than the exact boundary statement required by the instructions.",
+          "evidence": "Replace it with the verbatim statement: “AP Physics C: Electricity & Magnetism only expects students to perform quantitative analysis of certain cases of current-carrying conductors using the Biot-Savart law, such as at a location along the perpendicular bisector of a straight conductor, at a location along the central axis of a circular loop, or at the center of a segment of a circular loop.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The criterion for choosing Biot–Savart is incorrect: having no Amperian loop with constant B is not what distinguishes these geometries. Constant field magnitude along a loop is also insufficient to extract B from Ampère’s law.",
+          "evidence": "As a standard-physics counterexample, a circular current loop has constant field magnitude around circles centered on its symmetry axis, but B is perpendicular to the azimuthal path, so those circulation integrals do not determine its magnitude. Revise to: “Use Biot–Savart when symmetry does not let Ampère’s law determine the desired field readily, as for a circular loop, an arc, or a finite straight wire. For sufficiently long straight wires and long solenoids, Ampère’s law is usually shorter.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

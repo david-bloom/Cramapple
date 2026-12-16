@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "9.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The calculus-scope statement paraphrases the boundary instead of quoting it exactly, as required. Replace the second bullet with the verbatim CED statement.",
+          "evidence": "The supplied boundary is: \"AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric potential resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The continuous-distribution row and the instruction to state V relative to infinity need a reference-potential condition. For an infinitely long, uniformly charged wire or cylinder with nonzero net charge per unit length, the integral for absolute potential relative to infinity diverges. Use a finite reference radius and calculate a potential difference. Restrict the infinity-reference instruction to distributions for which that reference is valid, such as the worked example's two point charges.",
+          "evidence": "The table applies V = ∫k dq/r to every listed continuous distribution, including the infinite wire or cylinder, while step 3 unconditionally says to state V relative to infinity. Standard physics: outside an infinite charged wire or cylinder, E ∝ 1/r, so the potential difference involves ln(r_b/r_a); infinity cannot serve as a finite zero-potential reference. The Full-credit point-charge result itself is correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

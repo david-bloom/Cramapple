@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "id": "2.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.5",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "2.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps, step 2",
+          "issue": "State the conditions for the inverse-square formulas explicitly. Spherical shape alone is insufficient; the mass distribution must be spherically symmetric. Also, step 2 presents g = GM/r² without distinguishing exterior points from interior points, where using the body's total mass would be wrong.",
+          "evidence": "For an exterior point of a spherically symmetric distribution, M is the total mass. Inside such a distribution, g(r) = GM_enclosed(r)/r² for r > 0; inside a uniform thin shell, the field is zero. These are standard shell-theorem consequences and match the source's distinction between exterior, shell-interior, and uniform-sphere-interior results."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion has the correct meaning, but use the exact CED quotation to satisfy the requested boundary-statement format.",
+          "evidence": "CED: \"AP Physics C: Mechanics does not expect students to mathematically prove or derive Newton's shell theorem.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source only — CED excerpt, 2.6 weightlessness statement",
+          "issue": "The source's claim that zero net force implies weightlessness is incorrect. The draft correctly uses zero normal force for the freely falling elevator instead.",
+          "evidence": "A rider standing in a stationary elevator has zero net force but a nonzero normal force and therefore nonzero apparent weight. The SOURCE 2.6 reference entry 'When a system appears weightless' instead says no forces act or gravity is the only force, which avoids this particular error."
+        },
+        {
+          "severity": "suggestion",
+          "card": "Source only — SOURCE 2.6 REFERENCE entry 'Apparent weight'; CED excerpt, 2.6",
+          "issue": "The source overgeneralizes when it says apparent weight differs from gravitational force whenever the system accelerates. The draft's vertical-elevator treatment does not repeat that overgeneralization.",
+          "evidence": "An object accelerating horizontally on a level surface can still have F_N = mg. Acceleration alone does not establish that the normal-force magnitude differs from the gravitational-force magnitude."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

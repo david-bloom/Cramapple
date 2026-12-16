@@ -1,0 +1,56 @@
+{
+ "5.1": {
+  "title": "Rotational Kinematics",
+  "core_idea": "- ω = dθ/dt and α = dω/dt; Δθ = ∫ω dt and Δω = ∫α dt, with θ in radians.\n- Constant α only: ω = ω₀ + αt; θ = θ₀ + ω₀t + ½αt²; ω² = ω₀² + 2α(θ − θ₀).\n- Not assessed: the directions of the angular displacement, velocity and acceleration vectors. Describe them as CW or CCW about the given axis.",
+  "what_students_need_to_understand": "The form of the given information picks the method:\n\n| Given | Move |\n| θ(t) | ω = dθ/dt, then α = dω/dt |\n| α(t) and ω₀ | ω(t) = ω₀ + ∫₀ᵗ α dt |\n| ω(t) and θ₀ | θ(t) = θ₀ + ∫₀ᵗ ω dt |\n| α stated constant | the three constant-α equations |",
+  "how_this_becomes_points": "1. Fix the axis and a positive sense, CW or CCW, before reading signs.\n2. If θ, ω or α is given as a function of t, differentiate or integrate it.\n3. Use the constant-α equations only after showing that α is constant.",
+  "common_point_loss": "Weak: “Use the constant-angular-acceleration equations because the disk is rotating.” It breaks step 3: rotation alone does not make α constant, and for θ = Bt³ it is not.",
+  "answer_move": "Full credit: For θ(t) = Bt³: (2) ω(t) = dθ/dt = 3Bt², and α(t) = dω/dt = 6Bt. (3) α changes with t, so the constant-α equations do not apply; evaluate ω(t) and α(t) at the requested time.",
+  "practice_bridge": "5.2 turns the ω and α that every point of the body shares into each point's own v = rω and a_T = rα."
+ },
+ "5.2": {
+  "title": "Connecting Linear and Rotational Motion",
+  "core_idea": "- Δs = rΔθ, v = rω and a_T = rα, with r the point's own distance from the axis and θ in radians.\n- Every point of a rigid body shares ω and α; Δs, v and a_T scale with each point's r.\n- a_T = rα is the tangential component only; the radial (centripetal) part is v²/r = rω².",
+  "what_students_need_to_understand": "Sizes of the two components of one point's acceleration at radius r, with ω and α as magnitudes:\n\n| Component | Size | Direction | Zero at an instant when |\n| Tangential | rα | along the path | α = 0 |\n| Radial | v²/r = rω² | toward the axis | ω = 0 |",
+  "how_this_becomes_points": "1. Pick the point and measure its own r from the axis.\n2. Use the ω and α shared by the whole rigid body.\n3. Compute that point's v = rω and a_T = rα; compare points by the ratio of their radii.",
+  "common_point_loss": "Weak: “The sensors have the same speed and tangential acceleration because the disk is rigid.” It skips step 1: it shares ω and α correctly but never uses each sensor's own r.",
+  "answer_move": "Full credit: (1) Inner sensor at r = R, outer at r = 3R. (2) Both share the disk's ω and α. (3) Inner: v = Rω, a_T = Rα; outer: v = 3Rω, a_T = 3Rα. The outer values are three times larger because r is three times larger.",
+  "practice_bridge": "6.1 sums each point's ½mv² with v = rω to get the rotational kinetic energy K = ½Iω²."
+ },
+ "5.3": {
+  "title": "Torque",
+  "core_idea": "- τ = r × F, with r from the axis to the point where F acts; |τ| = rF sin θ = rF⊥, θ the angle between r and F.\n- Lever arm: perpendicular distance from the axis to F's line of action; |τ| = F·(lever arm).\n- Direction: perpendicular to the plane of r and F, by the right-hand rule.\n- A force whose line of action passes through the axis gives zero torque.",
+  "what_students_need_to_understand": "Order matters: r × F = −(F × r). Unit-vector cases:\n\n| r along | F along | τ along |\n| +x | +y | +z |\n| +y | +x | −z |\n| +y | +z | +x |\n| any | parallel to r | zero |",
+  "how_this_becomes_points": "1. Draw r from the axis to the point where F acts.\n2. Magnitude: rF sin θ, or F times the lever arm.\n3. Direction: right-hand rule on r × F, r first; CW or CCW describes the same torque seen from one side.",
+  "common_point_loss": "Weak: “The torque is simply counterclockwise, so no vector direction is needed.” It skips step 3: the prompt asks for the torque vector's direction, and CCW alone does not name an axis direction.",
+  "answer_move": "Full credit: (1) r points along +x from the axis to the force point. (2) r ⊥ F, so |τ| = rF sin 90° = rF. (3) τ = r × F: fingers along +x, curled toward +y, thumb along +z. The torque points in +z; seen from +z, that is counterclockwise.",
+  "practice_bridge": "6.3 applies the same cross product, r first, to angular momentum: L = r × p."
+ },
+ "5.4": {
+  "title": "Rotational Inertia",
+  "core_idea": "- I = Σmᵢrᵢ² for point masses, ∫r² dm for a body; r from the axis.\n- I′ = I_cm + Md², d between parallel axes; I is least through the cm.\n- Farther mass, larger I: a hoop exceeds a solid disk of equal M, R.\n- Calculus only expected for thin rods, any density (axis ⊥ rod), and thin cylindrical shells, disks or bodies of coaxial rings or shells (central axis).",
+  "what_students_need_to_understand": "Write dm in the integration variable, then set limits from where the mass sits:\n\n| Body and axis | dm | Limits |\n| Uniform rod, axis at one end | (M/L) dx | 0 to L |\n| Uniform rod, axis at center | (M/L) dx | −L/2 to L/2 |\n| Nonuniform rod | λ(x) dx | the rod's ends |\n| Disk or annular ring, central axis | σ·2πr dr | inner to outer radius |",
+  "how_this_becomes_points": "1. Fix the axis; choose Σmr² for discrete masses or ∫r² dm for a continuous body.\n2. Write dm in the integration variable (λ dx, σ dA) and r for that element.\n3. Set limits that cover the body as measured from the axis, then evaluate.",
+  "common_point_loss": "Weak: “I = ML² because all of the mass is a distance L from the axis.” It skips step 2: it puts every mass element at r = L instead of at its own distance x.",
+  "answer_move": "Full credit: (1) Axis through one end, x measured from it; the rod is continuous, so I = ∫r² dm. (2) Uniform rod: dm = (M/L) dx and r = x. (3) I = ∫₀ᴸ x²(M/L) dx = (M/L)(L³/3) = ML²/3, a third of the weak answer's ML².",
+  "practice_bridge": "5.6 needs I about the torque axis; when only I_cm is known, I′ = I_cm + Md² shifts it to that axis."
+ },
+ "5.5": {
+  "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+  "core_idea": "- Rotational equilibrium: Στ = 0, so ω is constant (possibly zero); unbalanced torques mean ω is changing.\n- Translational equilibrium: ΣF = 0. A system can have either one without the other.\n- Not expected: analyzing rotation in multiple planes at the same time.",
+  "what_students_need_to_understand": "Choose the torque axis to remove an unknown:\n\n- A force whose line of action passes through the axis has zero torque about it, so its unknown size drops out of Στ = 0.\n- If translational equilibrium also holds, ΣF = 0 then gives that force from the ones already found.",
+  "how_this_becomes_points": "1. Decide which equilibrium the prompt needs: translational, rotational or both.\n2. Write each needed condition as its own equation; for Στ = 0, name the axis and set +CW or +CCW.\n3. Give each torque its own lever arm and sign, then sum.",
+  "common_point_loss": "Weak: “Yes. If the forces sum to zero, the beam cannot rotate.” It skips step 2: it writes only ΣF = 0 and never sums torques about the pivot.",
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) No. (1) The question is about rotational equilibrium; ΣF = 0 shows translational equilibrium only. (2) Rotational equilibrium needs Στ = 0 about the pivot; take +CCW. (3) 10 N up at 1 m and 10 N down at 3 m, both right of the pivot: ΣF = 10 − 10 = 0 N, but Στ = 10 × 1 − 10 × 3 = −20 N·m ≠ 0, so the beam's ω changes.",
+  "practice_bridge": "5.6 handles the case Στ ≠ 0: the net torque divided by I gives the angular acceleration."
+ },
+ "5.6": {
+  "title": "Newton's Second Law in Rotational Form",
+  "core_idea": "- α_sys = τ_net/I_sys, with τ_net and I_sys about the same axis.\n- Linear and rotational analyses may need to be done separately: ΣF = ma for the center of mass, Στ = Iα for the rotation.\n- A linear a links to α by a = rα only through a constraint: rolling without slipping, or a string that does not slip.",
+  "what_students_need_to_understand": "Block of mass m hanging from a string wound on a pulley (radius R, inertia I), down positive:\n\n| Object | Equation |\n| Block | mg − T = ma |\n| Pulley, about its axle | TR = Iα |\n| String does not slip | a = Rα |\n\nSolve the three together; a is less than g.",
+  "how_this_becomes_points": "1. Draw the forces and choose the rotation axis.\n2. Sum torques about that axis with signs, and use I about the same axis: α = τ_net/I.\n3. Add ΣF = ma for any translating object, and a = rα where no slipping justifies it; solve together.",
+  "common_point_loss": "Weak: “α = T/m because tension is the force causing the motion.” It breaks step 2: it divides a force by mass instead of the net torque by I about the axle.",
+  "answer_move": "Full credit: (1) Axis at the axle; the axle's force (and gravity, for a disk centered on the axle) acts through it, so only the tension has a torque. (2) With the string tangent at R, τ_net = RT, so α = τ_net/I = RT/I. Mass alone is not the rotational resistance; I about the axle is.",
+  "practice_bridge": "6.5 solves ΣF = ma and Στ = Iα together for rolling up an incline: static friction points up the slope and need not equal μₛF_N."
+ }
+}

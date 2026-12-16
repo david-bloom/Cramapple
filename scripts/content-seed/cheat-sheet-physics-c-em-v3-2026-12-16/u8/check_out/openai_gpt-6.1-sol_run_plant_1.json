@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The calculus boundary has the correct scope, but it is paraphrased rather than quoted exactly as required.",
+          "evidence": "Use the supplied boundary verbatim: \"AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric field resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The cancellation table needs a condition that the charge distributions are uniform or otherwise possess the stated charge symmetry. Geometric shape alone does not guarantee these surviving components.",
+          "evidence": "For example, a nonuniformly charged ring can produce a transverse field on its geometric axis, and a nonuniformly charged finite line need not have cancellation of its along-line component on the perpendicular bisector. These are standard-physics qualifications, not additional source claims."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "Show the integral explicitly before the closed-form result to make the calculus operation in step 3 visible.",
+          "evidence": "For example, E_x = ∫[kx/(x² + R²)^(3/2)] dq = kQx/(x² + R²)^(3/2), followed separately by numerical substitution and evaluation. The existing formula and numerical result are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move",
+          "issue": "The source turns an exam-expectation boundary into an overly broad restriction on valid methods.",
+          "evidence": "\"Only attempt direct calculus integration\" and \"for any other shape, this integral is not the intended tool\" are stronger than the CED's \"only expects students\" scope. Calculus remains physically valid beyond the listed exam derivations; the draft appropriately avoids repeating this ban."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The flux sign in the final table row is wrong.",
+          "evidence": "For E against the outward normal, θ = 180° and Φ_E = EA cos 180° = −EA, not EA."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The complementary-angle conversion is stated without the condition needed to preserve the sign of flux.",
+          "evidence": "An unsigned acute angle α from the surface's plane does not identify which side of the oriented surface the field points toward. The angle with the chosen normal is θ = 90° − α for a positive normal component, but θ = 90° + α for a negative normal component. Thus step 2 cannot universally prescribe θ = 90° − α. This qualification follows from standard dot-product physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The quantitative boundary is abbreviated rather than quoted exactly as required.",
+          "evidence": "Use the supplied boundary verbatim: \"AP Physics C: Electricity & Magnetism only expects students to quantitatively apply Gauss's law to point charges and charge distributions that have spherical, cylindrical, or planar symmetry.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The instruction to calculate enclosed charge using the object's radius rather than the Gaussian radius is overgeneralized. It is correct for the worked example's exterior Gaussian surface, not for all Gauss's-law problems.",
+          "evidence": "Inside a uniformly volume-charged solid sphere of radius R, a concentric Gaussian sphere with r < R encloses q_enc = ρ(4πr³/3). Inside a uniformly charged solid cylinder, q_enc = ρπr²l. These standard-physics examples require the Gaussian radius as the boundary of the charged region actually enclosed. State the general rule as integrating the appropriate density over only the enclosed charge."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The stated radial dependence contradicts both the derived formula and the source.",
+          "evidence": "E = σ₁R₁/(ε₀r) falls off as 1/r, not 1/r². The numerical value, approximately 150.7 N/C, is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand; steps; answer_move; practice_bridge",
+          "issue": "These source fields themselves overgeneralize the exterior-shell rule for enclosed charge.",
+          "evidence": "Instructions such as \"never from the Gaussian surface's variable radius\" are incorrect for Gaussian surfaces lying inside a volume charge distribution. Restrict that warning to the exterior cylindrical-shell example; generally, q_enc is the integral of charge density over the portion actually enclosed."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

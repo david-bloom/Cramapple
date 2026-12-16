@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "5.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The word “only” incorrectly makes a no-slip or taut-string constraint necessary for every use of a = rα. For a point fixed in a rigid rotating body, its tangential acceleration satisfies a_T = rα regardless of whether the body rolls or contacts a string. Also, a taut string alone does not guarantee this relation with a pulley's angular acceleration.",
+          "evidence": "CED 5.2 states a_T = rα for a point at radius r. Replace the bullet with: “For a point on a rigid body, a_T = rα. Connecting a separate object's or the center of mass's linear acceleration to α requires an appropriate geometric constraint, such as rolling without slipping or an unwinding string that does not slip.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The link overgeneralizes static friction's role in rolling. Static friction need not supply a torque in every rolling situation, and rolling with slipping involves kinetic friction.",
+          "evidence": "Standard physics, consistent with the stated scope of 6.5: an ideal wheel rolling at constant velocity on a horizontal surface can have zero friction, while a slipping rolling object can experience kinetic friction. Qualify the example: “6.5 combines ΣF = ma and Στ = Iα for rolling motion; for an object rolling without slipping down an incline under gravity, static friction supplies the torque about its center.”"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

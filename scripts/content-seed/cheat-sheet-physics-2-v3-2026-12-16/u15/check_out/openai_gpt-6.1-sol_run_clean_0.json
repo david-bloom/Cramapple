@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "15.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The claim that bound systems have only discrete momentum values reproduces a questionable statement in the supplied CED excerpt. Quantized bound-state energies do not generally imply discrete outcomes for momentum measurements.",
+          "evidence": "The CED excerpt's 15.1 field says, \"Bound-system energy/momentum values are discrete.\" Standard quantum physics distinguishes discrete bound-state energies from momentum distributions, which can be continuous. Prefer: \"Bound systems have discrete allowed energy states.\" This is a source-level physics concern, not a mismatch with the supplied source."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "15.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The electric-force expression needs absolute values when equated to the positive centripetal-force magnitude. For an electron and a positive nucleus, q₁q₂ is negative, whereas mv²/r is positive.",
+          "evidence": "The draft equates kq₁q₂/r² with mv²/r. Write k|q₁q₂|/r² = mv²/r, with the force directed toward the nucleus. This is a standard-physics notation correction; the supplied CED excerpt also uses the potentially misleading signed-product notation."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The exact-level-gap absorption rule needs to be restricted to transitions between bound states. As written, it excludes photoionization by photons with energies above the ionization threshold.",
+          "evidence": "The topic's what_to_understand source explicitly requires distinguishing bound-to-bound transitions from ionization. For photoionization, energy beyond the threshold can become the freed electron's kinetic energy. Revise to: \"For a transition between two bound states, the absorbed or emitted photon energy equals the level difference.\" The CED excerpt's similarly absolute wording also needs this qualification."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "“Levels are negative in eV” needs the bound-state and energy-reference conditions. The ionization limit is at zero, and unbound states have nonnegative energy under the usual reference.",
+          "evidence": "This is standard physics beyond the source's explicit wording. Use: \"With zero energy assigned to a separated, stationary electron and nucleus, bound-state energies are negative; a more negative level is lower.\""
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Toward the violet end” incorrectly makes the wavelength-ranking rule sound restricted to, or universally directed toward an endpoint of, the visible spectrum.",
+          "evidence": "Atomic transitions can produce infrared, visible, or ultraviolet photons. A larger gap always means a shorter wavelength, but only within the visible range does that correspond to movement toward violet. Add that condition or omit the violet phrase."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

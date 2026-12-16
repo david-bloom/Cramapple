@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "11.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The rule τ = R_eq C_eq needs its applicability condition. An arbitrary RC network need not have a single time constant obtainable by independently combining all resistors and capacitors.",
+          "evidence": "The source reference formula explicitly limits this expression to an RC circuit reducible to one equivalent resistance and capacitance. Restore that condition. The numerical worked example is a simple series RC circuit, so its calculation is correct."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that charging reaches about 63% of final charge after one τ needs to specify an initially uncharged capacitor.",
+          "evidence": "The CED and reference entry specify a rise from zero. More generally, after one time constant the charge has completed about 63% of the change from its initial value toward its final value; it is not necessarily 63% of the final charge."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

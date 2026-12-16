@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "5.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The angular acceleration is differentiated incorrectly: the draft gives α(t) = 6Bt² instead of α(t) = 6Bt.",
+          "evidence": "From θ(t) = Bt³, ω(t) = dθ/dt = 3Bt², so α(t) = dω/dt = d(3Bt²)/dt = 6Bt. SOURCE 5.1's WORKED point-attaining answer also gives 6Bt. The draft's expression would produce incorrect angular-acceleration values and has the wrong time dependence and dimensions."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "5.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "5.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The unit-vector table gives the wrong torque direction for r along +y and F along +x: it lists +z, but the torque is along −z.",
+          "evidence": "Using τ = r × F, ŷ × x̂ = −(x̂ × ŷ) = −ẑ. This also follows directly from the card's own statement that r × F = −(F × r), together with the preceding table row x̂ × ŷ = ẑ."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

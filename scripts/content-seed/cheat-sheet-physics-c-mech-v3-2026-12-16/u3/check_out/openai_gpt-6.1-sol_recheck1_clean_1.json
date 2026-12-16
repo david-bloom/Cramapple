@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — Dissipated row",
+          "issue": "The expression F_f s needs a constant-friction condition, or F_f must explicitly denote the path-averaged friction magnitude. An approximation sign alone does not supply that condition.",
+          "evidence": "As standard physics, for sliding over a stationary surface, the dissipated mechanical energy is ∫ F_f(s) ds. It reduces to F_f s for constant kinetic-friction magnitude. The worked example satisfies this condition, but the table states the rule for sliding generally."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea — third bullet; SOURCE core_idea, what_to_understand, steps, and REFERENCE instantaneous-power entry",
+          "issue": "The source's constant-force restriction is unnecessarily narrow. Consider clarifying that P = F·v also holds for a time-varying force, using the instantaneous force and velocity. This is a source-level clarification, not a draft defect for following the supplied source.",
+          "evidence": "Standard physics gives dW = F·dr and therefore dW/dt = F·v = Fv cos θ without requiring a constant force or constant parallel component. Constancy is needed to simplify a finite work integral to W = F_parallel d, not to obtain instantaneous power."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

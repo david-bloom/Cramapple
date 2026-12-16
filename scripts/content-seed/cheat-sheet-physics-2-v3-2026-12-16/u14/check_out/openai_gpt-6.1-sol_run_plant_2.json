@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "14.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) incorrectly says the slit remains comparable to the wavelength for the illustrative numerical setup.",
+          "evidence": "With λ = 600 nm, a = 0.20 mm is about 333λ, and a = 0.10 mm is about 167λ. These widths are not comparable to λ. The calculated minima, 6.0 mm and 12 mm, are correct, and narrowing the slit does increase spreading. Replace the comparability claim or separate the numerical example from the source's comparable-width scenario."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "14.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The bright-fringe condition is stated without the required illumination conditions.",
+          "evidence": "The source core_idea specifies coherent slits, and the CED describes monochromatic illumination. ΔD = mλ gives bright fringes for coherent, same-wavelength waves that leave the slits in phase. Arbitrary illumination of two slits need not produce a stable interference pattern, and an initial relative phase shifts the maxima. Add 'For coherent, in-phase illumination of the two slits' before presenting the condition. This qualification is standard physics."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "14.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The statement that refraction into a higher-index medium adds a 180° phase change is false.",
+          "evidence": "Both source what_to_understand and the CED explicitly state that refraction does not change phase. The 180° boundary phase reversal applies to reflection from a higher-index medium, not transmission into it."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The antireflection statement implies complete cancellation without requiring equal reflected amplitudes.",
+          "evidence": "The stated index ordering and quarter-wave thickness make the two reflected contributions out of phase at normal incidence, producing destructive interference, but do not alone guarantee zero reflection. In the standard ideal, lossless coating model, complete cancellation also requires n(coating)² = n(air)n(surface). Replace 'makes them cancel' with 'makes them interfere destructively,' or supply the amplitude-matching condition. This distinction follows from standard physics; the CED describes destructive interference rather than guaranteeing complete cancellation from index ordering alone."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Use the requested verbatim CED boundary statement instead of a paraphrase.",
+          "evidence": "The draft's scope is physically correct. The exact supplied boundary statement is: \"Quantitative analysis of thin-film interference is limited to waves that are normal to the incident surface.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "1.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“An average over an interval uses only the values at its two ends” is too general. Average velocity uses endpoint positions, and average acceleration uses endpoint velocities; averages in general do not depend only on endpoint values.",
+          "evidence": "For example, average speed requires total distance divided by elapsed time, which endpoint positions do not determine. Replace with: “Average velocity is Δx/Δt; average acceleration is Δv/Δt, using endpoint positions or velocities, respectively.” This distinction follows from standard physics."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak + full credit",
+          "issue": "The worked unit omits the given position function, so students cannot perform or check the differentiation in step 2 from the information presented.",
+          "evidence": "The source WORKED EXAMPLE question supplies x(t) = 2t³ − 6t² + 4t, but neither draft Score card includes it. Endpoint positions alone do not determine the instantaneous velocity or acceleration. Restore the function and specify that x is in meters and t in seconds. The displayed derivatives and numerical results are otherwise correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE what_to_understand",
+          "issue": "The source's claim that true derivatives are not limits of averages is mathematically misleading. Using derivative notation does not change the limit definition of a derivative.",
+          "evidence": "Instantaneous velocity is dx/dt = lim(Δt→0) Δx/Δt, where the limit exists. The valid course distinction is that calculus and explicit derivative notation are expected. The draft correctly uses derivatives without repeating this source error."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE answer_move and practice_bridge",
+          "issue": "The source incorrectly restricts average-rate formulas to two data points rather than continuous functions.",
+          "evidence": "Average velocity over an interval remains [x(t₂) − x(t₁)]/(t₂ − t₁) when a continuous position function is given. The draft's mechanism table correctly repairs this source error."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "1.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The nonlinear-function row incorrectly says that the midpoint value times Δt is always wrong and that integration is the only possible method.",
+          "evidence": "Linearity guarantees an exact midpoint calculation, but it is not necessary. For example, a(t) = a₀ + k(t − t_mid)³ has average acceleration a₀ over an interval symmetric about t_mid, exactly equal to its midpoint value. This is a standard mathematical consequence of the odd term integrating to zero. Replace the row with: “Use the definite integral, or another justified way to obtain the exact average; the midpoint shortcut is not generally exact.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE weak",
+          "issue": "The explanation treats nonlinearity alone as proof that midpoint acceleration differs from average acceleration.",
+          "evidence": "The shortcut is indeed wrong for this particular quadratic, but nonlinearity alone does not establish that. Here the actual average is Δv/Δt = 36/3 = 12 m/s², whereas the midpoint value is 9 m/s². Use that comparison, or explain that midpoint acceleration is not generally the average for nonlinear functions."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

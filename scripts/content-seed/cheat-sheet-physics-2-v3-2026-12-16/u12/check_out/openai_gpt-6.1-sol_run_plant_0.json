@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "12.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "12.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, 180° row",
+          "issue": "The magnetic force is zero for antiparallel velocity and magnetic field, not “qvB, reversed.”",
+          "evidence": "sin 180° = 0, so F_B = 0. The table contradicts both SOURCE 12.2 core_idea and SCORE step 1. Replace this cell with “0.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea and KNOW mechanism",
+          "issue": "The magnitude expressions need |q|, or an explicit definition that q denotes charge magnitude. As written, the draft discusses negative q but gives qvB as a force magnitude and upper bound.",
+          "evidence": "For signed charge q, the magnitude is F_B = |q|vB sin θ. The 90° magnitude and the upper bound for other angles are |q|vB. The positive-charge worked answer is unaffected."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 12.2 core_idea and what_to_understand",
+          "issue": "Clarify the source’s charge notation when describing force magnitude.",
+          "evidence": "These source fields call qvB sin θ a magnitude without defining q as nonnegative. Use |q| or explicitly define q as the magnitude of the charge."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "State the conditions for F = IℓB sin θ: a straight wire segment in a uniform external magnetic field.",
+          "evidence": "This standard-physics formula uses one field magnitude and one angle for the entire segment. It is not generally the total force on a curved wire or a wire experiencing a spatially varying field."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "12.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea, first bullet",
+          "issue": "The long-straight-wire field formula incorrectly contains r² in the denominator.",
+          "evidence": "The correct expression is B = μ₀I/(2πr), as given in SOURCE 12.3 core_idea, the CED excerpt, the mechanism table, and SCORE step 1. The field decreases as 1/r, not 1/r²."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea and KNOW mechanism, force-on-wire statements",
+          "issue": "The force formula needs its applicability conditions: a straight wire segment in a uniform external magnetic field, with θ measured between conventional current and that field.",
+          "evidence": "F = IℓB sin θ is the standard result under those conditions, not a general total-force formula for an arbitrary wire or a spatially varying field. This is a standard-physics qualification not explicitly supplied by the source."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "3.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "3.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The work is zero, not Fd, when the force is always perpendicular to the displacement.",
+          "evidence": "The last table row contradicts W = ∫ F · dr: perpendicular vectors have zero dot product at every point. Replace its Work cell with “0.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "3.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The force sign is reversed in the row where U falls as x increases.",
+          "evidence": "A falling U(x) has dU/dx < 0, so F_x = −dU/dx > 0. Replace “negative” with “positive” in that row. The stated result, motion being pushed toward lower U, is consistent with a positive force there."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit",
+          "issue": "State the given potential-energy function explicitly so the worked unit is self-contained.",
+          "evidence": "The source worked-example question supplies U(x) = x³ − 3x, with U in joules and x in meters, but the draft never explicitly states that function before differentiating it. The displayed force calculation and equilibrium classification are correct for that function."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea, practice_bridge, and steps",
+          "issue": "The source overstates the distinction between differentiation and graphical slope, and makes the second-derivative test sound mandatory.",
+          "evidence": "As standard calculus-based physics, a tangent slope on a U-versus-x graph represents dU/dx and can correctly determine force. Equilibrium can also be classified from a local minimum or maximum without requiring a nonzero second derivative; the second-derivative test is inconclusive when U″ = 0. The draft correctly permits graph interpretation and describes the second derivative as only one method."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

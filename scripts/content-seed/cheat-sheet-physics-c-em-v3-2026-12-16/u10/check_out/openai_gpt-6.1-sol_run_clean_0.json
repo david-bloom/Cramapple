@@ -1,0 +1,63 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The claim that excess charge sits on the outer surface needs a condition excluding charges inside cavities. In electrostatic equilibrium, E = 0 within the conducting material, but charged cavities can have induced charge on their inner surfaces.",
+          "evidence": "Standard electrostatics: a charge inside a closed conducting cavity induces charge on the cavity wall. Qualify the outer-surface statement with 'with no charges inside any cavities,' or explicitly restrict this card to solid conductors."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The curvature rule is presented as universal. Curvature alone does not determine surface charge density or guarantee that the strongest exterior field occurs at the sharpest point; the surrounding charges and conductors also matter.",
+          "evidence": "Standard electrostatics: external fields can produce large surface charge densities on gently curved regions. State the usual tendency for an isolated charged conductor rather than an unconditional rule. The worked example already supplies the necessary isolated-conductor context."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 10.1 core_idea; practice_bridge; REFERENCE entries",
+          "issue": "The source also needs qualifications for its outer-surface and curvature claims.",
+          "evidence": "The core_idea says 'entirely on its outer surface,' and practice_bridge says charge density and exterior field are 'always highest' at the most sharply curved regions. The reference explanation that the interior has no net charge should distinguish conducting material from cavities containing charges."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "10.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement is paraphrased rather than quoted exactly, and it omits the CED's inclusion of quantitative 'description.' Replace it with the supplied verbatim boundary statement.",
+          "evidence": "\"While other shapes are also able to separate charges, AP Physics C: Electricity & Magnetism only expects the quantitative analysis and description of parallel-plate capacitors, concentric spherical capacitors, and coaxial cylindrical capacitors.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "Define the terminal order for ΔV. The positive integral from R₁ to R₂ is the inner-to-outer potential drop, V(R₁) − V(R₂), not the signed change V(R₂) − V(R₁). Without that definition, the displayed integral can teach the wrong sign convention.",
+          "evidence": "For a positively charged inner conductor, V(R₂) − V(R₁) = −∫ from R₁ to R₂ of E_r dr. The positive table expressions and worked capacitance are correct if ΔV is explicitly defined as V_inner − V_outer and Q is the positive inner-conductor charge magnitude. Use the analogous positive-plate-minus-negative-plate definition for parallel plates."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; KNOW mechanism",
+          "issue": "The ideal-geometry formulas need an explicit negligible-fringing condition. Flat, uniformly separated plates alone do not guarantee a uniform field or C = κε₀A/d; likewise, the coaxial expression neglects end effects.",
+          "evidence": "The CED identifies the parallel-plate field formula as a small-separation-limit result, and the reference entry excludes the edges from its uniform-field claim. Add a shared qualification such as 'Ideal geometries, neglecting edge/end effects; plate separation is small compared with lateral dimensions.'"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 10.3 what_to_understand; WORKED point-attaining answer",
+          "issue": "The source should distinguish necessary geometric conditions from idealizing approximations and should not generalize the direction of a parallel-plate approximation's error.",
+          "evidence": "The source omits fringing conditions and concludes that the parallel-plate formula 'overestimates capacitance for this converging-field geometry.' The particular weak expression does overestimate the example's capacitance, but other choices of effective plate area can underestimate it. The draft correctly avoids repeating that generalization."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

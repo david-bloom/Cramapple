@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "12.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The r < R row incorrectly gives the line integral as B(πr²). It must be B(2πr): Ampère’s law uses the loop’s circumference, not its enclosed area.",
+          "evidence": "For a circular loop with constant tangential B, ∮B · dl = B∮dl = B(2πr). The Full-credit answer correctly uses this expression, contradicting the table."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statements are shortened rather than quoted exactly as requested. In particular, 'Only expected: symmetrical fields' drops the limitation to quantitative application of Ampère’s law and can imply a broader restriction on the topic.",
+          "evidence": "Use the supplied statements verbatim: \"AP Physics C: Electricity & Magnetism only expects quantitative application of Ampère's law limited to situations involving symmetrical magnetic fields. Long straight wires, long solenoids carrying currents, as well as conductive slabs or cylindrical conductors carrying a current density, are the types of shapes to which Ampère's law will be applied on the AP Physics C: Electricity & Magnetism Exam.\" And: \"AP Physics C: Electricity & Magnetism does not expect students to use Maxwell's fourth equation with a changing electric field. However, students should understand that a changing electric field generates a magnetic field.\""
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 overgeneralizes the circular-wire procedure by requiring B to be constant and parallel to dl everywhere on the loop. Valid loops for solenoids and slabs generally have multiple segments with different contributions.",
+          "evidence": "The source requires evaluating the integral from the field behavior on the chosen loop, not a constant parallel field around every loop. Standard physics allows perpendicular segments to contribute zero and, for an ideal long solenoid, the exterior segment to contribute approximately zero. Revise to evaluate the integral segment by segment, using symmetry where applicable."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism / SCORE full credit",
+          "issue": "The cylindrical-conductor setup omits conditions needed to infer a constant tangential field and use the displayed radial-current integral. Specify a long conductor, neglect end effects, and state that the current is axial with cylindrically symmetric density J(r).",
+          "evidence": "The source worked example specifies a long cylindrical conductor with current density varying with radius. As a matter of standard physics, a cylindrical shape alone does not establish the magnetic-field symmetry asserted in the draft."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

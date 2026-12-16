@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "1.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The range row incorrectly says it uses only the horizontal axis, and step 3 overgeneralizes independent-axis analysis into solving one axis alone unless a resultant is requested. Finding range generally requires obtaining the flight time from vertical motion and using that same time in the horizontal equation. This is required even though range is a horizontal displacement, not a resultant magnitude.",
+          "evidence": "The table's own expression, v_x0 × 2v_y0/g, uses both initial velocity components. For equal launch and landing heights, vertical motion gives T = 2v_y0/g, then horizontal motion gives R = v_x0 T. This is standard projectile physics. Revise the row to identify both axes and revise step 3 to allow transferring the shared time between axis equations."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 1.5 core_idea; what_to_understand; practice_bridge",
+          "issue": "The source incorrectly assigns qualitative three-dimensional motion to Mechanics. Keep the draft's Mechanics-only quantitative scope rather than importing that source claim.",
+          "evidence": "The supplied CED boundary states: \"AP Physics C: Mechanics only expects students to quantitatively analyze the motion of an object in two dimensions. AP Physics C: Electricity and Magnetism expects students to also qualitatively describe the motion of a particle in three dimensions.\" The qualitative three-dimensional expectation belongs to E&M, not Mechanics."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

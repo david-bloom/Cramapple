@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "12.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statements are abridged rather than quoted exactly as required. In particular, “Only expected: symmetrical fields” loses the restriction to quantitative application of Ampère’s law.",
+          "evidence": "Use the supplied statements verbatim: “AP Physics C: Electricity & Magnetism only expects quantitative application of Ampère's law limited to situations involving symmetrical magnetic fields. Long straight wires, long solenoids carrying currents, as well as conductive slabs or cylindrical conductors carrying a current density, are the types of shapes to which Ampère's law will be applied on the AP Physics C: Electricity & Magnetism Exam.” And: “AP Physics C: Electricity & Magnetism does not expect students to use Maxwell's fourth equation with a changing electric field. However, students should understand that a changing electric field generates a magnetic field.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 incorrectly makes constant magnitude and parallel alignment around the entire loop a general requirement. This works for the circular conductor example but not for all listed Ampère’s-law geometries.",
+          "evidence": "For a long solenoid, the usual rectangular loop has perpendicular segments with B · dl = 0 and an exterior segment whose contribution is neglected in the ideal-long-solenoid approximation. Say to choose a symmetry-matched loop and evaluate each segment using its field magnitude and alignment."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "A cylindrical conductor alone does not establish the symmetry needed for the table. State that it is long, carries an axially directed current density J(r′), and that the loop is coaxial and perpendicular to the conductor’s axis.",
+          "evidence": "The supplied worked example specifies a long cylindrical conductor with current density varying with radius. As standard physics, the reductions ∮B · dl = B(2πr) and I_enc = ∫₀ʳ J(r′)2πr′ dr′ require the corresponding symmetry and current direction; they do not follow merely from a conductor having radius R."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

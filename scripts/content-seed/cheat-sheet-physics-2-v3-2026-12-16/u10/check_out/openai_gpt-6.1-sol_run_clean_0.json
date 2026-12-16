@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "10.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The Coulomb-law calculation needs a point-charge-model condition. As written, it appears applicable directly to any of the charged objects or systems mentioned in the scope statement, including extended objects.",
+          "evidence": "The source defines a point charge as an object whose physical size is negligible for the analysis. Standard physics: k|q₁q₂|/r² applies directly to point charges and appropriate equivalent-point-charge distributions, not arbitrary extended charged objects. Add 'For point charges or objects modeled as point charges' before introducing the calculation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea — Scope",
+          "issue": "The scope paraphrase preserves the meaning, but the user requests exact boundary quotations.",
+          "evidence": "Use: \"AP Physics 2 only expects students to make calculations of the electric force between four or fewer interacting charged objects or systems. The analysis of the resulting electric force from more charges is allowed in situations of high symmetry.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "“Friction or contact: electrons transfer; net charges change” makes charge transfer inevitable. Contact does not necessarily produce a net transfer or change either object's net charge.",
+          "evidence": "The source's what_to_understand field says friction and contact 'can move electrons between objects.' Change the draft to 'Friction or contact can transfer electrons between objects, changing their net charges.'"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "“Charge cannot pile up ... at a junction” needs the circuit-model condition. Charge conservation alone does not prohibit accumulation; unequal total currents into and out of a region change its stored charge.",
+          "evidence": "Standard physics: total current in equals total current out at an ideal junction with no charge accumulation, including steady-current conditions. Say 'At an ideal circuit junction, charge does not accumulate, so total current in equals total current out.'"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "10.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps — step 2",
+          "issue": "“Find each magnitude, k|q|/r²” is presented as a general procedure for every source. It needs to be restricted to point sources or sources that can be treated as equivalent point charges.",
+          "evidence": "The reference labels this expression 'Field magnitude of a point charge,' and the draft's own core card correctly says 'A point source's field.' Standard physics: an arbitrary extended object's field cannot generally be calculated by placing its total charge at one point."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea — Scope",
+          "issue": "The scope paraphrase preserves the meaning, but the user requests exact boundary quotations.",
+          "evidence": "Use: \"AP Physics 2 only expects students to make calculations of the electric field resulting from four or fewer charged objects or systems. Analysis of the electric field resulting from more charges is allowed in situations of high symmetry. Students will only be expected to perform qualitative analysis of electric fields within insulators.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

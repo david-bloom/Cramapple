@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "15.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Constant temperature alone does not require equal absorbed and emitted radiative power. The statement needs the equilibrium condition.",
+          "evidence": "The CED says \"if in equilibrium at constant temperature.\" A blackbody maintained at constant temperature by a heater can emit more radiative power than it absorbs. Replace \"at constant temperature\" with \"in thermal equilibrium.\""
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The power multiplier for doubling temperature is incorrect.",
+          "evidence": "At fixed area, P₂/P₁ = (T₂/T₁)⁴ = 2⁴ = 16, not 8."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The higher-intensity row incorrectly says maximum kinetic energy increases.",
+          "evidence": "At fixed frequency above threshold, greater intensity increases the emission rate but leaves K_max = hf − φ unchanged. This contradicts both the source's what_to_understand field and SCORE step 3."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 3 needs a fixed-frequency condition for its absolute claim about intensity.",
+          "evidence": "The photon-number explanation applies when intensity changes at fixed frequency. As a matter of standard physics, intensity can also change when photon energy changes; intensity alone does not determine the emission rate or electron energy. Revise to: \"At fixed frequency, increasing intensity increases photon arrival rate, not K_max.\""
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "15.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The Compton-shift formula has the wrong sign.",
+          "evidence": "It must be Δλ = (h/(mₑc))(1 − cos θ), not (1 + cos θ). The draft formula contradicts the CED and the draft's own angle table: it predicts the largest shift at 0° and zero shift at 180°."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE full credit",
+          "issue": "State that the free electron is initially at rest. The standard shift formula and the worked momentum equation require that condition.",
+          "evidence": "By standard physics, Δλ = (h/(mₑc))(1 − cos θ) assumes an initially stationary electron. Likewise, final electron momentum plus scattered-photon momentum equals incident-photon momentum only when initial electron momentum is zero; otherwise that initial momentum must be included."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 15.6 core_idea and what_to_understand; CED excerpt 15.6",
+          "issue": "The supplied sources also leave the initially stationary electron assumption unstated.",
+          "evidence": "Add that assumption when presenting the standard Compton-shift formula and the claim that the photon transfers energy to the electron. For an initially moving electron, the photon can instead gain energy."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

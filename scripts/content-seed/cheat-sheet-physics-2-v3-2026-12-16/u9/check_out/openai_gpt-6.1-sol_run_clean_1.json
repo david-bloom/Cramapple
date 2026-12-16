@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "9.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "W = −PΔV is presented without identifying P as constant pressure or the appropriate average external pressure. A student could incorrectly substitute an endpoint pressure for a variable-pressure process.",
+          "evidence": "The source and CED qualify this expression as applying to constant/average external pressure. Write W = −PΔV for constant external pressure, or use the appropriate average external pressure; otherwise determine the signed work from the P–V area."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The mixing-temperature formula and two-object heat balance omit their necessary conditions. They require negligible energy exchange with the surroundings or container, no phase change, and no other relevant energy transfers.",
+          "evidence": "The source worked example specifies an insulated container. Without those assumptions, the two objects' thermal energy changes need not sum to zero, and their final temperature need not equal the stated heat-capacity-weighted average. Add the conditions before presenting the general mixing rule."
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "P = AσT⁴ is stated as the emitted power of an arbitrary object without the blackbody condition.",
+          "evidence": "Standard physics, rather than the supplied topic sources: emitted thermal-radiation power is P = εAσT⁴. The displayed expression requires an ideal blackbody, ε = 1, which is not among the stated defaults. Specify a blackbody or include emissivity."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "9.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps; SCORE full credit",
+          "issue": "The explanation makes the room's much larger number of configurations, associated with its size, the reason its entropy gain exceeds the coffee's loss. Room size is not what determines that comparison; the important condition is that heat transfers from hotter coffee to a cooler room.",
+          "evidence": "Standard qualitative thermodynamics: transferring energy into the cooler recipient increases its entropy more than removing that energy decreases the hotter donor's entropy. A large room helps keep the room's temperature approximately constant, but a smaller cooler recipient also produces a total entropy increase. Revise step 3 and the full-credit explanation to connect energy dispersal explicitly to the hot-to-cold transfer."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 9.6 — WORKED point-attaining answer",
+          "issue": "The source itself contains the same misleading room-size rationale and should be corrected alongside the draft.",
+          "evidence": "The source attributes the larger entropy gain to 'the far larger number of possible atomic configurations available in the much bigger room.' Replace this with qualitative reasoning about energy transferring from the higher-temperature coffee to the lower-temperature room."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

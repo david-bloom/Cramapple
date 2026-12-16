@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "id": "14.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (1) incorrectly says the numerical slit widths remain comparable to the wavelength.",
+          "evidence": "With λ = 600 nm, a = 0.20 mm is about 333λ, and a = 0.10 mm is about 167λ. Neither is comparable to λ. Remove the comparability claim and explain that narrowing the slit increases spreading even for these much larger slit widths. The calculated first-minimum positions, 6.0 mm and 12 mm, are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "14.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea; SCORE steps",
+          "issue": "The bright-fringe rule omits the coherent, in-phase illumination condition.",
+          "evidence": "The source core_idea explicitly specifies coherent slits. As written, the draft makes slit separation alone sufficient for bright fringes at ΔD = mλ. Standard physics additionally requires a stable relative phase for a stationary interference pattern; the stated integer-wavelength condition assumes the slits emit in phase. State that the two slits are coherently illuminated in phase."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "14.9",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "The antireflection statement implies complete cancellation from the index ordering and quarter-wave thickness alone.",
+          "evidence": "A quarter-wave coating with n(air) < n(coating) < n(surface) makes the two reflected contributions opposite in phase, producing destructive interference. Complete cancellation also requires matching their amplitudes; for an ideal lossless single-layer coating at normal incidence, n(coating)² = n(air)n(surface). This is standard physics beyond the supplied source, which describes destructive interference rather than guaranteeing complete cancellation. Replace 'makes them cancel' with 'makes them interfere destructively' unless the amplitude-matching condition is supplied."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Part (3) does not carry out step 3's promised combination of reflection phase changes and the extra path measured in film wavelengths.",
+          "evidence": "Part (3) only states that both effects matter. To demonstrate step 3 qualitatively or symbolically, state that at normal incidence the extra path is 2t, compare 2t with the in-film wavelength, and account for an additional half-cycle offset when exactly one reflection flips phase."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The scope statement is physically equivalent to the CED restriction, but the requested verbatim boundary wording is not used.",
+          "evidence": "Use the supplied boundary statement exactly: \"Quantitative analysis of thin-film interference is limited to waves that are normal to the incident surface.\""
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

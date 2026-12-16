@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "8.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The expression labeled as a magnitude needs an absolute value or an explicit positive-charge condition. A signed negative charge element cannot produce a negative field magnitude.",
+          "evidence": "The draft says “fields of magnitude dE = k dq/r².” For magnitudes, use dE = k|dq|/r²; alternatively, describe the signed vector contribution dE⃗ = k(dq/r²)r̂. This is a standard-physics notation issue."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "8.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement preserves the listed geometries, but it is paraphrased despite the explicit requirement to quote boundary statements exactly. Replace the opening bullet with the verbatim CED statement.",
+          "evidence": "The required wording is: “AP Physics C: Electricity & Magnetism only expects students to use calculus to find the electric field resulting from the following charge distributions and locations: an infinitely long, uniformly charged wire or cylinder at a distance from its central axis, a thin ring of charge at a location along the axis of the ring, a semicircular arc or part of a semicircular arc at its center, and a finite wire or line charge at a point collinear with the line charge or at a location along its perpendicular bisector.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE core_idea; SOURCE answer_move",
+          "issue": "Correct the source guidance rather than carrying its stronger restrictions into future drafts. The core_idea omits part of a semicircular arc, and answer_move turns an assessment-expectation boundary into an instruction not to attempt other integrals.",
+          "evidence": "The source core_idea lists only “a semicircular arc at its center,” whereas the CED also includes part of a semicircular arc. The source answer_move says “Only attempt direct calculus integration” for the listed cases and declares integration unintended for every other shape. The CED states what students are expected to calculate, not a general prohibition on using integration elsewhere."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "9.1": {
+  "title": "Kinetic Theory: Temperature and Pressure",
+  "core_idea": "- Kelvin temperature is characterized by the atoms' average kinetic energy: K_avg ∝ T, while v_rms ∝ √T.\n- Pressure exists throughout the gas, not only at its walls.\n- Not expected: the functional form of the Maxwell-Boltzmann distribution. Expected: how its features relate to the gas temperature.",
+  "what_students_need_to_understand": "K_avg ∝ T and K_avg ∝ v_rms², so speed moves by the square root of the temperature factor:\n\n| Kelvin T | K_avg | v_rms | Maxwell-Boltzmann curve |\n| × 2 | × 2 | × √2 ≈ 1.41 | peak at a higher speed; flatter, wider, more atoms in the high-speed tail |\n| × 4 | × 4 | × 2 | same shift, larger |",
+  "how_this_becomes_points": "1. Find K_avg = (3/2)k_BT with T in kelvin.\n2. Scale the speed: K_avg ∝ v_rms², so v_rms changes by the square root of the temperature factor.\n3. Describe the Maxwell-Boltzmann curve in words (peak position, spread, high-speed tail); no formula for the distribution is needed.",
+  "common_point_loss": "Weak: “K_avg = 6.21 × 10⁻²¹ J. At 600 K the energy doubles, so the peak speed doubles too.” It breaks step 2: the speed grows by √2, not 2.",
+  "answer_move": "Full credit: (1) K_avg = (3/2)(1.38 × 10⁻²³ J/K)(300 K) = 6.21 × 10⁻²¹ J; at 600 K it doubles to 1.24 × 10⁻²⁰ J. (2) K_avg ∝ v_rms², so v_rms rises by √2 ≈ 1.41, not by 2. (3) The Maxwell-Boltzmann peak moves to a higher speed and the curve flattens and widens, with more atoms in the high-speed tail.",
+  "practice_bridge": "9.4 adds K_avg over all N atoms: U = (3/2)Nk_BT is the whole internal energy of a monatomic ideal gas."
+ },
+ "9.2": {
+  "title": "The Ideal Gas Law",
+  "core_idea": "- Every temperature in an ideal-gas calculation is in kelvin: T(K) = T(°C) + 273.\n- Fixed amount of gas: P₁V₁/T₁ = P₂V₂/T₂, valid even when P, V and T all change.\n- Amount in moles: use R; amount as a number of atoms: use k_B.",
+  "what_students_need_to_understand": "Holding one variable constant (fixed amount of gas) sets the graph shape:\n\n| Held constant | Relationship | Graph |\n| V (rigid container) | P ∝ T | P vs T: straight line; extrapolated to P = 0, it meets absolute zero |\n| P | V ∝ T | V vs T: straight line toward 0 K |\n| T (an isotherm) | P ∝ 1/V | P vs V: concave-up curve, not a straight line |",
+  "how_this_becomes_points": "1. Convert every temperature to kelvin before substituting.\n2. Name what stays constant (the amount of gas, plus V, P or T if one is fixed) and reduce PV = nRT to the matching ratio.\n3. Solve, then convert back to °C only if the question asks for it.",
+  "common_point_loss": "Weak: “P₁/T₁ = P₂/T₂, so 2.0 × 10⁵/27 = 3.0 × 10⁵/T₂ and T₂ = 40.5 °C.” It skips step 1: the ratio holds only for kelvin temperatures.",
+  "answer_move": "Full credit: (1) T₁ = 27 + 273 = 300 K. (2) Sealed, rigid container: n and V are fixed, so P₁/T₁ = P₂/T₂ and T₂ = (300 K)(3.0 × 10⁵ Pa / 2.0 × 10⁵ Pa) = 450 K. (3) T₂ = 450 − 273 = 177 °C.",
+  "practice_bridge": "9.4 uses PV = nRT to turn each point of a PV diagram into a temperature, so ΔU = (3/2)nRΔT can be read from the graph."
+ },
+ "9.3": {
+  "title": "Thermal Energy Transfer and Equilibrium",
+  "core_idea": "- Net energy transfer runs spontaneously from the higher-temperature system to the lower one: in a collision, energy is more likely to pass from a higher-energy atom to a lower-energy atom.\n- That is a statistical result of many collisions, not a rule for each one.\n- Thermal processes: conduction, convection, radiation.",
+  "what_students_need_to_understand": "Hot block A touching cold block B:\n\n| | Before equilibrium | At thermal equilibrium |\n| Average kinetic energy per atom | higher in A | equal (same temperature) |\n| Collisions at the interface | transfer energy both ways | still transfer energy both ways |\n| Net energy transfer | A → B | zero; the atoms keep moving |",
+  "how_this_becomes_points": "1. Compare the temperatures (average kinetic energy per atom) to give the direction of net transfer.\n2. Justify it with many random collisions: higher-energy atoms more likely give energy to lower-energy ones.\n3. Describe equilibrium: equal temperatures, zero net transfer, atoms still moving and colliding.",
+  "common_point_loss": "Weak: “Heat rises from the hot block to the cold block, and once they match, the atoms stop moving.” It skips step 2 (no collision reasoning) and breaks step 3 (motion never stops).",
+  "answer_move": "Full credit: (1) A at 80 °C has a higher average kinetic energy per atom than B at 20 °C, so net energy goes A → B. (2) At the interface, a higher-energy atom is more likely to give energy to a lower-energy atom; over billions of collisions the net flow is A → B. (3) At the common temperature, collisions still move energy both ways, but the net transfer is zero; the atoms do not stop.",
+  "practice_bridge": "9.5 puts numbers on this flow: for two objects exchanging energy only with each other, energy lost by the hotter one equals energy gained by the cooler one, which fixes the common final temperature."
+ },
+ "9.4": {
+  "title": "The First Law of Thermodynamics",
+  "core_idea": "- W is work done ON the gas. For a constant (or average) external pressure, W = −PΔV: a compression (ΔV < 0) gives W > 0, an expansion W < 0.\n- Otherwise |W| = area under the P-V curve, with the sign from compression or expansion.\n- Monatomic ideal gas: no internal potential energy, so ΔU = (3/2)nRΔT; U changes only when T does.",
+  "what_students_need_to_understand": "Each special process simplifies ΔU = Q + W:\n\n| Process | What is zero | First law becomes |\n| Isovolumetric | W = 0 | ΔU = Q |\n| Isothermal (ideal gas) | ΔU = 0 | Q = −W |\n| Adiabatic | Q = 0 | ΔU = W |\n| Isobaric | none | W = −PΔV, then ΔU = Q + W |",
+  "how_this_becomes_points": "1. Write ΔV = V_f − V_i with its sign, then W = −PΔV for the constant external pressure (or ± the P-V area).\n2. Give Q its sign: + for energy into the gas, − for energy out.\n3. Add: ΔU = Q + W, and state whether the internal energy rises or falls.",
+  "common_point_loss": "Weak: “W = −(1.5 × 10⁵ Pa)(0.015 m³) = −2250 J, so ΔU = −900 J − 2250 J = −3150 J.” It breaks step 1: a compression has ΔV = −0.015 m³, so W on the gas is positive.",
+  "answer_move": "Full credit: (1) Constant external pressure; ΔV = 0.025 m³ − 0.040 m³ = −0.015 m³, so W = −(1.5 × 10⁵ Pa)(−0.015 m³) = +2250 J. (2) 900 J leaves as heat: Q = −900 J. (3) ΔU = −900 J + 2250 J = +1350 J: the internal energy rises even though the gas released heat, because the work done on it exceeds the energy lost.",
+  "practice_bridge": "9.6 adds what the first law leaves open: energy conservation allows either direction, and the second law decides which way an isolated system's processes run."
+ },
+ "9.5": {
+  "title": "Specific Heat and Thermal Conductivity",
+  "core_idea": "- Specific heat c is modeled as independent of temperature: one value across the whole ΔT.\n- c and thermal conductivity k are intrinsic to the material (set by its atomic arrangement and interactions), not by the object's size.\n- In Q/Δt = kAΔT/L, k is thermal conductivity, not the Coulomb constant.",
+  "what_students_need_to_understand": "Mixing two objects in an insulated container (no phase change): the final temperature is the heat-capacity-weighted average, T = (m₁c₁T₁ + m₂c₂T₂)/(m₁c₁ + m₂c₂), so it sits nearer the object with the larger mc.\n\n| Change, all else equal | Conduction rate Q/Δt |\n| Area A doubled | × 2 |\n| Thickness L doubled | × ½ |\n| ΔT across the material doubled | × 2 |",
+  "how_this_becomes_points": "1. Insulated system: set energy lost by the warmer object equal to energy gained by the cooler one, each as mcΔT with a positive temperature change.\n2. Substitute and solve for the final temperature algebraically.\n3. Check it lies between the starting temperatures, nearer the object with the larger mc.",
+  "common_point_loss": "Weak: “The final temperature is the average of the two: (90 + 20)/2 = 55 °C.” It skips step 1: masses and specific heats never enter.",
+  "answer_move": "Full credit: (1) (0.50 kg)(450 J/(kg·°C))(90 − T) = (0.30 kg)(4186 J/(kg·°C))(T − 20). (2) 225(90 − T) = 1255.8(T − 20), so 45366 = 1480.8T and T ≈ 30.6 °C. (3) 30.6 °C is between 20 °C and 90 °C and near the water's start, because the water's heat capacity mc (1255.8 J/°C) is larger than the metal's (225 J/°C).",
+  "practice_bridge": "15.4 quantifies radiation, the third thermal process: the power an ideal blackbody emits, P = AσT⁴, depends on its kelvin temperature."
+ },
+ "9.6": {
+  "title": "Entropy and the Second Law of Thermodynamics",
+  "core_idea": "- Entropy: qualitatively, the tendency of energy to spread; a state function, maximum at thermodynamic equilibrium.\n- Second law: the total entropy of an isolated system never decreases; it stays constant only if every process is reversible.\n- Only qualitative treatment of the second law is in scope.",
+  "what_students_need_to_understand": "Whether entropy can fall depends on the system chosen:\n\n| System | Its entropy |\n| Isolated (coffee plus room, approximately) | never decreases; rises in a spontaneous, irreversible process |\n| Closed, energy leaving (the coffee alone, cooling) | can decrease |\n| Closed, energy entering (the room, warming) | can increase |",
+  "how_this_becomes_points": "1. Name the system and say whether energy can cross its boundary (closed) or not (isolated).\n2. For a closed part, use the energy flow: its entropy can fall when energy leaves.\n3. For the isolated whole, argue in words: energy spreads from hotter to colder, so total entropy rises.",
+  "common_point_loss": "Weak: “The second law says entropy never decreases, so the coffee's entropy and the room's entropy both increase.” It skips step 1: the coffee alone is not an isolated system.",
+  "answer_move": "Full credit: (1) The coffee alone is not isolated (thermal energy leaves it); coffee plus room is approximately isolated. (2) The coffee's entropy decreases as it cools. (3) Total entropy increases: energy spreads from the hotter coffee into the cooler room, and the same energy raises the cooler room's entropy more than it lowers the coffee's. The second law constrains only the isolated whole.",
+  "practice_bridge": "9.3 gives the mechanism behind this: hot-to-cold net transfer is the most probable outcome of many random collisions, the same energy spreading that entropy describes."
+ }
+}
