@@ -13,7 +13,7 @@ Each folder holds `source_snapshot.json` (Production, read-only SELECT on 2026-1
 - **Controls:** 27 planted defects (3 or 4 per folder). kimi-k3.1-pro caught all 27. gpt-6.1-sol caught 26: it missed the 14.8 arithmetic plant (the report script counted 14.8 as caught because GPT raised an unrelated finding there). So GPT's arithmetic checks on 14.7 and 14.8 are not trusted on their own; the agent and the parent recomputed every number in both.
 - **Agents' own runs:** both models on clean and planted copies, arbitration, rechecks, then a strict read. Every agent ended with every topic clean on both models on its final text.
 - **Rejected checker claims (Production titles win):** Kimi placed Diffraction at 14.8 (it is 14.7) and called 15.4 wave-particle duality (it is Blackbody Radiation).
-- **Parent's independent pass:** a fresh gpt-6.1-sol pass on a sample of 8 topics (9.4, 10.6, 11.3, 12.4, 13.4, 14.9, 15.3, 15.6) found no defects; suggestions only. The sample covers every unit and the topics with the most new content; the owner asked for a sample, not all 46.
+- **Parent's independent pass:** a fresh gpt-6.1-sol pass on a sample of 9 topics (9.4, 10.2 after the owner edit, 10.6, 11.3, 12.4, 13.4, 14.9, 15.3, 15.6) found no defects; suggestions only. The sample covers every unit and the topics with the most new content; the owner asked for a sample, not all 46.
 - **Parent's own checks:**
   - recomputed every labelled illustrative number (list below);
   - recomputed the 9.4 worked example (source defect below);
