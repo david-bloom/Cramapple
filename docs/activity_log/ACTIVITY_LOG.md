@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Cheat Sheet v3 session closed. v3 live in all 10 subjects in Development and Production, with worked examples and fixes (APPROVAL-0295 to 0313, PRs 720-728); signed-in render not verified from this container. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_16_CHEAT_SHEET_V3_LIVE_ALL_SUBJECTS.md`.
 - 2026-12-16: AP Biology 6.3 "5′ GTP cap" wording corrected in Development, then Production (`APPROVAL-0313`)
 - 2026-12-16: AP Biology 1.1 water-properties Reference entry renamed in Development, then Production (`APPROVAL-0312`)
 - 2026-12-16: Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired in Development, then Production (`APPROVAL-0311`)
