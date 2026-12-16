@@ -1,0 +1,212 @@
+[
+ {
+  "t": "6.1",
+  "title": "Exploring Accumulations of Change",
+  "hp": "1. Name the rate, its units, and the interval.\n2. Find the area between the rate graph and the axis over that interval, counting area below the axis as negative.\n3. State the result as the change in the amount over the interval, with units.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) (1) Water enters at r(t) L/min, rising linearly from 2 at t = 0 to 6 at t = 4 minutes. (2) The area under r on [0, 4] is a trapezoid: 4 × (2 + 6)/2 = 16. (3) 16 liters of water entered from t = 0 to t = 4 minutes.",
+  "cpl": "Weak: (Illustrative example.) “r(4) = 6 L/min, so 6 L entered from t = 0 to t = 4.” It breaks step 2: one rate value is not the accumulated total; the area over [0, 4] is."
+ },
+ {
+  "t": "6.10",
+  "title": "Integrating Functions Using Long Division and Completing the Square",
+  "hp": "1. Compare degrees and the denominator's form to choose the rewrite.\n2. Rewrite: divide, or complete the square.\n3. Integrate each piece with a basic rule or substitution.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) ∫ (x² + 1)/(x + 1) dx. (1) Degree 2 ≥ degree 1, so divide. (2) (x² + 1)/(x + 1) = x − 1 + 2/(x + 1). (3) x²/2 − x + 2 ln|x + 1| + C.",
+  "cpl": "Weak: (Illustrative example.) “∫ (x² + 1)/(x + 1) dx = (x³/3 + x)/(x²/2 + x) + C.” It skips step 2: it integrates top and bottom separately instead of dividing first."
+ },
+ {
+  "t": "6.14",
+  "title": "Selecting Techniques for Antidifferentiation",
+  "hp": "1. Classify the integrand by its structure.\n2. Apply that technique; if the result is still not a basic form, classify again.\n3. Check the antiderivative by differentiating it.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) ∫ (x³ + 1)/x dx. (1) Numerator degree 3 ≥ denominator degree 1: divide. (2) (x³ + 1)/x = x² + x⁻¹, so the integral is x³/3 + ln|x| + C. (3) Check: d/dx gives x² + 1/x.",
+  "cpl": "Weak: (Illustrative example.) “Let u = x³ + 1, so ∫ (x³ + 1)/x dx = ∫ (u/x) dx = u²/(2x) + C.” It breaks step 2: u/x is integrated as if x were a constant, so x and dx are never converted to u. Step 1 also points to dividing first, since degree 3 ≥ degree 1."
+ },
+ {
+  "t": "6.2",
+  "title": "Approximating Areas with Riemann Sums",
+  "hp": "1. Read each subinterval's width from the given endpoints; do not assume equal widths.\n2. Take each height from the method asked for (left, right, midpoint, or trapezoid average).\n3. Add width × height over all subintervals and attach units.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) t = 0, 2, 5, 6 hours; r(t) = 3, 5, 9, 12 gallons per hour. (1) Widths: 2, 3, 1. (2) Right-endpoint heights: 5, 9, 12. (3) 2 × 5 + 3 × 9 + 1 × 12 = 10 + 27 + 12 = 49: a right-sum estimate of 49 gallons.",
+  "cpl": "Weak: (Illustrative example.) “Right sum = 2(5 + 9 + 12) = 52 gallons.” It breaks step 1: the widths are 2, 3 and 1, not all 2."
+ },
+ {
+  "t": "6.3",
+  "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+  "hp": "1. Read Δx and the starting value a, then get b from Δx = (b − a)/n.\n2. Match f(xᵢ) to the integrand f(x).\n3. Write ∫ from a to b of f(x) dx, a single number.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) lim n→∞ Σ (i = 1 to n) (1 + 2i/n)²(2/n). (1) Δx = 2/n and xᵢ = 1 + iΔx, so a = 1 and b = 1 + 2 = 3. (2) f(xᵢ) = xᵢ², so f(x) = x². (3) The limit is ∫ from 1 to 3 of x² dx, which equals 26/3.",
+  "cpl": "Weak: (Illustrative example.) “lim n→∞ Σ (i = 1 to n) (1 + 2i/n)²(2/n) = ∫ from 0 to 2 of x² dx.” It breaks step 1: xᵢ = 1 + 2i/n starts at a = 1, so the limits are 1 and 3."
+ },
+ {
+  "t": "6.4",
+  "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+  "hp": "1. Write the general FTC statement F′(x) = f(x) for the accumulation function.\n2. If the upper limit is g(x), multiply by g′(x).\n3. Substitute the requested x-value.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) h(x) = ∫ from 0 to x² of cos t dt. (1) For F(u) = ∫ from 0 to u of cos t dt, F′(u) = cos u. (2) h(x) = F(x²), so h′(x) = cos(x²)·2x. (3) h′(√π) = cos(π)·2√π = −2√π.",
+  "cpl": "Weak: (Illustrative example.) “h(x) = ∫ from 0 to x² of cos t dt, so h′(x) = cos(x²) and h′(√π) = −1.” It skips step 2: the chain-rule factor 2x is missing."
+ },
+ {
+  "t": "6.5",
+  "title": "Interpreting the Behavior of Accumulation Functions",
+  "hp": "1. State the link F′(x) = f(x).\n2. Read the sign of f, or its slope for concavity, on the interval or at the x-value asked.\n3. Conclude about F, naming f as the reason.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) The graph of f is positive on (0, 5) and decreasing on (3, 5). (1) F′(x) = f(x). (2) On (3, 5), f(x) > 0 while f is decreasing. (3) F is increasing on (3, 5) because F′ = f > 0 there, and concave down there because F′ = f is decreasing.",
+  "cpl": "Weak: (Illustrative example.) “F is decreasing on (3, 5) because the graph of f is going down there.” It breaks step 2: F rises or falls with the sign of f, not its slope."
+ },
+ {
+  "t": "6.6",
+  "title": "Applying Properties of Definite Integrals",
+  "hp": "1. Split or reverse the integral into pieces whose values are known (areas or given integrals).\n2. Give each piece its sign: for a < b, area below the axis counts as negative; reversing the limits flips the sign.\n3. Apply constant multiples and add.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) On [0, 3], f is above the axis with area 4; on [3, 5], below it with area 2. (1) ∫ from 5 to 0 of f = −(∫ from 0 to 3 of f + ∫ from 3 to 5 of f). (2) The pieces are 4 and −2. (3) −(4 − 2) = −2.",
+  "cpl": "Weak: (Illustrative example.) “∫ from 5 to 0 of f(x) dx = 4 + 2 = 6.” It breaks step 2: the region below the axis counts as −2, and the reversed limits flip the sign."
+ },
+ {
+  "t": "6.7",
+  "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+  "hp": "1. Find an antiderivative F of the integrand (check that F′ is the integrand).\n2. Compute F(b) − F(a): upper limit minus lower limit.\n3. If the integrand is a rate, state the result as a change with units.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) Water in a tank changes at r(t) = 2t − 6 gallons per hour; find ∫ from 1 to 3 of r(t) dt. (1) F(t) = t² − 6t, since F′(t) = 2t − 6. (2) F(3) − F(1) = (−9) − (−5) = −4. (3) The water decreased by 4 gallons from t = 1 to t = 3 hours.",
+  "cpl": "Weak: (Illustrative example.) “F(1) − F(3) = 4, so 4 gallons were added.” It breaks step 2: it subtracts lower minus upper, so the sign is wrong."
+ },
+ {
+  "t": "6.8",
+  "title": "Finding Antiderivatives and Indefinite Integrals",
+  "hp": "1. Rewrite the integrand as a sum of basic forms (powers, eˣ, sin, cos, sec²).\n2. Reverse each derivative rule term by term.\n3. Add + C, and check by differentiating.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) ∫ (3x² − 4/x³) dx. (1) Rewrite as 3x² − 4x⁻³. (2) 3·x³/3 − 4·x⁻²/(−2) = x³ + 2x⁻². (3) x³ + 2x⁻² + C; check: d/dx gives 3x² − 4x⁻³.",
+  "cpl": "Weak: (Illustrative example.) “∫ (3x² − 4x⁻³) dx = 6x + 12x⁻⁴.” It breaks step 2: it differentiates instead of reversing the rule, and it also drops + C (step 3)."
+ },
+ {
+  "t": "6.9",
+  "title": "Integrating Using Substitution",
+  "hp": "1. Choose u and compute du.\n2. Rewrite every x and dx in terms of u; for a definite integral, change the limits to u-values.\n3. Integrate in u, then write the answer in x or evaluate at the u-limits.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) ∫ from 0 to 1 of 2x(x² + 1)³ dx. (1) u = x² + 1, du = 2x dx. (2) x = 0 gives u = 1 and x = 1 gives u = 2: ∫ from 1 to 2 of u³ du. (3) u⁴/4 from 1 to 2 = 16/4 − 1/4 = 15/4.",
+  "cpl": "Weak: (Illustrative example.) “u = x² + 1, so ∫ from 0 to 1 of 2x(x² + 1)³ dx = ∫ from 0 to 1 of u³ du = 1/4.” It breaks step 2: the limits were not changed to u-values."
+ },
+ {
+  "t": "7.1",
+  "title": "Modeling Situations with Differential Equations",
+  "hp": "1. Name the quantity (y) and the variable it changes with (often t).\n2. Identify what the rate depends on (y, t or both) and the constant k.\n3. Write dy/dt = that expression.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) \"A population P grows at a rate proportional to P.\" (1) Quantity P, changing with time t. (2) The rate depends on P, with constant k. (3) dP/dt = kP.",
+  "cpl": "Weak: \"The population grows at a rate proportional to P, so P = kt.\" It breaks step 3: it writes a formula for P, not an equation for the rate dP/dt."
+ },
+ {
+  "t": "7.2",
+  "title": "Verifying Solutions for Differential Equations",
+  "hp": "1. Differentiate the proposed solution.\n2. Substitute y (and x) into the right-hand side and simplify.\n3. Show the two sides match; if an initial condition is given, check it too.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) Verify y = 3e²ˣ solves dy/dx = 2y with y = 3 at x = 0. (1) dy/dx = 6e²ˣ. (2) 2y = 2 · 3e²ˣ = 6e²ˣ. (3) Both sides equal 6e²ˣ for every x, and at x = 0, y = 3e⁰ = 3.",
+  "cpl": "Weak: \"y = 3e²ˣ gives y(0) = 3, so it solves dy/dx = 2y with y(0) = 3.\" It skips steps 1 and 2: it checks only the initial condition, never the equation."
+ },
+ {
+  "t": "7.3",
+  "title": "Sketching Slope Fields",
+  "hp": "1. Evaluate dy/dx at each given point.\n2. Draw a short segment at that point with that sign and relative steepness (0 means horizontal).",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) dy/dx = xy. (1) At (0, 1): 0; at (1, 1): 1; at (1, −1): −1; at (2, 1): 2. (2) Horizontal at (0, 1); rising with slope 1 at (1, 1); falling with slope −1 at (1, −1); rising and steeper at (2, 1).",
+  "cpl": "Weak: for dy/dx = xy, a segment rising to the right at (1, −1). It breaks step 2: dy/dx = (1)(−1) = −1 there, so the segment must fall to the right."
+ },
+ {
+  "t": "7.4",
+  "title": "Reasoning Using Slope Fields",
+  "hp": "1. Start at the given point and read the slopes of the segments along the path.\n2. State the behaviour (increasing, decreasing, constant, turning) and give the sign of dy/dx as the reason.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) dy/dx = 2 − y, solution through (0, 0). (1) At (0, 0), dy/dx = 2 > 0; along y = 2, every segment is horizontal. (2) The solution increases because dy/dx = 2 − y > 0 while y < 2, rising more slowly as y nears 2, where the slopes shrink toward 0.",
+  "cpl": "Weak: \"The solution increases at x = 2 because the segments there are above the x-axis.\" It breaks step 1: it reads where the segments sit, as if they were y-values, not their slopes, so the sign of dy/dx is never used."
+ },
+ {
+  "t": "7.6",
+  "title": "Finding General Solutions Using Separation of Variables",
+  "hp": "1. Separate: every y term with dy, every x term with dx.\n2. Antidifferentiate both sides, adding +C now.\n3. Solve for y if asked.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) dy/dx = xe⁻ʸ. (1) eʸ dy = x dx. (2) ∫ eʸ dy = ∫ x dx gives eʸ = x²/2 + C. (3) y = ln(x²/2 + C).",
+  "cpl": "Weak: \"eʸ = x²/2, so y = ln(x²/2).\" It breaks step 2: with no +C it gives one curve, not the general solution."
+ },
+ {
+  "t": "7.7",
+  "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+  "hp": "1. Separate, integrate both sides and include +C.\n2. Substitute the initial condition into that equation and solve for C.\n3. Solve for y and state the particular solution, with its domain if it is restricted.",
+  "am": "Full credit: (Illustrative example, chosen for this model answer.) dy/dx = xy², with y = 1 at x = 0. (1) (1/y²) dy = x dx, so −1/y = x²/2 + C. (2) At (0, 1): −1 = 0 + C, so C = −1. (3) −1/y = x²/2 − 1 gives y = 2/(2 − x²), for −√2 < x < √2 (the interval containing x = 0).",
+  "cpl": "Weak: \"For dy/dx = xy² with y(0) = 1: dy/dx = 0 at (0, 1), so C = 0.\" It breaks step 2: the point goes into the integrated equation, not into dy/dx."
+ },
+ {
+  "t": "7.8",
+  "title": "Exponential Models with Differential Equations",
+  "hp": "1. Recognize dy/dt = ky (rate proportional to the amount) and write y = y₀eᵏᵗ.\n2. Use the given data to find k, interpret its sign and meaning in context, then evaluate as asked.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) dy/dt = ky; y = 100 g at t = 0 and 80 g at t = 1 year. (1) y = 100eᵏᵗ. (2) 80 = 100eᵏ, so k = ln 0.8 ≈ −0.223 per year; k < 0, so the amount decays. At t = 3: y = 100e³ᵏ = 100(0.8)³ = 51.2 g.",
+  "cpl": "Weak: \"It lost 20 g in the first year, so y = 100 − 20t, which gives 40 g at t = 3.\" It breaks step 1: a rate proportional to the amount is exponential, not a constant loss."
+ },
+ {
+  "t": "8.1",
+  "title": "Finding the Average Value of a Function on an Interval",
+  "hp": "1. Write (1/(b − a)) ∫ from a to b f(x) dx with the interval's a and b before evaluating.\n2. Evaluate the integral and divide by the interval length b − a.\n3. State the result as the average value of f, in f's units.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Water flows in at r(t) = t² liters per hour, 0 ≤ t ≤ 2. (1) Average value = (1/(2 − 0)) ∫ from 0 to 2 t² dt. (2) = (1/2)(8/3) = 4/3. (3) The average flow rate over the 2 hours is 4/3 ≈ 1.333 liters per hour.",
+  "cpl": "Weak: “Average value = (r(2) − r(0))/(2 − 0) = 2.” It breaks step 1: that is the average rate of change of r, from the endpoints only, not (1/(b − a)) times the integral."
+ },
+ {
+  "t": "8.10",
+  "title": "Volume with Disc Method: Revolving Around Other Axes",
+  "hp": "1. Write R as the distance from the curve to the line: larger coordinate minus smaller.\n2. Square R inside πR².\n3. Integrate over the bounds.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region bounded by y = √x, y = 2 and x = 0, revolved about y = 2. (1) The line is above the curve: R(x) = 2 − √x. (2) Slice area = π(2 − √x)². (3) V = ∫ from 0 to 4 π(4 − 4√x + x) dx = π(16 − 64/3 + 8) = 8π/3.",
+  "cpl": "Weak: “R = √x, so V = π ∫ from 0 to 4 x dx = 8π.” It breaks step 1: √x is the distance to the x-axis, not to the line y = 2."
+ },
+ {
+  "t": "8.11",
+  "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+  "hp": "1. Find the bounds, then the outer radius R (farther curve) and the inner radius r (nearer curve).\n2. Write the slice area π(R² − r²).\n3. Integrate over the bounds.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region between y = x and y = x², revolved about the x-axis. (1) x = x² gives x = 0 and x = 1; R = x (outer), r = x² (inner). (2) Slice area = π(x² − x⁴). (3) V = π ∫ from 0 to 1 (x² − x⁴) dx = π(1/3 − 1/5) = 2π/15.",
+  "cpl": "Weak: “V = π ∫ from 0 to 1 (x − x²)² dx = π/30.” It breaks step 2: it subtracts the radii before squaring."
+ },
+ {
+  "t": "8.12",
+  "title": "Volume with Washer Method: Revolving Around Other Axes",
+  "hp": "1. Locate the line relative to the region; pick the farther and nearer boundaries.\n2. Write R and r as distances to the line, including the shift.\n3. Integrate π(R² − r²) over the bounds.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region between y = x and y = x² (0 ≤ x ≤ 1), revolved about y = −1. (1) The line is below the region: y = x is farther, y = x² nearer. (2) R = x − (−1) = x + 1, r = x² + 1. (3) V = π ∫ from 0 to 1 ((x + 1)² − (x² + 1)²) dx = π ∫ from 0 to 1 (2x − x² − x⁴) dx = π(1 − 1/3 − 1/5) = 7π/15.",
+  "cpl": "Weak: “V = π ∫ from 0 to 1 (x² − x⁴) dx.” It breaks step 2: the radii leave out the shift; about y = −1 they are x + 1 and x² + 1."
+ },
+ {
+  "t": "8.2",
+  "title": "Connecting Position, Velocity, and Acceleration Using Integrals",
+  "hp": "1. Decide what is asked: displacement (or change in velocity), total distance, or a position.\n2. Integrate v for displacement; integrate |v| for distance, splitting where v changes sign.\n3. For a position, add the given initial position.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) v(t) = t − 2 m/s for 0 ≤ t ≤ 4; total distance is asked. (1) Distance, so integrate speed |v(t)|. (2) v changes sign at t = 2: ∫ from 0 to 2 (2 − t) dt + ∫ from 2 to 4 (t − 2) dt = 2 + 2 = 4 m. (The displacement is 0 m.)",
+  "cpl": "Weak: “Distance = ∫ from 0 to 4 (t − 2) dt = 0 m.” It breaks step 2: it integrates v, not |v|, so motion in opposite directions cancels."
+ },
+ {
+  "t": "8.3",
+  "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+  "hp": "1. Identify the rate and its units.\n2. Integrate it over the interval the question gives.\n3. If an amount is asked, add the initial value; give the amount's units.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) A tank holds 50 gallons at t = 0; water enters at r(t) = 6t gallons per hour. (1) r(t) is the rate, in gallons per hour. (2) ∫ from 0 to 3 6t dt = 27 gallons. (3) Amount at t = 3 hours: 50 + 27 = 77 gallons.",
+  "cpl": "Weak: “∫ from 0 to 3 6t dt = 27 gallons per hour.” It skips step 3: it never adds the initial 50 gallons, and it gives the rate's units."
+ },
+ {
+  "t": "8.4",
+  "title": "Finding the Area Between Curves Expressed as Functions of x",
+  "hp": "1. Use the interval given, or solve f(x) = g(x) for the intersection bounds.\n2. Test an x between consecutive bounds to find the top and bottom curves there.\n3. Integrate (top − bottom) dx from a to b.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region between y = x and y = x². (1) x = x² gives x = 0 and x = 1. (2) At x = 1/2, x = 0.5 > x² = 0.25, so y = x is on top. (3) Area = ∫ from 0 to 1 (x − x²) dx = 1/2 − 1/3 = 1/6.",
+  "cpl": "Weak: “Area = ∫ from 0 to 1 (x² − x) dx = −1/6.” It breaks step 2: x² is below x on (0, 1), so the subtraction is reversed and the area comes out negative."
+ },
+ {
+  "t": "8.5",
+  "title": "Finding the Area Between Curves Expressed as Functions of y",
+  "hp": "1. Write each curve as x in terms of y and solve for the y-bounds where they meet.\n2. Test a y between the bounds to find the right and left curves.\n3. Integrate (right − left) dy from c to d.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region between x = y² and x = y + 2. (1) y² = y + 2 gives y = −1 and y = 2. (2) At y = 0, y + 2 = 2 > y² = 0, so x = y + 2 is on the right. (3) Area = ∫ from −1 to 2 (y + 2 − y²) dy = 10/3 − (−7/6) = 9/2.",
+  "cpl": "Weak: “The curves meet at (1, −1) and (4, 2), so Area = ∫ from 1 to 4 ((y + 2) − y²) dy.” It breaks step 1: it uses the x-coordinates 1 and 4 as the bounds of a dy integral."
+ },
+ {
+  "t": "8.6",
+  "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+  "hp": "1. Solve f(x) = g(x) for every intersection in the interval.\n2. Test each subinterval to find its top and bottom curves.\n3. Add ∫ (top − bottom) dx over each subinterval.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region between y = x³ and y = x. (1) x³ = x gives x = −1, 0, 1. (2) At x = −1/2, x³ = −1/8 > −1/2, so x³ is on top on (−1, 0); at x = 1/2, x is on top on (0, 1). (3) Area = ∫ from −1 to 0 (x³ − x) dx + ∫ from 0 to 1 (x − x³) dx = 1/4 + 1/4 = 1/2.",
+  "cpl": "Weak: “Area = ∫ from −1 to 1 (x − x³) dx = 0.” It skips step 2: x³ is on top on (−1, 0), so the two pieces cancel."
+ },
+ {
+  "t": "8.7",
+  "title": "Volumes with Cross Sections: Squares and Rectangles",
+  "hp": "1. Find the base length s of a slice from the region.\n2. Write the cross-sectional area A from s: s² for a square, s·h for a rectangle.\n3. Integrate A over the region's bounds.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Base: the region under y = √x, 0 ≤ x ≤ 4; square cross sections perpendicular to the x-axis. (1) s = √x − 0 = √x. (2) A(x) = (√x)² = x. (3) V = ∫ from 0 to 4 x dx = 8.",
+  "cpl": "Weak: “V = ∫ from 0 to 4 √x dx.” It skips step 2: it integrates the side length, not the area s², so it is not a volume."
+ },
+ {
+  "t": "8.8",
+  "title": "Volumes with Cross Sections: Triangles and Semicircles",
+  "hp": "1. Name the shape and which of its lengths lies in the base (diameter, side, leg or hypotenuse).\n2. Write A(x) from that shape's formula, with s = the region's width at x.\n3. Integrate A(x) over the bounds.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Base: the region under y = √x, 0 ≤ x ≤ 4; semicircles perpendicular to the x-axis with diameters in the base. (1) Semicircle, diameter s = √x. (2) A(x) = (1/2)π(√x/2)² = πx/8. (3) V = ∫ from 0 to 4 πx/8 dx = π.",
+  "cpl": "Weak: “A(x) = (√x)² = x, so V = 8.” It breaks step 2: it uses the square's area when the cross sections are semicircles."
+ },
+ {
+  "t": "8.9",
+  "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
+  "hp": "1. Draw a radius from the axis to the curve, perpendicular to the axis, and write R.\n2. Square it: slice area = πR².\n3. Integrate over the bounds in the slice's variable.",
+  "am": "Full credit: (Illustrative numbers, chosen for this model answer.) Region under y = √x, 0 ≤ x ≤ 4, revolved about the x-axis. (1) R(x) = √x − 0 = √x. (2) Slice area = π(√x)² = πx. (3) V = ∫ from 0 to 4 πx dx = 8π.",
+  "cpl": "Weak: “The slice is 2√x across, so V = π ∫ from 0 to 4 (2√x)² dx = 32π.” It breaks step 1: 2√x is a diameter; the radius from the x-axis is √x."
+ }
+]
