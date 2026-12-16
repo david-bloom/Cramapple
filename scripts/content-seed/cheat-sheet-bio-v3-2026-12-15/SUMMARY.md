@@ -191,3 +191,7 @@ The worked-example and Reference defects in this subject that were still live we
 
 ## Placeholder worked examples replaced (2026-12-16, APPROVAL-0309)
 The placeholder worked examples reported above now carry authored worked examples, built from each topic's v3 illustrative case and applied to Development and Production. Evidence: `../worked-examples-bio-ab-2026-12-16/`.
+
+## 6.3 cap wording (2026-12-16, APPROVAL-0313)
+
+"5′ GTP cap" is now "5′ cap" in 6.3's core idea, point-earner and worked example. Biology v3 aggregate `80772701` → `cee7766a`. See `../biology-6-3-cap-wording-2026-12-16/`.

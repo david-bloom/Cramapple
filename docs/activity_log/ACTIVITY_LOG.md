@@ -4,6 +4,9 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: AP Biology 6.3 "5′ GTP cap" wording corrected in Development, then Production (`APPROVAL-0313`)
+- 2026-12-16: AP Biology 1.1 water-properties Reference entry renamed in Development, then Production (`APPROVAL-0312`)
+- 2026-12-16: Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired in Development, then Production (`APPROVAL-0311`)
 - 2026-12-16: Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, plus the BC 2.7 Score card, applied to Development, then Production (`APPROVAL-0310`)
 - 2026-12-16: Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development, then Production (`APPROVAL-0309`)
 - 2026-12-16: Source-defect remediation: 63 worked examples and 18 Reference entries in seven subjects corrected in Development, then Production (`APPROVAL-0308`)
@@ -399,6 +402,18 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — AP Biology 6.3 cap wording (`APPROVAL-0313`)
+
+Bio 6.3 said "5′ GTP cap" in its core idea, point-earner and worked-example answer (the open owner note from APPROVAL-0309). Now "5′ cap": the cap is a modified guanine added with GTP, not GTP itself. Guarded; Development, then Production; after-hash equal on both; Biology v3 aggregate `80772701` → `cee7766a`. Evidence: `scripts/content-seed/biology-6-3-cap-wording-2026-12-16/`.
+
+## 2026-12-16 — AP Biology water entry title (`APPROVAL-0312`)
+
+The 1.1 entry titled "Properties from hydrogen bonds between adjacent water molecules" claimed adhesion as a water-water bond; APPROVAL-0308 fixed its body but not its title. Now "Cohesion, adhesion and surface tension of water". Title only; guarded; Development, then Production; after-hash equal on both. Evidence: `scripts/content-seed/biology-water-title-2026-12-16/`.
+
+## 2026-12-16 — Physics 1 topic 1.5 duplicate hook retired (`APPROVAL-0311`)
+
+SOH-CAH-TOA was served three times on Physics 1 topic 1.5 (one copy each on the Sine, Cosine and Tangent Reference entries), a duplicate accepted in APPROVAL-0154 pending a front-end fix that was never built. The Cosine and Tangent copies are now `retired`; the Sine copy stays. Guarded; Development, then Production; one hook served on both. This closes the de-duplication follow-up in TASK-0066. Evidence: `scripts/content-seed/physics-1-hook-dedupe-2026-12-16/`.
 
 ## 2026-12-16 — Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4 (`APPROVAL-0310`)
 

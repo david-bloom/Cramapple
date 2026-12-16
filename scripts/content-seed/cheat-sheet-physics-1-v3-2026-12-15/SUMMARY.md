@@ -137,3 +137,7 @@ Before any apply:
 
 ## Fixes applied (2026-12-16, APPROVAL-0308)
 The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.
+
+## Duplicate hook resolved (2026-12-16, APPROVAL-0311)
+
+The Cosine and Tangent copies of "SOH-CAH-TOA" are retired in Development and Production; the Sine entry's copy is the one served. See `../physics-1-hook-dedupe-2026-12-16/`.
