@@ -1,4 +1,4 @@
-# Authored worked examples for placeholder topics (2026-12-16) — drafts, not applied
+# Authored worked examples for placeholder topics (2026-12-16) — applied (APPROVAL-0309)
 
 **Scope:** 62 published topics whose worked example (`mini_example_question`, `weak_answer`, `point_attaining_answer`) was still the placeholder template:
 - AP Biology, Units 5-8: 32 topics.
@@ -34,6 +34,9 @@
   - Each update is guarded on the row's before-md5, checks n = 1 and checks the block total.
   - Before-md5s: Development equals Production, combined `ca3f13eff4d3560ee4f882e96a10dbc6`.
   - Expected after read-back: `a56f58b6118a164570c334827a4dcc6c`.
-- **Rollback:** `fix_state.json` lists before/after md5 per row. The before text is in the Production snapshot at apply time.
+- **Rollback:** `rollback.sql` restores the placeholder text from `rollback_snapshot.json` (Production, before the apply), guarded on each row's after-md5. `fix_state.json` lists before/after md5 per row.
 
-**Not done:** no Development or Production write. An apply needs an APPROVAL record, a Development rehearsal, rollback snapshots and an independent read-back.
+## Applied (2026-12-16, APPROVAL-0309)
+- **Development:** both blocks ran clean; the 62-row read-back equals `a56f58b6…`; v3 aggregates unchanged.
+- **Production:** before-hashes re-checked; both blocks ran clean; the read-back equals `a56f58b6…`; v3 aggregates unchanged; no placeholder worked examples left.
+- **Not verified:** signed-in render.

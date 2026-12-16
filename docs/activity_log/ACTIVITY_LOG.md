@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development, then Production (`APPROVAL-0309`)
 - 2026-12-16: Source-defect remediation: 63 worked examples and 18 Reference entries in seven subjects corrected in Development, then Production (`APPROVAL-0308`)
 - 2026-12-16: Physics source-defect fixes: 12 worked examples and 5 Reference entries corrected in Development, then Production (`APPROVAL-0307`)
 - 2026-12-16: Cheat Sheet v3: AP Physics 2 (46), Physics C: Mechanics (41) and Physics C: E&M (17) applied to Development, then Production (`APPROVAL-0304`-`0306`), guarded on snapshot md5s, read back equal on both. All ten published subjects now carry v3. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
@@ -397,6 +398,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Authored worked examples, Biology Units 5-8 and Calculus AB Units 6-8 (`APPROVAL-0309`)
+
+The 62 published topics whose worked example was still the placeholder template now have real ones, built from each topic's v3 illustrative case (question, the v3 Weak answer, the v3 full-credit steps; no new facts). Two checker models with planted controls passed all 62. Guarded on before-hashes; Development, then Production; read-back exact on both; v3 text unchanged; no placeholder worked examples remain. Open: signed-in render; owner note on Bio 6.3 "GTP cap" wording (kept as the source and CED say). Evidence: `scripts/content-seed/worked-examples-bio-ab-2026-12-16/`.
 
 ## 2026-12-16 — Source-defect remediation, seven subjects (`APPROVAL-0308`)
 

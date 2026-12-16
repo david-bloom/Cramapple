@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0309 (2026-12-16): Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development and Production
 - APPROVAL-0308 (2026-12-16): Source-defect remediation, seven subjects (63 worked examples, 18 Reference entries) applied to Development and Production
 - APPROVAL-0307 (2026-12-16): Physics source-defect fixes (12 worked examples, 5 Reference entries) applied to Development and Production
 - APPROVAL-0306 (2026-12-16): Cheat Sheet v3, AP Physics C: E&M (17 topics) applied to Development and Production
@@ -257,6 +258,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0309 — Authored worked examples (Biology U5-8, Calculus AB U6-8) applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve the drafts", then "I approve applying Biology and Calc AB to dev then production".
+
+**Scope:** 62 published rows (Biology 32, Calculus AB 30): `mini_example_question`, `weak_answer`, `point_attaining_answer`, replacing the placeholder template. Built from each topic's v3 illustrative case; no new facts.
+
+**Evidence:** guarded on before-hashes; read-back of all 62 rows equal to the expected hashes on both projects (`a56f58b6…`); v3 aggregates unchanged; no placeholder worked examples left. Record: `APPROVAL-0309_WORKED_EXAMPLES_BIO_AB_DEV_AND_PRODUCTION_2026_12_16.md`.
 
 ## APPROVAL-0308 — Source-defect remediation (seven subjects) applied to Development and Production
 
