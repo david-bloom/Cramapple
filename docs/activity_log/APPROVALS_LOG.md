@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0312 (2026-12-16): AP Biology 1.1 water-properties Reference entry renamed in Development and Production
 - APPROVAL-0311 (2026-12-16): Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired (two of three copies) in Development and Production
 - APPROVAL-0310 (2026-12-16): Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, and the BC 2.7 Score card, applied to Development and Production
 - APPROVAL-0309 (2026-12-16): Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development and Production
@@ -260,6 +261,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0312 — AP Biology 1.1 water-properties Reference entry renamed
+
+**Approved by:** David, in chat, 2026-12-16: "Fix the Biology water entry title".
+
+**Scope:** title only, "Properties from hydrogen bonds between adjacent water molecules" → "Cohesion, adhesion and surface tension of water".
+
+**Evidence:** guarded on old title and before content hash; after-hash `cad9a3a8…` equal on both projects. Record: `APPROVAL-0312_BIOLOGY_WATER_ENTRY_TITLE_DEV_AND_PRODUCTION_2026_12_16.md`.
 
 ## APPROVAL-0311 — Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired
 

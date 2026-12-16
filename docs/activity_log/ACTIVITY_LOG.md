@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: AP Biology 1.1 water-properties Reference entry renamed in Development, then Production (`APPROVAL-0312`)
 - 2026-12-16: Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired in Development, then Production (`APPROVAL-0311`)
 - 2026-12-16: Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, plus the BC 2.7 Score card, applied to Development, then Production (`APPROVAL-0310`)
 - 2026-12-16: Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development, then Production (`APPROVAL-0309`)
@@ -400,6 +401,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — AP Biology water entry title (`APPROVAL-0312`)
+
+The 1.1 entry titled "Properties from hydrogen bonds between adjacent water molecules" claimed adhesion as a water-water bond; APPROVAL-0308 fixed its body but not its title. Now "Cohesion, adhesion and surface tension of water". Title only; guarded; Development, then Production; after-hash equal on both. Evidence: `scripts/content-seed/biology-water-title-2026-12-16/`.
 
 ## 2026-12-16 — Physics 1 topic 1.5 duplicate hook retired (`APPROVAL-0311`)
 
