@@ -188,3 +188,6 @@ Kimi is about 80% of it. The placeholder units needed new Score cards and more r
 
 ## Fixes applied (2026-12-16, APPROVAL-0308)
 The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.
+
+## Placeholder worked examples replaced (2026-12-16, APPROVAL-0309)
+The placeholder worked examples reported above now carry authored worked examples, built from each topic's v3 illustrative case and applied to Development and Production. Evidence: `../worked-examples-bio-ab-2026-12-16/`.
