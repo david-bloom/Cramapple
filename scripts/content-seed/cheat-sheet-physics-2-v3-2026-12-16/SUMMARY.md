@@ -19,6 +19,7 @@ Each folder holds `source_snapshot.json` (Production, read-only SELECT on 2026-1
   - recomputed the 9.4 worked example (source defect below);
   - every Link points to a published topic; no Link leaves the subject;
   - no exam statistics: the only `%` hits are physics (RC charge "about 63% / 37%").
+  - CED excerpt cap: Units 14 and 15 excerpts run to about 16,000 characters even with a 40,000 limit, so the cap cuts little or nothing; every scope statement ("only expects", "not expected") sits in the first 10,300 characters, and the tail is exam-scoring evidence the drafts do not carry.
 - **Owner edit:** David asked for the 10.2 near-side line to match the source. Know and Full credit (3) now say attraction on the near side "can dominate" and the object "can be attracted". Rechecked clean on both models.
 
 ## Length

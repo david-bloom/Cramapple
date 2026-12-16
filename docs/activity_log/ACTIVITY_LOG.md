@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Cheat Sheet v3: all 46 AP Physics 2, 41 AP Physics C: Mechanics and 17 AP Physics C: E&M topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summaries: `scripts/content-seed/cheat-sheet-physics-{2,c-mech,c-em}-v3-2026-12-16/SUMMARY.md`.
 - 2026-12-15: Cheat Sheet v3: all 55 AP Statistics topics applied to Production (`APPROVAL-0296`), guarded on snapshot md5s, read back 55/55. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/prod_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3 pilot: all 55 AP Statistics topics applied to Development only (`APPROVAL-0295`), guarded on snapshot md5s, read back 55/55; Production unchanged. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3: all 60 published AP Biology topics drafted and two-family checked (drafts only, nothing written to Development or Production). Summary: `scripts/content-seed/cheat-sheet-bio-v3-2026-12-15/SUMMARY.md`.
@@ -391,6 +392,17 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Cheat Sheet v3: AP Physics 2, Physics C: Mechanics and Physics C: E&M drafted (drafts only; no approval needed)
+
+- Owner: "Start drafting Physics 2, Physics C Mechanics and E&M"; budget raised to $20, then $21, then $21.50.
+- 104 topics, 18 drafting agents (one per published unit). Snapshots match Production row by row and by aggregate.
+- Validator 0 problems everywhere; 71 planted defects, Kimi caught 71, GPT 70 (missed one 14.8 arithmetic plant; numbers there recomputed by the parent). Every topic clean on both models on its final text, apart from documented verbatim-quote disagreements where the CED sentence exceeds the 360-character cap.
+- Owner edit: Physics 2 10.2 near-side line hedged to the source ("can dominate"); rechecked clean.
+- Parent: sample independent pass on 18 topics (the owner chose a sample), own reads, every labelled number recomputed, Links and exam-statistics scans clean.
+- Source defects reported in each SUMMARY, none edited: Physics 2 9.4 worked example, 11.3, 11.8, 15.1; Mechanics 1.2, 1.5, 2.6, 2.9 Reference, 3.3; E&M 8.6 (also carries exam mean scores), 10.1, 10.3.
+- Gateway spend about $21.85 (Physics 2 $8.40, Mechanics $8.80, E&M $4.67), about $0.35 over the $21.50 cap; the owner was told.
+- Open: owner review of decisions in each SUMMARY; signed-in render (subscripts such as `F_f,s`); no apply approved.
 
 ## 2026-12-15 — Cheat Sheet v3: AP Statistics applied to Production (`APPROVAL-0296`)
 
