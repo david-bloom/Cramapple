@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, plus the BC 2.7 Score card, applied to Development, then Production (`APPROVAL-0310`)
 - 2026-12-16: Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development, then Production (`APPROVAL-0309`)
 - 2026-12-16: Source-defect remediation: 63 worked examples and 18 Reference entries in seven subjects corrected in Development, then Production (`APPROVAL-0308`)
 - 2026-12-16: Physics source-defect fixes: 12 worked examples and 5 Reference entries corrected in Development, then Production (`APPROVAL-0307`)
@@ -398,6 +399,14 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4 (`APPROVAL-0310`)
+
+The four worked examples left as "needs new content" by APPROVAL-0308 are replaced.
+- AB 1.4, AB 4.6 and Precalculus 3.4 now follow each topic's v3 illustrative case.
+- BC 2.7 takes AB 2.7's published example. BC 2.7's v3 core idea and Score card also take AB 2.7's text, since they taught chain-rule content.
+
+Two checker models passed all four. Guarded; Development, then Production; read-back exact on both. Evidence: `scripts/content-seed/worked-examples-ab-bc-precalc-2026-12-16/`.
 
 ## 2026-12-16 — Authored worked examples, Biology Units 5-8 and Calculus AB Units 6-8 (`APPROVAL-0309`)
 

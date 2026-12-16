@@ -1,0 +1,43 @@
+[
+ {
+  "s": "ap_calculus_ab",
+  "t": "1.4",
+  "q": "Values near x = 2 are 4.9, 4.99, 5.01, and 5.1. Estimate the limit.",
+  "w": "The limit is 5.1 because that is in the table.",
+  "p": "The limit appears to be 5 because nearby values approach 5 from both sides.",
+  "we_md5": "c12749d5ef13a74ca4d8233a760e17cd"
+ },
+ {
+  "s": "ap_calculus_ab",
+  "t": "4.6",
+  "q": "A student believes f'(2) = 5 (the correct value is 3) but correctly builds L(1.9) = f(2) + 5(1.9-2) and evaluates it to a final number. Does this response earn any credit?",
+  "w": "No credit, since the slope value is wrong.",
+  "p": "- The slope point is not earned.\n- The linearization-mechanics point is still earned.\n- The reason: the wrong slope was carried through consistently to a fully evaluated final numeric approximation.",
+  "we_md5": "f259b34aa450a8bfa0cbd962fca589f3"
+ },
+ {
+  "s": "ap_calculus_bc",
+  "t": "2.7",
+  "q": "Differentiate f(x) = e^(x^2).",
+  "w": "f'(x) = x^2 times e^(x^2).",
+  "p": "- f'(x) = 2x times e^(x^2), using the chain rule.\n- The derivative of e to an inner power is e to that same inner power times the derivative of the inner expression.\n- The derivative of x^2 is 2x, not x^2 itself.",
+  "we_md5": "84b38aaeceae8c5e6b7af8137d2410a5",
+  "v3": {
+   "core": "- d/dx sin x = cos x; d/dx cos x = −sin x.\n- d/dx eˣ = eˣ; d/dx ln x = 1/x (x > 0).\n- Of these four, only cosine's derivative carries a minus sign.\n- For e^(g(x)), the derivative keeps e^(g(x)) and multiplies it by g′(x), the exponent's derivative (chain rule, 3.1).",
+   "wsu": "The graphs confirm each fact:\n\n| Graph fact | Derivative fact |\n| sin x is flat at its peak, x = π/2 | cos(π/2) = 0 |\n| cos x falls through 0 at x = π/2 | −sin(π/2) = −1 |\n| eˣ rises ever faster | eˣ > 0 and grows |\n| ln x rises ever more slowly | 1/x > 0 and shrinks |",
+   "hp": "1. Name each term's family (sine, cosine, exponential or logarithm) and check whether its input is exactly x.\n2. Write that family's exact derivative, sign included, at the same input.\n3. If the input is not just x, multiply by the input's derivative, never by the input itself.",
+   "am": "Full credit: (1) f(x) = e^(x²) is exponential, and its exponent is x², not x. (2) The exponential is its own derivative: e^(x²). (3) Multiply by (x²)′ = 2x: f′(x) = 2x·e^(x²).",
+   "cpl": "Weak: “f′(x) = x²·e^(x²).” It breaks step 3: it multiplies by the exponent x² itself, not by its derivative 2x.",
+   "pb": "2.8 and 2.9 combine these facts with the product and quotient rules, as in f(x) = x²eˣ.",
+   "v3_md5": "2b812bd231a748798d9aca4601d98104"
+  }
+ },
+ {
+  "s": "ap_precalculus",
+  "t": "3.4",
+  "q": "For y = 3sin(θ) + 5, a student reports the amplitude as 5, since that's the number added to the sine term.",
+  "w": "This is correct, since 5 is clearly part of the amplitude.",
+  "p": "1. 5 is the vertical shift (the midline sits at y=5), not the amplitude.\n2. The amplitude is the coefficient in front of sine, 3, which measures the distance from the midline (y=5) up to the maximum (y=8) or down to the minimum (y=2).\n3. These are two separate numbers describing two separate graph features.",
+  "we_md5": "13ab81238915974d7e35c43b4d51f415"
+ }
+]
