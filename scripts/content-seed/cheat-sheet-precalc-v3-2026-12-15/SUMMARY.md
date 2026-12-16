@@ -184,3 +184,7 @@ Agents about $8.70 (u1a 0.96, u1b 1.42, u2a 1.42, u2b 1.32, u3a 1.04, u3b 1.03, 
 - No human read.
 - No Reference clean-up (guidelines section 8). The Reference defects above need it.
 - No APPROVAL record, Development rehearsal or Production apply. Each needs the owner's per-subject approval, a rehearsal guarded on the snapshot md5s, rollback snapshots and an independent read-back.
+
+
+## Fixes applied (2026-12-16, APPROVAL-0308)
+The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.

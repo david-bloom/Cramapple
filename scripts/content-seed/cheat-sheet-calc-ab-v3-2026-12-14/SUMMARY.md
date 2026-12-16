@@ -63,3 +63,7 @@ Fact pack (`docs/product/AP_CALCULUS_AB_BC_CED_FACT_PACK.md`): line 27 says only
 
 ## Not done
 No human read, no render check (desktop and 375px, question-page modal and topic route), no Development or Production write. Before any apply: the same two app changes as Chemistry (one merged Score card with Weak and Full credit labels; no recap when `quick_take` is null), the Reference clean-up, an approval record, a Development rehearsal guarded on the snapshot md5s, rollback snapshots.
+
+
+## Fixes applied (2026-12-16, APPROVAL-0308)
+The worked-example and Reference defects in this subject that were still live were fixed in Development and Production; see `scripts/content-seed/source-defect-remediation-2026-12-16/README.md` for the per-subject list and what was left unchanged.
