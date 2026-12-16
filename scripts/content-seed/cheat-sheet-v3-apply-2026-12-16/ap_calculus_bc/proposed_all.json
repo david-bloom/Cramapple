@@ -1,0 +1,1112 @@
+{
+ "1.1": {
+  "answer_move": "Full credit: (1) “Exactly t = 5” is an instant, not an interval. (2) With volume V(t), the average rate on an interval [a, b] containing 5 is (V(b) − V(a))/(b − a). (3) The instantaneous rate at t = 5 is the value these average rates approach as the interval width approaches 0, not a quotient at a single instant.",
+  "common_point_loss": "Weak: “Divide the volume change by zero seconds at t = 5.” It breaks step 3: an interval of zero width gives no quotient; the instant needs the limit of average rates.",
+  "core_idea": "- Average rate of change of f on [a, b]: (f(b) − f(a))/(b − a), which needs two inputs, b ≠ a.\n- Instantaneous rate at x = a: the value that average rates over intervals containing a approach as the interval width approaches 0.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Decide whether the question asks about an interval (two inputs) or one instant.\n2. For an interval, divide the change in output by the change in input.\n3. For an instant, use the limit of those average rates as the interval width approaches 0; never divide by a zero change.",
+  "practice_bridge": "2.1 and 2.2 name this limit of average rates the derivative, f′(a).",
+  "title": "Introducing Calculus: Can Change Occur at an Instant?",
+  "what_students_need_to_understand": "Read the wording before computing:\n\n| Wording | Rate asked for | Tool |\n| over [a, b], from a to b | average | one difference quotient, b ≠ a |\n| at x = a, at that instant | instantaneous | limit of average rates as the width → 0 |"
+ },
+ "1.10": {
+  "answer_move": "Full credit: (1) At x = 5 the left-hand limit is 3 and the right-hand limit is 7. (2) Both are finite but not equal, so the two-sided limit does not exist: a jump discontinuity.",
+  "common_point_loss": "Weak: “Removable, since the graph has a break there.” It skips step 1, so step 2 picks the wrong row: removable needs equal one-sided limits, and here they are 3 and 7.",
+  "core_idea": "- f is discontinuous at x = c when continuity fails there; the type depends on what fails.\n- Classify from three readings at c: the left-hand limit, the right-hand limit and f(c). A type with no limit evidence is not a full answer.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Find the left-hand and right-hand limits at c, and f(c) when the two limits agree.\n2. Match them to a row of the table, name the type, and cite the limit values as the evidence.",
+  "practice_bridge": "1.13 removes discontinuities, which works only for the removable row, where the two-sided limit exists.",
+  "title": "Exploring Types of Discontinuities",
+  "what_students_need_to_understand": "The three named types (an oscillation, like sin(1/x) at 0, fits no row):\n\n| One-sided limits at c | Type |\n| Finite and equal (limit exists), but f(c) undefined or ≠ limit | Removable |\n| Finite but not equal | Jump |\n| At least one one-sided limit is ∞ or −∞ | Vertical asymptote (infinite) |"
+ },
+ "1.11": {
+  "answer_move": "Full credit: (1) f(4) = 7, so f(4) exists. (2) Not yet shown: that lim x→4 f(x) exists (left- and right-hand limits agree). (3) Not yet shown: that this limit equals 7. So no: these facts do not establish continuity at x = 4 (nor rule it out); a connected-looking graph is not that evidence.",
+  "common_point_loss": "Weak: “Yes, since the graph looks connected there.” It skips steps 2 and 3: a picture stands in for the limit at x = 4 and its comparison with f(4).",
+  "core_idea": "- f is continuous at x = c when f(c) exists, lim x→c f(x) exists, and lim x→c f(x) = f(c).\n- One failed condition is enough: f is not continuous at c.\n- A connected-looking graph, or the limit alone, or f(c) alone, does not decide it.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Show f(c) exists and give its value.\n2. Show lim x→c f(x) exists (both one-sided limits agree) and give its value.\n3. Compare them: equal means continuous at c; unequal, or a failed step, means not continuous.",
+  "practice_bridge": "1.12 extends this to a whole interval (known continuity rules cover ordinary points, this check the special ones), and 2.4 shows f must pass it at c to be differentiable there.",
+  "title": "Defining Continuity at a Point",
+  "what_students_need_to_understand": "What each failed condition looks like at x = c:\n\n| Condition that fails | Typical picture |\n| f(c) exists | hole, no point at x = c |\n| lim x→c f(x) exists | one-sided limits differ, or f is unbounded |\n| limit = f(c) | hole, with the point at a different height |"
+ },
+ "1.12": {
+  "answer_move": "Full credit: (1) f(x) = 1/(x − 3) on [1, 5] is rational, so continuous on its domain; special point x = 3 (denominator 0). (2) x = 3 is in [1, 5] and f(3) is undefined, so f is not continuous on [1, 5]; it is continuous at every other point of [1, 5].",
+  "common_point_loss": "Weak: “Yes: 1/(x − 3) is rational, and rational functions are continuous.” It skips step 2: x = 3 is not in the domain, and it lies in [1, 5].",
+  "core_idea": "- Polynomial, rational, power, exponential, logarithmic and trig functions are continuous on their domains.\n- That settles an interval only if every point of the interval is in the domain: scan it for domain restrictions, holes, jumps, asymptotes and the endpoints before concluding.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Name the interval and the function type, and list its special points.\n2. Check each special point that lies in the interval; conclude continuous on the interval only if every one passes.",
+  "practice_bridge": "1.16 cannot apply the IVT until this check shows f is continuous on the whole closed interval.",
+  "title": "Confirming Continuity over an Interval",
+  "what_students_need_to_understand": "What to check at each special point in the interval:\n\n| Special point | Check or result |\n| Not in the domain (e.g., denominator 0) | f is not continuous on the interval |\n| Interior piecewise boundary | left-hand limit = right-hand limit = f(c) |\n| Closed endpoint | the one-sided limit from inside equals f(endpoint) |"
+ },
+ "1.13": {
+  "answer_move": "Full credit: (1) For x ≠ 2, (x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2, so lim x→2 f(x) = 2 + 2 = 4. (2) Set k = 4. (3) Now f(2) = 4 equals the limit, so f is continuous at x = 2.",
+  "common_point_loss": "Weak: “k = 2, since that matches the x-value of the discontinuity.” It skips step 1: no limit is found, so k is set from the input 2 instead of the limit.",
+  "core_idea": "- Only a discontinuity where the two-sided limit exists (one finite value) is removable; a jump or a vertical asymptote is not.\n- The limit comes first; the new f(c) or the parameter is then set from it.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Find lim x→c f(x) from both sides (for a piecewise function, the one-sided limit of each piece at the boundary).\n2. Set f(c), or the parameter expression, equal to that limit and solve.\n3. State that f(c) now equals the limit, so f is continuous at c.",
+  "practice_bridge": "2.4 often starts piecewise differentiability questions with this same boundary equation, since f must be continuous at c to be differentiable there.",
+  "title": "Removing Discontinuities",
+  "what_students_need_to_understand": "The equation to solve in each case:\n\n| Situation at x = c | Equation |\n| lim x→c f(x) = L, but f(c) undefined or ≠ L | define f(c) = L |\n| Piecewise f with a parameter k at boundary c | left-hand limit = right-hand limit = f(c), solve for k |"
+ },
+ "1.14": {
+  "answer_move": "Full credit: (1) As x → 2 from either side, (x − 2)² → 0 through positive values, so f(x) = 1/(x − 2)² grows without bound: lim x→2⁻ f(x) = lim x→2⁺ f(x) = ∞, written lim x→2 f(x) = ∞. (2) x = 2 is a vertical asymptote.",
+  "common_point_loss": "Weak: “The limit as x approaches 2 does not exist.” It breaks step 1: “does not exist” drops the sides and the sign (∞ on both sides), so the step 2 asymptote never follows.",
+  "core_idea": "- lim x→c⁺ f(x) = ∞ means f(x) grows without bound as x approaches c from the right; ∞ describes behavior, it is not a real-number limit.\n- If either one-sided limit at c is ∞ or −∞, the line x = c is a vertical asymptote.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Check the side or sides of c that are given or asked about, and write each one-sided limit with its side and sign (∞ or −∞).\n2. If either side is infinite, state the vertical asymptote x = c.",
+  "practice_bridge": "1.15 is the mirror image: x grows without bound, and a finite limit gives a horizontal asymptote y = L.",
+  "title": "Connecting Infinite Limits and Vertical Asymptotes",
+  "what_students_need_to_understand": "Notation and the graph near x = c:\n\n| Notation | Graph near x = c |\n| lim x→c⁻ f(x) = ∞ | rises without bound just left of c |\n| lim x→c⁺ f(x) = −∞ | falls without bound just right of c |\n| lim x→c⁻ f(x) = lim x→c⁺ f(x) = ∞ | rises on both sides; written lim x→c f(x) = ∞ |"
+ },
+ "1.15": {
+  "answer_move": "Full credit: (1) “Long-run behavior as time increases without bound” means t → ∞, so lim t→0 A(t) answers a different question. (2) The correct expression is lim t→∞ A(t); if it equals a finite L, then y = L is a horizontal asymptote of A.",
+  "common_point_loss": "Weak: “Correct, since it evaluates a limit of A(t).” It breaks step 1: t → 0 describes A near t = 0, not as time increases without bound.",
+  "core_idea": "- lim x→∞ f(x) = L (L finite) means y = L is a horizontal asymptote to the right; x → −∞ gives the left.\n- Each end is checked on its own; the two limits need not match.\n- End behavior means x → ∞ or x → −∞, not x → 0.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Turn the wording into an end: “long run” or “as t increases without bound” means t → ∞ (−∞ for the left end).\n2. Write the limit with that end; if it is a finite L, state the horizontal asymptote y = L on that end.",
+  "practice_bridge": "4.7 evaluates limits at infinity of the indeterminate form ∞/∞ with L’Hospital’s Rule.",
+  "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+  "what_students_need_to_understand": "Vertical and horizontal asymptotes side by side:\n\n| | Vertical asymptote | Horizontal asymptote |\n| Written as | x = c | y = L |\n| Limit | x → c⁻ or x → c⁺, f(x) → ±∞ | x → ±∞, f(x) → L |\n| Describes | behavior near a finite input | long-run output |"
+ },
+ "1.16": {
+  "answer_move": "Full credit: (1) g is continuous on [0, 6] (given). (2) g(0) = −3 < 0 < 9 = g(6), so 0 is strictly between g(0) and g(6). (3) By the Intermediate Value Theorem, there is at least one c in (0, 6) with g(c) = 0. The MVT is the wrong theorem: it matches a rate, not a value.",
+  "common_point_loss": "Weak: “Correct; the Mean Value Theorem guarantees the value exists.” It breaks step 3: the MVT concludes something about g′(c), not g(c) = 0, and it also skips steps 1 and 2.",
+  "core_idea": "- The IVT proves existence only: at least one c in (a, b) with f(c) = d; it does not find c or count how many.\n- Without continuity on the closed interval [a, b] there is no IVT: a jump or asymptote inside can skip d.\n- Typical target: d = 0, when f(a) and f(b) have opposite signs, so f has a zero in (a, b).",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. State that f is continuous on [a, b], and why.\n2. Show with the actual numbers that d is strictly between f(a) and f(b).\n3. Conclude: by the IVT, there is at least one c in (a, b) with f(c) = d.",
+  "practice_bridge": "5.1’s Mean Value Theorem is a different theorem: continuous on [a, b] and differentiable on (a, b), with a conclusion about f′(c), not f(c).",
+  "title": "Working with the Intermediate Value Theorem",
+  "what_students_need_to_understand": "The continuity check must say why, not just assert it:\n\n| What you know | Reason to write |\n| Problem states f is continuous on [a, b] | given |\n| f is differentiable for all x | differentiable, therefore continuous |\n| f is a type continuous on its domain (1.12) | [a, b] lies in its domain |"
+ },
+ "1.2": {
+  "answer_move": "Full credit: (1) lim x→3 (2x + 1) = 7: input 3, both sides, value 7. (2) As x approaches 3, 2x + 1 approaches 7. (3) No: that statement in limit notation and approach language is what is expected; the epsilon-delta definition is not assessed on this exam.",
+  "common_point_loss": "Weak: “Yes, an epsilon-delta proof is the most rigorous way.” It breaks step 3: it reaches for a proof the exam does not assess in place of the notation-and-approach statement.",
+  "core_idea": "- lim x→c f(x) = L reads: as x approaches c, f(x) approaches L.\n- Only inputs near c, not c itself, count: f(c) may differ from L or be undefined.\n- Not tested: the epsilon-delta definition of a limit is not assessed on the AP Calculus AB or BC Exam.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Read each symbol: the input c, the direction (⁻, ⁺ or both sides) and the value L.\n2. Write the claim in words about f(x) for x near c, not at c.\n3. Support it with that notation and approach language; an epsilon-delta proof is not an expected method.",
+  "practice_bridge": "1.3 and 1.4 read this same claim from a graph and a table, and 1.11 asks when the limit and f(c) are equal.",
+  "title": "Defining Limits and Using Limit Notation",
+  "what_students_need_to_understand": "| Statement | Claim it makes |\n| lim x→2 f(x) = 5 | f(x) is close to 5 for x close to 2, either side, x ≠ 2 |\n| lim x→2⁻ f(x) = 5 | the same, using only x < 2 |\n| lim x→2⁺ f(x) = 5 | the same, using only x > 2 |\n| f(2) = 5 | the output at x = 2 itself |"
+ },
+ "1.3": {
+  "answer_move": "Full credit: (1) From the left, the graph approaches y = 2. (2) From the right, it approaches y = 6. (3) 2 ≠ 6, so lim x→5 f(x) does not exist. The open circle at (5, 2) is a height the graph does not take at x = 5, so it gives neither the limit nor f(5).",
+  "common_point_loss": "Weak: “Yes, the limit is 2, matching the open circle.” It skips steps 2 and 3: it reads the circle's height and never traces the right side, which approaches 6.",
+  "core_idea": "- A filled dot at x = c shows f(c); an open circle marks a height the graph does not take at c.\n- The limit is read from the heights the curve approaches as x moves toward c, not from any dot at c.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Trace the curve toward x = c from the left and state the height it approaches.\n2. Do the same from the right.\n3. If the heights agree, that is the limit; if not, it does not exist. Only then read f(c) from the dot.",
+  "practice_bridge": "1.10 classifies the hole and the jump read here as removable and jump discontinuities.",
+  "title": "Estimating Limit Values from Graphs",
+  "what_students_need_to_understand": "| Graph at x = c | Left, right limits | lim x→c f(x) | f(c) |\n| Both sides approach an open circle at height L; filled dot at another height | L, L | L | the dot's height |\n| Jump: left side heads to L₁, right side to L₂ ≠ L₁ | L₁, L₂ | does not exist | the dot's height, if there is one |"
+ },
+ "1.4": {
+  "answer_move": "Full credit: (1) Left of 2: f(1.9) = 5.98, f(1.99) = 5.998; right of 2: f(2.01) = 6.002, f(2.1) = 6.02. (2) The left values rise toward 6 and the right values fall toward 6. (3) The limit appears to be 6.",
+  "common_point_loss": "Weak: “The limit is 6.002, since that is the entry closest to x = 2.” It skips steps 1 and 2: it picks one entry instead of following the trend from both sides.",
+  "core_idea": "- Use x-values on both sides of c and close to c; the limit estimate is the value f(x) trends toward, not any one entry.\n- A table is evidence, not proof: state the estimate as what the limit appears to be.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Read the entries from the left of c toward c, then from the right of c toward c.\n2. State the value each side approaches.\n3. If both sides agree, state that value as the estimate the table supports.",
+  "practice_bridge": "2.3 reads tables again, this time estimating a derivative at a point from difference quotients of nearby values.",
+  "title": "Estimating Limit Values from Tables",
+  "what_students_need_to_understand": "| Table near x = c | Supported claim |\n| Both sides trend toward the same value L | the limit appears to be L |\n| The two sides trend toward different values | the two-sided limit appears not to exist |\n| Values from one side only | an estimate of that one-sided limit only |"
+ },
+ "1.5": {
+  "answer_move": "Full credit: (1) f(x)/g(x) is a quotient. (2) lim x→2 f(x) = 5 exists, but lim x→2 g(x) = 0, so the quotient property's condition fails. (3) The property gives no value. f/g has no finite limit at 2; whether it is ∞, −∞ or neither depends on g near x = 2, which needs more information.",
+  "common_point_loss": "Weak: “Correct: the quotient property gives 5/0.” It skips step 2: it never checks that the denominator's limit is nonzero, and 5/0 is not a limit value.",
+  "core_idea": "If lim x→c f(x) = A and lim x→c g(x) = B, both real numbers:\n\n- lim(f ± g) = A ± B; lim(kf) = kA for a constant k; lim(fg) = AB.\n- lim(f/g) = A/B, provided B ≠ 0.\n- lim f(g(x)) = f(B) when f is continuous at B.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Split it into sums, multiples, products, quotients and composites.\n2. Check that each part's limit exists; for a quotient, the denominator's limit ≠ 0; for a composite, the outer function is continuous at the inner limit.\n3. Substitute and compute only if all checks pass; otherwise the property gives no value.",
+  "practice_bridge": "2.6's sum and constant multiple rules for derivatives rest on these same limit properties.",
+  "title": "Determining Limits Using Algebraic Properties of Limits",
+  "what_students_need_to_understand": "Quotients, sorted by the two limits:\n\n| lim f, lim g at c | lim f/g |\n| A, B with B ≠ 0 | A/B |\n| 0, 0 | not decided yet: rewrite first (1.6) |\n| A ≠ 0, 0 | not a real number: unbounded or does not exist |"
+ },
+ "1.6": {
+  "answer_move": "Full credit: (1) At x = 3: (9 − 9)/(3 − 3) = 0/0. (2) (x² − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3 for x ≠ 3. (3) x + 3 is a polynomial, so lim x→3 (x + 3) = 3 + 3 = 6.",
+  "common_point_loss": "Weak: “Substituting x = 3 gives 0/0, so the limit does not exist.” It stops at step 1: 0/0 calls for a rewrite; it does not show that the limit fails to exist.",
+  "core_idea": "- Direct substitution giving 0/0 does not mean the limit is undefined: the limit is not yet decided.\n- Cancel only common factors, never terms that are added or subtracted.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Substitute; if it gives 0/0, the limit is not yet determined.\n2. Rewrite to a form equal to f(x) for x ≠ c: factor and cancel, multiply by a conjugate, or use a trig identity.\n3. Substitute if the rewritten form is continuous at c (as a polynomial is); otherwise keep analyzing.",
+  "practice_bridge": "2.2's difference quotients give 0/0 at h = 0, and algebraic rewrites like this one often evaluate those limits.",
+  "title": "Determining Limits Using Algebraic Manipulation",
+  "what_students_need_to_understand": "Why the rewrite is legal:\n\n- If g(x) = f(x) for every x near c except c itself, then lim x→c f(x) = lim x→c g(x), because a limit never uses x = c.\n- The rewrite changes the form, not the limit; f(c) can still be undefined (a hole in the graph)."
+ },
+ "1.7": {
+  "answer_move": "Full credit: (1) |x|/x contains an absolute value, and x = 0 gives 0/0. (2) The absolute value switches rule at 0, so use one-sided limits. (3) For x < 0, |x|/x = −1; for x > 0, it is 1. The left-hand limit −1 and the right-hand limit 1 disagree, so lim x→0 |x|/x does not exist.",
+  "common_point_loss": "Weak: “Direct substitution: plug in 0 to get 0/0, and simplify.” It skips step 2: it treats 0/0 as a cue for algebra and misses the absolute value cue, which calls for one-sided limits.",
+  "core_idea": "- The method is decided by the form found when c is substituted and by the representation given (graph, table or expression), not by habit.\n- In Unit 1, a 0/0 form calls for algebra (factoring, a conjugate), one-sided limits (absolute value, piecewise) or the squeeze theorem; L’Hospital’s Rule comes in 4.7.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Note the function type, substitute c and classify the result: a real number, 0/0, a nonzero number over 0, or undefined another way (as in x² sin(1/x)).\n2. Match the form to its method in the table, and name that method before calculating.\n3. Carry out the method and state the limit, or that it does not exist.",
+  "practice_bridge": "4.7 adds L’Hospital’s Rule to this menu for 0/0 and ∞/∞ forms.",
+  "title": "Selecting Procedures for Determining Limits",
+  "what_students_need_to_understand": "| Cue at x = c | Method |\n| Polynomial; rational with denominator ≠ 0 | substitute (1.5) |\n| 0/0, polynomials | factor, cancel |\n| 0/0, radical sum or difference | conjugate |\n| Absolute value or piecewise switch at c | one-sided limits |\n| Bounded trig factor × something → 0 | squeeze theorem |\n| Nonzero number over 0 | no real limit; check each side |"
+ },
+ "1.8": {
+  "answer_move": "Full credit: (1) −x² ≤ f(x) ≤ x² for all x, so near x = 0. (2) lim x→0 (−x²) = 0 and lim x→0 x² = 0: the outer limits match. (3) f(x) is trapped between them, so by the squeeze theorem lim x→0 f(x) = 0.",
+  "common_point_loss": "Weak: “By the squeeze theorem, the limit is 0.” It skips steps 1 and 2: the theorem is named, but the bounds and the matching outer limits are never shown.",
+  "core_idea": "- If g(x) ≤ f(x) ≤ h(x) for all x near c (x = c may be left out) and lim x→c g(x) = lim x→c h(x) = L, then lim x→c f(x) = L.\n- Bounds often come from −1 ≤ sin u ≤ 1 or −1 ≤ cos u ≤ 1, multiplied through by a factor that is ≥ 0.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Write the bounds g(x) ≤ f(x) ≤ h(x) and say where they hold (near c).\n2. Find lim g and lim h at c and show they are equal.\n3. Conclude lim f = L, naming the squeeze theorem.",
+  "practice_bridge": "2.7's derivatives of sin x and cos x rest on two squeeze-theorem limits as x → 0: sin x/x → 1 and (1 − cos x)/x → 0.",
+  "title": "Determining Limits Using the Squeeze Theorem",
+  "what_students_need_to_understand": "Both conditions carry the proof:\n\n| Condition | If it fails |\n| g(x) ≤ f(x) ≤ h(x) for all x near c | f is not trapped; no conclusion |\n| lim g = lim h at c | f can sit anywhere between two different limits; no conclusion |"
+ },
+ "1.9": {
+  "answer_move": "Full credit: (1) Table: as x → 2, f(x) appears to approach 4. Graph: the curve approaches height 4 from both sides of x = 2. (2) Same c = 2 and L = 4, so they agree: lim x→2 f(x) = 4. The hole says only that f(2) is undefined or not 4, a separate fact.",
+  "common_point_loss": "Weak: “No: the table shows a limit and the graph shows a hole.” It breaks step 2: it compares the hole, which is about f(2), with the table's limit instead of comparing the two limits.",
+  "core_idea": "- Notation (lim x→c f(x) = L), a table, a graph and a sentence can all state one fact: as x approaches c, f(x) approaches L.\n- The limit is about values near c, from both sides; f(c) may differ from L or be undefined.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Read each given form as one sentence: as x → c, f(x) → L, using values on both sides of c.\n2. Compare the c and L of the forms (or write them in the form asked), keeping the value at c separate from the limit.",
+  "practice_bridge": "1.11 uses this split between the limit and f(c): continuity is exactly the case where they are equal.",
+  "title": "Connecting Multiple Representations of Limits",
+  "what_students_need_to_understand": "Where the limit lim x→2 f(x) = 4 shows up in each form:\n\n| Form | Evidence for the limit | Not evidence |\n| Table (suggests it) | f(x) values near 4 for x near 2, both sides | the row x = 2 alone |\n| Graph | curve heads to height 4 from both sides of x = 2 | the dot at x = 2 |\n| Notation | lim x→2 f(x) = 4 | f(2) = 4 alone |"
+ },
+ "10.1": {
+  "answer_move": "Full credit: (1) aₙ → 0 describes the terms; convergence is about the partial sums Sₙ. (2) No: aₙ → 0 is necessary but not sufficient. Σ aₙ converges only if Sₙ approaches a finite value, and Σ 1/n has terms → 0 yet diverges.",
+  "common_point_loss": "Weak: “Yes, because the terms disappear.” It breaks step 2: it treats aₙ → 0 as proof that the partial sums approach a finite value.",
+  "core_idea": "- Partial sum Sₙ = a₁ + a₂ + … + aₙ.\n- Σ aₙ converges when lim n→∞ Sₙ is a finite number (the sum of the series); otherwise it diverges.\n- The sequence {aₙ} is the list of terms; the series adds them.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Say which object you mean: the terms aₙ or the partial sums Sₙ.\n2. Decide convergence from lim Sₙ; use aₙ → 0 only as a necessary condition, never as proof.",
+  "practice_bridge": "10.2 gives the exact sum of a geometric series; 10.3 to 10.8 test convergence without finding the sum.",
+  "title": "Defining Convergent and Divergent Infinite Series",
+  "what_students_need_to_understand": "Two different limits, two different questions:\n\n| Limit | What it decides |\n| lim aₙ (terms) | Only divergence: if it is not 0 (or does not exist), Σ aₙ diverges |\n| lim Sₙ (partial sums) | Convergence: finite means Σ aₙ converges |\n| lim aₙ = 0 | Necessary, not sufficient: Σ 1/n has aₙ → 0 and diverges |"
+ },
+ "10.10": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (−1)ⁿ⁺¹/n², approximated by S₄: (1) The signs alternate and 1/n² decreases to 0. (2) S₄ uses n = 1 to 4, so the first omitted term is the fifth: 1/5² = 0.04. (3) |S − S₄| ≤ 0.04: the error is at most 0.04.",
+  "common_point_loss": "Weak: “With S₄, the bound is the fourth term, because it was the last term used.” It breaks step 2: S₄ includes the fourth term; the first omitted term is the fifth.",
+  "core_idea": "- Applies when the terms alternate in sign and their magnitudes decrease to 0.\n- If Sₙ is the sum of the first n terms and S the series' value: |S − Sₙ| ≤ |aₙ₊₁|, the magnitude of the first omitted term.\n- It bounds the error; it is not necessarily the exact error.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Check that the terms alternate in sign and their magnitudes decrease to 0.\n2. Find the first term not included in the partial sum used, and take its magnitude.\n3. State that the error is at most that value (≤).",
+  "practice_bridge": "When a Taylor series converges to f at the chosen x and its terms there alternate and shrink to 0, this bound can replace 10.12's Lagrange bound.",
+  "title": "Alternating Series Error Bound",
+  "what_students_need_to_understand": "- Successive partial sums land alternately on either side of S (or on it), and the steps between them never grow.\n- So S lies between Sₙ and Sₙ₊₁, and the gap between those two is |aₙ₊₁|."
+ },
+ "10.11": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) f(2) = 3, f′(2) = −1, f″(2) = 4, f‴(2) = 12. (1) Coefficients: 3, −1, 4/2! = 2, 12/3! = 2. (2) P₃(x) = 3 − (x − 2) + 2(x − 2)² + 2(x − 2)³. (3) f(2.1) ≈ P₃(2.1) = 3 − 0.1 + 0.02 + 0.002 = 2.922.",
+  "common_point_loss": "Weak: (Illustrative example.) “Use x because x is the variable: P₃(x) = 3 − x + 2x² + 2x³.” It breaks step 2: centered at x = 2, every term needs a power of (x − 2).",
+  "core_idea": "- Centered at x = a, the coefficient of the nth-degree term is f⁽ⁿ⁾(a)/n!.\n- Pₙ(x) = f(a) + f′(a)(x − a) + f″(a)/2! · (x − a)² + … + f⁽ⁿ⁾(a)/n! · (x − a)ⁿ.\n- Pₙ matches f and its first n derivatives at a; it is a local approximation, generally most useful near a.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Divide each derivative value f⁽ᵏ⁾(a) by k! to get the coefficients.\n2. Write each term with a power of (x − a), keeping the center.\n3. Substitute the given x into the polynomial for the approximation.",
+  "practice_bridge": "10.12 bounds how far P₃(2.1) can be from f(2.1), using a bound on the next derivative, f⁽⁴⁾, between 2 and 2.1.",
+  "title": "Taylor Polynomial Approximations of Functions",
+  "what_students_need_to_understand": "What the question asks for decides what to write:\n\n| Asked for | Give |\n| Degree-n polynomial | every term through (x − a)ⁿ; a zero coefficient drops its term |\n| First k nonzero terms | skip zero terms, so the degree can exceed k − 1 |\n| Approximate f(x₀) | Pₙ(x₀): put x₀ into each (x − a)ᵏ |"
+ },
+ "10.12": {
+  "answer_move": "Full credit: For P₂ centered at x = 1, with max |f‴(x)| = 60 for x between 1 and 1.1: (1) n = 2, so use f‴ with M = 60. (2) 60/3! · |1.1 − 1|³ = 10 × 0.001 = 0.01. (3) |f(1.1) − P₂(1.1)| ≤ 0.01: the error is at most 0.01.",
+  "common_point_loss": "Weak: “The error equals 0.01.” It breaks step 3: 0.01 is a maximum, so the conclusion must say the error is at most 0.01 (≤ 0.01).",
+  "core_idea": "- |f(x) − Pₙ(x)| ≤ M/(n + 1)! · |x − a|ⁿ⁺¹, where M ≥ |f⁽ⁿ⁺¹⁾(z)| for every z between a and x.\n- The result is a maximum possible error: the error is at most this value, not necessarily equal to it.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Take the degree n and a bound M on |f⁽ⁿ⁺¹⁾| between the center a and x.\n2. Compute M/(n + 1)! · |x − a|ⁿ⁺¹.\n3. Conclude |f(x) − Pₙ(x)| ≤ that value: the error is at most it.",
+  "practice_bridge": "For eˣ, sin x and cos x this bound shrinks to 0 as n → ∞ at every x, which is why 10.14's Maclaurin series equal those functions everywhere.",
+  "title": "Lagrange Error Bound",
+  "what_students_need_to_understand": "Everything steps up one from the polynomial's degree:\n\n| Polynomial | M bounds | Divide by | Exponent on the distance from x to a |\n| P₁ | f″ | 2! | 2 |\n| P₂ | f‴ | 3! | 3 |\n| Pₙ | f⁽ⁿ⁺¹⁾ | (n + 1)! | n + 1 |"
+ },
+ "10.13": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (x − 4)ⁿ/(n·3ⁿ): (1) |uₙ₊₁/uₙ| = (n/(n + 1))·|x − 4|/3 → |x − 4|/3 < 1, so 1 < x < 7. (2) x = 7: Σ1/n, the harmonic series, diverges by the integral test. x = 1: Σ(−1)ⁿ/n converges by the alternating series test. (3) Interval: 1 ≤ x < 7.",
+  "common_point_loss": "Weak: “Center 4, radius 3, so −3 < x < 3.” It breaks step 1: the interval is centered at 4, so it runs from 4 − 3 to 4 + 3: 1 < x < 7.",
+  "core_idea": "- Power series centered at a: Σ from n = 0 to ∞ of cₙ(x − a)ⁿ (the CED writes the center as r).\n- Radius R: a distance. It gives the open interval a − R < x < a + R.\n- Interval of convergence: a set of x-values; when 0 < R < ∞, it is found only after testing both endpoints.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. When the ratio-test limit exists, set it < 1 and solve for the open interval, centered at a.\n2. For finite R > 0, substitute each endpoint and test that series with an assessed test, naming it.\n3. State the interval, including each endpoint where the series converges.",
+  "practice_bridge": "A series in 10.14 and 10.15 can represent its function only on its interval of convergence; at x = 8 here the series diverges, so it represents nothing there.",
+  "title": "Radius and Interval of Convergence of Power Series",
+  "what_students_need_to_understand": "Ratio test on the whole nth term uₙ: L(x) = lim |uₙ₊₁/uₙ|.\n\n| L(x) | Result |\n| 0 for every x | R = ∞: converges for all x |\n| k × (distance from x to a), k > 0 | R = 1/k; test both endpoints |\n| ∞ for every x ≠ a | R = 0: converges only at x = a |"
+ },
+ "10.14": {
+  "answer_move": "Full credit: (Illustrative function, chosen for this model answer.) Maclaurin series for x sin x: (1) sin x = x − x³/3! + x⁵/5! − …, centered at 0. (2) Multiply each term by x: x sin x = x² − x⁴/3! + x⁶/5! − … = x² − x⁴/6 + x⁶/120 − ….",
+  "common_point_loss": "Weak: “A Maclaurin series can be centered at any value a.” It breaks step 1: a Maclaurin series is centered at 0, so its terms are powers of x; a Taylor series is the broader term for center a.",
+  "core_idea": "- Taylor series at a: Σ f⁽ⁿ⁾(a)/n! · (x − a)ⁿ. Maclaurin series: centered at 0.\n- eˣ = 1 + x + x²/2! + x³/3! + …, all x\n- sin x = x − x³/3! + x⁵/5! − …, all x\n- cos x = 1 − x²/2! + x⁴/4! − …, all x\n- 1/(1 − x) = 1 + x + x² + …, |x| < 1",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Write the foundational series, with its signs and factorials, centered at 0.\n2. Transform it into the requested function: substitute, multiply, or differentiate or integrate term by term inside the interval of convergence.",
+  "practice_bridge": "Read derivatives back from a series with 10.11's coefficient formula: f⁽ⁿ⁾(0) = n! × (coefficient of xⁿ); for x sin x, f⁽⁴⁾(0) = 24 × (−1/6) = −4.",
+  "title": "Taylor and Maclaurin Series for a Function",
+  "what_students_need_to_understand": "The pattern that keeps signs and factorials right:\n\n| Series | Powers | Signs | Denominator of xⁿ |\n| eˣ | all n | all + | n! |\n| sin x | odd | alternate, start + | n! |\n| cos x | even | alternate, start + | n! |\n| 1/(1 − x) | all n | all + | 1 |"
+ },
+ "10.15": {
+  "answer_move": "Full credit: (1) 1/(1 + 3x) = 1/(1 − (−3x)), so u = −3x in 1/(1 − u) = Σuⁿ. (2) 1/(1 + 3x) = Σ(−3x)ⁿ = 1 − 3x + 9x² − 27x³ + …. (3) Valid for |−3x| < 1, so −1/3 < x < 1/3.",
+  "common_point_loss": "Weak: “Use x = 3x because the denominator has 3x.” It breaks step 1: 1/(1 + 3x) is not 1/(1 − 3x); matching 1/(1 − u) needs u = −3x.",
+  "core_idea": "- A representation is the series plus the x-values where it equals the function.\n- Parent: 1/(1 − u) = Σ from n = 0 to ∞ of uⁿ, valid for |u| < 1.\n- Substitute, multiply or integrate/differentiate a known series term by term to build a new one.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Rewrite the function to match a parent series, e.g. 1/(1 − u).\n2. Substitute u into each term and simplify.\n3. State the interval from the parent's condition on u; after term-by-term differentiation or integration, recheck the endpoints.",
+  "practice_bridge": "At a point such as x = 0.1, Σ(−3x)ⁿ alternates with terms shrinking to 0, so 10.10's bound caps the error of a partial sum.",
+  "title": "Representing Functions as Power Series",
+  "what_students_need_to_understand": "How each operation changes where the series is valid:\n\n| Operation | Radius |\n| Substitute u = kxᵐ for x (k ≠ 0, m a positive integer) | from the parent's condition on u |\n| Multiply by a nonzero constant or xᵏ (k a positive integer) | unchanged |\n| Differentiate or integrate term by term | unchanged; recheck endpoints |"
+ },
+ "10.2": {
+  "answer_move": "Full credit: For 5 + 5/2 + 5/4 + …: (1) a = 5 and r = (5/2) ÷ 5 = 1/2. (2) |1/2| < 1, so the series converges. (3) Sum = 5/(1 − 1/2) = 10.",
+  "common_point_loss": "Weak: “a = 5 and r = 2 because the denominators double.” It breaks step 1: r multiplies each term to give the next, so r = 1/2; with r = 2, step 2 would wrongly call the series divergent.",
+  "core_idea": "- Geometric series: a + ar + ar² + … = Σ from n = 0 to ∞ of arⁿ; a is the first term and r is the constant multiplier from each term to the next.\n- If |r| < 1, it converges to a/(1 − r).\n- If |r| ≥ 1 (and a ≠ 0), it diverges.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Read a (the first term) and r (the multiplier from each term to the next).\n2. Check |r| < 1; if |r| ≥ 1 (and a ≠ 0), state that the series diverges.\n3. If |r| < 1, give the sum a/(1 − r).",
+  "practice_bridge": "The Maclaurin series for 1/(1 − x) (10.14) is this series with a = 1 and r = x, so it converges to 1/(1 − x) only for |x| < 1.",
+  "title": "Working with Geometric Series",
+  "what_students_need_to_understand": "The starting index changes the first term, not the ratio:\n\n| Series as written | First term a | Ratio r |\n| Σ from n = 0 of c·kⁿ | c | k |\n| Σ from n = 1 of c·kⁿ | c·k | k |\n| t₁ + t₂ + t₃ + … | t₁ | t₂ ÷ t₁ (t₁ ≠ 0) |"
+ },
+ "10.3": {
+  "answer_move": "Full credit: (1) The term limit is lim aₙ = 0. (2) The nth-term test proves nothing by itself here; another test (for example integral, comparison or ratio) is needed to decide convergence.",
+  "common_point_loss": "Weak: “lim aₙ = 0, so the nth-term test proves the series converges.” It breaks step 2: a zero term limit gives no conclusion.",
+  "core_idea": "- If lim n→∞ aₙ ≠ 0 or does not exist, Σ aₙ diverges.\n- If lim aₙ = 0, the test is inconclusive: it never proves convergence.\n- Equivalent form: if Σ aₙ converges, then aₙ → 0.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Compute lim n→∞ aₙ of the terms (not of the partial sums).\n2. If it is nonzero or does not exist, conclude “Σ aₙ diverges by the nth-term test”; if it is 0, say the test is inconclusive.",
+  "practice_bridge": "At an endpoint of an interval of convergence (10.13), a term limit that is not 0 settles divergence in one line.",
+  "title": "The nth-Term Test for Divergence",
+  "what_students_need_to_understand": "| lim aₙ | Conclusion about Σ aₙ |\n| A nonzero number | Diverges by the nth-term test |\n| Does not exist (for example, aₙ = (−1)ⁿ) | Diverges by the nth-term test |\n| 0 | No conclusion: use another assessed test (10.4 to 10.8) |"
+ },
+ "10.4": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) Σ from n = 1 to ∞ of 1/(n² + 1). (1) f(x) = 1/(x² + 1) is positive, continuous and decreasing on [1, ∞). (2) lim b→∞ (arctan b − arctan 1) = π/2 − π/4 = π/4. (3) The integral converges, so the series converges by the integral test (its sum is not π/4).",
+  "common_point_loss": "Weak: “The integral looks like the series and converges, so the series converges; the integral automatically decides any series.” It skips step 1: without positive, continuous and decreasing, the conclusion is not justified.",
+  "core_idea": "- If f is positive, continuous and decreasing on [k, ∞) and aₙ = f(n), then Σ from n = k to ∞ of aₙ and ∫ from k to ∞ of f(x) dx both converge or both diverge.\n- The integral's value is not the sum of the series.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Check that f, with f(n) = aₙ, is positive, continuous and decreasing on [k, ∞).\n2. Evaluate ∫ from k to ∞ of f(x) dx as lim b→∞ of ∫ from k to b.\n3. Conclude: the integral converges (diverges), so the series converges (diverges) by the integral test.",
+  "practice_bridge": "10.5's p-series rule is this test applied to f(x) = 1/xᵖ.",
+  "title": "Integral Test for Convergence",
+  "what_students_need_to_understand": "Why decreasing matters (rectangles of width 1):\n\n- Heights f(k), f(k + 1), … on the left of each interval lie above the curve, so ∫ from k to ∞ of f ≤ Σ from n = k of aₙ: a divergent integral forces divergence.\n- Right-endpoint heights f(k + 1), f(k + 2), … lie below it, so Σ from n = k + 1 of aₙ ≤ ∫ from k to ∞ of f: a convergent integral caps the sum."
+ },
+ "10.5": {
+  "answer_move": "Full credit: (1) 3/(n + 1) is not 1/nᵖ, but for large n it behaves like a multiple of 1/n, so compare with Σ 1/n (p = 1). (2) lim n→∞ [3/(n + 1)] ÷ (1/n) = lim 3n/(n + 1) = 3, finite and positive; Σ 1/n diverges, so Σ 3/(n + 1) diverges by the limit comparison test.",
+  "common_point_loss": "Weak: “Σ 3/(n + 1) is exactly the harmonic series, so it diverges.” It breaks step 2: the series is not literally Σ 1/n, so the conclusion needs a comparison, not a name.",
+  "core_idea": "- p-series Σ from n = 1 to ∞ of 1/nᵖ converges if p > 1 and diverges if p ≤ 1.\n- Harmonic series Σ 1/n (p = 1) diverges; the alternating harmonic series Σ (−1)ⁿ⁺¹/n converges (10.7).\n- Rewrite powers first: 1/√n = 1/n^(1/2), so p = 1/2.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Rewrite the term: if it is exactly 1/nᵖ, read p; if not, pick the p-series it behaves like for large n.\n2. For an exact p-series, compare p with 1; for a harmonic-like series, justify with comparison or limit comparison (10.6).",
+  "practice_bridge": "p-series are the usual benchmarks Σ bₙ in 10.6's comparison and limit comparison tests.",
+  "title": "Harmonic Series and p-Series",
+  "what_students_need_to_understand": "Where the threshold p = 1 comes from (integral test, 10.4):\n\n| p | ∫ from 1 to ∞ of x⁻ᵖ dx | Σ 1/nᵖ |\n| p > 1 | 1/(p − 1), finite | Converges |\n| p = 1 | lim ln b = ∞ | Diverges |\n| 0 < p < 1 | lim (b^(1−p) − 1)/(1 − p) = ∞ | Diverges |\n| p ≤ 0 | (test does not apply) | Diverges: aₙ ↛ 0 |"
+ },
+ "10.6": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) Σ from n = 1 to ∞ of (−1)ⁿ/(n·2ⁿ). (1) Signs alternate, so compare |aₙ| = 1/(n·2ⁿ) > 0. (2) Benchmark Σ (1/2)ⁿ: geometric, |r| = 1/2 < 1, converges. (3) 1/(n·2ⁿ) ≤ (1/2)ⁿ for n ≥ 1, so Σ |aₙ| converges by direct comparison; hence Σ aₙ converges (absolutely).",
+  "common_point_loss": "Weak: “Alternating signs make convergence automatic,” or a comparison applied straight to the signed terms. It skips step 1: comparison tests apply only to positive terms.",
+  "core_idea": "- Direct comparison: if 0 ≤ aₙ ≤ bₙ, then Σ bₙ converges ⇒ Σ aₙ converges, and Σ aₙ diverges ⇒ Σ bₙ diverges.\n- Limit comparison: if aₙ > 0, bₙ > 0 and lim aₙ/bₙ = L with 0 < L < ∞, both series converge or both diverge.\n- Both need positive terms.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Check aₙ > 0; for mixed signs, test Σ |aₙ|: convergence gives absolute convergence, but divergence of Σ |aₙ| settles nothing about Σ aₙ.\n2. Choose a benchmark Σ bₙ with known behavior (geometric or p-series).\n3. Show the inequality in the direction the goal needs, or 0 < lim aₙ/bₙ < ∞, then state the conclusion.",
+  "practice_bridge": "When Σ |aₙ| diverges by comparison, 10.7's alternating series test can still show Σ aₙ converges (conditional convergence, 10.9).",
+  "title": "Comparison Tests for Convergence",
+  "what_students_need_to_understand": "The inequality direction must match the goal:\n\n| Goal | Show | Benchmark Σ bₙ must |\n| Σ aₙ converges | 0 ≤ aₙ ≤ bₙ | Converge |\n| Σ aₙ diverges | aₙ ≥ bₙ ≥ 0 | Diverge |\n| (no conclusion) | aₙ ≤ bₙ, Σ bₙ diverges | (wrong direction) |\n| Mixed signs | Apply it to the absolute values | Converge |"
+ },
+ "10.7": {
+  "answer_move": "Full credit: For Σ (−1)ⁿ·n/(n + 1): (1) Signs alternate, with aₙ = n/(n + 1) > 0. (2) lim aₙ = 1 ≠ 0 (and aₙ increases), so the conditions fail. (3) The alternating series test does not apply; the series diverges by the nth-term test, since lim (−1)ⁿn/(n + 1) does not exist.",
+  "common_point_loss": "Weak: “Yes, because the signs alternate.” It skips step 2: the magnitudes aₙ = n/(n + 1) approach 1, not 0.",
+  "core_idea": "- Σ (−1)ⁿaₙ or Σ (−1)ⁿ⁺¹aₙ with aₙ > 0 converges if aₙ is decreasing (aₙ₊₁ ≤ aₙ) and lim n→∞ aₙ = 0.\n- Alternating signs alone prove nothing: both conditions are required.",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Write the series as Σ (−1)ⁿaₙ or Σ (−1)ⁿ⁺¹aₙ with aₙ > 0.\n2. Check that aₙ is decreasing and that lim aₙ = 0.\n3. Conclude “converges by the alternating series test”, citing the checks; if a check fails, say the test does not apply.",
+  "practice_bridge": "For a series that passes these checks, 10.10 bounds how far a partial sum is from the sum.",
+  "title": "Alternating Series Test for Convergence",
+  "what_students_need_to_understand": "| Check | If it fails |\n| Signs alternate, aₙ > 0 | The test does not apply |\n| aₙ decreasing | The test does not apply (no conclusion from it) |\n| lim aₙ = 0 | The series diverges, by the nth-term test (10.3) |"
+ },
+ "10.8": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) Σ from n = 1 to ∞ of 1/n². (1) |aₙ₊₁/aₙ| = n²/(n + 1)². (2) L = lim n²/(n + 1)² = 1. (3) L = 1, so the ratio test is inconclusive. Another assessed test is needed: as a p-series with p = 2 > 1, it converges (Σ 1/n also gives L = 1 and diverges).",
+  "common_point_loss": "Weak: “The ratio limit is 1, which is not greater than 1, so the series converges.” It breaks step 3: L = 1 gives no conclusion.",
+  "core_idea": "- L = lim n→∞ |aₙ₊₁/aₙ| (aₙ ≠ 0).\n- L < 1: Σ aₙ converges (absolutely). L > 1 or L = ∞: diverges. L = 1: inconclusive.\n- Assessed tests: nth-term, integral, comparison, limit comparison, alternating series and ratio. “Other methods are not assessed on the exam.”",
+  "folder": "u10a",
+  "how_this_becomes_points": "1. Write |aₙ₊₁/aₙ| and simplify (cancel factorials and powers).\n2. Find L = lim n→∞ |aₙ₊₁/aₙ|.\n3. Compare L with 1; if L = 1, say the test is inconclusive and use another assessed test.",
+  "practice_bridge": "When 10.13's ratio test gives a finite, positive radius, L = 1 at both endpoints, so each endpoint needs another assessed test.",
+  "title": "Ratio Test for Convergence",
+  "what_students_need_to_understand": "Why it fits factorials and exponentials:\n\n| aₙ contains | aₙ₊₁/aₙ part |\n| n! | (n + 1)!/n! = n + 1 |\n| kⁿ | kⁿ⁺¹/kⁿ = k |\n| nᵖ only | ((n + 1)/n)ᵖ → 1: inconclusive; use 10.5 or 10.6 |"
+ },
+ "10.9": {
+  "answer_move": "Full credit: (Illustrative series, chosen for this model answer.) For Σ from n = 1 to ∞ of (−1)ⁿ⁺¹/n: (1) Σ|aₙ| = Σ1/n is the harmonic series, which diverges. (2) 1/n decreases to 0, so Σ(−1)ⁿ⁺¹/n converges by the alternating series test. (3) The series converges but not absolutely: conditionally convergent.",
+  "common_point_loss": "Weak: “For conditional convergence, the absolute-value series must converge.” It breaks step 3: a convergent Σ|aₙ| means absolute convergence; conditional needs Σ|aₙ| to diverge while Σaₙ converges.",
+  "core_idea": "- Absolutely convergent: Σ|aₙ| converges. Then Σaₙ converges too.\n- Conditionally convergent: Σaₙ converges but Σ|aₙ| diverges.\n- If a series converges absolutely, any regrouping or rearrangement of its terms has the same value.",
+  "folder": "u10b",
+  "how_this_becomes_points": "1. Test Σ|aₙ|; its terms are nonnegative, so comparison-type tests apply to it.\n2. If Σ|aₙ| diverges, test Σaₙ itself, often with the alternating series test.\n3. Classify, citing both results.",
+  "practice_bridge": "In 10.13, an endpoint where the series converges only conditionally, such as Σ(−1)ⁿ/n, still belongs in the interval of convergence.",
+  "title": "Absolute and Conditional Convergence",
+  "what_students_need_to_understand": "Two series, two results, one classification:\n\n| Σ of absolute values | Σaₙ | Classification |\n| converges | converges (follows) | absolutely convergent |\n| diverges | converges | conditionally convergent |\n| diverges | diverges | divergent |"
+ },
+ "2.1": {
+  "answer_move": "Full credit: (1) A car travels 180 miles in 3 hours: the data cover the whole trip, an interval. (2) Use the totals: 180 miles ÷ 3 hours = 60 miles per hour. (3) This is the average rate over the trip; an instantaneous rate would need information about a single moment.",
+  "common_point_loss": "Weak: “It's the instantaneous rate, since it describes the car's speed.” It skips step 1: 180 miles in 3 hours describes the whole 3-hour interval, not a single moment.",
+  "core_idea": "- Average rate over [a, b]: the slope of the secant line through the two endpoint values.\n- Instantaneous rate at x = a: the limit of those secant slopes as the second point moves toward a; this limit is f′(a).\n- The prompt's wording decides which one is asked.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Mark whether each part asks over an interval or at a point.\n2. Interval: use the endpoint values. Point: use the derivative at that point.\n3. Label each value with the quantity it answers.",
+  "practice_bridge": "5.1's Mean Value Theorem links the two: if f is continuous on [a, b] and differentiable on (a, b), some c in (a, b) has f′(c) equal to the average rate.",
+  "title": "Defining Average and Instantaneous Rates of Change at a Point",
+  "what_students_need_to_understand": "Read the wording before choosing a formula:\n\n| Prompt says | Quantity | Compute |\n| over the interval [a, b] | average rate | (f(b) − f(a))/(b − a) |\n| at x = a, at that instant | instantaneous rate | f′(a), or a local slope estimate |"
+ },
+ "2.10": {
+  "answer_move": "Full credit: (1) cot x is a co-function with the squared form, built on csc²x. (2) Its sign is minus: f′(x) = −csc²x.",
+  "common_point_loss": "Weak: “f′(x) = csc²x.” It breaks step 2: the squared form is right, but cot's derivative carries a minus sign.",
+  "core_idea": "- d/dx tan x = sec²x; d/dx cot x = −csc²x (squared forms).\n- d/dx sec x = sec x tan x; d/dx csc x = −csc x cot x (two-factor forms).\n- The co-functions, cot and csc, carry the minus sign.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name the function and its form: tan and cot give a squared derivative, sec and csc a two-factor product.\n2. Write its exact derivative with its sign (minus for cot and csc), keeping any coefficient.",
+  "practice_bridge": "6.8 reverses these facts: ∫ sec²x dx = tan x + C and ∫ sec x tan x dx = sec x + C.",
+  "title": "Derivatives of tan x, cot x, sec x, and csc x",
+  "what_students_need_to_understand": "Each fact comes from the quotient rule:\n\n| Function | Rewrite | Quotient rule gives |\n| tan x | sin x/cos x | (cos²x + sin²x)/cos²x = sec²x |\n| sec x | 1/cos x | (0 − (−sin x))/cos²x = sec x tan x |"
+ },
+ "2.2": {
+  "answer_move": "Full credit: (1) “The function's value at x = 2” asks for f(2), not f′(2). (2) f(2) = 10 is given; f′(2) = 3 is the rate of change there, so it is not the answer. (3) The student's 3 is incorrect: the value is 10.",
+  "common_point_loss": "Weak: “That's correct, since 3 is the number associated with x = 2.” It skips step 1: 3 is f′(2), the rate of change at x = 2, but the question asked for the function's value.",
+  "core_idea": "- f′(a) is the instantaneous rate of change of f at x = a: the tangent-line slope, in output units per input unit.\n- f′(a) and f(a) are different kinds of number.\n- A derivative symbol, once defined, keeps its exact name; renaming it without defining the new name is a documented notation error that can cost a point.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Read which quantity is asked: the function's value, f(a), or its rate of change, f′(a).\n2. Use the number that belongs to that exact symbol; never substitute one for the other.\n3. State the answer with its meaning: a value of f, or a rate.",
+  "practice_bridge": "4.6's tangent line y − f(a) = f′(a)(x − a) needs both numbers: f(a) for the point and f′(a) for the slope.",
+  "title": "Defining the Derivative of a Function and Using Derivative Notation",
+  "what_students_need_to_understand": "| Symbol | What it is | On the graph of f |\n| f(a) | the output at x = a | the height of the point |\n| f′(a) | the rate of change at x = a | the slope of the tangent line there |\n| f′(x) | a new function of x | not the graph of f |"
+ },
+ "2.3": {
+  "answer_move": "Full credit: (1) The closest rows around x = 5 are x = 3 (f = 8) and x = 7 (f = 38). (2) (38 − 8)/(7 − 3) = 30/4 = 7.5. (3) f′(5) ≈ 7.5, an estimate built from the nearest points; the table does not give the exact value.",
+  "common_point_loss": "Weak: “Using f(1) and f(7): (38 − 2)/(7 − 1) = 6.” It breaks step 1: x = 1 and x = 7 are not the closest rows around x = 5; x = 3 and x = 7 are.",
+  "core_idea": "- From a table, f′(a) is estimated by a difference quotient: the slope between two nearby data points.\n- The result is an estimate (≈), in output units per input unit; the table alone does not give the exact derivative.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Find the two table rows closest to the target x-value, one on each side when possible.\n2. Compute (change in output)/(change in input) between them.\n3. Write the result as an estimate (≈), with units when the table has them.",
+  "practice_bridge": "4.1 asks for this same table estimate in context, where the units and the meaning of the rate are scored.",
+  "title": "Estimating Derivatives of a Function at a Point",
+  "what_students_need_to_understand": "Choosing the two rows for f′(a):\n\n| Table shows | Use |\n| a between two listed x-values | the listed values just either side of a |\n| a listed, with data on both sides | the nearest point on each side of a (generally better than one side only) |"
+ },
+ "2.4": {
+  "answer_move": "Full credit: (1) f(x) = |x| is continuous at x = 0: lim x→0 |x| = 0 = f(0). (2) Left of 0, f(x) = −x, so the left-hand slope is −1; right of 0, f(x) = x, so the right-hand slope is 1. (3) −1 ≠ 1, so f′(0) does not exist, even though f is continuous there: x = 0 is a corner.",
+  "common_point_loss": "Weak: “Yes, since the function is continuous at x = 0, the derivative exists there too.” It skips step 2: continuity alone never shows that the one-sided slopes agree.",
+  "core_idea": "- f′(a) exists only if the left- and right-hand limits of the difference quotient at a are equal and finite.\n- Not continuous at a means not differentiable at a.\n- Continuity alone never proves differentiability: corners, cusps and vertical tangents can occur on a continuous graph.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Check continuity at the point: lim x→a f(x) = f(a).\n2. Compute the left- and right-hand derivatives separately.\n3. Conclude differentiable only if f is continuous and the one-sided derivatives are equal and finite.",
+  "practice_bridge": "5.1's Mean Value Theorem requires f differentiable on (a, b); a corner like this one inside the interval breaks that hypothesis.",
+  "title": "Connecting Differentiability and Continuity",
+  "what_students_need_to_understand": "| Continuous at a? | One-sided derivatives at a | Conclusion |\n| No | not needed | not differentiable |\n| Yes | unequal, or not finite | not differentiable |\n| Yes | equal and finite | differentiable |"
+ },
+ "2.5": {
+  "answer_move": "Full credit: (1) f(x) = 1/x² = x⁻². (2) f′(x) = −2x⁻³: the exponent drops by one, from −2 to −3. (3) Optionally, f′(x) = −2/x³.",
+  "common_point_loss": "Weak: “f′(x) = −2/x², keeping the same exponent.” It breaks step 2: n·xⁿ⁻¹ lowers the exponent from −2 to −3; the answer keeps −2.",
+  "core_idea": "- The power rule also covers negative and fractional exponents; writing each term as c·xⁿ first makes it apply reliably.\n- Rewrites: 1/x² = x⁻², √x = x^(1/2), 1/√x = x^(−1/2).\n- The coefficient stays attached: c·xⁿ becomes c·n·xⁿ⁻¹.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Rewrite each root and reciprocal as a power of x, coefficient in front.\n2. Apply n·xⁿ⁻¹ to each term, keeping every coefficient and sign.\n3. Rewriting back as a fraction or radical is optional: answers need not be simplified.",
+  "practice_bridge": "3.1's chain rule extends this rule to powers of an inner function, such as (x² + 1)^(1/2).",
+  "title": "Applying the Power Rule",
+  "what_students_need_to_understand": "Subtract 1 from the exponent after rewriting: −3 − 1 = −4, not −2.\n\n| Written | As a power | Derivative |\n| 1/x³ | x⁻³ | −3x⁻⁴ |\n| ∛x | x^(1/3) | (1/3)x^(−2/3) |\n| 1/√x | x^(−1/2) | −(1/2)x^(−3/2) |"
+ },
+ "2.6": {
+  "answer_move": "Full credit: (1) For g(t) = (2t² − 4t)eᵗ, the first factor's derivative is d/dt (2t² − 4t) = 4t − 4. (2) It multiplies eᵗ, so it is grouped: g′(t) = (4t − 4)eᵗ + (2t² − 4t)eᵗ. Written as 4t − 4·eᵗ, it would be a different, incorrect expression.",
+  "common_point_loss": "Weak: calling “4t − 4·eᵗ + (2t² − 4t)eᵗ” correct “since the numbers match the product rule”. It skips step 2: without parentheses only the 4 multiplies eᵗ, so the expression means something else.",
+  "core_idea": "- Differentiate a sum or difference term by term; each coefficient and sign stays with its term.\n- A standalone constant term differentiates to exactly 0; a constant multiplier is kept.\n- A multi-term result that multiplies another factor needs parentheses: (2x + 1)·cos x, not 2x + 1·cos x.\n- Products and quotients need 2.8 and 2.9.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Differentiate each term, keeping its coefficient and sign; a standalone constant becomes 0.\n2. If the result has more than one term and multiplies another factor, wrap it in parentheses before writing that factor.",
+  "practice_bridge": "2.7 uses the same term-by-term split on sine, exponential and logarithm terms, such as 3 sin x − 2eˣ + 5 ln x.",
+  "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+  "what_students_need_to_understand": "Why the rules hold, read from the graph:\n\n| Piece | Effect on the graph | Effect on the slope |\n| + c (constant term) | shifts it up or down | none: derivative 0 |\n| c·f(x) | scales it vertically by c | multiplies f′ by c |\n| f(x) + g(x) | adds the heights | adds the slopes: f′ + g′ |"
+ },
+ "2.7": {
+  "answer_move": "Full credit: (1) f(x) = e^(x²) is exponential, and its exponent is x², not x. (2) The exponential is its own derivative: e^(x²). (3) Multiply by (x²)′ = 2x: f′(x) = 2x·e^(x²).",
+  "common_point_loss": "Weak: “f′(x) = x²·e^(x²).” It breaks step 3: it multiplies by the exponent x² itself, not by its derivative 2x.",
+  "core_idea": "- d/dx sin x = cos x; d/dx cos x = −sin x.\n- d/dx eˣ = eˣ; d/dx ln x = 1/x (x > 0).\n- Of these four, only cosine's derivative carries a minus sign.\n- For e^(g(x)), the derivative keeps e^(g(x)) and multiplies it by g′(x), the exponent's derivative (chain rule, 3.1).",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name each term's family (sine, cosine, exponential or logarithm) and check whether its input is exactly x.\n2. Write that family's exact derivative, sign included, at the same input.\n3. If the input is not just x, multiply by the input's derivative, never by the input itself.",
+  "practice_bridge": "2.8 and 2.9 combine these facts with the product and quotient rules, as in f(x) = x²eˣ.",
+  "title": "Derivatives of cos x, sin x, e^x, and ln x",
+  "what_students_need_to_understand": "The graphs confirm each fact:\n\n| Graph fact | Derivative fact |\n| sin x is flat at its peak, x = π/2 | cos(π/2) = 0 |\n| cos x falls through 0 at x = π/2 | −sin(π/2) = −1 |\n| eˣ rises ever faster | eˣ > 0 and grows |\n| ln x rises ever more slowly | 1/x > 0 and shrinks |"
+ },
+ "2.8": {
+  "answer_move": "Full credit: (1) u(3) = 5, u′(3) = 2, v(3) = 4, v′(3) = −1. (2) (uv)′(3) = u(3)v′(3) + v(3)u′(3). (3) = 5·(−1) + 4·2 = −5 + 8 = 3.",
+  "common_point_loss": "Weak: “(uv)′(3) = u(3)v′(3) = −5, using only the first term.” It breaks step 2: the structure line keeps only one of its two terms, so v(3)u′(3) = 8 is never added.",
+  "core_idea": "- Product rule: (uv)′ = u′v + uv′; at x = a, f′(a) = u(a)v′(a) + v(a)u′(a).\n- AP scoring guidelines score the structure and the value as separate points: a correct number with no structure shown can lose the structure point.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name u and v, with their values and derivatives at the point.\n2. Write the structure line f′(a) = u(a)v′(a) + v(a)u′(a), both terms, before any number.\n3. Substitute and evaluate; if a calculator value is required, give three places after the decimal point.",
+  "practice_bridge": "3.2's implicit differentiation applies this rule to products of x and y, such as d/dx (xy) = y + x·dy/dx.",
+  "title": "The Product Rule",
+  "what_students_need_to_understand": "Why it is not u′·v′: test u = v = x.\n\n| Method | Result |\n| d/dx (x·x) = d/dx x² | 2x |\n| u′v + uv′ = 1·x + x·1 | 2x (matches) |\n| u′·v′ = 1·1 | 1 (wrong) |"
+ },
+ "2.9": {
+  "answer_move": "Full credit: (1) u(2) = 5, u′(2) = 4, v(2) = 2, v′(2) = 1. (2) (u/v)′(2) = (v(2)u′(2) − u(2)v′(2))/v(2)². (3) = (2·4 − 5·1)/2² = 3/4.",
+  "common_point_loss": "Weak: “(u/v)′(2) = (u(2)v′(2) − v(2)u′(2))/v(2)² = (5·1 − 2·4)/4 = −3/4.” It breaks step 2: the numerator order is reversed, so the sign of the answer flips.",
+  "core_idea": "- Quotient rule numerator order is fixed: u′v − uv′; swapping it flips the sign of the whole derivative.\n- The denominator is v², not v.\n- It applies where v(x) ≠ 0.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name u (top) and v (bottom), with their values and derivatives at the point.\n2. Write (u′v − uv′)/v² in that order before substituting.\n3. Substitute and evaluate, with the denominator squared.",
+  "practice_bridge": "2.10 gets the derivatives of tan x = sin x/cos x and sec x = 1/cos x from this rule.",
+  "title": "The Quotient Rule",
+  "what_students_need_to_understand": "Compared with the product rule:\n\n| Rule | Numerator | Order | Denominator |\n| Product u·v | u′v + uv′ | either order | none |\n| Quotient u/v | u′v − uv′ | fixed (subtraction) | v² |"
+ },
+ "3.1": {
+  "answer_move": "Full credit: (1) For f(x) = sin²x = (sin x)²: inner u = sin x, outer function squaring. (2) The outer derivative is 2u, kept as 2 sin x. (3) f′(x) = 2 sin x·cos x.",
+  "common_point_loss": "Weak: “f′(x) = 2 sin x.” It skips step 3: the outer derivative is right, but the inner derivative cos x is never multiplied in.",
+  "core_idea": "- A composite needs two separate factors: the outer function's derivative, evaluated at the untouched inner expression, times the inner expression's derivative.\n- Every layer of nesting adds its own factor: sin²x, tan(2x − 1) and e^(x²) all need the chain rule.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Name the inner expression u and the outer function.\n2. Differentiate the outer function, leaving u untouched inside it.\n3. Multiply by u′ as a separate, visible factor.",
+  "practice_bridge": "3.2 applies the same rule to y itself: y depends on x, so differentiating any expression in y, such as y³, gives a dy/dx factor.",
+  "title": "The Chain Rule",
+  "what_students_need_to_understand": "Split each composite into its two factors:\n\n| Expression | Outer derivative at the inner | × inner derivative |\n| e^(x²) | e^(x²) | 2x |\n| sin²x = (sin x)² | 2 sin x | cos x |\n| tan(2x − 1) | sec²(2x − 1) | 2 |"
+ },
+ "3.2": {
+  "answer_move": "Full credit: (1) For x² + y² − 4x = 0: 2x + 2y·dy/dx − 4 = 0. (2) 2y·dy/dx = 4 − 2x, so dy/dx = (2 − x)/y. (3) Vertical tangent: denominator y = 0, so x² − 4x = 0 and x = 0 or x = 4; the numerator 2 − x is nonzero there, giving (0, 0) and (4, 0).",
+  "common_point_loss": "Weak: “Set the numerator of dy/dx equal to zero and solve.” It breaks step 3: the numerator 2 − x = 0 locates horizontal tangents; a vertical tangent needs the denominator = 0.",
+  "core_idea": "- Apply d/dx to both sides; y depends on x, so each derivative of y gives a dy/dx factor (product rule for x·y).\n- A constant side differentiates to 0: keep the “= 0”.\n- dy/dx is the derivative, d/dx the operator; dy alone is not dy/dx.\n- Horizontal tangent: numerator of dy/dx = 0; vertical tangent: denominator = 0 (in each case with the other part nonzero).",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Differentiate both sides term by term; each derivative of y gives a dy/dx factor.\n2. Solve for dy/dx as one fraction, factoring dy/dx out with its whole coefficient in parentheses.\n3. Set the part the tangent needs to 0, solve with the curve's equation, and state which points meet any stated restriction.",
+  "practice_bridge": "4.4 and 4.5 (related rates) differentiate the same way with respect to t, so each variable picks up its own rate, such as dx/dt or dy/dt.",
+  "title": "Implicit Differentiation",
+  "what_students_need_to_understand": "Which terms pick up dy/dx:\n\n| Term | d/dx of it |\n| x·y | y + x·dy/dx (product rule) |\n| y³ | 3y²·dy/dx |\n| sin y | cos y·dy/dx |\n| A constant | 0 |"
+ },
+ "3.3": {
+  "answer_move": "Full credit: (1) g = f⁻¹ and f(3) = 7, so b = 3 and g(7) = 3. (2) f′(3) = 5 is given. (3) g′(7) = 1/f′(3) = 1/5.",
+  "common_point_loss": "Weak: “g′(7) = 1/f′(7).” It skips step 1: it evaluates f′ at the inverse's input 7 instead of at b = 3, where f(3) = 7.",
+  "core_idea": "- To find (f⁻¹)′(a), work at b = f⁻¹(a), the x-value of f with f(b) = a; evaluate f′ at b, not automatically at a (the inputs b and a coincide only when f(a) = a).\n- f⁻¹ means the inverse function, not 1/f.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Find b with f(b) = a (solve, or read it from a given value or table).\n2. Find f′(b), from a given value or by differentiating f.\n3. Take the reciprocal: (f⁻¹)′(a) = 1/f′(b).",
+  "practice_bridge": "3.4 uses the same inverse-function idea: each inverse trig derivative is a fixed template that comes from it.",
+  "title": "Differentiating Inverse Functions",
+  "what_students_need_to_understand": "The graphs of f and f⁻¹ swap coordinates, so their slopes are reciprocals:\n\n| Graph | Point | Slope there |\n| f | (b, a) | f′(b) |\n| f⁻¹ | (a, b) | 1/f′(b), when f′(b) ≠ 0 |"
+ },
+ "3.4": {
+  "answer_move": "Full credit: (1) f(x) = arctan(3x): template 1/(1 + u²) with u = 3x. (2) u′ = 3, so f′(x) = 3/(1 + (3x)²) = 3/(1 + 9x²).",
+  "common_point_loss": "Weak: “f′(x) = sec²(3x)·3.” It breaks step 1: sec² is the derivative of tan, not the arctan template; only the chain factor 3 from step 2 is right.",
+  "core_idea": "- Derivative of an inverse trig function of u = its template, with u in place of x, × u′.\n- arcsec u has its own form: u′/(|u|√(u² − 1)).",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Name the inverse trig function and write its template with u in place of x.\n2. Multiply by u′ when the argument u is not simply x.",
+  "practice_bridge": "6.8 runs these templates backward: 1/(1 + x²) has antiderivative arctan x + C.",
+  "title": "Differentiating Inverse Trigonometric Functions",
+  "what_students_need_to_understand": "Tell the templates apart by denominator and sign:\n\n| Function | Denominator | Sign |\n| arcsin u | √(1 − u²) | + |\n| arccos u | √(1 − u²) | − |\n| arctan u | 1 + u², no root | + |"
+ },
+ "3.5": {
+  "answer_move": "Full credit: (1) h(x) = (3x + 1)⁵ is a composite: outer u⁵, inner u = 3x + 1, so h′(x) = 5(3x + 1)⁴·u′. (2) The inner 3x + 1 is a sum: u′ = 3, so h′(x) = 5(3x + 1)⁴·3 = 15(3x + 1)⁴.",
+  "common_point_loss": "Weak: “Use the product rule, treating (3x + 1) and its 4th power as two factors.” It misses step 1: the outer structure of (3x + 1)⁵ is a power of one expression, so its rule is the chain rule. A product split can work, but only if (3x + 1)⁴ is then differentiated by the chain rule; this answer stops with no derivative.",
+  "core_idea": "- Rules nest: a product can contain a composite factor, a quotient can contain a product, and so on; the outer rule alone does not finish the derivative.\n- Answers need not be simplified: an unsimplified but correct derivative is acceptable unless the prompt asks for a simplified form.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Name the outer structure and apply its rule.\n2. Check each factor or term for its own nested structure and apply that rule too (for example, a chain factor).",
+  "practice_bridge": "3.6 differentiates results like this again, so the product and chain rules often reappear one order higher.",
+  "title": "Selecting Procedures for Calculating Derivatives",
+  "what_students_need_to_understand": "The outer structure picks the first rule:\n\n| Outer structure | Rule to start with |\n| Sum or difference | Term by term |\n| Product f·g of separate factors | Product rule |\n| Quotient f/g | Quotient rule |\n| Composition f(g(x)), incl. a power of an expression | Chain rule |\n| Implicit relation in x and y (y not isolated) | Implicit differentiation |"
+ },
+ "3.6": {
+  "answer_move": "Full credit: (1) For s(t) = t³ − 6t² + 9t, acceleration is s″(t). (2) s′(t) = 3t² − 12t + 9, then s″(t) = 6t − 12. (3) s″(2) = 6·2 − 12 = 0: the acceleration at t = 2 is 0 (s′(2) = −3 is the velocity).",
+  "common_point_loss": "Weak: “s′(2) = 3·2² − 12·2 + 9 = −3, so the acceleration is −3.” It breaks step 1: s′ is velocity, so it stops one derivative short of acceleration.",
+  "core_idea": "- Each order differentiates the previous result: f″ = (f′)′, then f‴ = (f″)′.\n- Quick check: each order lowers a nonconstant polynomial's degree by one, so f″ of a degree-4 polynomial has degree 2.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Match the quantity asked for to its order: for position s, velocity is s′ and acceleration s″.\n2. Differentiate one order at a time, labelling each result.\n3. Substitute the value only at that order, and say what the number means.",
+  "practice_bridge": "5.6 reads the sign of f″ as concavity; for parametric curves (9.2), d²y/dx² is the t-derivative of dy/dx divided by dx/dt (where dx/dt ≠ 0).",
+  "title": "Calculating Higher-Order Derivatives",
+  "what_students_need_to_understand": "Why the order of work matters for a value such as f″(c):\n\n| Order of work | Result |\n| Differentiate to f″, then substitute c | f″(c), correct |\n| Substitute c into f′, then differentiate | 0, the derivative of a constant: wrong |"
+ },
+ "4.1": {
+  "answer_move": "Full credit: (1) At t = 4 minutes after brewing, the coffee's temperature (2) is decreasing (3) at a rate of 3.2 degrees Celsius per minute.",
+  "common_point_loss": "Weak: “C′(4) = −3.2.” It skips step 1: a bare number names no quantity, no time and no units, so it is not an interpretation.",
+  "core_idea": "- f′(a) is the rate of change of f with respect to its input at the input value a.\n- Its units are (units of f) per (units of the input).\n- Its sign says increasing (+) or decreasing (−).",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Name the quantity f measures and the input value a, with units.\n2. Read the sign as increasing or decreasing.\n3. State the size of the rate with output units per input unit, all in one sentence.",
+  "practice_bridge": "4.2 reads the same kind of sentence for a moving object, where the derivatives are velocity and acceleration.",
+  "title": "Interpreting the Meaning of the Derivative in Context",
+  "what_students_need_to_understand": "Every piece of the symbol becomes a piece of the sentence:\n\n| In f′(a) | In the sentence |\n| f | the quantity, named in context |\n| a | the input value, with its units |\n| sign of f′(a) | increasing or decreasing |\n| size of f′(a) | the rate, in output units per input unit |"
+ },
+ "4.2": {
+  "answer_move": "Full credit: (1) v(5) = 3 ft/sec and a(5) = −2 ft/sec². (2) v(5) > 0 and a(5) < 0 have opposite signs. (3) The elevator is slowing down at t = 5, because v(5) and a(5) have opposite signs, even though its velocity is still positive.",
+  "common_point_loss": "Weak: “Speeding up, because velocity is positive.” It skips step 2: it uses the sign of v(5) alone and never compares it with the sign of a(5).",
+  "core_idea": "- v(t) = x′(t) and a(t) = v′(t) = x″(t).\n- Speed = |v(t)|: a negative velocity means motion in the negative direction, not a smaller speed.\n- Speeding up or slowing down depends on the signs of v and a together, never on one alone.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Evaluate v(t) and a(t) at the given time.\n2. Compare their signs: same sign means speeding up, opposite signs mean slowing down.\n3. State the conclusion and cite both signs as the reason.",
+  "practice_bridge": "8.2 runs this chain backward: it integrates velocity to get displacement and acceleration to get velocity.",
+  "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+  "what_students_need_to_understand": "| Sign of v(t) | Sign of a(t) | Speed is |\n| + | + | increasing (speeding up) |\n| − | − | increasing (speeding up) |\n| + | − | decreasing (slowing down) |\n| − | + | decreasing (slowing down) |"
+ },
+ "4.3": {
+  "answer_move": "Full credit: (1) V is the tank's volume in gallons; t is time in minutes. (2) At t = 8 minutes, the volume of the tank is decreasing at 15 gallons per minute.",
+  "common_point_loss": "Weak: “V′(8) = −15 gallons.” It skips step 2: the units are partial (no “per minute”), and it never says what is changing, in which direction, or at what time.",
+  "core_idea": "- Outside motion, dy/dx is still a rate: the change in y per unit change in x.\n- The same symbol changes meaning with the scenario: dV/dt for a filling tank is not dV/dt for a shrinking ice cube.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Identify the dependent and independent quantities from the scenario before writing notation.\n2. State the rate with the problem's own vocabulary, full units (dependent per independent) and the input value.",
+  "practice_bridge": "4.4 links two such rates through one equation, so a known rate gives an unknown one (related rates).",
+  "title": "Rates of Change in Applied Contexts Other Than Motion",
+  "what_students_need_to_understand": "Read the two variables from the problem's own sentence:\n\n| In the problem | In dy/dx |\n| The quantity described as changing | y, the dependent variable; its units go on top |\n| What change is measured against (usually time) | x, the independent variable; its units go below |"
+ },
+ "4.4": {
+  "answer_move": "Full credit: For x³ + 2xy = 12 with dy/dt = −3 at (2, 1), the curve's point with x = 2: (1) 3x²(dx/dt) + 2y(dx/dt) + 2x(dy/dt) = 0. (2) 12(dx/dt) + 2(dx/dt) + 4(−3) = 0. (3) 14(dx/dt) = 12, so dx/dt = 6/7.",
+  "common_point_loss": "Weak: “dx/dt = (dx/dy)(dy/dt)”, then stop, as if stating the relationship were enough. It stops before step 1: nothing is differentiated and nothing is evaluated, so dx/dt never becomes a number, and a cited identity alone earns no credit.",
+  "core_idea": "- Related rates: the changing quantities in the relationship are all functions of t; differentiate the whole equation with respect to t.\n- Each variable keeps its own rate: d/dt(x²) = 2x(dx/dt).\n- The relationship may be a geometric formula or a given curve equation.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Differentiate the relationship with respect to t, keeping d/dt on every variable.\n2. Substitute the given point and the given rate.\n3. Solve for the unknown rate as a number.",
+  "practice_bridge": "4.5 carries the same setup through product and composite terms such as 3xy² and eʸ, where every product-rule and chain-rule term must appear.",
+  "title": "Introduction to Related Rates",
+  "what_students_need_to_understand": "In released AP scoring (2025), two paths earned credit; citing the identity alone earned none:\n\n| Path | Credit |\n| Differentiate with respect to t, substitute, solve for the unknown rate | yes |\n| Find dy/dx at the point, then multiply by dx/dt | yes, if the product is computed |\n| Write dy/dt = (dy/dx)(dx/dt) and stop | none |"
+ },
+ "4.5": {
+  "answer_move": "Full credit: (Constant corrected to 12 + e², so that the point (1, 2) is on the curve.) For 3xy² + eʸ = 12 + e² with x = 1, y = 2, dx/dt = 5: (1) 3y²(dx/dt) + 6xy(dy/dt) + eʸ(dy/dt) = 0. (2) 60 + 12(dy/dt) + e²(dy/dt) = 0. (3) dy/dt = −60/(12 + e²) ≈ −3.095.",
+  "common_point_loss": "Weak: “3(dy/dt) + eʸ(dy/dt) = 0.” It breaks step 1: 3xy² yields one term instead of its two product-rule terms, 3y²(dx/dt) + 6xy(dy/dt).",
+  "core_idea": "- At the snapshot, one rate is unknown; any variable value not given is found from the original equation first.\n- In released AP scoring (2025), the setup point allowed at most one error in the d/dt step; the execution point needed every product-rule and chain-rule term.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Differentiate the full equation with respect to t: two terms per product, a chain-rule factor per composition.\n2. Substitute the snapshot values into the completed equation.\n3. Solve for the unknown rate.",
+  "practice_bridge": "This is 3.2's implicit differentiation with t as the variable: every term in x or y gets its rate factor (dx/dt or dy/dt), and constants give 0.",
+  "title": "Solving Related Rates Problems",
+  "what_students_need_to_understand": "| Term | d/dt |\n| 2xy | 2x(dy/dt) + 2y(dx/dt) |\n| ln y | (1/y)(dy/dt) |\n| ln y, with y = 1 substituted first | ln 1 is a constant: d/dt gives 0, so the dy/dt term is lost |"
+ },
+ "4.6": {
+  "answer_move": "Full credit: (Illustrative value, chosen for this model answer: g(5) = 1.) (1) The slope −2 is wrong (g′(5) = −4), so the slope point is lost. (2) L(4.8) = 1 + (−2)(4.8 − 5) is built at a = 5 (3) and evaluated to one number, 1.4, so the mechanics point is earned. The correct estimate is 1 + (−4)(−0.2) = 1.8.",
+  "common_point_loss": "Weak: “No credit at all, since the slope was computed incorrectly.” It misreads steps 2 and 3: the mechanics point rewards building L and evaluating it to one number, which this response did with its slope used consistently.",
+  "core_idea": "- Tangent line at x = a: L(x) = f(a) + f′(a)(x − a).\n- For x near a, f(x) ≈ L(x).\n- In released AP scoring (2025), the slope value f′(a) and the build-and-evaluate mechanics earned two separate points.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Compute f(a) and f′(a).\n2. Build L(x) = f(a) + f′(a)(x − a).\n3. Substitute the nearby x-value and simplify to one final number, even if unsure of the slope.",
+  "practice_bridge": "5.6's concavity, where it holds on the whole interval between a and x, tells whether this tangent-line estimate lies above or below the true value of f.",
+  "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+  "what_students_need_to_understand": "With follow-through, the mechanics point survived a wrong slope used consistently:\n\n| Response | Slope point | Mechanics point |\n| Correct f′(a), L evaluated to one number | yes | yes |\n| Wrong f′(a) used consistently, evaluated to one number | no | yes |\n| Expression left unresolved, no final number | slope only if correct | no |"
+ },
+ "4.7": {
+  "answer_move": "Full credit: (1) As x → 1, ln x → 0 and x − 1 → 0, so the limit has the form 0/0 and L'Hospital's Rule applies. (2) Differentiating separately gives (1/x)/1. (3) As x → 1, (1/x)/1 → 1, so lim x→1 ln x/(x − 1) = 1.",
+  "common_point_loss": "Weak: “ln(1)/(1 − 1) = 0/0, so apply the quotient rule to ln x and x − 1.” It breaks step 2: the rule takes f′/g′, not the quotient rule; and step 1 writes the form with an equals sign as if it were a value.",
+  "core_idea": "- If lim x→a f(x)/g(x) has the form 0/0 or ∞/∞ (a may be ±∞), f and g are differentiable near a, and g′(x) ≠ 0 near a (except possibly at a), then it equals lim x→a f′(x)/g′(x) when that limit exists or is ±∞.\n- Never write lim f(x)/g(x) = 0/0: the form is a label.\n- Not assessed: other indeterminate forms, such as ∞ − ∞.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Substitute and state in words that the form is 0/0 or ∞/∞.\n2. Differentiate the numerator and the denominator separately, not with the quotient rule.\n3. Evaluate the new limit; if it is still 0/0 or ∞/∞, repeat.",
+  "practice_bridge": "It gives a second route to limits like those in 1.6 and 1.15 when substitution gives 0/0 or ∞/∞.",
+  "title": "Using L'Hospital's Rule for Determining Limits of Indeterminate Forms",
+  "what_students_need_to_understand": "Substitute first; the result decides the move:\n\n| Substitution gives | Move |\n| f(a)/g(a), f and g continuous at a, g(a) ≠ 0 | that value is the limit; the rule does not apply |\n| 0/0 or ∞/∞ | state the form in words, then apply the rule |\n| 0/0 or ∞/∞ again after one use | check the conditions, apply again |"
+ },
+ "5.1": {
+  "answer_move": "Full credit: For f(x) = |x − 2| on [0, 4]: (1) f is continuous on [0, 4]. (2) f is not differentiable at x = 2, a corner inside (0, 4). (3) So MVT's hypotheses are not met and it guarantees no such c. In fact none exists: the average rate is (2 − 2)/4 = 0, but f′(x) is −1 or 1 wherever it exists.",
+  "common_point_loss": "Weak: “Correct, since f is continuous on [0, 4].” It skips step 2: differentiability on (0, 4) is never checked, and it fails at x = 2.",
+  "core_idea": "- MVT: if f is continuous on [a, b] and differentiable on (a, b), then at least one c in (a, b) has f′(c) = (f(b) − f(a))/(b − a).\n- Meaning: the instantaneous rate at c equals the average rate of change over [a, b].",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Check that f is continuous on the closed interval [a, b], with the reason.\n2. Check separately that f is differentiable at every point of the open interval (a, b).\n3. Only if both hold, conclude that some c in (a, b) has f′(c) equal to the average rate of change.",
+  "practice_bridge": "5.2's Extreme Value Theorem also needs continuity on a closed interval: state that hypothesis the same way there.",
+  "title": "Using the Mean Value Theorem",
+  "what_students_need_to_understand": "When the theorem guarantees c:\n\n| Situation | Conclusion |\n| Both hypotheses hold | at least one c in (a, b) exists |\n| f not differentiable at even one interior point | no guarantee: such a c may not exist |\n| f differentiable on an open interval containing [a, b], such as any polynomial | one sentence justifies both: differentiable implies continuous |"
+ },
+ "5.10": {
+  "answer_move": "Full credit: Rectangle with perimeter 40: (1) x and y are its side lengths. (2) 2x + 2y = 40, so y = 20 − x and A(x) = x(20 − x). (3) Domain 0 ≤ x ≤ 20 (the endpoints are zero-area rectangles); only now differentiate.",
+  "common_point_loss": "Weak: “A = xy, so dA/dx = y,” treating y as a constant. It skips step 2: the perimeter constraint is never used to eliminate y.",
+  "core_idea": "- The setup is complete only when the objective is a function of one variable, with the constraint substituted in and the domain stated.\n- Differentiating a two-variable formula such as A = xy first does not earn the setup point.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Define each variable and what it measures.\n2. Write the objective, then use the constraint to reduce it to one variable.\n3. State the domain the constraint implies.",
+  "practice_bridge": "5.11 finishes this same rectangle: differentiate A(x), justify the maximum and state the maximum area.",
+  "title": "Introduction to Optimization Problems",
+  "what_students_need_to_understand": "- Why substitution matters: y depends on x through the constraint. In the rectangle, treating y as a constant gives dA/dx = y = 20 − x, but A(x) = 20x − x² gives 20 − 2x.\n- The domain comes from the constraint and the context, for example side lengths that cannot be negative."
+ },
+ "5.11": {
+  "answer_move": "Full credit: For A(x) = x(20 − x) on [0, 20]: (1) A′(x) = 20 − 2x = 0 gives x = 10. (2) A(0) = 0, A(10) = 100 and A(20) = 0, so x = 10 gives the maximum on [0, 20]. (3) The maximum area is 100 square units, for a 10-by-10 rectangle.",
+  "common_point_loss": "Weak: “x = 10, so the maximum area is 100.” It skips step 2: nothing compares A(10) with the endpoint values or uses a global argument (an interval-wide sign of A′, or the only critical point with a derivative test), so 100 is not shown to be the maximum.",
+  "core_idea": "- Setting the objective's derivative equal to 0 gives candidates, not a justified answer.\n- Keep only candidates inside the domain set up in 5.10.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Differentiate the objective and solve for its critical points.\n2. Justify that the candidate gives the requested max or min.\n3. Compute the quantity asked for and state it in context with units.",
+  "practice_bridge": "Accumulation-function questions in Units 6 and 8 score the same justified extremum and answer in context.",
+  "title": "Solving Optimization Problems",
+  "what_students_need_to_understand": "Choosing the justification:\n\n| Situation | Justify with |\n| Objective continuous on a closed interval | compare the objective at critical points and endpoints (5.5) |\n| Objective continuous on an interval with only one critical point | its local max or min (by the first or second derivative) is the absolute one |"
+ },
+ "5.12": {
+  "answer_move": "Full credit: For x² + xy = 10: (1) 2x + x·dy/dx + y = 0. (2) dy/dx = −(2x + y)/x (x = 0 is not on the curve, since 0 ≠ 10). (3) dy/dx = 0 needs y = −2x; then x² − 2x² = 10 gives x² = −10, so the curve has no horizontal tangent.",
+  "common_point_loss": "Weak: “2x + y = 0.” It breaks step 1: xy is differentiated as y alone, so the product rule's x·dy/dx term is missing.",
+  "core_idea": "- Chain rule on y-terms: d/dx(y²) = 2y·dy/dx, because y depends on x.\n- No need to solve for y first: dy/dx may contain both x and y.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Differentiate each term with respect to x, attaching dy/dx wherever y is differentiated.\n2. Solve algebraically for dy/dx.\n3. For a horizontal tangent, set dy/dx = 0 and find the points on the relation where dy/dx is defined.",
+  "practice_bridge": "7.3's slope fields plot dy/dx expressions in both x and y, like −(2x + y)/x here, at points of the plane.",
+  "title": "Exploring Behaviors of Implicit Relations",
+  "what_students_need_to_understand": "What each kind of term becomes under d/dx:\n\n| Term | d/dx |\n| x² | 2x |\n| y³ | 3y²·dy/dx |\n| xy | y + x·dy/dx |\n| constant | 0 |"
+ },
+ "5.2": {
+  "answer_move": "Full credit: For f(x) = (x − 4)²: (1) f′(x) = 2(x − 4). (2) f′(x) = 2(x − 4) = 0; f′ is defined for every x. (3) x = 4 is the only critical point.",
+  "common_point_loss": "Weak: “x = 4.” It skips step 2: no equation f′(x) = 0 is shown, so the critical-point point is not earned even though x = 4 is correct.",
+  "core_idea": "- EVT: if f is continuous on a closed interval [a, b], f has a global max and a global min on [a, b].\n- EVT says the extrema exist; it does not locate them.\n- Critical point: an x in the domain of f where f′(x) = 0 or f′(x) is undefined.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Find f′(x).\n2. Write f′(x) = 0 as its own equation, and note any x in the domain where f′ is undefined.\n3. Solve, and state each critical point.",
+  "practice_bridge": "5.4 takes the same critical points and classifies each one as a local max, a local min or neither.",
+  "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+  "what_students_need_to_understand": "Where a global extremum of a continuous f on [a, b] can occur:\n\n| Candidate | Global extremum? |\n| Critical point in (a, b) | possibly: a value comparison or an interval-wide f′ sign argument confirms it |\n| Endpoint a or b | possibly: it must be on the list |\n| Any other x | no |"
+ },
+ "5.3": {
+  "answer_move": "Full credit: (1) f′(x) > 0 on (2, 5). (2) So f is increasing there. (3) “f is increasing on the interval 2 < x < 5 because f′(x) > 0 there.”",
+  "common_point_loss": "Weak: “f is increasing from y = 3 to y = 10.” It breaks step 3: the interval is given as output values of f, not as the x-interval where f′ > 0.",
+  "core_idea": "- f′ > 0 on an interval ⇒ f is increasing there; f′ < 0 ⇒ f is decreasing.\n- The sign chart for f′ breaks at every x where f′ = 0 or f′ is undefined.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Find the sign of f′ on each interval of the sign chart.\n2. Name f increasing where f′ > 0 and decreasing where f′ < 0.\n3. State each conclusion as an x-interval, citing the sign of f′.",
+  "practice_bridge": "5.4 reads this same f′ sign chart at each critical point to name local maxima and minima.",
+  "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+  "what_students_need_to_understand": "Why two values of f cannot prove it:\n\n| Evidence | What it shows |\n| f(3) > f(1) | only that f ends higher; f may dip in between |\n| sign of f′ at a test point in each sign-chart interval | the sign of f′ on that whole interval |"
+ },
+ "5.4": {
+  "answer_move": "Full credit: (Illustrative derivative, chosen for this model answer: f′(x) = 3 − x.) (1) f′(x) = 3 − x = 0 gives x = 3. (2) f′(2) = 1 > 0 and f′(4) = −1 < 0. (3) f′ changes from positive to negative at x = 3, so f has a local maximum at x = 3.",
+  "common_point_loss": "Weak: “f′(3) = 0, so f has a local maximum at x = 3.” It skips step 2: f′ is never tested on either side, so a max, a min or neither are all still possible.",
+  "core_idea": "- f′(c) = 0 or f′(c) undefined makes c (in the domain of f) a critical point; it does not make c an extremum.\n- Justify by naming f′ and its sign change: “f′ changes from positive to negative at x = −1, so f has a relative maximum there.”\n- This is a local test: on its own it does not justify an absolute extremum (5.5).",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Find each critical point from f′(x) = 0 or where f′ is undefined.\n2. Test the sign of f′ on both sides of each one.\n3. Name a local max, a local min or neither from the sign change, citing f′.",
+  "practice_bridge": "5.7 gives a second local test, the sign of f″(c), and falls back to this one when f″(c) = 0.",
+  "title": "Using the First Derivative Test",
+  "what_students_need_to_understand": "For f continuous at the critical point c, read f′ from left to right through c:\n\n| f′ left of c | f′ right of c | f at c |\n| positive | negative | local max |\n| negative | positive | local min |\n| positive | positive | neither |\n| negative | negative | neither |"
+ },
+ "5.5": {
+  "answer_move": "Full credit: (Illustrative values, chosen for this model answer: critical points x = 1 and x = 4 in (0, 6).) (1) Candidates x = 0, 1, 4, 6. (2) f = 3, 1, 7, 5 there. (3) The absolute maximum on [0, 6] is f(4) = 7, the largest candidate value; the absolute minimum is f(1) = 1.",
+  "common_point_loss": "Weak: “f′ changes from positive to negative at x = 4, so f has an absolute maximum at x = 4.” It skips step 1: the endpoints x = 0 and x = 6 never enter, so the sign change justifies only a local maximum.",
+  "core_idea": "- Candidates Test (f continuous on [a, b]): evaluate f, not f′, at every critical point in (a, b) and at both endpoints; the largest value is the absolute max, the smallest the absolute min.\n- A local argument alone (First or Second Derivative Test) does not earn the justification point for an absolute extremum; it can still earn the answer point.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. List the candidates: critical points in (a, b) and both endpoints.\n2. Evaluate f at each candidate.\n3. Name the absolute max and min from that comparison, with each value and the x where it occurs.",
+  "practice_bridge": "5.11 uses this global justification to show an optimization candidate really is the maximum or minimum.",
+  "title": "Using the Candidates Test to Determine Absolute Extrema",
+  "what_students_need_to_understand": "CED global justifications, f continuous on [a, b]:\n\n| Argument | Justifies an absolute extremum? |\n| Table of f at all critical points and both endpoints | yes |\n| f′ > 0 for a < x < c and f′ < 0 for c < x < b | yes (max at c) |\n| Local max at c, the only critical point on the interval | yes |\n| only a local f′ sign change at c | no |"
+ },
+ "5.6": {
+  "answer_move": "Full credit: (Illustrative function, chosen for this model answer: f(x) = x³ − 3x.) (1) f″(x) = 6x = 0 at x = 0. (2) f″(−1) = −6 < 0 and f″(1) = 6 > 0. (3) f is concave down on (−∞, 0) and concave up on (0, ∞). The sign of f′(x) = 3x² − 3 would only say where f increases or decreases.",
+  "common_point_loss": "Weak: “Concavity from where f′(x) is positive or negative.” It breaks step 1: f″ is never found, so the chart shows increasing or decreasing, not concavity.",
+  "core_idea": "- f″ > 0 on an interval ⇒ f is concave up there (f′ increasing); f″ < 0 ⇒ concave down (f′ decreasing).\n- Concavity comes from the sign of f″, never from the sign of f′.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Find f″ and where f″ = 0 or is undefined.\n2. Test the sign of f″ in each interval.\n3. Report concave up where f″ > 0 and concave down where f″ < 0, as x-intervals.",
+  "practice_bridge": "5.7 uses the sign of f″ at a single critical point to classify a local extremum.",
+  "title": "Determining Concavity",
+  "what_students_need_to_understand": "Same chart method, different derivative:\n\n| Question | Chart the sign of | Break points |\n| Increasing or decreasing (5.3) | f′ | f′ = 0 or undefined |\n| Concave up or down | f″ | f″ = 0 or undefined |"
+ },
+ "5.7": {
+  "answer_move": "Full credit: (Illustrative function, chosen for this model answer: f(x) = −(x − 2)⁴.) (1) f′(x) = −4(x − 2)³ = 0 at x = 2. (2) f″(x) = −12(x − 2)² is 0 at x = 2: the test is inconclusive. (3) f′ > 0 for x < 2 and f′ < 0 for x > 2, so f has a local maximum at x = 2.",
+  "common_point_loss": "Weak: “f″(2) = 0, so f has no local extremum at x = 2.” It breaks step 3: f″(2) = 0 makes the test inconclusive, so the sign change of f′ must decide, not f″.",
+  "core_idea": "- Second Derivative Test, at c with f′(c) = 0: f″(c) > 0 ⇒ local min; f″(c) < 0 ⇒ local max.\n- f″(c) = 0 or undefined: the test is inconclusive; switch to the First Derivative Test (5.4).",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Confirm f′(c) = 0.\n2. Evaluate f″(c) and check that it is nonzero.\n3. Classify from the sign of f″(c); if f″(c) = 0 or is undefined, classify from the sign change of f′ instead.",
+  "practice_bridge": "5.11 can use the sign of the objective's second derivative to show a candidate is a local max or min, then a global argument finishes it.",
+  "title": "Using the Second Derivative Test",
+  "what_students_need_to_understand": "- Why it works: f′(c) = 0 and f″(c) > 0 force f′ < 0 just left of c and f′ > 0 just right of c, so a local min; f″(c) < 0 reverses the signs, so a local max.\n- f″(c) = 0 fits any outcome: x⁴ has a local min at 0, while x³ has neither, so f″(c) = 0 alone decides nothing."
+ },
+ "5.8": {
+  "answer_move": "Full credit: (1) f′ > 0 on (−∞, 2) and f′ < 0 on (2, ∞): f increases, then decreases, with a local maximum at x = 2 (assuming f is continuous there). (2) Nothing about f″, or about where f′ increases or decreases, is given, so no concavity change or inflection point can be claimed. (3) The sketch rises to a high point at x = 2, then falls, with no inflection point marked.",
+  "common_point_loss": "Weak: An inflection point drawn at x = 2 “because the derivative changes sign there.” It skips step 2: no concavity evidence (f″, or where f′ increases or decreases) is given, so no inflection point is supported; a sign change of f′, with f continuous there, marks a local extremum.",
+  "core_idea": "- Every feature drawn traces back to a sign chart: f′ for increasing, decreasing and local extrema; f″ for concavity and inflection points.\n- Inflection point: a point where f is continuous and its concavity changes, shown by a sign change of f″.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Build the f′ sign chart: increasing, decreasing, local max and min.\n2. Build the concavity chart from f″, or from where f′ increases or decreases; with no such evidence, make no concavity or inflection-point claim.\n3. Sketch so that every feature matches the evidence.",
+  "practice_bridge": "5.9 runs this in reverse: given only the graph of f′, read where f has its extrema and inflection points.",
+  "title": "Sketching Graphs of Functions and Their Derivatives",
+  "what_students_need_to_understand": "The two charts together fix the shape of f:\n\n| f′ | f″ | f is |\n| + | + | increasing, concave up |\n| + | − | increasing, concave down |\n| − | + | decreasing, concave up |\n| − | − | decreasing, concave down |"
+ },
+ "5.9": {
+  "answer_move": "Full credit: (1) The graph shown is f′, not f. (2) It crosses zero from positive to negative at x = 5. (3) So f has a local maximum at x = 5, because f′ changes from positive to negative there; the graph of f′ itself simply crosses zero there.",
+  "common_point_loss": "Weak: “The graph has a local maximum at x = 5, since it changes direction there.” It skips step 1: it reads the graph of f′ as if it were the graph of f.",
+  "core_idea": "- Name the function you mean (f, f′ or f″) in every justification, never “it” or “the function” (CED).\n- Not “f is increasing because it's going up”: cite the sign of f′.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. State which function's graph is shown.\n2. Translate its features into features of f (sign changes of f′ give extrema; peaks or valleys of f′, where it switches between rising and falling, give inflection points).\n3. Write each conclusion about f, naming the derivative used.",
+  "practice_bridge": "6.5 reads a given graph of a continuous f as the derivative of g(x) = ∫ from a to x of f(t) dt, so this same translation applies to g.",
+  "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+  "what_students_need_to_understand": "Reading a graph of f′ as statements about f:\n\n| Graph of f′ | f |\n| above / below the x-axis | increasing / decreasing |\n| crosses from − to + | local min |\n| crosses from + to − | local max |\n| rising / falling | concave up / concave down |\n| peak or valley (rising to falling, or the reverse) | inflection point |"
+ },
+ "6.1": {
+  "answer_move": "Full credit: Water flows in at r(t) = 3 + 2t gallons per minute. (1) The rate r(t) is accumulated over [0, 5] minutes. (2) ∫ from 0 to 5 of (3 + 2t) dt is a trapezoid under the line: 5 × (3 + 13)/2 = 40. (3) 40 gallons of water flowed into the tank from t = 0 to t = 5 minutes.",
+  "common_point_loss": "Weak: “The tank gained about 40 gallons,” with no work shown. It skips steps 1 and 2: it never names r(t) or the interval [0, 5], and never shows the accumulation, so the 40 has no visible source.",
+  "core_idea": "- The area between a rate graph and the t-axis over [a, b] is the accumulated change in the amount over [a, b].\n- Area below the axis counts as negative change.\n- Units: rate units × time units, e.g. (L/min) × min = L.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Name the rate, its units, and the interval.\n2. Find the area between the rate graph and the axis over that interval, counting area below the axis as negative.\n3. State the result as the change in the amount over the interval, with units.",
+  "practice_bridge": "6.2 approximates this area with rectangles when the rate is given only as a table.",
+  "title": "Exploring Accumulations of Change",
+  "what_students_need_to_understand": "| Given | What it tells you |\n| Rate r(t) at one instant | How fast the amount changes then, not how much it changed |\n| Signed area between r and the t-axis over [a, b] | How much the amount changed over [a, b] |\n| r(t) > 0 or r(t) < 0 | The amount is rising or falling |"
+ },
+ "6.10": {
+  "answer_move": "Full credit: ∫ (x² + 1)/(x² + 4) dx. (1) Degree 2 ≥ degree 2, so divide. (2) (x² + 1)/(x² + 4) = 1 − 3/(x² + 4). (3) ∫ 1 dx − 3∫ dx/(x² + 2²) = x − (3/2) arctan(x/2) + C.",
+  "common_point_loss": "Weak: For ∫ (x² + 1)/(x² + 4) dx, “u = x² + 4,” then the work stalls because du = 2x dx does not match the numerator. It skips step 1: equal degrees call for long division first.",
+  "core_idea": "- Rational integrand with numerator degree ≥ denominator degree: divide first.\n- Constant numerator over a quadratic with no real roots: complete the square to reach ∫ du/(u² + a²) = (1/a) arctan(u/a) + C.\n- Proper fraction whose denominator factors into distinct linear factors: linear partial fractions (6.12).",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Compare degrees and the denominator's form to choose the rewrite.\n2. Rewrite: divide, or complete the square.\n3. Integrate each piece with a basic rule or substitution.",
+  "practice_bridge": "6.14 decides when this rewrite is the right move among all the BC techniques, including parts (6.11) and partial fractions (6.12).",
+  "title": "Integrating Functions Using Long Division and Completing the Square",
+  "what_students_need_to_understand": "Pick the rewrite from the shape of the fraction:\n\n| Fraction | Rewrite first |\n| Numerator degree ≥ denominator degree | Long division |\n| Constant over x² + bx + c with no real roots | Complete the square |\n| Numerator is a constant multiple of the denominator's derivative | None: substitute (6.9) |"
+ },
+ "6.11": {
+  "answer_move": "Full credit: ∫ x eˣ dx. (1) u = x, dv = eˣ dx, so du = dx and v = eˣ. (2) x eˣ − ∫ eˣ dx. (3) = x eˣ − eˣ + C.",
+  "common_point_loss": "Weak: for ∫ x eˣ dx, \"x eˣ − ∫ eˣ dx, complete because the formula is applied.\" It skips step 3: the remaining integral is never evaluated.",
+  "core_idea": "- ∫ u dv = uv − ∫ v du.\n- The answer is finished only when ∫ v du is evaluated and combined with uv, + C.\n- Definite form: ∫ from a to b u dv = [uv] from a to b − ∫ from a to b v du.",
+  "folder": "u6bc",
+  "how_this_becomes_points": "1. Name u and dv, then find du and v.\n2. Write uv − ∫ v du.\n3. Evaluate ∫ v du and combine it with uv into one antiderivative, + C (or apply the limits).",
+  "practice_bridge": "In 6.13, ∫ from 0 to ∞ x e⁻ˣ dx needs parts inside the limit: lim b→∞ of [−x e⁻ˣ − e⁻ˣ] from 0 to b = 1.",
+  "title": "Integrating Using Integration by Parts",
+  "what_students_need_to_understand": "Pick u so that ∫ v du is simpler than the original integral:\n\n| Integral | Choice | Remaining ∫ v du |\n| ∫ x eˣ dx | u = x, dv = eˣ dx | ∫ eˣ dx: basic |\n| ∫ x eˣ dx | u = eˣ, dv = x dx | ∫ (x²/2)eˣ dx: harder |\n| ∫ ln x dx | u = ln x, dv = dx | ∫ x · (1/x) dx = ∫ 1 dx |"
+ },
+ "6.12": {
+  "answer_move": "Full credit: (1) (x + 2)² repeats, so the exam-scoped technique does not apply; the in-scope version is ∫ 1/((x − 1)(x + 2)) dx, with distinct factors and a constant numerator. (2) 1 = A(x + 2) + B(x − 1); x = 1 gives A = 1/3, x = −2 gives B = −1/3. (3) (1/3) ln|x − 1| − (1/3) ln|x + 2| + C.",
+  "common_point_loss": "Weak: \"1/((x − 1)(x + 2)²) = A/(x − 1) + B/(x + 2), since both factors are linear.\" It breaks step 1: (x + 2)² is a repeated linear factor, outside this technique's scope.",
+  "core_idea": "- For distinct a ≠ b: (px + q)/((x − a)(x − b)) = A/(x − a) + B/(x − b).\n- Clearing denominators gives an identity in x; substituting x = a, then x = b, isolates one constant each time.\n- ∫ A/(x − a) dx = A ln|x − a| + C.",
+  "folder": "u6bc",
+  "how_this_becomes_points": "1. Check the denominator has distinct linear factors and the numerator a lower degree (divide first if not).\n2. Write A/(x − a) + B/(x − b), clear denominators and solve for A and B.\n3. Integrate any polynomial quotient, and each fraction term to a logarithm, + C.",
+  "practice_bridge": "Separating a logistic equation (7.9), dP/dt = kP(1 − P/K), leads to ∫ K/(P(K − P)) dP, which splits into 1/P + 1/(K − P).",
+  "title": "Integrating Using Linear Partial Fractions",
+  "what_students_need_to_understand": "Check the integrand before splitting:\n\n| Integrand | Move |\n| distinct linear factors, lower-degree numerator | A/(x − a) + B/(x − b) |\n| numerator degree ≥ denominator degree | long division first, then split |\n| repeated linear factor, e.g. (x + 2)² | out of scope (CED: linear, nonrepeating factors only) |\n| irreducible quadratic factor | out of scope |"
+ },
+ "6.13": {
+  "answer_move": "Full credit: (1) ∫ from 1 to ∞ 1/x² dx = lim b→∞ ∫ from 1 to b 1/x² dx. (2) = lim b→∞ (−1/b + 1) = 0 + 1 = 1. (3) The limit is finite, so the integral converges to 1.",
+  "common_point_loss": "Weak: \"∫ from 1 to ∞ 1/x² dx = [−1/x] from 1 to ∞ = 0 − (−1) = 1,\" plugging in ∞ directly. It skips step 1: no limit is written, so ∞ is treated as a number.",
+  "core_idea": "- Infinite bound: ∫ from a to ∞ f(x) dx = lim b→∞ ∫ from a to b f(x) dx.\n- Unbounded at an endpoint c: replace c with a variable and take the one-sided limit.\n- Unbounded inside [a, b]: split there into two improper integrals; it converges only if both do.\n- Converges: the limit is a finite number. Otherwise it diverges.",
+  "folder": "u6bc",
+  "how_this_becomes_points": "1. Rewrite the integral as a limit of a proper integral, splitting at any interior discontinuity.\n2. Evaluate the proper integral, then the limit.\n3. Conclude: converges to the finite value, or diverges.",
+  "practice_bridge": "The integral test (10.4) decides whether Σ 1/n² converges from whether ∫ from 1 to ∞ 1/x² dx does.",
+  "title": "Evaluating Improper Integrals",
+  "what_students_need_to_understand": "The limit decides, not the look of the antiderivative:\n\n| Integral | Proper version | Limit | Result |\n| ∫ from 1 to ∞ 1/x² dx | 1 − 1/b | 1 | converges to 1 |\n| ∫ from 1 to ∞ 1/x dx | ln b | ∞ | diverges |\n| ∫ from −1 to 1 1/x² dx | left half: −1/t − 1 | ∞ as t→0⁻ | diverges (not −2) |"
+ },
+ "6.14": {
+  "answer_move": "Full credit: ∫ x cos x dx. (1) A polynomial times a trig function: integration by parts, u = x, dv = cos x dx. (2) du = dx, v = sin x: x sin x − ∫ sin x dx = x sin x + cos x + C. (3) Check: d/dx gives sin x + x cos x − sin x = x cos x.",
+  "common_point_loss": "Weak: For ∫ x cos x dx, “u = cos x, du = −sin x dx,” which does not match, so the attempt stalls and another technique is tried. It skips step 1: x cos x is a product of unrelated factors, not a composite, so it calls for parts from the start.",
+  "core_idea": "- Techniques: basic reverse rules (6.8), substitution (6.9), long division or completing the square (6.10), integration by parts (6.11), linear partial fractions (6.12).\n- Partial fractions are tested only for linear, nonrepeating factors: not repeated linear factors or irreducible quadratic factors.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Classify the integrand by its structure.\n2. Apply that technique; if the result is still not a basic form, classify again.\n3. Check the antiderivative by differentiating it.",
+  "practice_bridge": "When a later integral needs an antiderivative, from separable equations (7.6) and improper integrals (6.13) to area, volume and arc length (8.4 to 8.13), start with this classification.",
+  "title": "Selecting Techniques for Antidifferentiation",
+  "what_students_need_to_understand": "| Integrand | Technique |\n| Powers, eˣ, sin, cos, sec² | Basic rules |\n| f(g(x)) × a constant times g′(x) | Substitution |\n| Numerator degree ≥ denominator’s | Divide first |\n| Constant over quadratic, no real roots | Complete the square |\n| Proper fraction, distinct linear factors | Partial fractions |\n| Polynomial × eˣ, sin or cos | Parts, u = polynomial |"
+ },
+ "6.2": {
+  "answer_move": "Full credit: v(t) is given at t = 0, 2, 5, 9. (1) Widths: 2 − 0 = 2, 5 − 2 = 3, 9 − 5 = 4. (2) Right-endpoint heights: v(2), v(5), v(9). (3) Right sum = 2·v(2) + 3·v(5) + 4·v(9), with each product shown before adding, in v's units × time units.",
+  "common_point_loss": "Weak: A right sum for v(t) at t = 0, 2, 5, 9 reported as one final number, with no breakdown. It skips steps 1 and 3: the unequal widths 2, 3, 4 and the width × height products are never shown.",
+  "core_idea": "- Left, right or midpoint sum: each rectangle's height is f at the left end, right end or midpoint of its subinterval.\n- Trapezoidal sum: each piece is width × (left value + right value)/2.\n- Each width is that subinterval's own length; table data may have unequal widths.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Read each subinterval's width from the given endpoints; do not assume equal widths.\n2. Take each height from the method asked for (left, right, midpoint, or trapezoid average).\n3. Write each width × height product, add them, and attach units.",
+  "practice_bridge": "Rate-in-context FRQs in Unit 8 (8.3) can ask for this kind of sum when the rate is given only as a table.",
+  "title": "Approximating Areas with Riemann Sums",
+  "what_students_need_to_understand": "If f is increasing or decreasing on the whole interval:\n\n| f on the interval | Left sum | Right sum |\n| Increasing | Underestimate | Overestimate |\n| Decreasing | Overestimate | Underestimate |"
+ },
+ "6.3": {
+  "answer_move": "Full credit: ∫ from 2 to 7 of g(x) dx. (1) Integrand g(x), variable x, limits a = 2 and b = 7. (2) It equals lim (max Δxᵢ → 0) Σ g(xᵢ*)Δxᵢ over [2, 7]: the accumulation of g, a number. (3) g(7) − g(2) is not generally that number; the justified route is G(7) − G(2) with G′ = g.",
+  "common_point_loss": "Weak: “∫ from 2 to 7 of g(x) dx asks for g(7) − g(2).” It skips step 2 and breaks step 3: g(7) − g(2) uses g itself, not an antiderivative of g, and the notation's claim (a limit of sums of g over [2, 7]) is never stated.",
+  "core_idea": "- ∫ from a to b of f(x) dx = lim (max Δxᵢ → 0) Σ f(xᵢ*)Δxᵢ; either form can be rewritten as the other.\n- With n equal widths: Δx = (b − a)/n and right endpoints xᵢ = a + iΔx.\n- A definite integral is a number (an accumulation), not a family of antiderivatives.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Match the pieces: integrand f(x) to f(xᵢ), variable x, limits a and b to the start a and Δx = (b − a)/n.\n2. Write the other form: ∫ from a to b of f(x) dx = lim (max Δxᵢ → 0) Σ f(xᵢ*)Δxᵢ, a single number.\n3. Evaluate only by a justified route: areas, the limit, or F(b) − F(a) with F′ = f.",
+  "practice_bridge": "6.7 evaluates the integral written here exactly, turning a limit of sums into F(b) − F(a).",
+  "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+  "what_students_need_to_understand": "Match each piece of a right-endpoint sum to the integral:\n\n| In the sum | In the integral |\n| Δx = (b − a)/n | dx, and the interval length b − a |\n| xᵢ = a + iΔx | x, starting at the lower limit a |\n| f(xᵢ) | The integrand f(x) |\n| lim n → ∞ of Σ | ∫ from a to b |"
+ },
+ "6.4": {
+  "answer_move": "Full credit: g(x) = ∫ from 3 to x of f(t) dt; find g′(8). (1) By the Fundamental Theorem of Calculus, g′(x) = f(x). (2) g′(8) = f(8) = 5.",
+  "common_point_loss": "Weak: “g′(8) = f(8) − f(6) = 5.” It skips step 1: g′(x) = f(x) is never stated, and f(8) − f(6) is a difference of f-values, not g′(8). The value can match, yet the FTC statement is missing.",
+  "core_idea": "- If f is continuous and F(x) = ∫ from a to x of f(t) dt, then F′(x) = f(x).\n- Variable upper limit g(x): d/dx ∫ from a to g(x) of f(t) dt = f(g(x))·g′(x) (chain rule).\n- F(a) = 0.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Write the general statement g′(x) = f(x) for the accumulation function, times the chain-rule factor if the upper limit is a function of x rather than x.\n2. Substitute the requested x-value as a separate step after that statement.",
+  "practice_bridge": "6.5 uses F′ = f to read where F increases, has extrema and changes concavity straight from a graph of f.",
+  "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+  "what_students_need_to_understand": "The limits decide the derivative (f continuous):\n\n| Function of x | Its derivative |\n| ∫ from a to x of f(t) dt | f(x) |\n| ∫ from a to x² of f(t) dt | f(x²)·2x |\n| ∫ from x to a of f(t) dt | −f(x) |"
+ },
+ "6.5": {
+  "answer_move": "Full credit: F(x) = ∫ from 0 to x of f(t) dt; f(x) > 0 and f is decreasing on (2, 5). (1) F′(x) = f(x). (2) On (2, 5), f(x) > 0 while f is decreasing. (3) F is increasing on (2, 5) because F′ = f > 0 there, and concave down there because F′ = f is decreasing.",
+  "common_point_loss": "Weak: “F is decreasing on (2, 5) because f is decreasing there.” It breaks step 2: F rises or falls with the sign of f, not its slope; f > 0 on (2, 5).",
+  "core_idea": "- For F(x) = ∫ from a to x of f(t) dt with f continuous: F′ = f, and F″ = f′ where f is differentiable.\n- So the given graph of f is the graph of F′: F's behavior comes from f's sign and f's slope.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. State the link F′(x) = f(x).\n2. Read the sign of f, or its slope for concavity, on the interval or at the x-value asked.\n3. Conclude about F, naming f as the reason.",
+  "practice_bridge": "8.3 applies the same F′ = f reading to amounts in context, such as when a tank holds the most water.",
+  "title": "Interpreting the Behavior of Accumulation Functions",
+  "what_students_need_to_understand": "| On the graph of f | Conclusion about F |\n| f > 0 (or f < 0) | F increasing (or decreasing) |\n| f changes + to − at c | F has a relative max at c |\n| f changes − to + at c | F has a relative min at c |\n| f increasing (or decreasing) | F concave up (or down) |\n| f changes from increasing to decreasing, or the reverse | F has an inflection point |"
+ },
+ "6.6": {
+  "answer_move": "Full credit: ∫ from 1 to 6 of f(x) dx = 8 and ∫ from 1 to 4 of f(x) dx = 3; find ∫ from 4 to 1 of f(x) dx. (1) By reversal, ∫ from 4 to 1 of f = −∫ from 1 to 4 of f. (2) Reversing the limits flips the sign of the given value 3. (3) ∫ from 4 to 1 of f(x) dx = −3.",
+  "common_point_loss": "Weak: “∫ from 4 to 1 of f(x) dx = 8 − 3 = 5.” It breaks step 1: 8 − 3 is ∫ from 4 to 6 of f by additivity, not the integral asked for; the reversal property is never used.",
+  "core_idea": "- ∫ from a to b of f + ∫ from b to c of f = ∫ from a to c of f.\n- ∫ from b to a of f = −∫ from a to b of f, and ∫ from a to a of f = 0.\n- ∫(kf + g) = k∫f + ∫g over the same limits.\n- If f ≤ 0 on [a, b], ∫ from a to b of f = −(area between f and the axis).",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Write the requested integral in terms of the given integrals or areas, naming the property used (additivity, reversal, constant multiple).\n2. Give each piece its sign: for a < b, area below the axis counts as negative; reversing the limits flips the sign.\n3. Combine the pieces into one value.",
+  "practice_bridge": "An accumulation function F(x) = ∫ from a to x of f(t) dt from a graph (6.4, 6.5) is evaluated this way, including at x < a.",
+  "title": "Applying Properties of Definite Integrals",
+  "what_students_need_to_understand": "From a graph made of known shapes, with a < b:\n\n| You need | Rewrite it as |\n| ∫ from b to a of f, from areas on [a, b] | −(area above − area below) |\n| ∫ across a sign change of f | Area above − area below |\n| ∫ from a to b of (3f(x) + 2) dx | 3∫ from a to b of f + 2(b − a) |"
+ },
+ "6.7": {
+  "answer_move": "Full credit: A particle has velocity v(t) = t − 4 on [0, 6]; find its displacement. (1) F(t) = t²/2 − 4t, since F′(t) = t − 4. (2) F(6) − F(0) = (18 − 24) − 0 = −6. (3) The displacement is −6: the particle ends 6 units to the left of where it started.",
+  "common_point_loss": "Weak: “F(0) − F(6) = 0 − (−6) = 6, a positive distance.” It breaks step 2: it subtracts lower minus upper, so the sign is wrong.",
+  "core_idea": "- If f is continuous on [a, b] and F′ = f, then ∫ from a to b of f(x) dx = F(b) − F(a).\n- Any antiderivative works: the + C cancels.\n- The result is a net (signed) change, so it can be negative.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Find an antiderivative F of the integrand (check that F′ is the integrand).\n2. Compute F(b) − F(a): upper limit minus lower limit.\n3. If the integrand is a rate, state the result as a change with units.",
+  "practice_bridge": "8.1 divides this result by b − a for average value, and 8.2 uses it to get displacement from velocity.",
+  "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+  "what_students_need_to_understand": "When the integrand is a rate r(t) of an amount A(t):\n\n| Expression | Meaning |\n| ∫ from a to b of r(t) dt | Net change in A from t = a to t = b, in A's units |\n| A(a) + ∫ from a to b of r(t) dt | The amount A(b) |\n| A negative integral | A net decrease |"
+ },
+ "6.8": {
+  "answer_move": "Full credit: ∫ 6x² dx. (1) Power rule reversed: 6 · x³/3 = 2x³. (2) Check: d/dx(2x³) = 6x². (3) No limits are given, so ∫ 6x² dx = 2x³ + C.",
+  "common_point_loss": "Weak: “∫ 6x² dx = 2x³, since d/dx(2x³) = 6x².” It breaks step 3: with no + C it names one antiderivative, not the family.",
+  "core_idea": "- ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1; ∫ x⁻¹ dx = ln|x| + C.\n- ∫ eˣ dx = eˣ + C; ∫ cos x dx = sin x + C; ∫ sin x dx = −cos x + C; ∫ sec²x dx = tan x + C.\n- An indefinite integral is a family of functions that differ by a constant.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Rewrite the integrand as basic forms if needed (powers, eˣ, sin, cos, sec²) and reverse each derivative rule term by term.\n2. Check by differentiating: the result must give back the integrand.\n3. With no limits given, add + C for the whole family.",
+  "practice_bridge": "7.6 integrates both sides of a separable differential equation with these rules; 7.7 then uses an initial condition to find C.",
+  "title": "Finding Antiderivatives and Indefinite Integrals",
+  "what_students_need_to_understand": "Rewrite as powers before using the power rule:\n\n| Integrand | Rewrite | Antiderivative |\n| √x | x^(1/2) | (2/3)x^(3/2) + C |\n| 1/x³ | x⁻³ | −1/(2x²) + C |\n| (x³ + 1)/x² | x + x⁻² | x²/2 − x⁻¹ + C |"
+ },
+ "6.9": {
+  "answer_move": "Full credit: ∫ from 0 to 2 of x√(x² + 1) dx. (1) u = x² + 1, du = 2x dx, so x dx = (1/2) du. (2) x = 0 gives u = 1 and x = 2 gives u = 5: ∫ from 1 to 5 of (1/2)√u du. (3) (1/3)u^(3/2) from 1 to 5 = (5√5 − 1)/3 ≈ 3.393.",
+  "common_point_loss": "Weak: “u = x² + 1, du = 2x dx,” then the u-integral is evaluated from 0 to 2. It breaks step 2: the limits were not changed; x = 0 and x = 2 give u = 1 and u = 5.",
+  "core_idea": "- ∫ f(g(x))·g′(x) dx = ∫ f(u) du, with u = g(x) and du = g′(x) dx.\n- A constant factor missing from du is fixed by dividing, e.g. x dx = (1/2) du when u = x² + 1.\n- Definite integral: change the limits to g(a) and g(b), or return to x before evaluating.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Choose u and compute du.\n2. Rewrite every x and dx in terms of u; for a definite integral, change the limits to u-values.\n3. Integrate in u, then write the answer in x or evaluate at the u-limits.",
+  "practice_bridge": "Separable differential equations in 7.6 often need a substitution to integrate one side.",
+  "title": "Integrating Using Substitution",
+  "what_students_need_to_understand": "Choose u as the inside function whose derivative is a factor, up to a constant:\n\n| Integrand | u | du |\n| x(x² + 1)⁵ | x² + 1 | 2x dx |\n| cos x · e^(sin x) | sin x | cos x dx |\n| sin(3x) | 3x | 3 dx |"
+ },
+ "7.1": {
+  "answer_move": "Full credit: A snowball's radius r decreases at a rate proportional to its current radius. (1) Quantity r, changing with time t. (2) The rate depends on r, with constant k > 0; the minus sign records the decrease. (3) dr/dt = −kr.",
+  "common_point_loss": "Weak: “The radius decreases at a rate proportional to r, so r(t) = r₀e^(−kt).” It breaks step 3: it gives a solved formula for r, not an equation for the rate dr/dt.",
+  "core_idea": "- A differential equation states a rate: dy/dt = an expression in t, y or both.\n- The model is the rate equation, not a formula for y.\n- \"Proportional to\" means a constant k multiplies the named quantity.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Name the quantity (y) and the variable it changes with (often t).\n2. Identify what the rate depends on (y, t or both) and the constant k.\n3. Write dy/dt = that expression.",
+  "practice_bridge": "7.8 solves the proportional model dy/dt = ky written here; 7.6 solves other separable rate equations.",
+  "title": "Modeling Situations with Differential Equations",
+  "what_students_need_to_understand": "Translate the verbal rate into the right-hand side:\n\n| The rate of change of y is | Equation |\n| proportional to y | dy/dt = ky |\n| proportional to the square of y | dy/dt = ky² |\n| proportional to the difference between y and 20 | dy/dt = k(y − 20) |\n| inversely proportional to √y | dy/dt = k/√y |"
+ },
+ "7.2": {
+  "answer_move": "Full credit: Verify y = 3e²ˣ − 1 solves dy/dx = 2y + 2 with y(0) = 2. (1) dy/dx = 6e²ˣ. (2) 2y + 2 = 2(3e²ˣ − 1) + 2 = 6e²ˣ. (3) Both sides equal 6e²ˣ for every x, and y(0) = 3e⁰ − 1 = 2, so the initial condition holds too.",
+  "common_point_loss": "Weak: “dy/dx = 6e²ˣ = 2(3e²ˣ − 1) + 2, so y = 3e²ˣ − 1 is the particular solution.” It breaks step 3: the initial condition y(0) = 2 is never checked.",
+  "core_idea": "- y = f(x) solves a differential equation if substituting y and dy/dx makes both sides equal for every x in the interval.\n- An initial condition is a separate check: y(x₀) = y₀.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Differentiate the proposed solution.\n2. Substitute y (and x) into the right-hand side and simplify.\n3. Show the two sides match; if an initial condition is given, check it too.",
+  "practice_bridge": "A particular solution found in 7.7 can be checked this way: substitute it into the equation, then confirm it passes through the given point.",
+  "title": "Verifying Solutions for Differential Equations",
+  "what_students_need_to_understand": "Two checks answer two different questions:\n\n| Check | What it shows |\n| dy/dx of the proposed y equals the right-hand side with y substituted | y satisfies the differential equation |\n| The proposed y at x₀ equals y₀ | it passes through (x₀, y₀); with the first check, it solves the initial-value problem |"
+ },
+ "7.3": {
+  "answer_move": "Full credit: dy/dx = x − y at (0, 0), (1, 0), (2, 0). (1) Slopes: 0 − 0 = 0, 1 − 0 = 1, 2 − 0 = 2. (2) A short horizontal segment at (0, 0), a short segment of slope 1 at (1, 0), and a steeper one of slope 2 at (2, 0), each drawn on its own.",
+  "common_point_loss": "Weak: for dy/dx = x − y, segments at (0, 0), (1, 0), (2, 0) joined into one smooth curve. It breaks step 2: each segment shows only the slope at its own point, so they are drawn separately.",
+  "core_idea": "- At each given point (x, y), draw a short segment whose slope is dy/dx evaluated there.\n- dy/dx = 0 gives a horizontal segment.\n- Draw segments only when segments are asked, not solution curves.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Evaluate dy/dx at each given point.\n2. Draw a short, separate segment at that point with that sign and relative steepness (0 means horizontal); do not join segments into a curve.",
+  "practice_bridge": "7.4 reads a finished field to describe where solution curves rise, fall or level off.",
+  "title": "Sketching Slope Fields",
+  "what_students_need_to_understand": "Patterns that speed up sketching:\n\n| dy/dx depends on | Segments are identical along |\n| x only | each vertical line (fixed x) |\n| y only | each horizontal line (fixed y) |\n| x and y | each curve where the expression is constant |"
+ },
+ "7.4": {
+  "answer_move": "Full credit: (Assumed for this model answer, beyond what the question states: the slopes depend only on y, are positive below y = 5, and are 0 along y = 5.) The segments flatten toward slope 0 as y approaches 5 from below. (1) From a start below y = 5, the segments point upward and flatten as y nears 5. (2) The solution increases toward y = 5 and levels off as it nears it, since dy/dx > 0 below 5 and approaches 0 there; this is read from the field's directions, not from a graph of y.",
+  "common_point_loss": "Weak: “The graph has a horizontal asymptote at y = 5.” It skips step 1: it reads the field as a graph of y, not as slopes followed from a starting point.",
+  "core_idea": "- A slope field shows the direction of solution curves, not y-values.\n- A solution curve through a point follows the segments, tangent to each one it passes.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Start at the given point and read the slopes of the segments along the path.\n2. State the behaviour (increasing, decreasing, leveling off, turning) and give the sign of dy/dx, or its approach to 0, as the reason.",
+  "practice_bridge": "7.7 finds the exact solution through a point; the field's shape is a check on that answer.",
+  "title": "Reasoning Using Slope Fields",
+  "what_students_need_to_understand": "Read the segments along the curve, conclude about the solution:\n\n| Segments along the curve | The solution there |\n| positive slope | increasing |\n| negative slope | decreasing |\n| zero slope all along y = c | constant: y = c |\n| slope sign changes | turns (relative max or min) |"
+ },
+ "7.5": {
+  "answer_move": "Full credit: dy/dx = x + y, Δx = 0.5, from (0, 1). (1) Slope at (0, 1): 0 + 1 = 1. (2) Δy = 1(0.5) = 0.5, new point (0.5, 1.5). (3) Slope at (0.5, 1.5): 0.5 + 1.5 = 2; Δy = 2(0.5) = 1, so y(1) ≈ 2.5.",
+  "common_point_loss": "Weak: for dy/dx = x + y, the second step reuses the starting slope 1, \"since the slope barely changes\", giving y ≈ 1.5 + 0.5 = 2 at x = 1. It breaks step 3: the repeat must restart at step 1 at the new point (0.5, 1.5).",
+  "core_idea": "- Repeated tangent-line approximation: from (x, y), new x = x + Δx and new y = y + (dy/dx at (x, y))·Δx.\n- The CED sets no formula or notation; credit comes from using the current point's own slope at every step.\n- n steps of size Δx from x₀ reach x₀ + nΔx.",
+  "folder": "u7bc",
+  "how_this_becomes_points": "1. At the current point, evaluate dy/dx using its x and y.\n2. Δy = that slope × Δx; add Δy to y and Δx to x for the new point.\n3. Repeat from the new point, skipping no step, until the target x.",
+  "practice_bridge": "10.11 estimates the same kind of solution value with a Taylor polynomial built from y′ and y″ at the initial point.",
+  "title": "Approximating Solutions Using Euler's Method",
+  "what_students_need_to_understand": "- Each step follows the tangent line at the current point, holding the slope fixed while the true slope may change; so the slope is recomputed every step.\n- A step that starts on a solution curve is a 4.6 tangent-line approximation of it: concave up over the step, it lands below the curve (underestimate); concave down, above it."
+ },
+ "7.6": {
+  "answer_move": "Full credit: dy/dx = x/y². (1) y² dy = x dx. (2) ∫ y² dy = ∫ x dx gives y³/3 = x²/2 + C. (3) y³ = 3x²/2 + 3C, so y = ∛(3x²/2 + K), with K = 3C, on an interval where y ≠ 0.",
+  "common_point_loss": "Weak: for dy/dx = x/y², “y² dy = x dx, so ln|y| = x²/2 + C.” It breaks step 2: y² dy is a power of y, not 1/y, so it integrates to y³/3, not a logarithm.",
+  "core_idea": "- Separable: dy/dx = g(x)h(y) becomes (1/h(y)) dy = g(x) dx where h(y) ≠ 0; any y = c with h(c) = 0 is a separate constant solution.\n- Integrate both sides; one +C covers both.\n- Not separating, or omitting +C, severely limits the points a student can earn (CED).",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Separate: every y term with dy, every x term with dx.\n2. Antidifferentiate both sides, adding +C now.\n3. Solve for y if asked.",
+  "practice_bridge": "7.7 uses an initial condition to fix the C found here.",
+  "title": "Finding General Solutions Using Separation of Variables",
+  "what_students_need_to_understand": "Not every fraction integrates to a logarithm (a CED-flagged error):\n\n| Separated y side | Antiderivative |\n| (1/y) dy | ln|y| |\n| (1/y²) dy | −1/y |\n| y dy | y²/2 |\n| eʸ dy | eʸ |"
+ },
+ "7.7": {
+  "answer_move": "Full credit: dy/dx = −x/y, with y(0) = 2. (1) y dy = −x dx, so y²/2 = −x²/2 + C₁, or x² + y² = C. (2) At (0, 2): 0 + 4 = C, so C = 4. (3) y(0) = 2 > 0, so y = √(4 − x²), for −2 < x < 2 (dy/dx = −x/y is undefined where y = 0).",
+  "common_point_loss": "Weak: “x² + y² = 4, valid for all real x.” It breaks step 3: y(0) = 2 picks the upper branch, and the solution holds only where it is defined and differentiable.",
+  "core_idea": "- An initial condition y(x₀) = y₀ determines the constant C in the general solution.\n- Substitute the point into the solution containing C, never into dy/dx.\n- Solutions may be subject to domain restrictions (CED).",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Separate, integrate both sides and include +C.\n2. Substitute the initial condition into that equation and solve for C.\n3. Solve for y and state the particular solution, with its domain if it is restricted.",
+  "practice_bridge": "7.8 applies the same steps to dy/dt = ky; once the solution is written as y = Aeᵏᵗ, A = y(0), the amount at t = 0.",
+  "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+  "what_students_need_to_understand": "Where the initial point goes, and what it gives:\n\n| Substitute (x₀, y₀) into | Result |\n| the equation right after integrating (with C) | C, often with the simplest algebra |\n| the form already solved for y | C, often with harder algebra |\n| dy/dx | the slope at the point, not C |"
+ },
+ "7.8": {
+  "answer_move": "Full credit: A quantity decays at a rate proportional to its amount, with k = −0.3 and y₀ = 50. (1) dy/dt = ky, so y = y₀eᵏᵗ, used directly. (2) y = 50e^(−0.3t). (3) k = −0.3 < 0, so the model is exponential decay toward 0.",
+  "common_point_loss": "Weak: Re-derives y = y₀eᵏᵗ by separation before using it, treating that as required. It misreads step 1: once dy/dt = ky is recognized, the CED lets the solution be used or interpreted without the derivation.",
+  "core_idea": "- dy/dt = ky (rate proportional to the amount) has solution y = y₀eᵏᵗ, where y₀ = y(0).\n- The solution may be used or interpreted without deriving it (CED).",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Recognize dy/dt = ky (rate proportional to the amount) and write y = y₀eᵏᵗ directly; it need not be derived.\n2. Put in y₀ and k from the data (find k from a second data point if it is not given).\n3. Interpret the sign of k in context (growth or decay), and evaluate y if a value is asked.",
+  "practice_bridge": "7.6's separation derives y = y₀eᵏᵗ from dy/dt = ky when a question asks you to show it: ∫ (1/y) dy = ∫ k dt, for y ≠ 0.",
+  "title": "Exponential Models with Differential Equations",
+  "what_students_need_to_understand": "k = (dy/dt)/y (y ≠ 0), the rate per unit of the current amount:\n\n| k | Behaviour (y₀ > 0) |\n| k > 0 | exponential growth |\n| k < 0 | exponential decay toward 0 |"
+ },
+ "7.9": {
+  "answer_move": "Full credit: (1) 0.4P(1 − P/800) = 0 gives P = 0 and P = 800. (2) The carrying capacity is K = 800. (3) Fastest growth at P = 800/2 = 400, where dP/dt = 0.4(400)(1 − 1/2) = 80.",
+  "common_point_loss": "Weak: for dP/dt = 0.4P(1 − P/800), \"fastest at P = 800, since the model is heading there.\" It breaks step 3: at P = 800, dP/dt = 0, so growth has stopped, not peaked.",
+  "core_idea": "- dP/dt = kP(1 − P/K), k > 0, K > 0: equilibria P = 0 and P = K, the carrying capacity.\n- For P₀ > 0, lim t→∞ P(t) = K.\n- Growth is fastest at P = K/2, halfway between the equilibria.",
+  "folder": "u7bc",
+  "how_this_becomes_points": "1. Set the rate expression to 0 to find both equilibria.\n2. Name the nonzero equilibrium as the carrying capacity K.\n3. Place fastest growth at P = K/2, not at either equilibrium.",
+  "practice_bridge": "Near P = 0, kP(1 − P/K) ≈ kP, so early growth looks like 7.8's exponential model; unlike it, P levels off at K.",
+  "title": "Logistic Models with Differential Equations",
+  "what_students_need_to_understand": "dP/dt = kP − (k/K)P² is a downward parabola in P with zeros 0 and K, so it peaks at K/2:\n\n| P | dP/dt | Graph of P(t) |\n| 0 to K/2 | positive, rising | increasing, concave up |\n| K/2 | largest | inflection point |\n| K/2 to K | positive, falling | increasing, concave down |\n| above K | negative | decreasing toward K |"
+ },
+ "8.1": {
+  "answer_move": "Full credit: (1) “Average depth” averages the depth values C(t) over [0, 4], so the average value is asked. (2) Average depth = (1/(4 − 0)) ∫ from 0 to 4 C(t) dt = (1/4) ∫ from 0 to 4 C(t) dt: it uses the depth across the whole interval, not just C(0) and C(4).",
+  "common_point_loss": "Weak: Asked for the average depth over [0, 4]: “(C(4) − C(0))/(4 − 0), since a change divided by the time is the average.” It breaks step 1: that is the average rate of change of the depth, from the endpoints only, so it earns no average-value credit.",
+  "core_idea": "- Average value of f on [a, b] = (1/(b − a)) ∫ from a to b f(x) dx: the mean height of f over the interval.\n- It is in f's units.\n- It is not the average rate of change (f(b) − f(a))/(b − a).",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Check what is averaged: the values of f (average value) or the change in f (average rate of change).\n2. For average value, write (1/(b − a)) ∫ from a to b f(x) dx, integral included, before evaluating.",
+  "practice_bridge": "8.3 integrates rates in context; dividing that total change by the elapsed time gives this average value of the rate.",
+  "title": "Finding the Average Value of a Function on an Interval",
+  "what_students_need_to_understand": "The two averages use different information:\n\n| Asked for | Formula | Uses |\n| Average value of f | (1/(b − a)) ∫ from a to b f(x) dx | every value of f on [a, b] |\n| Average rate of change of f | (f(b) − f(a))/(b − a) | only the two endpoint values |"
+ },
+ "8.10": {
+  "answer_move": "Full credit: Region under y = f(x), above y = 0, revolved about y = −3. (1) R = f(x) − (−3) = f(x) + 3. (2) The region stops at y = 0, 3 above the line, so each slice has a hole of radius 3. (3) V = π ∫ from a to b ((f(x) + 3)² − 3²) dx.",
+  "common_point_loss": "Weak: “R = f(x), the height of the region.” It breaks step 1: f(x) is the distance to y = 0, not to the line y = −3.",
+  "core_idea": "- R = the distance from the curve to the line of rotation, measured perpendicular to that line.\n- Line y = k: R(x) = |f(x) − k|, integrate dx. Line x = h: R(y) = |g(y) − h|, integrate dy.\n- Still a disc only when every slice reaches the line (no hole).",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Write R as the distance from the curve to the line: larger coordinate minus smaller.\n2. Check that every slice reaches the line; if not, there is a hole (a washer, 8.12).\n3. Square inside π and integrate over the bounds.",
+  "practice_bridge": "8.12 uses the same distance-to-the-line rule for both radii of a washer.",
+  "title": "Volume with Disc Method: Revolving Around Other Axes",
+  "what_students_need_to_understand": "Write R as larger coordinate minus smaller, so it is never negative:\n\n| Line of rotation | R |\n| y = k below the curve | f(x) − k |\n| y = k above the curve | k − f(x) |\n| x = h left of the curve | g(y) − h |\n| x = h right of the curve | h − g(y) |"
+ },
+ "8.11": {
+  "answer_move": "Full credit: (1) R = x + 1 (outer), r = x (inner). (2) Slice area = π((x + 1)² − x²) = π(2x + 1). (3) V = π ∫ from a to b (2x + 1) dx. Written as −π ∫ from a to b (x² − (x + 1)²) dx, or with the bounds swapped, it earns full credit too.",
+  "common_point_loss": "Weak: R = x + 1, r = x: “V = π ∫ from a to b (x² − (x + 1)²) dx,” integrated as written. It breaks step 3: the reversed order gives a negative value that is never resolved, which costs the limits-and-constant point.",
+  "core_idea": "- Washer method: a slice that does not reach the axis has a hole of inner radius r (r = 0 gives a disc).\n- V = π ∫ from a to b ([R(x)]² − [r(x)]²) dx, with R the outer radius and r the inner radius.\n- Square each radius, then subtract: R² − r², not (R − r)².",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Identify the outer radius R (farther curve) and the inner radius r (nearer curve).\n2. Write the slice area π(R² − r²): square each, then subtract.\n3. Integrate over the bounds; if written r² − R², resolve it with a leading minus sign or swapped bounds.",
+  "practice_bridge": "8.12 keeps R² − r² but measures both radii from a shifted line of rotation.",
+  "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+  "what_students_need_to_understand": "For a region above the x-axis or to the right of the y-axis:\n\n| Axis | Outer R | Inner r | Integrate in |\n| x-axis | top curve | bottom curve | dx |\n| y-axis | right curve, x in terms of y | left curve, x in terms of y | dy |"
+ },
+ "8.12": {
+  "answer_move": "Full credit: Region between y = f(x) (outer) and y = g(x) (inner), revolved about y = −2. (1) The line is below the region; f is farther, g nearer. (2) R = f(x) − (−2) = f(x) + 2, r = g(x) + 2. (3) V = π ∫ from a to b ((f(x) + 2)² − (g(x) + 2)²) dx.",
+  "common_point_loss": "Weak: “Integrand f(x)² − g(x)²; outer minus inner, so it is correct.” It breaks step 2: neither radius includes the shift to y = −2, so the integrand is not of the form R² − r² and loses the form point.",
+  "core_idea": "- R and r are distances to the line of rotation, not coordinate values.\n- Outer R reaches the boundary farther from the line; inner r reaches the nearer one.\n- V = π ∫ from a to b (R² − r²) dx (or dy), each radius squared separately.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Locate the line relative to the region; pick the farther and nearer boundaries.\n2. Write R and r as distances to the line, including the shift.\n3. Integrate π(R² − r²) over the bounds.",
+  "practice_bridge": "For a horizontal line of rotation, the bounds and the top and bottom curves found for area in 8.4 are the ones that set both radii here.",
+  "title": "Volume with Washer Method: Revolving Around Other Axes",
+  "what_students_need_to_understand": "Which curve is outer depends on the side the line is on:\n\n| Line y = k | Outer R | Inner r |\n| below the region | top − k | bottom − k |\n| above the region | k − bottom | k − top |"
+ },
+ "8.13": {
+  "answer_move": "Full credit: y = x² on [0, 2]. (1) dy/dx = 2x. (2) L = ∫ from 0 to 2 √(1 + (2x)²) dx = ∫ from 0 to 2 √(1 + 4x²) dx. (3) By calculator, L ≈ 4.647.",
+  "common_point_loss": "Weak: for y = x² on [0, 2], \"L = ∫ from 0 to 2 √(1 + (x²)²) dx.\" It skips step 1: it squares the function x², not its derivative.",
+  "core_idea": "- y = f(x) with f′ continuous on [a, b]: L = ∫ from a to b √(1 + (f′(x))²) dx.\n- x = g(y) with g′ continuous on [c, d]: L = ∫ from c to d √(1 + (g′(y))²) dy.\n- Only the derivative enters the integrand, never the function's own values.",
+  "folder": "u8bc",
+  "how_this_becomes_points": "1. Find the derivative explicitly.\n2. Square it inside √(1 + (dy/dx)²) and integrate over the given interval.\n3. Evaluate, with a calculator if there is no simple antiderivative.",
+  "practice_bridge": "9.3 measures a parametric curve the same way: L = ∫ √((dx/dt)² + (dy/dt)²) dt over the t-interval.",
+  "title": "Arc Length of a Smooth Planar Curve",
+  "what_students_need_to_understand": "A short piece of curve is close to its chord, a hypotenuse with legs Δx and Δy: √(Δx² + Δy²) = √(1 + (Δy/Δx)²)·Δx. Summing chords as Δx → 0 gives L.\n\n| Quantity | Integrand for y = f(x) | Built from |\n| Area under the curve (f ≥ 0) | f(x) | the height |\n| Arc length | √(1 + (f′(x))²) | the slope |"
+ },
+ "8.2": {
+  "answer_move": "Full credit: v(t) = 3t², position asked. (1) A position: antidifferentiate v, then add the starting position. (2) An antiderivative of 3t² is t³; check: d/dt(t³) = 3t². (3) s(t) = t³ + s₀, where s₀ = s(0).",
+  "common_point_loss": "Weak: v(t) = 3t², “s(t) = 2t³ + s₀; only one constant is off, so the final answer is still fine.” It breaks step 2: d/dt(2t³) = 6t² ≠ 3t², and a wrong leading constant can make the final position ineligible for credit, however clean the later arithmetic.",
+  "core_idea": "- Displacement on [a, b] = ∫ from a to b v(t) dt; change in velocity = ∫ from a to b a(t) dt.\n- Total distance traveled = ∫ from a to b |v(t)| dt, the integral of speed.\n- Position at b = x(a) + ∫ from a to b v(t) dt.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Decide what is asked: displacement, change in velocity, total distance, or a position.\n2. Integrate v for displacement, a for change in velocity, |v| for distance (split where v changes sign); differentiate back to check leading constants.\n3. For a position, add the initial position.",
+  "practice_bridge": "8.3 uses the same start-plus-accumulated-change structure for volume, population, temperature and cost.",
+  "title": "Connecting Position, Velocity, and Acceleration Using Integrals",
+  "what_students_need_to_understand": "Distance equals |displacement| unless v changes sign (the particle changes direction):\n\n| Sign of v on [a, b] | Distance vs displacement |\n| v ≥ 0 throughout | distance = displacement |\n| v ≤ 0 throughout | distance = −displacement |\n| v changes sign | distance exceeds the size of the displacement; split at each sign change of v |"
+ },
+ "8.3": {
+  "answer_move": "Full credit: Part (c), initial amount 20, part (b)'s accumulated change 12 (a slip; correct: 15). (1) Amount = initial amount + accumulated change. (2) With part (b)'s value: 20 + 12 = 32. Where the rubric allows follow-through, this earns the credit in (c): the slip is not charged again there.",
+  "common_point_loss": "Weak: Part (b) gave an accumulated change of 12 (correct: 15); part (c) wrote 20 + 12 = 32. “Part (c) is wrong, since 32 is not the correct amount.” It misses step 2: where follow-through is allowed, part (c) is scored on using part (b)'s value consistently, and 20 + 12 does that.",
+  "core_idea": "- ∫ from a to b r(t) dt = the net change, from t = a to t = b, in the quantity whose rate of change is r(t).\n- Its units are the accumulated quantity's: (gallons per hour) × hours = gallons, not the rate's units.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Write amount at b = amount at a + ∫ from a to b r(t) dt, in the amount's units.\n2. In a later part, use the earlier part's value exactly as found: where the rubric allows follow-through, consistent use earns the later point.",
+  "practice_bridge": "8.4 to 8.12 use the same idea, summing slices across an interval, to get areas and volumes.",
+  "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+  "what_students_need_to_understand": "Match the integral to what the question asks:\n\n| Question asks for | Write |\n| Change over [a, b] | ∫ from a to b r(t) dt |\n| Amount at time b, given the amount at a | amount at a + ∫ from a to b r(t) dt |\n| Net change with rate in R(t), rate out D(t) | ∫ from a to b (R(t) − D(t)) dt |"
+ },
+ "8.4": {
+  "answer_move": "Full credit: Region enclosed by f(x) = x² and g(x) = 2x. (1) x² = 2x gives x = 0 and x = 2: bounds 0 and 2, not 0 and 3. (2) At x = 1, 2x = 2 > x² = 1, so g is on top. (3) Area = ∫ from 0 to 2 (2x − x²) dx = 4 − 8/3 = 4/3.",
+  "common_point_loss": "Weak: Region enclosed by f(x) = x² and g(x) = 2x, given on [0, 3]: “Bounds 0 and 3, from the given interval.” It breaks step 1: the curves meet at x = 2, so integrating to 3 covers the wrong region.",
+  "core_idea": "- Area = ∫ from a to b (top − bottom) dx, using vertical slices; a and b are often the x-values where the curves meet.\n- With the right order, top − bottom is never negative on [a, b], so the area integral cannot come out negative.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Solve f(x) = g(x): a region enclosed by the curves runs between intersections, not to the ends of a stated domain.\n2. Test an x between consecutive bounds to find the top and bottom curves there.\n3. Integrate (top − bottom) dx from a to b.",
+  "practice_bridge": "8.5 switches to horizontal slices, (right − left) dy, and 8.6 splits the integral where the top curve changes.",
+  "title": "Finding the Area Between Curves Expressed as Functions of x",
+  "what_students_need_to_understand": "A vertical slice's height is top − bottom wherever the x-axis lies:\n\n| Position of the region | Slice height |\n| Both curves above the x-axis | top − bottom |\n| Both curves below, or one on each side | still top − bottom: no extra signs or absolute values |\n| Between y = f(x) ≥ 0 and the x-axis | f(x) − 0 |"
+ },
+ "8.5": {
+  "answer_move": "Full credit: Region bounded by x = y² and x = 4. (1) Both are already x in terms of y; y² = 4 gives y = −2 and y = 2. (2) At y = 0, 4 > 0², so x = 4 is on the right. (3) Area = ∫ from −2 to 2 (4 − y²) dy = 16/3 − (−16/3) = 32/3.",
+  "common_point_loss": "Weak: Region bounded by x = y² and x = 4: “∫ (top − bottom) dx, reusing 8.4's setup; same region, equally valid.” It skips step 1: no y-bounds, no right − left in y; a dx setup works only after splitting x = y² into y = √x and y = −√x, which the reused setup never does.",
+  "core_idea": "- Area = ∫ from c to d (right − left) dy, using horizontal slices; c and d are y-values.\n- Each boundary must be written as x = (an expression in y).",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Write each curve as x in terms of y and solve for the y-bounds where they meet.\n2. Test a y between the bounds to find the right and left curves.\n3. Integrate (right − left) dy from c to d.",
+  "practice_bridge": "8.9 to 8.12 need the same x-in-terms-of-y curves and y-bounds when a region revolves about a vertical line.",
+  "title": "Finding the Area Between Curves Expressed as Functions of y",
+  "what_students_need_to_understand": "Choose the slice that crosses the region with the same two boundaries:\n\n| Across the whole region | Slice | Integrate |\n| Same top curve and same bottom curve | vertical | (top − bottom) dx, x-bounds |\n| Same right curve and same left curve | horizontal | (right − left) dy, y-bounds |"
+ },
+ "8.6": {
+  "answer_move": "Full credit: Curves meet at x = 0, 2, 4 and 6. (1) Every intersection is a boundary: [0, 2], [2, 4], [4, 6]. (2) Test a point in each (say x = 1, 3, 5) to find its top curve. (3) Area = ∫ from 0 to 2 + ∫ from 2 to 4 + ∫ from 4 to 6 of (top − bottom) dx, each piece with its own order.",
+  "common_point_loss": "Weak: Curves meet at x = 0, 2, 4 and 6. “Split at x = 4 only, one subtraction order on [0, 4].” It breaks step 1: it skips x = 2, where the top and bottom curves can swap.",
+  "core_idea": "- Where the curves cross inside [a, b], the top and bottom curves swap.\n- Area = sum over the subintervals of ∫ (top − bottom) dx, equivalently ∫ from a to b |f(x) − g(x)| dx.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Find every intersection in the interval (solve f(x) = g(x)).\n2. Test each subinterval to find its top and bottom curves.\n3. Add ∫ (top − bottom) dx over each subinterval.",
+  "practice_bridge": "8.11 and 8.12 need the same check: where boundary curves cross, retest which one is farther from the line of rotation.",
+  "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+  "what_students_need_to_understand": "Why one integral of f − g fails:\n\n- ∫ from a to b (f(x) − g(x)) dx is a net signed value: pieces where g is on top count as negative and cancel the others.\n- Splitting at every crossing (or integrating |f − g|) makes every piece count as positive area."
+ },
+ "8.7": {
+  "answer_move": "Full credit: Base: the region between y = x² and y = 4; square cross sections perpendicular to the x-axis. (1) x² = 4 gives x = ±2; s = 4 − x². (2) A(x) = (4 − x²)². (3) V = ∫ from −2 to 2 (16 − 8x² + x⁴) dx = 2(32 − 64/3 + 32/5) = 512/15.",
+  "common_point_loss": "Weak: “A(x) = 4 − x², the base length of the square.” It skips step 2: it integrates the side length, not the area s², so it is not a volume.",
+  "core_idea": "- Volume = ∫ from a to b A(x) dx, where A(x) is the area of the cross section at x.\n- Square with side s: A = s². Rectangle with base s and height h: A = s·h.\n- s is the base region's width at the slice.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Find the base length s of a slice from the region.\n2. Write the cross-sectional area A from s: s² for a square, s·h for a rectangle.\n3. Integrate A over the region's bounds.",
+  "practice_bridge": "8.8 keeps the same base length and swaps in a triangle or semicircle area formula.",
+  "title": "Volumes with Cross Sections: Squares and Rectangles",
+  "what_students_need_to_understand": "The slice direction sets the base length and the variable:\n\n| Cross sections perpendicular to | Base length s | Integrate in |\n| x-axis | top − bottom at x | dx, x-bounds |\n| y-axis | right − left at y | dy, y-bounds |"
+ },
+ "8.8": {
+  "answer_move": "Full credit: Semicircular cross sections perpendicular to the x-axis, diameter 6 − x. (1) Semicircle, diameter s = 6 − x, radius (6 − x)/2. (2) A(x) = (1/2)π((6 − x)/2)² = π(6 − x)²/8. (3) V = ∫ from a to b π(6 − x)²/8 dx, with a and b the base's x-bounds.",
+  "common_point_loss": "Weak: “A(x) = π(6 − x)², since 6 − x is the base length.” It breaks step 1: 6 − x is the diameter, so the radius is (6 − x)/2; with the semicircle's 1/2 dropped too, the area is 8 times too big.",
+  "core_idea": "With s = the base length in the region:\n\n- Semicircle with diameter s: radius s/2, A = (1/2)π(s/2)² = πs²/8.\n- Equilateral triangle with side s: A = (√3/4)s².\n- Isosceles right triangle with leg s: A = s²/2; with hypotenuse s: A = s²/4.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Name the shape and which of its lengths lies in the base (diameter, side, leg or hypotenuse).\n2. Write A(x) from that shape's formula, with s = the region's width at x.\n3. Integrate A(x) over the bounds.",
+  "practice_bridge": "8.9 replaces a given cross section with the circle swept out by revolving the region; the area is integrated the same way.",
+  "title": "Volumes with Cross Sections: Triangles and Semicircles",
+  "what_students_need_to_understand": "Each area is (constant) × s², so V = constant × ∫ s² dx (dy for slices perpendicular to the y-axis). The traps are which length s is:\n\n| Question says | Trap |\n| semicircle with diameter in the base | using s as the radius: 4 times too big |\n| triangle with hypotenuse in the base | using the leg formula s²/2: 2 times too big |"
+ },
+ "8.9": {
+  "answer_move": "Full credit: A region under y = f(x) revolved about the x-axis. (1) R = f(x), from the x-axis to the curve. (2) Integrand (f(x))². (3) V = π ∫ from a to b (f(x))² dx.",
+  "common_point_loss": "Weak: “V = ∫ from a to b (f(x))² dx.” It skips step 3: π is missing. That costs the constant-and-limits point only; the radius and integrand still earn theirs.",
+  "core_idea": "- Disc method: every slice reaches from the axis to the curve, so it is a solid circle (no hole).\n- About the x-axis: V = π ∫ from a to b [R(x)]² dx; about the y-axis: V = π ∫ from c to d [R(y)]² dy.\n- R is a radius, perpendicular to the axis, not a diameter.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Draw a radius from the axis to the curve, perpendicular to the axis, and write R.\n2. Square it: the integrand is R².\n3. Attach π and the bounds: V = π ∫ from a to b R² dx (dy about the y-axis).",
+  "practice_bridge": "8.10 keeps πR² but measures R to a line of rotation that is not a coordinate axis.",
+  "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
+  "what_students_need_to_understand": "For a region above the x-axis or right of the y-axis:\n\n| Axis | Slice | Radius R | Integrate in |\n| x-axis | vertical | the curve's y-value, f(x) | dx |\n| y-axis | horizontal | the curve's x-value, written in y | dy |"
+ },
+ "9.1": {
+  "answer_move": "Full credit: For x(t) = t², y(t) = t³: (1) dx/dt = 2t and dy/dt = 3t². (2) dy/dx = (3t²)/(2t). (3) dy/dx = 3t/2, for t ≠ 0, where dx/dt = 2t ≠ 0.",
+  "common_point_loss": "Weak: “dy/dx = 3t² because y′ is the slope.” It breaks step 2: 3t² is dy/dt, the change in y per unit t, and it was never divided by dx/dt.",
+  "core_idea": "- For x = x(t), y = y(t): dy/dx = (dy/dt)/(dx/dt), provided dx/dt ≠ 0.\n- The slope comes out as a function of t: evaluate it at the t-value of the point.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Differentiate each component: dx/dt and dy/dt, on separate lines.\n2. Divide with dy/dt on top and dx/dt below.\n3. Simplify and state that the result holds only where dx/dt ≠ 0.",
+  "practice_bridge": "9.2 differentiates this t-expression again and divides by dx/dt a second time to get concavity.",
+  "title": "Defining and Differentiating Parametric Equations",
+  "what_students_need_to_understand": "Each rate answers a different question:\n\n| Expression | What it measures |\n| dx/dt | horizontal change per unit t |\n| dy/dt | vertical change per unit t, not the slope |\n| (dy/dt)/(dx/dt) | slope: y-change per unit x |"
+ },
+ "9.2": {
+  "answer_move": "Full credit: (Illustrative curve, chosen to match the given values.) x = 2t, y = 2t³. (1) dx/dt = 2, dy/dt = 6t², so dy/dx = 6t²/2 = 3t². (2) d/dt (dy/dx) = 6t. (3) d²y/dx² = 6t ÷ 2 = 3t, so the curve is concave up for t > 0.",
+  "common_point_loss": "Weak: “d²y/dx² = 6t, because that is the derivative of the slope.” It stops after step 2: 6t is d/dt (dy/dx), and it was never divided by dx/dt.",
+  "core_idea": "- d²y/dx² = [d/dt (dy/dx)] ÷ (dx/dt), provided dx/dt ≠ 0.\n- d²y/dx² > 0: concave up; d²y/dx² < 0: concave down.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Find dy/dx as a function of t.\n2. Differentiate dy/dx with respect to t.\n3. Divide that result by dx/dt; read its sign for concavity if asked.",
+  "practice_bridge": "9.6 uses the same idea for motion: a(t) is the t-derivative of velocity, while concavity of the path needs the extra ÷ dx/dt.",
+  "title": "Second Derivatives of Parametric Equations",
+  "what_students_need_to_understand": "- d/dt (dy/dx) is the slope's change per unit t; dividing by dx/dt converts it to change per unit x.\n- The sign can flip: where dx/dt < 0, d²y/dx² has the opposite sign of d/dt (dy/dx)."
+ },
+ "9.3": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) x = t², y = t³. (1) 0 ≤ t ≤ 1. (2) dx/dt = 2t, dy/dt = 3t². (3) L = ∫ from 0 to 1 √(4t² + 9t⁴) dt = (13√13 − 8)/27 ≈ 1.440.",
+  "common_point_loss": "Weak: “x′(t) alone is enough, because x controls the horizontal position, so it gives the whole length.” It breaks step 3: the integrand drops dy/dt, so vertical motion is ignored.",
+  "core_idea": "- Arc length for a ≤ t ≤ b: L = ∫ from a to b √((dx/dt)² + (dy/dt)²) dt.\n- It counts path length, so a curve traced twice on [a, b] is counted twice.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Take the t-bounds from the problem.\n2. Find dx/dt and dy/dt.\n3. Integrate √((dx/dt)² + (dy/dt)²) over those bounds.",
+  "practice_bridge": "The integrand is the speed of 9.6, so the same integral gives a particle's total distance traveled.",
+  "title": "Arc Lengths of Parametric Curves",
+  "what_students_need_to_understand": "The integrand decides what is measured:\n\n| Integral from a to b | Gives |\n| ∫ dx/dt dt | net horizontal change x(b) − x(a) only |\n| ∫ √((dx/dt)² + (dy/dt)²) dt | length along the curve, never negative |"
+ },
+ "9.4": {
+  "answer_move": "Full credit: For r(t) = ⟨t², sin t⟩: (1) d/dt (t²) = 2t and d/dt (sin t) = cos t. (2) r′(t) = ⟨2t, cos t⟩. (3) If r(t) is a position, r′(t) is the velocity vector at time t.",
+  "common_point_loss": "Weak: “r′(t) = 2t, because that is the derivative of the first component.” It breaks step 1: the sin t component was never differentiated, so half the vector is missing.",
+  "core_idea": "- r(t) = ⟨x(t), y(t)⟩ has derivative r′(t) = ⟨x′(t), y′(t)⟩: differentiate each component.\n- If r(t) is position, r′(t) is velocity and r″(t) is acceleration.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Differentiate each component with respect to t.\n2. Write the result in vector form ⟨ , ⟩.\n3. Interpret it in context (velocity, when r is position).",
+  "practice_bridge": "9.5 runs this in reverse: integrating each component of velocity gives displacement.",
+  "title": "Defining and Differentiating Vector-Valued Functions",
+  "what_students_need_to_understand": "The question decides whether the answer stays a vector:\n\n| Asked for | Answer is |\n| r′(t) or velocity | a vector ⟨x′(t), y′(t)⟩ |\n| speed | a scalar: √((x′(t))² + (y′(t))²) |\n| slope of the path | a scalar: y′(t)/x′(t), where x′(t) ≠ 0 |"
+ },
+ "9.5": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) v(t) = ⟨2t, cos t⟩, 0 ≤ t ≤ π/2. (1) ∫ 2t dt = t², ∫ cos t dt = sin t. (2) Displacement = ⟨π²/4 − 0, 1 − 0⟩ = ⟨π²/4, 1⟩. (3) This is the net change in position; total distance would be ∫ from 0 to π/2 √(4t² + cos² t) dt.",
+  "common_point_loss": "Weak: “∫ from a to b v(t) dt is the total distance traveled, because velocity describes motion.” It breaks step 3: the vector integral is displacement, not distance.",
+  "core_idea": "- ∫ from a to b ⟨x(t), y(t)⟩ dt = ⟨∫ from a to b x(t) dt, ∫ from a to b y(t) dt⟩.\n- Position: r(b) = r(a) + ∫ from a to b v(t) dt.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Integrate each component of v(t).\n2. Apply the bounds to each component.\n3. Call the vector result displacement; for total distance, integrate speed instead.",
+  "practice_bridge": "9.6 decides from the question's wording whether to use this integral, the speed integral or a derivative.",
+  "title": "Integrating Vector-Valued Functions",
+  "what_students_need_to_understand": "Velocity and speed integrate to different things:\n\n| Integral from a to b of | Gives | Type |\n| velocity v(t) | displacement (net change in position) | vector |\n| speed | total distance traveled | scalar |"
+ },
+ "9.6": {
+  "answer_move": "Full credit: (1) Displacement is asked: the net change in position. (2) Final position − initial position = ⟨0, 0⟩, because the particle returns to its start. (3) Displacement is the zero vector; the total distance traveled is the path length, which is not zero.",
+  "common_point_loss": "Weak: “Its displacement is the length of the curve it traveled.” It breaks step 2: path length is total distance, the speed integral, not the net change in position.",
+  "core_idea": "- Position r(t) → velocity v(t) = r′(t) → acceleration a(t) = v′(t): all vectors.\n- Speed = |v(t)| = √((x′(t))² + (y′(t))²), a scalar.\n- A particle that moves and returns to its start has displacement ⟨0, 0⟩ but positive distance traveled.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Name the quantity asked: position, velocity, acceleration, displacement, speed or distance.\n2. Apply the matching operation.\n3. State the result as a vector or a scalar, with units when they are given.",
+  "practice_bridge": "9.7 turns a polar curve into this parametric form, with θ as the parameter: x = r cos θ, y = r sin θ.",
+  "title": "Motion Problems Using Parametric and Vector-Valued Functions",
+  "what_students_need_to_understand": "Match the wording to the operation:\n\n| Wording | Operation | Result |\n| velocity, acceleration at t | differentiate r(t) once, twice | vector |\n| position at t = b | r(a) + ∫ from a to b v(t) dt | vector |\n| displacement, net change | ∫ from a to b v(t) dt | vector |\n| total distance traveled | ∫ from a to b speed dt | scalar |"
+ },
+ "9.7": {
+  "answer_move": "Full credit: For r(θ) = 2 sin θ: (1) x(θ) = r(θ)cos θ = 2 sin θ cos θ. (2) dx/dθ = 2cos²θ − 2sin²θ = 2cos(2θ). (3) (Illustrative angle.) At θ = π/6, dx/dθ = 2cos(π/3) = 1 > 0, so x is increasing as θ increases there.",
+  "common_point_loss": "Weak: “x(θ) = 2 sin θ, because r is the horizontal coordinate.” It breaks step 1: r is the signed radial coordinate, not the horizontal one, so x(θ) needs the cos θ factor.",
+  "core_idea": "- Polar curve r = f(θ): x(θ) = r(θ)cos θ, y(θ) = r(θ)sin θ.\n- Slope: dy/dx = (dy/dθ)/(dx/dθ), provided dx/dθ ≠ 0.\n- r alone is the signed distance from the origin, not x or y.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Write x(θ) = r(θ)cos θ or y(θ) = r(θ)sin θ.\n2. Differentiate with respect to θ (product rule), forming dy/dx = (dy/dθ)/(dx/dθ) if slope is asked.\n3. Interpret the sign or value for the curve.",
+  "practice_bridge": "A farthest point from the y-axis is a global question: maximize |x(θ)| with the Candidates Test (5.5), checking critical points and endpoints.",
+  "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+  "what_students_need_to_understand": "Pick the derivative:\n\n| Question about the curve | Use |\n| moving toward or away from the origin | signs of r and dr/dθ: same sign, away as θ increases |\n| x-coordinate (distance from the y-axis is its absolute value) | x(θ) and dx/dθ |\n| y-coordinate (distance from the x-axis is its absolute value) | y(θ) and dy/dθ |\n| slope | (dy/dθ)/(dx/dθ) |"
+ },
+ "9.8": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) r = 2 sin θ. (1) r = 0 at θ = 0 and θ = π; 0 ≤ θ ≤ π traces the circle once (0 to 2π traces it twice). (2) ½(2 sin θ)² = 2sin²θ. (3) Area = ∫ from 0 to π 2sin²θ dθ = π.",
+  "common_point_loss": "Weak: “Area = ∫ r(θ) dθ, because r is the height of the region.” It breaks step 2: r is a sector radius, so the integrand must be ½r(θ)², not r(θ).",
+  "core_idea": "- Area = ½ ∫ from α to β r(θ)² dθ.\n- The θ-interval must trace the region exactly once.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Find θ-bounds that trace the region once.\n2. Square r(θ) and multiply by ½.\n3. Integrate over those bounds and evaluate.",
+  "practice_bridge": "9.9 subtracts squared radii, ½ ∫ (R² − r²) dθ, over θ-bounds read from the region, often where the two curves meet.",
+  "title": "Area of a Polar Region or the Area Bounded by a Single Polar Curve",
+  "what_students_need_to_understand": "- Each slice is a thin sector of area ½r²Δθ, not a rectangle; adding sectors as Δθ → 0 gives ½ ∫ r² dθ.\n- Bounds come from the tracing: a loop that starts and ends at the origin often runs between consecutive θ where r = 0."
+ },
+ "9.9": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) Inside r = 2 sin θ, outside r = 1. (1) 2 sin θ = 1 at θ = π/6, 5π/6; at θ = π/2, 2 > 1, so 2 sin θ is outer. (2) (2 sin θ)² − 1² = 4sin²θ − 1. (3) No switch, so Area = ½ ∫ from π/6 to 5π/6 (4sin²θ − 1) dθ = π/3 + √3/2 ≈ 1.913.",
+  "common_point_loss": "Weak: “The integrand is outer radius − inner radius, because area is the distance between the curves.” It breaks step 2: sector area depends on the radius squared, so the radii must be squared before subtracting.",
+  "core_idea": "- Area between curves = ½ ∫ from α to β (R(θ)² − r(θ)²) dθ, R the outer curve, r the inner.\n- Bounds often come from where the curves meet: R(θ) = r(θ) finds same-θ meetings; check the origin separately.\n- Split the integral where the outer curve changes.",
+  "folder": "u9",
+  "how_this_becomes_points": "1. Find the θ-bounds from the region, often where the curves meet; test an angle between them to find the outer curve.\n2. Square each radius: R² − r².\n3. Multiply by ½, split where the outer curve changes, and integrate.",
+  "practice_bridge": "This is the polar version of 8.6: where top − bottom switches there, the outer curve switches here, and both need a split.",
+  "title": "Area of the Region Bounded by Two Polar Curves",
+  "what_students_need_to_understand": "Why squared radii: a sector's area is ½(radius)²Δθ.\n\n| Integrand | Verdict |\n| ½(R² − r²) | correct: outer sector minus inner sector |\n| ½(R − r)² | wrong: (R − r)² ≠ R² − r² |\n| ½(R² − c) for an inner circle r = c | wrong: square the constant too, c² |"
+ }
+}

@@ -1,0 +1,1001 @@
+{
+ "1.1": {
+  "answer_move": "Identify whether the question is about an interval (compute an average rate directly) or an instant (frame the answer as the limiting value of average rates over shrinking intervals).",
+  "common_point_loss": "Attempting to compute an instantaneous rate as a direct quotient with a zero-width interval instead of framing it as a limiting value.",
+  "core_idea": "- An instant has zero width, so there is no direct change-over-an-instant to compute.\n- The instantaneous rate is defined as the value that average rates over shrinking intervals containing that instant approach.\n- It is not a ratio you plug an instant directly into.",
+  "how_this_becomes_points": "Full credit for an 'at this instant' question requires framing the answer as a limit of average rates, not attempting to divide by a zero-width interval.",
+  "practice_bridge": "Practice restating any 'instantaneous rate at t = a' question as 'the limiting value of average rates over intervals shrinking toward a' before doing any arithmetic.",
+  "quick_take": "The answer move: Decide if the question is about an interval or an instant. For an interval, compute the average rate directly. For an instant, frame it as the limiting value of average rates over shrinking intervals.\nHow points are lost: Computing an instantaneous rate as a direct quotient over a zero-width interval instead of framing it as a limiting value.",
+  "what_students_need_to_understand": "Writing (f(a)-f(a))/(a-a) as a way to compute an instantaneous rate is not valid -- the instant case is defined entirely as a limiting value, never a direct quotient with a zero-width interval."
+ },
+ "1.10": {
+  "answer_move": "Check left-hand limit, right-hand limit, and f(c) in that order, then classify the discontinuity based on which piece failed to match.",
+  "common_point_loss": "Calling every gap removable or every discontinuity an asymptote without checking behavior explicitly.",
+  "core_idea": "- Classifying a discontinuity means checking which specific piece fails: the value, the two one-sided limits agreeing, or the function staying bounded.\n- Name the type that matches, rather than describing the graph's general appearance.",
+  "how_this_becomes_points": "Full credit requires checking left-hand limit, right-hand limit, and f(c) explicitly and naming the discontinuity type tied to which of those failed.",
+  "practice_bridge": "Check left-hand limit, right-hand limit, and f(c) explicitly for every discontinuity question before naming a type, rather than eyeballing the graph's shape.",
+  "quick_take": "The answer move: Check the left-hand limit, the right-hand limit, and f(c), in that order. Classify the discontinuity by which piece fails to match.\nHow points are lost: Calling every gap removable, or every discontinuity an asymptote, without checking behavior explicitly.",
+  "what_students_need_to_understand": "- Removable discontinuity: the limit exists but disagrees with or is missing f(c).\n- Jump discontinuity: the one-sided limits disagree.\n- Infinite discontinuity: unbounded behavior.\n- Each fails a different specific condition, so check left-hand limit, right-hand limit, and f(c) explicitly."
+ },
+ "1.11": {
+  "answer_move": "Check f(c) exists, then check the limit exists, then check the limit equals f(c); only conclude continuity once all three are confirmed.",
+  "common_point_loss": "Saying a function is continuous because the graph looks connected without explicitly verifying all three conditions: f(c) exists, the limit exists, and they are equal.",
+  "core_idea": "- Continuity at a point is a three-item checklist: f(c) exists, the limit exists, and the two are equal.\n- A graph merely looking unbroken is not evidence that any one of the three actually holds.",
+  "how_this_becomes_points": "1. Verify f(c) exists.\n2. Verify the limit exists.\n3. Verify the limit equals f(c).\n4. Only then conclude continuity, not from the graph's appearance.",
+  "practice_bridge": "Run the three-item checklist explicitly every time -- f(c) exists, the limit exists, the two are equal -- rather than trusting how the graph looks.",
+  "quick_take": "The answer move: Check that f(c) exists, then that the limit exists, then that the limit equals f(c). Conclude continuity only after all three.\nHow points are lost: Calling a function continuous because the graph looks connected, without verifying all three conditions: f(c) exists, the limit exists, and they are equal.",
+  "what_students_need_to_understand": "- Each of the three continuity conditions can fail independently.\n- Checking only one or two of them, such as just confirming f(c) exists, does not establish continuity."
+ },
+ "1.12": {
+  "answer_move": "Identify the function's domain restrictions and any piecewise boundaries first, then check specifically whether any of those special points fall inside the interval in question.",
+  "common_point_loss": "Claiming continuity over an interval while ignoring holes, asymptotes, piecewise boundaries, or excluded domain values inside it.",
+  "core_idea": "- Continuity over an interval requires continuity at every single point inside it.\n- A function can look continuous almost everywhere and still fail at one excluded domain value, hole, or piecewise boundary that is easy to overlook.",
+  "how_this_becomes_points": "- Explicitly check special points inside the stated interval: holes, asymptotes, piecewise boundaries, domain exclusions.\n- Do not assert continuity from the function's general type.",
+  "practice_bridge": "Before claiming continuity over any interval, list the function's excluded domain values and piecewise boundaries and check whether any land inside that interval.",
+  "quick_take": "The answer move: Identify domain restrictions and piecewise boundaries first, then check whether any of those special points fall inside the interval in question.\nHow points are lost: Claiming continuity over an interval while ignoring holes, asymptotes, piecewise boundaries, or excluded domain values inside it.",
+  "what_students_need_to_understand": "- Hunt for holes, asymptotes, piecewise boundary points, and domain restrictions inside the interval.\n- Do not just confirm the function's general formula looks well-behaved."
+ },
+ "1.13": {
+  "answer_move": "Compute the limit at the discontinuity first, showing the work, then set f(c) or the unknown parameter equal to that computed value.",
+  "common_point_loss": "Solving for a value without showing that it matches the limiting behavior at that point.",
+  "core_idea": "- Removing a discontinuity means finding the specific value the limit approaches at that point and assigning that exact value to f(c).\n- It is not any nearby-looking number.\n- Do not skip showing the limit was actually computed.",
+  "how_this_becomes_points": "1. Compute the limit at the discontinuity explicitly.\n2. Show that the chosen value for f(c), or an unknown parameter, equals that computed limit.",
+  "practice_bridge": "Compute and show the limit explicitly before writing down the value that removes any discontinuity -- never guess a value that merely looks related to the problem.",
+  "quick_take": "The answer move: Compute the limit at the discontinuity first, showing the work. Then set f(c) or the unknown parameter equal to that computed value.\nHow points are lost: Solving for a value without showing it matches the limiting behavior at that point.",
+  "what_students_need_to_understand": "- At a removable discontinuity the value is uniquely determined by the limit at that point, not a free choice.\n- Compute and show the limit before stating the value."
+ },
+ "1.14": {
+  "answer_move": "Check each side of the input; if f(x) grows without bound, write the infinite limit (positive or negative) and name x = c as the vertical asymptote.",
+  "common_point_loss": "Writing only 'does not exist' when the problem asks for behavior or an asymptote connection.",
+  "core_idea": "- An infinite limit is still a limit statement, not a does-not-exist dead end.\n- Writing that a limit equals infinity communicates specific unbounded behavior.\n- Connect it explicitly to the vertical asymptote when the question asks about the function's behavior or graph.",
+  "how_this_becomes_points": "- Write the infinite limit notation.\n- Name the vertical asymptote.\n- Do not just state the limit does not exist.",
+  "practice_bridge": "Whenever a question asks for behavior or an asymptote near unbounded growth, write the infinite-limit notation and name the asymptote -- a bare does-not-exist throws away credit-earning information.",
+  "quick_take": "The answer move: Check each side of the input. If f(x) grows without bound, write the infinite limit (positive or negative) and name x = c as the vertical asymptote.\nHow points are lost: Writing only 'does not exist' when the problem asks for behavior or an asymptote connection.",
+  "what_students_need_to_understand": "- 'Does not exist' is technically true for an infinite limit, but it throws away the more specific and more useful information that the function grows without bound.\n- When a question asks for behavior or an asymptote, infinite-limit notation is the expected answer, not a bare does-not-exist."
+ },
+ "1.15": {
+  "answer_move": "When a question asks about end behavior or long-run behavior, write the limit with the variable explicitly approaching positive or negative infinity, never approaching zero; if the result is finite, name the horizontal asymptote y = L.",
+  "common_point_loss": "Writing the limit as the variable approaches zero when the question asks about end behavior or long-run behavior, which requires the variable approaching infinity instead -- a documented, common exam error.",
+  "core_idea": "- End behavior means what happens as the input grows without bound in either direction.\n- That is a completely different question from what happens near input zero.\n- Mixing the two up is a documented, common exam error.",
+  "how_this_becomes_points": "1. Write the limit with the variable approaching infinity, not zero, when a question asks about end behavior or long-run behavior.\n2. Connect a finite result to a named horizontal asymptote.",
+  "practice_bridge": "Whenever a question says 'end behavior,' 'long-run,' or 'as time increases without bound,' write your limit with the variable approaching infinity, never zero, before doing anything else.",
+  "quick_take": "The answer move: For end or long-run behavior, write the limit with the variable approaching positive or negative infinity, never zero. If the result is finite, name the horizontal asymptote y = L.\nHow points are lost: Writing the variable approaching zero when the question asks about end or long-run behavior, which needs the variable approaching infinity. This is a documented, common exam error.",
+  "what_students_need_to_understand": "- The phrase 'end behavior' or 'as t becomes large' always signals a limit as the variable approaches positive or negative infinity.\n- It never signals a limit as the variable approaches zero.\n- These are read from completely different parts of the function's domain."
+ },
+ "1.16": {
+  "answer_move": "State continuity and why, show the actual endpoint values with the target strictly between them, then conclude some c exists in the interval -- all three, in that order, every time.",
+  "common_point_loss": "Citing the Mean Value Theorem when the question is actually an Intermediate Value Theorem existence claim -- a documented, common exam confusion between the two theorems.",
+  "core_idea": "- A correct IVT conclusion is not one sentence.\n- Real AP scoring data shows the pattern of stating continuity with a reason, showing the target value between the actual endpoint numbers, then concluding existence, as the single lowest-scoring point on the entire exam.\n- Responses skip straight to the conclusion.",
+  "how_this_becomes_points": "1. State continuity with its reason.\n2. Show the target value numerically between the endpoint values.\n3. Only then give the existence conclusion.\n\nSkipping any one of the three costs the point even with a correct final claim.",
+  "practice_bridge": "Before citing a theorem, ask whether the question wants you to hit a target output value (IVT) or match a rate (MVT) -- these are different questions with different theorems.",
+  "quick_take": "The answer move: State continuity and why. Show the endpoint values with the target strictly between them. Then conclude some c exists in the interval, in that order every time.\nHow points are lost: Citing the Mean Value Theorem for an Intermediate Value Theorem existence claim. This is a documented, common exam confusion between the two theorems.",
+  "what_students_need_to_understand": "- IVT guarantees a function hits a specific output value somewhere in an interval.\n- MVT guarantees a specific instantaneous rate matches an average rate.\n- Reaching for MVT when a question asks about hitting a target value is a documented, common mistake."
+ },
+ "1.2": {
+  "answer_move": "Translate any limit notation into 'as x approaches c, f(x) approaches L' before doing anything else, and never reach for an epsilon-delta argument -- it is not assessed.",
+  "common_point_loss": "Attempting an epsilon-delta argument, which this exam does not assess, instead of using the expected notation-and-approach-language reasoning.",
+  "core_idea": "- This course never requires or expects an epsilon-delta proof of a limit.\n- Limit notation and approach language are the full expected toolkit.\n- Producing or reasoning from an epsilon-delta argument is outside what this exam assesses.",
+  "how_this_becomes_points": "Full credit requires reading and writing notation with approach language kept distinct from equality, and never attempting or citing an epsilon-delta argument, since that content is outside what this exam assesses.",
+  "practice_bridge": "If you ever feel tempted to reach for epsilon and delta on this exam, stop and redirect to notation and approach-language reasoning instead, since epsilon-delta is explicitly not assessed.",
+  "quick_take": "The answer move: Translate any limit notation into 'as x approaches c, f(x) approaches L' first. Never use an epsilon-delta argument; it is not assessed.\nHow points are lost: Attempting an epsilon-delta argument, which this exam does not assess, instead of reasoning with the expected notation and approach language.",
+  "what_students_need_to_understand": "Limit notation lim(x approaches c) f(x) = L is read as 'as x approaches c, f(x) approaches L' -- a claim about nearby behavior that never means f(c) = L automatically."
+ },
+ "1.3": {
+  "answer_move": "Trace the curve toward x = c from the left, then separately from the right; only if both sides approach the same y-value does the two-sided limit exist.",
+  "common_point_loss": "Using a filled or open point as the limit value without checking nearby graph behavior from both sides.",
+  "core_idea": "- A graph's plotted point at x = c, filled or open, tells you f(c).\n- The limit as x approaches c is read from the curve's behavior near c from both sides.\n- These two pieces of information can disagree with each other.",
+  "how_this_becomes_points": "Full credit requires checking left-hand and right-hand behavior separately and stating whether they agree before concluding a two-sided limit exists.",
+  "practice_bridge": "Before answering any graph-based limit question, trace from the left and the right separately and write down both approached values before comparing them.",
+  "quick_take": "The answer move: Trace the curve toward x = c from the left, then from the right. The two-sided limit exists only if both sides approach the same y-value.\nHow points are lost: Reading a filled or open point as the limit value without checking graph behavior from both sides nearby.",
+  "what_students_need_to_understand": "- Tracing from the left and tracing from the right can approach different y-values.\n- When they disagree, the two-sided limit does not exist even if the graph has a single well-defined point at x = c."
+ },
+ "1.4": {
+  "answer_move": "Read the table entries approaching from both sides of the target input, state the trend, then give the value the trend supports.",
+  "common_point_loss": "Choosing one table entry instead of describing the trend across nearby entries on both sides.",
+  "core_idea": "- A table only ever gives evidence of a trend approaching some value.\n- It cannot prove the limit exactly.\n- No finite table shows every x-value arbitrarily close to the target input.",
+  "how_this_becomes_points": "1. Cite values approaching from both sides of the input.\n2. State the trend those values suggest.\n3. Do not just quote the single closest entry.",
+  "practice_bridge": "Read every table-based limit problem by scanning both directions toward the target input before picking out any single value.",
+  "quick_take": "The answer move: Read the table entries approaching from both sides of the target input, state the trend, then give the value the trend supports.\nHow points are lost: Choosing a single table entry instead of describing the trend across nearby entries on both sides.",
+  "what_students_need_to_understand": "- The estimate should come from values on both sides of the target input, read as they get closer.\n- Do not pick whichever single row looks closest to a nice round number."
+ },
+ "1.5": {
+  "answer_move": "Split the expression into components, confirm each component's limit exists (and the denominator's limit is nonzero for a quotient), then apply the matching property.",
+  "common_point_loss": "Applying a limit property, especially the quotient property, when the condition it requires -- such as a nonzero denominator limit -- is not actually met.",
+  "core_idea": "- Limit properties for sums, differences, products, quotients, and compositions only combine limits that individually exist.\n- Applying the quotient property when the denominator's limit is zero is not a shortcut.\n- It is an invalid use of the rule.",
+  "how_this_becomes_points": "1. Check that component limits exist.\n2. Check that a quotient's denominator limit is nonzero.\n3. Then cite the corresponding property, not just name a property and compute a value.",
+  "practice_bridge": "Before citing any limit property, check off its conditions explicitly: do the component limits exist, and for a quotient, is the denominator's limit nonzero.",
+  "quick_take": "The answer move: Split the expression into components and confirm each component's limit exists (for a quotient, the denominator's limit must be nonzero). Then apply the matching property.\nHow points are lost: Applying a limit property, especially the quotient property, when its required condition, such as a nonzero denominator limit, is not met.",
+  "what_students_need_to_understand": "- Before applying a limit property, the individual component limits actually have to exist.\n- For the quotient property, the denominator's limit specifically must be nonzero.\n- These are conditions on the property, not optional details."
+ },
+ "1.6": {
+  "answer_move": "When direct substitution gives 0/0, factor, rationalize, or otherwise rewrite the expression into an equivalent form, then substitute into that rewritten form.",
+  "common_point_loss": "Stopping at 0/0, or canceling terms that are not actually common factors.",
+  "core_idea": "- A limit expression that gives 0/0 on direct substitution is not undefined.\n- It is a signal the expression needs to be rewritten, by factoring, rationalizing, or simplifying, into an equivalent form.\n- Substitution then reveals the real limiting value.",
+  "how_this_becomes_points": "1. Show the rewritten, factored, or rationalized expression as an explicit intermediate step.\n2. Do not just stop at 0/0.\n3. Do not jump straight to a final numeric answer.",
+  "practice_bridge": "Whenever direct substitution gives 0/0, treat that as the signal to rewrite the expression, never as a stopping point.",
+  "quick_take": "The answer move: If direct substitution gives 0/0, factor, rationalize, or otherwise rewrite the expression into an equivalent form, then substitute into the rewritten form.\nHow points are lost: Stopping at 0/0, or canceling terms that are not actually common factors.",
+  "what_students_need_to_understand": "- Canceling a factor is only valid when that factor is a genuine common factor of both numerator and denominator.\n- Canceling terms that merely look similar, without factoring first, produces a wrong result even when the arithmetic looks tidy."
+ },
+ "1.7": {
+  "answer_move": "Read the expression's form first -- continuous function, 0/0 result, piecewise definition, absolute value, one-sided marker -- and name the matching strategy before computing anything.",
+  "common_point_loss": "Defaulting to a familiar technique without checking whether the problem's form actually calls for it.",
+  "core_idea": "- The real skill being tested is recognizing which cue applies: direct substitution, one-sided checking, algebraic rewriting, or another strategy.\n- Applying the wrong tool wastes the setup even if later arithmetic is correct.",
+  "how_this_becomes_points": "- Name the correct strategy cue from the problem's form before computing.\n- Do not just eventually arrive at a numeric answer through trial and error.",
+  "practice_bridge": "Before solving any limit problem, name your chosen strategy out loud and justify it from the problem's form, before touching the algebra.",
+  "quick_take": "The answer move: Read the expression's form first (continuous function, 0/0, piecewise, absolute value, one-sided marker) and name the matching strategy before computing.\nHow points are lost: Defaulting to a familiar technique without checking that the problem's form actually calls for it.",
+  "what_students_need_to_understand": "- A limit problem's form is itself the evidence for which procedure applies.\n- Forms include a nice continuous function, a 0/0 result, a piecewise definition, an absolute value.\n- Reading that form correctly comes before any computation."
+ },
+ "1.8": {
+  "answer_move": "Write the bounding inequality first, compute both outside limits, confirm they match, then conclude the middle function's limit equals that shared value.",
+  "common_point_loss": "Naming the theorem without showing the bounding relationship and the matching outside limits explicitly.",
+  "core_idea": "- The squeeze theorem does not just require naming two bounding functions.\n- It requires showing that both bounding functions actually approach the same limiting value at the target input.\n- The conclusion only follows once that match is demonstrated.",
+  "how_this_becomes_points": "1. Write the bounding inequality.\n2. Compute both outside limits and show them equal.\n3. Only then state the concluding statement about the middle function's limit.",
+  "practice_bridge": "Every squeeze-theorem answer should show the inequality and both matching outside limits explicitly, not just cite the theorem's name and a final number.",
+  "quick_take": "The answer move: Write the bounding inequality, compute both outside limits, confirm they match, then conclude the middle function's limit equals that shared value.\nHow points are lost: Naming the theorem without showing the bounding relationship and the matching outside limits explicitly.",
+  "what_students_need_to_understand": "- Naming 'squeeze theorem' as the topic is not the same as applying it.\n- The specific bounding inequality has to be shown explicitly.\n- The fact that both outside limits equal each other has to be shown explicitly."
+ },
+ "1.9": {
+  "answer_move": "Convert whatever representation you are given -- notation, graph, table, or words -- into the single statement 'as x approaches c, f(x) approaches L' before comparing it to anything else.",
+  "common_point_loss": "Matching a table or graph to a function value instead of to approach behavior.",
+  "core_idea": "- A limit claim stays the same mathematical fact whether shown as notation, a graph, a table, or a verbal description.\n- The representation changes, but every one is claiming 'as x approaches c, f(x) approaches L'.",
+  "how_this_becomes_points": "- Translate every representation into the same underlying approach-behavior claim.\n- Keep that claim consistent across all representations given.",
+  "practice_bridge": "Translate every representation you are given into the same approach-behavior sentence before deciding whether two representations agree or conflict.",
+  "quick_take": "The answer move: Convert the given representation (notation, graph, table, or words) into the statement 'as x approaches c, f(x) approaches L' before comparing it to anything.\nHow points are lost: Matching a table or graph to a function value instead of to approach behavior.",
+  "what_students_need_to_understand": "- Matching a table or graph to the function's value at a point, instead of to its approach behavior near that point, is a category error.\n- These representations show approach behavior, not necessarily the function's actual value there."
+ },
+ "10.1": {
+  "answer_move": "Ask what the partial sums do, not just what the individual terms do.",
+  "common_point_loss": "Saying a series converges just because its terms approach zero.",
+  "core_idea": "A series is about accumulated sums, while a sequence is about individual terms.",
+  "how_this_becomes_points": "1. Use correct partial-sum language.\n2. Avoid overclaiming from term behavior.",
+  "practice_bridge": "Back in practice, write partial sums before naming convergence.",
+  "quick_take": "The answer move: Ask what the partial sums do, not just what the individual terms do.\nHow points are lost: Saying a series converges just because its terms approach zero.",
+  "what_students_need_to_understand": "- Students need to separate the limit of terms from the limit of partial sums.\n- A term limit that is not zero proves divergence, but a zero term limit does not prove convergence."
+ },
+ "10.10": {
+  "answer_move": "After choosing the partial sum, find the next term not included and use its absolute value as the error bound.",
+  "common_point_loss": "Using the last included term instead of the first omitted term.",
+  "core_idea": "For qualifying alternating series, the next unused term controls the maximum possible error.",
+  "how_this_becomes_points": "1. Use the correct omitted term.\n2. Use at most language.",
+  "practice_bridge": "Using the last included term instead of the first omitted term.",
+  "quick_take": "The answer move: After choosing the partial sum, find the next term not included and use its absolute value as the error bound.\nHow points are lost: Using the last included term instead of the first omitted term.",
+  "what_students_need_to_understand": "- Students need to connect the approximation S_n to term n+1, not to term n.\n- The bound is an inequality about error size, not an exact error value."
+ },
+ "10.11": {
+  "answer_move": "Build terms from f^(n)(a)/n! times (x-a)^n, keeping the center visible.",
+  "common_point_loss": "Using powers of x when the polynomial is centered at a nonzero a.",
+  "core_idea": "Taylor polynomials are local approximations organized by derivative data at a center.",
+  "how_this_becomes_points": "1. Use the coefficient formula.\n2. Keep the center.\n3. State the degree.\n4. Substitute.",
+  "practice_bridge": "Using powers of x when the polynomial is centered at a nonzero a.",
+  "quick_take": "The answer move: Build terms from f^(n)(a)/n! times (x-a)^n, keeping the center visible.\nHow points are lost: Using powers of x when the polynomial is centered at a nonzero a.",
+  "what_students_need_to_understand": "- Students need to keep the center in every term.\n- A polynomial centered at a is written in powers of x-a, not automatically powers of x."
+ },
+ "10.12": {
+  "answer_move": "Identify the next derivative and maximum bound M, compute M/(n+1)! times |x-a|^(n+1), then state an inequality.",
+  "common_point_loss": "Saying the error equals the bound instead of is at most the bound.",
+  "core_idea": "A Lagrange bound is an upper limit on error, not the exact error.",
+  "how_this_becomes_points": "1. Use the correct form.\n2. Give the at most conclusion.",
+  "practice_bridge": "Saying the error equals the bound instead of is at most the bound.",
+  "quick_take": "The answer move: Identify the next derivative and its maximum bound M, compute M/(n+1)! times |x-a|^(n+1), then state an inequality.\nHow points are lost: Saying the error equals the bound instead of is at most the bound.",
+  "what_students_need_to_understand": "- Students need to use the next derivative beyond the Taylor polynomial degree and communicate the result as a maximum possible error.\n- The connection point can be lost if the inequality meaning is missing."
+ },
+ "10.13": {
+  "answer_move": "Find the center and radius, write the open interval, then test each endpoint with an assessed convergence test.",
+  "common_point_loss": "Reporting only the radius or open interval without endpoint analysis.",
+  "core_idea": "- Radius and interval are related but not interchangeable.\n- Radius is a distance; interval is a set of x-values after endpoint testing.",
+  "how_this_becomes_points": "1. Set up the ratio.\n2. Take the limit.\n3. Write the open interval.\n4. Consider the endpoints.\n5. State the final interval.",
+  "practice_bridge": "Reporting only the radius or open interval without endpoint analysis.",
+  "quick_take": "The answer move: Find the center and radius, write the open interval, then test each endpoint with an assessed convergence test.\nHow points are lost: Reporting only the radius or open interval without endpoint analysis.",
+  "what_students_need_to_understand": "- Students need to keep the interval centered correctly and test endpoints one at a time.\n- Arithmetic that shifts the center incorrectly changes the whole answer."
+ },
+ "10.14": {
+  "answer_move": "Start from a known foundational series, then substitute, multiply, differentiate, or integrate term by term as allowed.",
+  "common_point_loss": "Misremembering the signs or factorials in the foundational Maclaurin series.",
+  "core_idea": "Taylor and Maclaurin series extend polynomial approximation into infinite representation.",
+  "how_this_becomes_points": "1. Use the correct base series.\n2. Make a valid transformation into the requested function.",
+  "practice_bridge": "Misremembering the signs or factorials in the foundational Maclaurin series.",
+  "quick_take": "The answer move: Start from a known foundational series, then substitute, multiply, differentiate, or integrate term by term as allowed.\nHow points are lost: Misremembering the signs or factorials in the foundational Maclaurin series.",
+  "what_students_need_to_understand": "- Students need accurate foundational series before manipulating them.\n- A small sign or factorial error can change every later term."
+ },
+ "10.15": {
+  "answer_move": "Identify the parent series first, transform the function to match it, then update the interval or radius of convergence.",
+  "common_point_loss": "Finding a correct series expression but omitting the interval of convergence.",
+  "core_idea": "A power-series representation includes both the series formula and where it converges to the function.",
+  "how_this_becomes_points": "1. Choose the parent series.\n2. Write the correct transformed terms.\n3. State the convergence interval.",
+  "practice_bridge": "Finding a correct series expression but omitting the interval of convergence.",
+  "quick_take": "The answer move: Identify the parent series, transform the function to match it, then update the interval or radius of convergence.\nHow points are lost: Finding a correct series expression but omitting the interval of convergence.",
+  "what_students_need_to_understand": "- Students need to track convergence restrictions through substitutions and transformations.\n- The algebraic match alone is incomplete without the valid x-values."
+ },
+ "10.2": {
+  "answer_move": "Find the common ratio first; if |r|<1, use a/(1-r). If not, state that the infinite series diverges.",
+  "common_point_loss": "Using the sum formula when |r| is greater than or equal to 1.",
+  "core_idea": "Geometric series convergence is completely controlled by the common ratio.",
+  "how_this_becomes_points": "1. Identify the ratio.\n2. Check the condition.\n3. Use the correct formula.",
+  "practice_bridge": "Using the sum formula when |r| is greater than or equal to 1.",
+  "quick_take": "The answer move: Find the common ratio first. If |r|<1, use a/(1-r); otherwise state that the infinite series diverges.\nHow points are lost: Using the sum formula when |r| is greater than or equal to 1.",
+  "what_students_need_to_understand": "- Students need to identify the first term and ratio from the actual series form.\n- The formula is not a general shortcut for every repeated-looking sum."
+ },
+ "10.3": {
+  "answer_move": "Compute the term limit first; if it is not zero or does not exist, conclude the series diverges.",
+  "common_point_loss": "Concluding convergence from a zero term limit.",
+  "core_idea": "The nth-term test is one-directional: it detects divergence but never proves convergence.",
+  "how_this_becomes_points": "1. Find the correct limit.\n2. State the correct limited conclusion.",
+  "practice_bridge": "Concluding convergence from a zero term limit.",
+  "quick_take": "The answer move: Compute the term limit first. If it is not zero or does not exist, conclude the series diverges.\nHow points are lost: Concluding convergence from a zero term limit.",
+  "what_students_need_to_understand": "- Students need to know what the test can and cannot say.\n- A zero term limit simply means another convergence test is needed."
+ },
+ "10.4": {
+  "answer_move": "Confirm positive and decreasing behavior before using the improper integral.",
+  "common_point_loss": "Using the integral test without checking that the function is positive and decreasing.",
+  "core_idea": "The integral test transfers convergence behavior between a series and a related improper integral.",
+  "how_this_becomes_points": "1. Check the conditions.\n2. Set up the integral.\n3. Make the correct convergence link.",
+  "practice_bridge": "Using the integral test without checking that the function is positive and decreasing.",
+  "quick_take": "The answer move: Confirm the function is positive and decreasing before using the improper integral.\nHow points are lost: Using the integral test without checking that the function is positive and decreasing.",
+  "what_students_need_to_understand": "- Students need to verify the hypotheses before trusting the conclusion.\n- The integral value is usually less important than whether the integral converges."
+ },
+ "10.5": {
+  "answer_move": "Rewrite the term to identify p, then compare p with 1 before concluding.",
+  "common_point_loss": "Calling every constant multiple or shifted harmonic-like series exactly the harmonic series instead of comparing it appropriately.",
+  "core_idea": "Harmonic and p-series are benchmark behaviors, not just names to memorize.",
+  "how_this_becomes_points": "1. Identify p.\n2. Explain the convergence threshold.",
+  "practice_bridge": "Calling every constant multiple or shifted harmonic-like series exactly the harmonic series instead of comparing it appropriately.",
+  "quick_take": "The answer move: Rewrite the term to identify p, then compare p with 1 before concluding.\nHow points are lost: Calling every constant multiple or shifted harmonic-like series exactly the harmonic series instead of comparing it appropriately.",
+  "what_students_need_to_understand": "- Students need to distinguish literal identity from comparison or limit comparison.\n- A shifted or scaled harmonic-like series may diverge because it behaves like the harmonic series, not because it is literally the same series."
+ },
+ "10.6": {
+  "answer_move": "First confirm positive terms; then choose a benchmark with known behavior and compare in the direction that supports the conclusion.",
+  "common_point_loss": "Using a comparison test directly on an alternating or mixed-sign series.",
+  "core_idea": "Comparison tests are about positive-term size relationships to known series.",
+  "how_this_becomes_points": "1. Check positive-term conditions.\n2. Choose the benchmark.\n3. Use a valid direction.",
+  "practice_bridge": "Using a comparison test directly on an alternating or mixed-sign series.",
+  "quick_take": "The answer move: First confirm positive terms, then choose a benchmark with known behavior and compare in the direction that supports the conclusion.\nHow points are lost: Applying a comparison test directly to an alternating or mixed-sign series.",
+  "what_students_need_to_understand": "- Students need to match both the benchmark and the inequality direction to the intended conclusion.\n- For mixed signs, consider absolute values if testing absolute convergence."
+ },
+ "10.7": {
+  "answer_move": "Check the sign pattern, the decreasing absolute values, and the zero limit in that order.",
+  "common_point_loss": "Using the alternating series test when magnitudes do not decrease to zero.",
+  "core_idea": "Alternation alone does not guarantee convergence; the magnitudes must shrink to zero.",
+  "how_this_becomes_points": "Points come from the three checks and a conclusion tied to them.",
+  "practice_bridge": "Using the alternating series test when magnitudes do not decrease to zero.",
+  "quick_take": "The answer move: Check the sign pattern, the decreasing absolute values, and the zero limit, in that order.\nHow points are lost: Using the alternating series test when magnitudes do not decrease to zero.",
+  "what_students_need_to_understand": "- Students need to verify all conditions, not just notice a factor like (-1)^n.\n- Missing the zero-limit or decreasing condition breaks the test."
+ },
+ "10.8": {
+  "answer_move": "Form |a_{n+1}/a_n|, take the limit, and interpret the result against 1.",
+  "common_point_loss": "Using the root test or treating ratio limit 1 as convergence.",
+  "core_idea": "The ratio test is powerful for factorials and exponentials but inconclusive at limit 1.",
+  "how_this_becomes_points": "1. Set up the ratio correctly.\n2. Evaluate the limit.\n3. Use correct inconclusive language when needed.",
+  "practice_bridge": "Using the root test or treating ratio limit 1 as convergence.",
+  "quick_take": "The answer move: Form |a_{n+1}/a_n|, take the limit, and interpret the result against 1.\nHow points are lost: Using the root test, or treating a ratio limit of 1 as convergence.",
+  "what_students_need_to_understand": "- Students need to remember both the interpretation and the boundary of assessed methods.\n- If the ratio limit equals 1, the test gives no conclusion."
+ },
+ "10.9": {
+  "answer_move": "Test the absolute-value series, then test the original series if the absolute-value series diverges.",
+  "common_point_loss": "Claiming conditional convergence without showing the original converges and the absolute-value series diverges.",
+  "core_idea": "Absolute and conditional convergence are two different strengths of convergence.",
+  "how_this_becomes_points": "1. Test the absolute-value series clearly.\n2. Give a precise final classification.",
+  "practice_bridge": "Claiming conditional convergence without showing the original converges and the absolute-value series diverges.",
+  "quick_take": "The answer move: Test the absolute-value series, then test the original series if the absolute-value series diverges.\nHow points are lost: Claiming conditional convergence without showing the original converges and the absolute-value series diverges.",
+  "what_students_need_to_understand": "- Students need both parts for conditional convergence.\n- Absolute convergence is stronger and implies ordinary convergence; conditional convergence requires a separate argument for the original series."
+ },
+ "2.1": {
+  "answer_move": "Read whether the question describes two specific inputs (average rate) or asks about one exact moment or point (instantaneous rate), then choose the matching formula.",
+  "common_point_loss": "Using the average rate formula when the question asks for the rate at one instant.",
+  "core_idea": "- Average rate of change is a secant line's slope over an interval.\n- Instantaneous rate of change is what that secant slope approaches as the interval shrinks to a single point.\n- These are genuinely two different computations, not two names for the same thing.",
+  "how_this_becomes_points": "Full credit requires identifying which type of rate the question actually asks for before choosing a formula, since the average-rate formula and the derivative are structurally different tools.",
+  "practice_bridge": "Before computing any rate, count how many input values you're given -- one point signals instantaneous rate, two distinct points signal average rate.",
+  "quick_take": "The answer move: Decide whether the question gives two specific inputs (average rate) or one exact moment or point (instantaneous rate), then choose the matching formula.\nHow points are lost: Using the average rate formula when the question asks for the rate at one instant.",
+  "what_students_need_to_understand": "- The average rate formula (f(b)-f(a))/(b-a) requires two distinct input values.\n- The instantaneous rate at one point is a limit.\n- Plugging a single point into the average-rate formula produces an undefined 0/0, not an answer."
+ },
+ "2.10": {
+  "answer_move": "Before differentiating, name which of the four functions is present and recall its exact formula and sign, rather than pattern-matching to sec^2(x) or tan(x) from memory of a different function.",
+  "common_point_loss": "Mixing up the signs for cot x and csc x or confusing sec x tan x with sec^2 x.",
+  "core_idea": "- sec x and tan x have similar-looking derivatives that are easy to swap.\n- The derivative of tan x is sec^2(x), while the derivative of sec x is sec(x)tan(x).\n- Confusing which one produces which is a common error with these four functions.",
+  "how_this_becomes_points": "- Cite the exact correct derivative formula for whichever of the four functions is present, including the correct sign.\n- Do not borrow a formula from one of the other three.",
+  "practice_bridge": "Make a habit of naming the sign, positive or negative, out loud before writing any of these four derivative formulas -- the sign is where this topic's points are most often lost.",
+  "quick_take": "The answer move: Before differentiating, name which of the four functions is present and recall its exact formula and sign. Do not pattern-match to sec^2(x) or tan(x) from a different function.\nHow points are lost: Mixing up the signs for cot x and csc x, or confusing sec x tan x with sec^2 x.",
+  "what_students_need_to_understand": "- cot x and csc x both have negative derivatives, -csc^2(x) and -csc(x)cot(x) respectively.\n- tan x and sec x have positive derivatives.\n- Forgetting the negative sign specifically on the cot/csc pair is a well-known, repeated error."
+ },
+ "2.2": {
+  "answer_move": "Before using a value, check the notation: f(a) is a value of the function itself, f'(a) is the function's rate of change at that point -- these answer different questions.",
+  "common_point_loss": "Treating f'(a) as a y-value of the original function instead of as a rate or slope.",
+  "core_idea": "- f'(a) is a rate -- a slope, a speed, a number of units per unit.\n- It is never a y-value of f itself.\n- Treating f'(a) as if it were f evaluated at a produces a completely different, usually wrong, quantity.",
+  "how_this_becomes_points": "Full credit requires keeping f(a) and f'(a) as distinct quantities throughout a response, never substituting one for the other.",
+  "practice_bridge": "Whenever both f(a) and f'(a) are given, pause and label which one the question is actually asking for before writing an answer.",
+  "quick_take": "The answer move: Check the notation before using a value: f(a) is a value of the function itself, f'(a) is its rate of change at that point. They answer different questions.\nHow points are lost: Treating f'(a) as a y-value of the original function instead of as a rate or slope.",
+  "what_students_need_to_understand": "- f(a) answers: what is the function's value here.\n- f'(a) answers: how fast is the function changing here.\n- Confusing them is a category error, not a computational slip."
+ },
+ "2.3": {
+  "answer_move": "Scan the table or graph for the two x-values closest to the target input, on either side if available, and compute the secant slope between exactly those two points.",
+  "common_point_loss": "Using distant data values or failing to distinguish an estimate from an exact derivative.",
+  "core_idea": "- Estimating a derivative from data means computing a secant slope between the two table or graph points closest to the target input, in both directions if possible.\n- Using distant points produces a worse estimate even if the arithmetic is clean.",
+  "how_this_becomes_points": "1. Select the closest surrounding data points, not distant ones.\n2. Label the result as an estimate.\n3. Include units when the context provides them.",
+  "practice_bridge": "Before estimating any derivative from a table, circle the closest x-values on both sides of the target point first, then compute the secant slope only between those.",
+  "quick_take": "The answer move: Find the two x-values closest to the target input, on either side if available. Compute the secant slope between exactly those two points.\nHow points are lost: Using distant data values, or failing to distinguish an estimate from an exact derivative.",
+  "what_students_need_to_understand": "- An estimate is not the same as an exact value, and the response should say so.\n- The estimate should be built from the nearest available x-values surrounding the target point, not just any two points in the table."
+ },
+ "2.4": {
+  "answer_move": "Confirm continuity first, then separately check for corners, cusps, or vertical tangents -- only if none of those are present does a derivative exist at that point.",
+  "common_point_loss": "Claiming a derivative exists at a corner or discontinuity because the graph has points on both sides.",
+  "core_idea": "- Differentiability implies continuity, but continuity does not imply differentiability.\n- A function can be perfectly continuous, no gaps or jumps, and still fail to have a derivative at a sharp corner, a cusp, or a vertical tangent.",
+  "how_this_becomes_points": "- Recognize that continuity is necessary but not sufficient for differentiability.\n- Specifically check for corners, cusps, or vertical tangents before claiming a derivative exists.",
+  "practice_bridge": "Never conclude a derivative exists from continuity alone -- always check separately for corners, cusps, and vertical tangents.",
+  "quick_take": "The answer move: Confirm continuity, then separately check for corners, cusps, or vertical tangents. A derivative exists at the point only if none of those are present.\nHow points are lost: Claiming a derivative exists at a corner or discontinuity because the graph has points on both sides.",
+  "what_students_need_to_understand": "- At a corner, like the graph of |x| at x=0, the function is continuous but the left-hand and right-hand slopes disagree.\n- So no single derivative value exists there.\n- Continuity alone never guarantees a derivative exists."
+ },
+ "2.5": {
+  "answer_move": "Rewrite any radical or reciprocal expression as x to a power first, then apply the power rule: multiply by the exponent, subtract one from the exponent.",
+  "common_point_loss": "Dropping coefficients or mishandling negative and fractional exponents.",
+  "core_idea": "- The power rule applies cleanly to x^n only after negative and fractional exponents are rewritten in that exact form.\n- Differentiating a radical or a reciprocal without first rewriting it as a power is where this topic's arithmetic most often goes wrong.",
+  "how_this_becomes_points": "1. Show the explicit rewriting step, radical or reciprocal to a power.\n2. Then apply the power rule.\n\nSkipping the rewriting is where sign and exponent errors happen.",
+  "practice_bridge": "Before applying the power rule to any radical or fraction, write the rewritten power form as its own separate step first.",
+  "quick_take": "The answer move: Rewrite any radical or reciprocal expression as x to a power, then apply the power rule: multiply by the exponent, subtract one from the exponent.\nHow points are lost: Dropping coefficients or mishandling negative and fractional exponents.",
+  "what_students_need_to_understand": "- The square root of x is x^(1/2), and 1/x^3 is x^(-3).\n- The power rule does not apply to a radical or a fraction as written, only to the rewritten power form.\n- So that rewriting step has to happen first."
+ },
+ "2.6": {
+  "answer_move": "Differentiate term by term, keeping every coefficient and sign visible, and wrap any resulting multi-term coefficient in parentheses before it multiplies another factor.",
+  "common_point_loss": "Omitting parentheses around a multi-term coefficient before it multiplies another factor, changing what the expression actually means even when the intended derivative is correct.",
+  "core_idea": "- Differentiating term by term is safe only when every coefficient and sign is carried through with explicit grouping.\n- Writing 2t minus 4 times e to a power without parentheses around (2t-4) changes what the expression actually means, even if the intended derivative was correct.",
+  "how_this_becomes_points": "- Put parentheses around any multi-term coefficient produced by these rules.\n- A response with the right numbers but ambiguous or missing grouping can be marked as a different, incorrect expression.",
+  "practice_bridge": "Whenever a derivative rule produces a coefficient with more than one term, wrap it in parentheses immediately, before combining it with anything else.",
+  "quick_take": "The answer move: Differentiate term by term, keeping every coefficient and sign visible. Wrap any multi-term coefficient in parentheses before it multiplies another factor.\nHow points are lost: Omitting parentheses around a multi-term coefficient before it multiplies another factor, changing the expression's meaning even when the intended derivative is correct.",
+  "what_students_need_to_understand": "- When a derivative produces a binomial coefficient in front of another factor, that coefficient needs parentheses around it.\n- The CED's own scoring notes flag this exact omission as a real, documented point-losing error."
+ },
+ "2.7": {
+  "answer_move": "Check whether the exponent on e is exactly x or a more complex expression; if it is more complex, multiply by the derivative of that expression, never by the expression itself.",
+  "common_point_loss": "Multiplying e raised to a non-x exponent by the exponent itself rather than by the exponent's derivative -- a documented, garbled product-rule-shaped error.",
+  "core_idea": "- e^x is its own derivative only when x itself is the variable.\n- When the exponent is a function of x rather than x alone, the chain rule requires multiplying by that inner function's derivative.\n- Skipping this step is a specific, documented, common error.",
+  "how_this_becomes_points": "1. Recognize when the exponent is not simply x.\n2. Multiply by that inner function's own derivative rather than by the inner function itself.",
+  "practice_bridge": "Whenever e has an exponent that is not simply x, write out 'derivative of the exponent' as its own separate step before multiplying anything together.",
+  "quick_take": "The answer move: Check whether the exponent on e is exactly x or a more complex expression. If more complex, multiply by the derivative of that expression, never by the expression itself.\nHow points are lost: Multiplying e raised to a non-x exponent by the exponent itself rather than by the exponent's derivative. This is a documented, garbled product-rule-shaped error.",
+  "what_students_need_to_understand": "- Differentiating e^(x^2) as x^2 times e^(x^2) is a garbled version of the product rule mistakenly applied here.\n- The correct chain-rule derivative is e^(x^2) times the derivative of x^2, which is 2x.\n- This gives 2x times e^(x^2)."
+ },
+ "2.8": {
+  "answer_move": "Write out the full structural form -- first factor times derivative of second, plus second factor times derivative of first -- as its own line before simplifying to a final number.",
+  "common_point_loss": "Showing or computing only one of the two required product-rule terms instead of both, even when the omitted term would have been easy to compute.",
+  "core_idea": "- The product rule's two terms are scored as two separate, independent points on this exam.\n- Writing the correct structure, first times derivative of second plus second times derivative of first, earns credit even if a later arithmetic slip changes the final number.",
+  "how_this_becomes_points": "Full credit requires showing the explicit structural setup, first factor times derivative of second plus second factor times derivative of first, as its own visible step, separate from the final simplified value.",
+  "practice_bridge": "Always write the structural product-rule form as a visible, separate step, even when you could compute the final number faster in your head.",
+  "quick_take": "The answer move: Before simplifying, write the full structure as its own line. First factor times derivative of second, plus second factor times derivative of first.\nHow points are lost: Showing or computing only one of the two required product-rule terms, even when the omitted term would have been easy.",
+  "what_students_need_to_understand": "- The CED's own scoring notes state that failing to present the product-rule structure explicitly costs the setup point even with a correct final numeric answer.\n- The structural step and the final value are graded as two separate things."
+ },
+ "2.9": {
+  "answer_move": "Write 'low d-high minus high d-low, over low squared' explicitly, keeping that exact subtraction order, before simplifying to a final value.",
+  "common_point_loss": "Reversing the numerator terms or forgetting to square the denominator.",
+  "core_idea": "- The quotient rule's numerator has a fixed order: denominator times derivative of numerator, minus numerator times derivative of denominator.\n- Reversing that subtraction order produces the exact negative of the correct answer, not just a small error.",
+  "how_this_becomes_points": "- Write the numerator terms in the correct order: denominator times derivative of numerator minus numerator times derivative of denominator.\n- Put it over the denominator squared.\n- A numerically close final answer is not enough.",
+  "practice_bridge": "Say 'low d-high minus high d-low' out loud in that exact order before writing any quotient-rule numerator -- reversing it flips the sign of the whole answer.",
+  "quick_take": "The answer move: Write 'low d-high minus high d-low, over low squared' explicitly, keeping that exact subtraction order, before simplifying to a final value.\nHow points are lost: Reversing the numerator terms or forgetting to square the denominator.",
+  "what_students_need_to_understand": "- Unlike the product rule, order matters here.\n- Swapping which term comes first in the numerator's subtraction produces a completely different, negated, result.\n- Subtraction is not commutative the way the product rule's addition is."
+ },
+ "3.1": {
+  "answer_move": "Before differentiating, write down explicitly which piece is inner and which is outer -- for sin^2(x), inner = sin x, outer = squaring; then differentiate outer at inner, times inner's own derivative.",
+  "common_point_loss": "Differentiating the outer function correctly but forgetting to multiply by the inner function's derivative, or misidentifying which piece is the inner function.",
+  "core_idea": "- The chain rule's most common failure mode is misidentifying which piece is the inner function, not the formula itself.\n- This is especially so inside forms like sin squared of x or e to a squared power.\n- There the inner function is not obviously separate from the outer one.",
+  "how_this_becomes_points": "- Differentiate the outer function correctly.\n- Explicitly multiply by the inner function's derivative.\n- A response that nails the outer step but omits the inner factor still loses the point.",
+  "practice_bridge": "For every composite function, write 'inner =' and 'outer =' explicitly before differentiating -- this catches the single most common chain rule error before it happens.",
+  "quick_take": "The answer move: Write down which piece is inner and which is outer first. For sin^2(x), inner = sin x, outer = squaring. Differentiate outer at inner, times the inner's own derivative.\nHow points are lost: Differentiating the outer function correctly but forgetting the inner function's derivative, or misidentifying which piece is inner.",
+  "what_students_need_to_understand": "- sin^2(x) means (sin x)^2, so the outer function is squaring and the inner function is sin x.\n- Differentiating requires both the power rule on the outside and the derivative of sin x on the inside.\n- Stopping after the power rule alone is the single most common way this topic loses points."
+ },
+ "3.2": {
+  "answer_move": "Solve for dy/dx as a single fraction, then match the tangent type to the correct part: numerator = 0 for horizontal, denominator = 0 for vertical -- and if multiple roots result, state explicitly which one satisfies the problem's domain.",
+  "common_point_loss": "Setting the numerator of dy/dx equal to zero, the horizontal-tangent condition, when the question actually asks for a vertical tangent, which requires the denominator equal to zero.",
+  "core_idea": "- Horizontal and vertical tangents are found from opposite parts of dy/dx once it is written as a single fraction.\n- Horizontal tangents come from the numerator equal to zero.\n- Vertical tangents come from the denominator equal to zero.\n- The Chief Reader Report documents swapping these as a real, common error.",
+  "how_this_becomes_points": "1. Explicitly set the denominator of dy/dx to zero, not the numerator.\n2. Per the Scoring Guidelines, explicitly state which resulting root satisfies the problem's domain restriction if more than one root results.",
+  "practice_bridge": "Whenever a question asks for a vertical tangent, say 'denominator equals zero' before writing any equation -- this is the exact spot the Chief Reader Report documents students getting backwards.",
+  "quick_take": "The answer move: Solve for dy/dx as a single fraction. Numerator = 0 gives horizontal tangents, denominator = 0 gives vertical. If several roots result, state which one satisfies the problem's domain.\nHow points are lost: Setting the numerator of dy/dx to zero, the horizontal-tangent condition, when the question asks for a vertical tangent, which needs the denominator equal to zero.",
+  "what_students_need_to_understand": "- Once dy/dx is a fraction, a horizontal tangent occurs where the top, the numerator, is zero.\n- A vertical tangent occurs where the bottom, the denominator, is zero.\n- Reaching for the wrong one is the single most reader-documented implicit-differentiation error."
+ },
+ "3.3": {
+  "answer_move": "Write 'g(a) = b means f(b) = a' explicitly, solve for b, then compute g'(a) = 1/f'(b), never 1/f'(a).",
+  "common_point_loss": "Taking the reciprocal of f'(a) directly instead of first finding the corresponding input b where f(b) = a.",
+  "core_idea": "- The reciprocal-slope relationship works at corresponding points, not the same input value.\n- Finding g'(a) requires first locating the input b on the original function where f(b) = a.\n- Then take the reciprocal of f'(b), never the reciprocal of f' evaluated at a itself.",
+  "how_this_becomes_points": "1. Explicitly find the corresponding input b, where f(b) equals the value you were given.\n2. Then take the reciprocal.\n\nSkipping straight to 1/f'(a) is the single most common way this topic loses points.",
+  "practice_bridge": "Before taking any reciprocal, write out explicitly which input on the original function corresponds to the value you were given for the inverse.",
+  "quick_take": "The answer move: Write 'g(a) = b means f(b) = a' explicitly, solve for b, then compute g'(a) = 1/f'(b), never 1/f'(a).\nHow points are lost: Taking the reciprocal of f'(a) directly instead of first finding the input b where f(b) = a.",
+  "what_students_need_to_understand": "- Swapping x and y is the whole trick here.\n- Since g is f's inverse, g(a) = b exactly when f(b) = a.\n- So g'(a) is the reciprocal of the original function's derivative at b, not at a."
+ },
+ "3.4": {
+  "answer_move": "Before differentiating, name which specific inverse-trig function is present and recall its distinct formula, rather than defaulting to a regular trig derivative from habit.",
+  "common_point_loss": "Reaching for the derivative of sine, cosine, or tangent instead of the distinct inverse-trig derivative formula.",
+  "core_idea": "- arcsin, arccos, and arctan each have their own derivative formula built from square roots or denominators of 1 plus or minus x squared.\n- These formulas look nothing like the derivatives of sine, cosine, or tangent.\n- Confusing the two produces an answer with the wrong structure entirely, not just a sign error.",
+  "how_this_becomes_points": "1. Cite the specific inverse-trig formula matching the function present.\n2. Chain through correctly if the argument is itself a function of x.\n3. Do not substitute a regular trig derivative in its place.",
+  "practice_bridge": "Before differentiating any inverse-trig expression, write out its specific formula first, separately from the chain-rule step, so you never substitute a regular trig derivative by habit.",
+  "quick_take": "The answer move: Before differentiating, name which specific inverse-trig function is present and recall its distinct formula, rather than defaulting to a regular trig derivative from habit.\nHow points are lost: Reaching for the derivative of sine, cosine, or tangent instead of the distinct inverse-trig derivative formula.",
+  "what_students_need_to_understand": "- The derivative of arctan(x) is 1/(1+x^2).\n- That is a completely different algebraic form from the derivative of tan(x), which is sec^2(x).\n- They are structurally unrelated, not formulas that can be confused for partial credit."
+ },
+ "3.5": {
+  "answer_move": "Ask whether you are looking at two separate factors multiplied together (product rule) or one expression nested inside another (chain rule), and name your answer before differentiating.",
+  "common_point_loss": "Using the product rule on an expression that is actually a composition requiring the chain rule.",
+  "core_idea": "- The real skill tested here is reading a function's structure correctly.\n- h(x) = (3x+1)^5 looks like it could involve a product, but it is a single composed function.\n- It requires the chain rule, not a product of two separate factors.",
+  "how_this_becomes_points": "- Name the correct procedure from the function's actual structure before differentiating.\n- Do not apply a rule by habit or pattern-matching to the most recently practiced technique.",
+  "practice_bridge": "Before applying any rule, ask whether you are looking at two separate factors multiplied (product) or one expression nested inside another (chain) -- these are the two structures most often confused.",
+  "quick_take": "The answer move: Ask whether you have two separate factors multiplied together (product rule) or one expression nested inside another (chain rule), and name the answer before differentiating.\nHow points are lost: Using the product rule on an expression that is actually a composition requiring the chain rule.",
+  "what_students_need_to_understand": "- A product rule applies to two genuinely separate factors multiplied together, like x times sin(x).\n- A chain rule applies to one function raised to a power or nested inside another, like (3x+1)^5.\n- These look superficially similar but require completely different procedures."
+ },
+ "3.6": {
+  "answer_move": "Before differentiating, identify exactly what quantity is being requested -- position, velocity, or acceleration; slope or concavity -- then differentiate the matching number of times for that quantity.",
+  "common_point_loss": "Stopping after the first derivative when the question asks for acceleration, concavity, or another second-derivative quantity.",
+  "core_idea": "- The number of times you differentiate has to match what is actually being asked.\n- Velocity requires one derivative of position, acceleration requires two.\n- Stopping one derivative short answers the wrong question entirely, however carefully computed.",
+  "how_this_becomes_points": "1. Differentiate the exact number of times the question requires.\n2. State the resulting value with its correct contextual meaning: acceleration, concavity, or another named second-derivative quantity.\n3. Do not stop at velocity or slope when asked for the rate of the rate.",
+  "practice_bridge": "Before differentiating, write down exactly which quantity is being asked for and how many derivatives that requires -- this catches the single most common way this topic loses points, stopping one derivative short.",
+  "quick_take": "The answer move: Before differentiating, identify the requested quantity (position, velocity, acceleration; slope or concavity), then differentiate the matching number of times.\nHow points are lost: Stopping after the first derivative when the question asks for acceleration, concavity, or another second-derivative quantity.",
+  "what_students_need_to_understand": "- A second derivative does not just mean differentiate twice as a mechanical instruction.\n- In context it represents the rate of change of a rate.\n- Examples: acceleration, the rate of change of velocity, or concavity, the rate of change of slope."
+ },
+ "4.1": {
+  "answer_move": "Build the full sentence: name the quantity, state increasing or decreasing, give the units, and name the specific input value where it applies.",
+  "common_point_loss": "Giving a numeric derivative without units or contextual meaning.",
+  "core_idea": "- A derivative value tied to a real scenario is a rate, not a plain number.\n- Reporting it correctly means naming the changing quantity, the direction, the specific input, and the units all together.\n- Any one missing piece leaves the interpretation incomplete.",
+  "how_this_becomes_points": "Full credit requires all four pieces stated together in context, so a technically correct derivative computation with no interpreting sentence still misses the point this topic is testing.",
+  "practice_bridge": "Cover the numeric answer and rebuild the full interpreting sentence from scratch before checking whether it names all four required pieces.",
+  "quick_take": "The answer move: Build the full sentence: name the quantity, state increasing or decreasing, give the units, and name the specific input value where it applies.\nHow points are lost: Giving a numeric derivative without units or contextual meaning.",
+  "what_students_need_to_understand": "- The number by itself never earns interpretation credit.\n- A grader looks for the full sentence connecting the symbol to the scenario.\n- It must name quantity, direction, input value, and units explicitly."
+ },
+ "4.2": {
+  "answer_move": "Compute both v(t) and a(t) at the given time, then compare their signs together before answering speeding-up-or-slowing-down.",
+  "common_point_loss": "Confusing velocity with speed or treating negative velocity as slower instead of direction-dependent.",
+  "core_idea": "- Whether an object is speeding up or slowing down depends on comparing the signs of velocity and acceleration together.\n- Matching signs mean speeding up, opposite signs mean slowing down.\n- Checking only one of the two gives the wrong answer about half the time.",
+  "how_this_becomes_points": "Full credit requires comparing both signs explicitly, not concluding from velocity's sign or acceleration's sign alone.",
+  "practice_bridge": "Write both signs side by side before answering any speeding-up-or-slowing-down question -- never answer from a single sign.",
+  "quick_take": "The answer move: Compute both v(t) and a(t) at the given time, then compare their signs together before answering speeding up or slowing down.\nHow points are lost: Confusing velocity with speed, or treating negative velocity as slower instead of direction-dependent.",
+  "what_students_need_to_understand": "- A positive velocity does not by itself mean the object is speeding up.\n- If acceleration is negative at that same moment, the signs disagree and the object is actually slowing down."
+ },
+ "4.3": {
+  "answer_move": "Identify which quantity is changing and with respect to what, then state the rate using the scenario's own vocabulary and units.",
+  "common_point_loss": "Writing a derivative symbol or value without saying what real-world rate it represents.",
+  "core_idea": "- Outside of motion, dV/dt, dP/dt, or any other rate symbol still means change per unit time.\n- The skill is naming which quantity is changing and attaching the scenario's own units.\n- Do not treat the derivative as an abstract number.",
+  "how_this_becomes_points": "Full credit requires identifying the changing quantity and reporting the rate with the scenario's own units, not a bare number pulled from a derivative computation.",
+  "practice_bridge": "Before answering, name which quantity is changing and with respect to what, directly from the sentence describing the scenario.",
+  "quick_take": "The answer move: Identify which quantity is changing and with respect to what, then state the rate using the scenario's own vocabulary and units.\nHow points are lost: Writing a derivative symbol or value without saying what real-world rate it represents.",
+  "what_students_need_to_understand": "The same derivative symbol carries a different real meaning in every scenario, so the response has to name the specific quantity and units from that scenario, not a generic 'rate.'"
+ },
+ "4.4": {
+  "answer_move": "Differentiate the given equation with respect to t term by term, then solve numerically for the requested rate using the given value -- never stop at a cited identity.",
+  "common_point_loss": "Substituting values before differentiating or mixing up variables with their rates.",
+  "core_idea": "- Citing a chain-rule identity by name is not the same as carrying it through to a computed value.\n- The identity has to end in an actual number using the given rate, not stop at the formula itself.",
+  "how_this_becomes_points": "The differentiation point requires the full equation differentiated with respect to t and solved numerically, not a cited identity left unevaluated.",
+  "practice_bridge": "Practice differentiating full implicit equations with respect to t and solving to a number, rather than stopping at a cited chain-rule identity.",
+  "quick_take": "The answer move: Differentiate the given equation with respect to t term by term, then solve numerically for the requested rate using the given value. Never stop at a cited identity.\nHow points are lost: Substituting values before differentiating, or mixing up variables with their rates.",
+  "what_students_need_to_understand": "- Writing 'dx/dt = dx/dy times dy/dt' and stopping states a true fact but does not earn credit.\n- The identity must be evaluated using the actual given rate to produce a number."
+ },
+ "4.5": {
+  "answer_move": "Differentiate the full equation first, checking that every product produced two terms and every nested function produced its own chain-rule factor, then substitute snapshot values.",
+  "common_point_loss": "Answering for the wrong rate or using a value that belongs to a different time.",
+  "core_idea": "- Every product term in a related-rates equation produces two separate derivative terms after differentiating, one from each factor.\n- Every function nested inside another produces its own chain-rule factor.\n- Missing either is the most common way this topic's execution point is lost.",
+  "how_this_becomes_points": "1. Include every product-rule and chain-rule term in the differentiated equation.\n2. Evaluate with snapshot values only after differentiation is complete.",
+  "practice_bridge": "Before substituting any snapshot numbers, check that every product term produced two derivative terms and every nested function produced its own chain-rule factor.",
+  "quick_take": "The answer move: Differentiate the full equation first, checking that every product produced two terms and every nested function produced its own chain-rule factor. Then substitute snapshot values.\nHow points are lost: Answering for the wrong rate, or using a value that belongs to a different time.",
+  "what_students_need_to_understand": "- A term like 3xy^2 is a product of x and y^2, so differentiating it produces two terms, not one.\n- A term like e^y produces a chain-rule factor from differentiating y with respect to t."
+ },
+ "4.6": {
+  "answer_move": "Build the linearization and simplify all the way to a single final number, even when unsure the slope value is correct.",
+  "common_point_loss": "Using a secant line or forgetting that the approximation is anchored at the given point a.",
+  "core_idea": "- The slope value and the mechanics of building and evaluating a linearization are scored independently.\n- A wrong slope carried through consistently to a completed number still earns the mechanics point.\n- The slope point is lost.",
+  "how_this_becomes_points": "Full credit for the mechanics point requires a fully evaluated final number built from L(x) = f(a) + f'(a)(x-a), regardless of whether the slope value itself was correct.",
+  "practice_bridge": "Always finish a linearization by simplifying to one final number, even when unsure whether the slope is correct.",
+  "quick_take": "The answer move: Build the linearization and simplify all the way to a single final number, even when unsure the slope value is correct.\nHow points are lost: Using a secant line, or forgetting that the approximation is anchored at the given point a.",
+  "what_students_need_to_understand": "- Only an unresolved expression, missing a final evaluated number, loses the mechanics point.\n- A wrong-but-fully-computed approximation does not."
+ },
+ "4.7": {
+  "answer_move": "Verify the limit is exactly 0/0 or infinity/infinity by substitution, state that fact, then differentiate numerator and denominator separately and evaluate the new limit.",
+  "common_point_loss": "Applying the rule without verifying the form or using quotient rule instead of differentiating numerator and denominator separately.",
+  "core_idea": "- Confirming the indeterminate form in words, before applying L'Hospital's Rule, is a required step, not a formality.\n- The rule always means differentiating numerator and denominator separately, never the quotient rule.",
+  "how_this_becomes_points": "1. State the indeterminate form as a verified fact before applying the rule.\n2. Differentiate numerator and denominator separately rather than using the quotient rule.",
+  "practice_bridge": "State in words that the limit is exactly 0/0 or infinity/infinity before applying L'Hospital's Rule, and never reach for the quotient rule.",
+  "quick_take": "The answer move: Verify by substitution that the limit is exactly 0/0 or infinity/infinity and state it. Then differentiate numerator and denominator separately and evaluate the new limit.\nHow points are lost: Applying the rule without verifying the form, or using the quotient rule instead of differentiating numerator and denominator separately.",
+  "what_students_need_to_understand": "- 0/0 and infinity/infinity are labels describing a situation.\n- The correct next step is always to differentiate numerator and denominator on their own.\n- Never reach for the quotient rule."
+ },
+ "5.1": {
+  "answer_move": "Check continuity on the closed interval and differentiability on the open interval as two separate, explicit conditions before applying MVT's conclusion.",
+  "common_point_loss": "Using the theorem without stating continuity on the closed interval and differentiability on the open interval.",
+  "core_idea": "- MVT does not just claim some c exists with a matching slope.\n- Both hypotheses, continuity on the closed interval and differentiability on the open interval, have to be checked and stated.\n- The theorem simply does not apply without them.",
+  "how_this_becomes_points": "1. Explicitly verify both hypotheses.\n2. Then state the conclusion.\n\nDo not cite continuity and assume differentiability follows.",
+  "practice_bridge": "Before citing MVT's conclusion, write out both hypotheses explicitly and check them against the specific function and interval given, not just the interval's endpoints.",
+  "quick_take": "The answer move: Check continuity on the closed interval and differentiability on the open interval as two separate, explicit conditions before applying MVT's conclusion.\nHow points are lost: Using the theorem without stating continuity on the closed interval and differentiability on the open interval.",
+  "what_students_need_to_understand": "- A function can be continuous everywhere on a closed interval and still fail the MVT hypothesis.\n- Even one non-differentiable point, such as a corner, inside the open interval is enough."
+ },
+ "5.10": {
+  "answer_move": "Solve the constraint for one variable in terms of the other, substitute it into the objective, and confirm you have a genuine one-variable function before differentiating.",
+  "common_point_loss": "Differentiating before creating a valid one-variable objective function.",
+  "core_idea": "- An optimization objective has to be reduced to a single variable using the given constraint before any differentiation happens.\n- Differentiating a two-variable expression, treating the other variable as if it were already constant, skips a required setup step.",
+  "how_this_becomes_points": "Full credit requires the constraint substitution shown as its own step, producing a one-variable objective function, before any derivative is taken.",
+  "practice_bridge": "Before differentiating any optimization setup, check explicitly that the objective is written as a function of one variable alone, using the constraint to eliminate the other.",
+  "quick_take": "The answer move: Solve the constraint for one variable in terms of the other, substitute into the objective, and confirm you have a genuine one-variable function before differentiating.\nHow points are lost: Differentiating before creating a valid one-variable objective function.",
+  "what_students_need_to_understand": "- Writing an objective like Area = xy is not yet ready to differentiate.\n- The constraint relating x and y has to be solved and substituted in first.\n- That produces a genuine one-variable function of x alone."
+ },
+ "5.11": {
+  "answer_move": "After finding the critical point, explicitly compare it against the domain's endpoints (or apply a derivative test) before stating the final answer in context with units.",
+  "common_point_loss": "Finding a critical point but not proving it gives the requested maximum or minimum.",
+  "core_idea": "- Finding a critical point is not the end of an optimization problem.\n- The response still has to justify that the critical value is actually the requested maximum or minimum.\n- It must also answer in context with units, not just report the numeric extremum.",
+  "how_this_becomes_points": "1. Show the justification comparison explicitly.\n2. State the final answer in context with the requested variable and units.",
+  "practice_bridge": "Never state a final optimization answer without showing the comparison, against endpoints or via a derivative test, that proves it is actually the requested extremum.",
+  "quick_take": "The answer move: After finding the critical point, compare it against the domain's endpoints (or apply a derivative test) before stating the final answer in context with units.\nHow points are lost: Finding a critical point without proving it gives the requested maximum or minimum.",
+  "what_students_need_to_understand": "A correct critical point and a correct final number can still be an incomplete response if the justification step, comparing the critical value against endpoints or using a derivative test, is never shown."
+ },
+ "5.12": {
+  "answer_move": "Treat any term mixing x and y as a product requiring the product rule, and make sure the resulting dy/dx factor from the y-part is actually present before simplifying.",
+  "common_point_loss": "Trying to treat y as a constant or assuming the relation is already solved for y.",
+  "core_idea": "- A term like xy inside an implicit relation is a product of two factors that both depend on x.\n- Differentiating it requires the product rule, producing a dy/dx term from the y-factor.\n- Treating y as an ordinary constant drops that required term entirely.",
+  "how_this_becomes_points": "Full credit requires every product involving both x and y to produce its full product-rule expansion, including the dy/dx factor, not a shortcut that treats y as constant.",
+  "practice_bridge": "Whenever an implicit relation has a term mixing x and y, write out the full product-rule expansion for that term before simplifying anything else.",
+  "quick_take": "The answer move: Treat any term mixing x and y as a product needing the product rule. Make sure the dy/dx factor from the y-part is present before simplifying.\nHow points are lost: Treating y as a constant, or assuming the relation is already solved for y.",
+  "what_students_need_to_understand": "- Even outside a related-rates or tangent-line problem, any implicit relation involving both x and y needs the same chain-rule treatment on y-terms established in implicit differentiation.\n- Behavior questions about implicit curves are not exempt from that rule."
+ },
+ "5.2": {
+  "answer_move": "Write the derivative, set it equal to zero (or note where it is undefined) as an explicit equation, then solve -- never present just the final x-value.",
+  "common_point_loss": "Ignoring endpoints or calling every critical point a maximum or minimum.",
+  "core_idea": "- Presenting a critical point's x-value alone, with no derivative-setting work shown, does not earn the point.\n- The work step or explicit critical-point language has to be visible, even when the value itself is correct.",
+  "how_this_becomes_points": "Full credit requires the derivative-setting work shown as its own step, not just the resulting x-value presented on its own.",
+  "practice_bridge": "Never write a critical-point answer as a bare x-value -- always show the derivative equation being set to zero as its own visible step.",
+  "quick_take": "The answer move: Write the derivative and set it equal to zero (or note where it is undefined) as an explicit equation, then solve. Never present just the final x-value.\nHow points are lost: Ignoring endpoints, or calling every critical point a maximum or minimum.",
+  "what_students_need_to_understand": "- Critical-point credit is not about reaching the right number.\n- It is about showing the equation f'(x)=0 (or identifying where f' is undefined) as an explicit step before stating the value."
+ },
+ "5.3": {
+  "answer_move": "State every increasing or decreasing conclusion as an x-interval taken directly from the sign chart for f', never as a range of y-values.",
+  "common_point_loss": "Using f-values instead of derivative signs to decide increasing or decreasing intervals.",
+  "core_idea": "- Increasing and decreasing behavior is described using the x-interval where f' is positive or negative.\n- Never name the function's output y-values.\n- They describe two different axes of the same graph.",
+  "how_this_becomes_points": "Full credit requires the conclusion stated as an x-interval matching the sign chart, not a range of function output values.",
+  "practice_bridge": "Build the sign chart for f' first, then state every increasing/decreasing conclusion as the matching x-interval, never a y-value range.",
+  "quick_take": "The answer move: State every increasing or decreasing conclusion as an x-interval taken directly from the sign chart for f', never as a range of y-values.\nHow points are lost: Using f-values instead of derivative signs to decide increasing or decreasing intervals.",
+  "what_students_need_to_understand": "An increasing/decreasing conclusion is always stated as an x-interval, such as (2,5), because that is where the sign test was actually performed -- describing it by a range of y-values mixes up input and output."
+ },
+ "5.4": {
+  "answer_move": "Check f''s sign just to the left and just to the right of the critical point before naming it a local maximum, local minimum, or neither.",
+  "common_point_loss": "Saying f'(c)=0 is enough to prove a maximum or minimum.",
+  "core_idea": "- f'(c)=0 only identifies a critical point.\n- Classifying it as a local maximum or minimum requires checking that f' actually changes sign on both sides of c.\n- It is not enough that f' equals zero there.",
+  "how_this_becomes_points": "- Show f''s sign on both the left and right of the critical point.\n- Do not just state f'(c)=0 and name an extremum type.",
+  "practice_bridge": "Never stop at f'(c)=0 -- always check and state the sign of f' on both sides before naming the type of extremum.",
+  "quick_take": "The answer move: Check the sign of f' just left and just right of the critical point before naming it a local maximum, local minimum, or neither.\nHow points are lost: Saying f'(c)=0 is enough to prove a maximum or minimum.",
+  "what_students_need_to_understand": "- A critical point where f'(c)=0 could be a local max, a local min, or neither (if the sign does not change at all).\n- So the sign-change check on both sides is not optional evidence, it is the entire justification."
+ },
+ "5.5": {
+  "answer_move": "For an absolute extremum question, build a candidates table comparing f-values at every critical point and both endpoints -- never justify with a local sign-change argument alone.",
+  "common_point_loss": "Comparing derivative values instead of function values or omitting endpoints.",
+  "core_idea": "- Justifying an absolute extremum with a local argument, the First or Second Derivative Test, does not earn the justification point even when the final numeric answer is correct.\n- Only comparing values at every critical point and both endpoints, the Candidates Test, justifies a global claim.",
+  "how_this_becomes_points": "- The justification point for an absolute extremum requires the Candidates Test comparison shown explicitly.\n- A correct local-test argument still earns the separate final-answer point.\n- It never earns the justification point for a global claim.",
+  "practice_bridge": "Whenever a question asks for an absolute extremum, build the candidates table first -- a local-test sign change is never sufficient justification on its own.",
+  "quick_take": "The answer move: For an absolute extremum, build a candidates table comparing f-values at every critical point and both endpoints. Never justify with a local sign-change argument alone.\nHow points are lost: Comparing derivative values instead of function values, or omitting endpoints.",
+  "what_students_need_to_understand": "- A local test can correctly identify a local maximum or minimum.\n- That is a fundamentally different claim from an absolute extremum on a closed interval.\n- The absolute claim requires comparing against every candidate, not just the immediate neighborhood of one point."
+ },
+ "5.6": {
+  "answer_move": "Before answering any concavity question, confirm you are building the sign chart from f'', not f'.",
+  "common_point_loss": "Using f' sign to decide concavity instead of f'' sign.",
+  "core_idea": "- Concavity is decided entirely by the sign of f'', the second derivative.\n- Checking f''s own sign answers a different question, whether the function is increasing or decreasing.\n- It does not tell you whether the function curves upward or downward.",
+  "how_this_becomes_points": "Full credit for a concavity question requires the sign chart built from f'', not f'.",
+  "practice_bridge": "Before answering, name out loud which derivative, first or second, the question is actually asking about.",
+  "quick_take": "The answer move: Before answering any concavity question, confirm the sign chart is built from f'', not f'.\nHow points are lost: Using the sign of f' instead of f'' to decide concavity.",
+  "what_students_need_to_understand": "- f' positive or negative tells you increasing or decreasing.\n- f'' positive or negative tells you concave up or concave down.\n- These are two separate sign tests on two different functions, and swapping them answers the wrong question."
+ },
+ "5.7": {
+  "answer_move": "If f''(c)=0 or is undefined, state that the second derivative test is inconclusive and switch to the First Derivative Test instead of concluding anything from f'' alone.",
+  "common_point_loss": "Using the test when f''(c)=0 and treating an inconclusive result as a conclusion.",
+  "core_idea": "- When f''(c)=0, the second derivative test is inconclusive, not negative.\n- It means this particular test cannot decide, not that no extremum exists.\n- A different method has to be used instead.",
+  "how_this_becomes_points": "Full credit requires recognizing f''(c)=0 as inconclusive and switching to the First Derivative Test, not treating it as evidence against an extremum.",
+  "practice_bridge": "Whenever f''(c)=0 or is undefined, say 'inconclusive, switch methods' out loud rather than drawing any conclusion from that result.",
+  "quick_take": "The answer move: If f''(c)=0 or is undefined, state that the second derivative test is inconclusive and switch to the First Derivative Test. Conclude nothing from f'' alone.\nHow points are lost: Using the test when f''(c)=0 and treating the inconclusive result as a conclusion.",
+  "what_students_need_to_understand": "- An inconclusive result is a statement about the test's limits, not about the function.\n- Concluding 'no extremum' from f''(c)=0 replaces an honest 'I need another method' with a claim the test never actually made."
+ },
+ "5.8": {
+  "answer_move": "Build the sign charts for f' and f'' first, then sketch only the features those charts actually support.",
+  "common_point_loss": "Drawing a graph from intuition without tying features to derivative sign or second-derivative sign.",
+  "core_idea": "- A sketch should only show what the derivative evidence actually supports.\n- Gather the sign charts for f' and f'' first.\n- Let those charts, not intuition about what a graph 'should' look like, decide every feature drawn.",
+  "how_this_becomes_points": "Full credit requires every sketched feature to be traceable to a specific piece of sign-chart evidence, not added because it looks reasonable.",
+  "practice_bridge": "Before drawing any feature, name the specific piece of derivative evidence, from f' or from f'', that supports it.",
+  "quick_take": "The answer move: Build the sign charts for f' and f'' first, then sketch only the features those charts support.\nHow points are lost: Drawing a graph from intuition without tying features to the sign of f' or f''.",
+  "what_students_need_to_understand": "- Each graph feature, an extremum, an inflection point, a concavity change, needs its own piece of derivative evidence before it can be drawn.\n- A feature added from intuition without matching evidence is not supported by the given information."
+ },
+ "5.9": {
+  "answer_move": "Before answering, confirm explicitly which function's graph is shown, then translate its features (zeros, sign, increasing/decreasing) into what they say about the other function.",
+  "common_point_loss": "Confusing the graph of f with the graph of f' when identifying extrema or concavity.",
+  "core_idea": "- A graph of f' is easy to mistake for a graph of f itself.\n- Extrema and concavity of f are read from where the shown f' graph crosses zero and how it behaves.\n- They are not read from the shape of that f' graph as if it directly were f.",
+  "how_this_becomes_points": "Full credit requires correctly identifying which function's graph is shown and translating its features into conclusions about the other function, rather than reading the shown graph as if it directly represented f.",
+  "practice_bridge": "Before reading any feature off a given graph, state explicitly which function, f, f', or f'', that graph represents.",
+  "quick_take": "The answer move: Confirm which function's graph is shown, then translate its features (zeros, sign, increasing/decreasing) into what they say about the other function.\nHow points are lost: Confusing the graph of f with the graph of f' when identifying extrema or concavity.",
+  "what_students_need_to_understand": "- If the graph shown is f', then a zero crossing of that graph corresponds to a critical point of f.\n- Whether f' is increasing or decreasing there corresponds to concavity of f.\n- None of this is read the same way you would read a graph of f directly."
+ },
+ "6.1": {
+  "answer_move": "Name the rate function being accumulated and the interval of accumulation before stating any total, then interpret the result as total change over exactly that interval.",
+  "common_point_loss": "Treating the rate value at one point as the accumulated total over an interval.",
+  "core_idea": "- An accumulation total is only as trustworthy as the rate-times-interval reasoning behind it.\n- Stating the final number without identifying the rate function and the interval it was integrated over does not show where that number came from.",
+  "how_this_becomes_points": "1. State the rate function explicitly.\n2. State the interval of accumulation explicitly.\n3. Connect the integral notation to the total-change interpretation, not just a number pulled from a calculator.",
+  "practice_bridge": "Before answering any accumulation question, write the rate function and its interval of integration as an explicit definite integral before stating any total-change number.",
+  "quick_take": "The answer move: Name the rate function being accumulated and the interval, then interpret the result as total change over exactly that interval.\nHow points are lost: Treating the rate value at one point as the accumulated total over an interval.",
+  "what_students_need_to_understand": "- A rate function describes how fast a quantity is changing at an instant.\n- The definite integral of that rate over an interval gives the total accumulated change, a genuinely different quantity from any single instantaneous value."
+ },
+ "6.10": {
+  "answer_move": "Check the integrand's structure first; if it's an improper rational expression or has an irreducible quadratic denominator, perform the algebraic rewrite as its own visible step before integrating the resulting pieces.",
+  "common_point_loss": "Trying to integrate a complicated rational expression directly without making the needed algebraic rewrite.",
+  "core_idea": "- A rational integrand that does not match a basic antiderivative form must first be rewritten before any technique is applied to it.\n- Use long division when the numerator's degree is at least the denominator's, or completing the square for an irreducible-quadratic denominator.",
+  "how_this_becomes_points": "1. Show the algebraic rewrite (long division or completed-square form) as an explicit step.\n2. Only then apply antiderivative rules to the resulting simpler pieces.",
+  "practice_bridge": "Before choosing an integration technique for a rational integrand, check whether long division or completing the square is needed first, and perform that rewrite as its own visible step.",
+  "quick_take": "The answer move: Check the integrand's structure first. If it is an improper rational expression or has an irreducible quadratic denominator, do the algebraic rewrite as its own visible step before integrating.\nHow points are lost: Integrating a complicated rational expression directly without making the needed algebraic rewrite.",
+  "what_students_need_to_understand": "- Long division and completing the square are preparation steps, not integration techniques themselves.\n- The actual integration only becomes possible once the rewritten pieces individually match a recognizable antiderivative form, such as a basic power rule term plus an arctangent-form term."
+ },
+ "6.11": {
+  "answer_move": "Choose u as the factor that simplifies when differentiated, identify dv, du, and v, write the full by-parts formula, then evaluate the remaining integral to completion.",
+  "common_point_loss": "Dropping the remaining integral or reversing signs in the uv - integral v du step.",
+  "core_idea": "- Integration by parts is not complete once the remaining integral term v du is written down.\n- That remaining integral still has to be evaluated and combined with the uv term into one final antiderivative.\n- A response that stops at the formula's skeleton has not actually integrated anything.",
+  "how_this_becomes_points": "1. Identify u, dv, du, and v explicitly.\n2. Write out the formula integral u dv = uv - integral v du.\n3. Fully evaluate the remaining integral v du to reach one final closed-form antiderivative.",
+  "practice_bridge": "After writing the by-parts formula, always evaluate the remaining integral term to completion before treating the antiderivative as finished.",
+  "quick_take": "The answer move: Choose u as the factor that simplifies when differentiated, identify dv, du, and v, write the full by-parts formula, then finish the remaining integral.\nHow points are lost: Dropping the remaining integral, or reversing signs in the uv - integral v du step.",
+  "what_students_need_to_understand": "- This technique is BC-only content (the CED marks it explicitly BC ONLY, the same tagging pattern used for L'Hospital's other-indeterminate-forms exclusion).\n- Choosing u to be the factor that simplifies upon differentiation is what makes the remaining integral v du solvable rather than more complicated than the original."
+ },
+ "6.12": {
+  "answer_move": "Factor the denominator into distinct linear factors, set up A/(x-a)+B/(x-b), solve for A and B by clearing denominators and substituting convenient x-values, then integrate each term.",
+  "common_point_loss": "Attempting the technique on a repeated linear factor or an irreducible quadratic factor, which are both out of scope, or skipping long division when the numerator's degree is too high.",
+  "core_idea": "- Linear partial fraction decomposition is scoped by the CED to nonrepeating linear factors only.\n- A denominator with a repeated linear factor or an irreducible quadratic factor falls outside what this technique covers, even though BC students learn it.",
+  "how_this_becomes_points": "1. Factor the denominator correctly into distinct linear factors.\n2. Set up the decomposition A/(x-a)+B/(x-b) explicitly.\n3. Solve for the constants.\n4. Integrate each resulting term to a logarithm.",
+  "practice_bridge": "Before setting up a partial fraction decomposition, confirm every factor in the denominator is a distinct linear factor -- if any factor repeats or is an irreducible quadratic, this technique as scoped for the exam does not apply.",
+  "quick_take": "The answer move: Factor the denominator into distinct linear factors and set up A/(x-a)+B/(x-b). Clear denominators, substitute convenient x-values to solve A and B, then integrate each term.\nHow points are lost: Using this on a repeated linear or irreducible quadratic factor (both out of scope), or skipping long division when the numerator's degree is too high.",
+  "what_students_need_to_understand": "- Before setting up A/(x-a) + B/(x-b), confirm the denominator factors into distinct, not repeated, linear factors.\n- Also confirm the numerator's degree is already less than the denominator's, or long division is needed first."
+ },
+ "6.13": {
+  "answer_move": "Rewrite the improper integral as lim(b -> value) of the definite integral from a to b, evaluate the resulting limit, and state convergence with a finite value or divergence based on that limit.",
+  "common_point_loss": "Substituting infinity directly into an antiderivative instead of taking an explicit limit, or failing to split an integral with an interior discontinuity into two separate improper integrals.",
+  "core_idea": "- An improper integral, with an infinite bound or a discontinuous integrand, is only defined as the limit of a proper definite integral as the problematic bound approaches infinity or the point of discontinuity.\n- A numeric answer without that limit step skips the actual definition.",
+  "how_this_becomes_points": "1. Rewrite the improper integral explicitly as a limit of a proper integral.\n2. Evaluate that limit.\n3. State the convergence conclusion (a finite value) or divergence conclusion based on the limit's actual result.",
+  "practice_bridge": "Before evaluating any improper integral, rewrite it explicitly as a limit first, and only conclude convergence if that limit evaluates to an actual finite number.",
+  "quick_take": "The answer move: Rewrite the improper integral as lim(b -> value) of the definite integral from a to b. Evaluate the limit, then state convergence to a finite value or divergence.\nHow points are lost: Substituting infinity directly into an antiderivative instead of taking a limit. Not splitting an interior discontinuity into two improper integrals.",
+  "what_students_need_to_understand": "- The limit must actually be evaluated and shown to exist as a finite value before the integral can be called convergent.\n- If the limit is infinite or does not exist, the integral diverges, regardless of how the final expression looks."
+ },
+ "6.14": {
+  "answer_move": "Before integrating, classify the integrand's structure explicitly among basic rule, substitution-composite, rational-needing-rewrite, or by-parts-product, then apply only the matching technique.",
+  "common_point_loss": "Forcing substitution or a memorized pattern when the integrand structure points elsewhere.",
+  "core_idea": "- Forcing a memorized technique, such as substitution, onto an integrand whose actual structure calls for a different method wastes setup work and often cannot be completed at all.\n- The integrand's structure has to be classified first, before any specific rule is chosen.",
+  "how_this_becomes_points": "1. Show an explicit classification step, naming which structural category the integrand fits.\n2. Show it before the chosen technique is applied, not a technique applied first and abandoned if it fails.",
+  "practice_bridge": "Before starting any integration, explicitly name which structural category, basic rule, substitution, algebraic rewrite, or by-parts, the integrand fits, then apply only that matching technique.",
+  "quick_take": "The answer move: Before integrating, classify the integrand as basic rule, substitution-composite, rational-needing-rewrite, or by-parts-product, then apply only the matching technique.\nHow points are lost: Forcing substitution or a memorized pattern when the integrand's structure points elsewhere.",
+  "what_students_need_to_understand": "1. Does the integrand match a basic reverse-derivative rule directly?\n2. Does it have a composite structure suited to substitution?\n3. Is it a rational expression needing an algebraic rewrite first?\n4. Is it a product suited to integration by parts?"
+ },
+ "6.2": {
+  "answer_move": "List each subinterval's width and sample height as base times height, sum the products, then attach units to the final total.",
+  "common_point_loss": "Using the wrong endpoint or assuming all subintervals have equal width when they do not.",
+  "core_idea": "- A Riemann sum is only as defensible as its subinterval widths and sample-point choice.\n- Reporting a numeric approximation without showing which endpoint (left, right, or midpoint) generated each height, and the width used, does not earn credit even when the arithmetic is right.",
+  "how_this_becomes_points": "1. Show each subinterval's width.\n2. Show the chosen sample height.\n3. Write them as an explicit product before summing, not just a final number.",
+  "practice_bridge": "Whenever subinterval widths in a table are unequal, write out each width times height term explicitly before summing, rather than assuming a uniform width shortcut.",
+  "quick_take": "The answer move: List each subinterval's width and sample height as base times height, sum the products, then attach units to the total.\nHow points are lost: Using the wrong endpoint, or assuming all subintervals have equal width when they do not.",
+  "what_students_need_to_understand": "- The CED does not codify universal over/underestimate rules by name; that a right sum overestimates an increasing function, for instance, is standard teaching convention, not required CED text.\n- A response still must show its subinterval structure explicitly, since that structure is what's actually being scored."
+ },
+ "6.3": {
+  "answer_move": "Before evaluating, explicitly restate what the integral symbol claims: an integrand, a variable, and bounds a and b, matching the limit-of-sums definition.",
+  "common_point_loss": "Misreading the bounds or treating definite integral notation as an antiderivative request only.",
+  "core_idea": "- Definite integral notation is the limit of a Riemann sum: the integral from a to b of f(x)dx equals the limit, as the maximum subinterval width goes to zero, of the sum of sample heights times widths.\n- Reading the symbol as just 'find area' misses what the notation actually asserts.",
+  "how_this_becomes_points": "1. Identify the integrand.\n2. Identify the variable of integration.\n3. Identify the bounds a and b as matching the Riemann sum's function and interval, not just recognizing that 'integral' means 'area.'",
+  "practice_bridge": "Before evaluating any definite integral, restate in words what the notation is claiming as a limit of a Riemann sum before applying any shortcut for computing its value.",
+  "quick_take": "The answer move: Restate what the integral symbol claims: an integrand, a variable, and bounds a and b, matching the limit-of-sums definition.\nHow points are lost: Misreading the bounds, or treating definite integral notation as only an antiderivative request.",
+  "what_students_need_to_understand": "- Moving between summation notation, a Riemann sum picture, and definite integral notation is itself a tested skill.\n- Misreading which function is being summed, or which variable the bounds refer to, breaks the translation even when the final area value would have been correct."
+ },
+ "6.4": {
+  "answer_move": "Write g'(x) = f(x) as an explicit general statement first (applying the chain rule if the bound is a function of x, not x itself), then substitute the specific x-value.",
+  "common_point_loss": "Replacing the accumulation function with a number or forgetting the chain rule for variable bounds.",
+  "core_idea": "- Stating the final derivative value of an accumulation function without an explicit statement that g'(x) = f(x) (the Fundamental Theorem's own claim) does not earn the FTC-statement point, even if the final numeric answer is fully correct.\n- The answer and the FTC statement are two separate, independently scored requirements.",
+  "how_this_becomes_points": "1. State the explicit general statement g'(x) = f(x) (adjusted by chain rule if the upper bound is not x) as its own step.\n2. Give it separately from, and in addition to, the final numeric answer.",
+  "practice_bridge": "Before computing any accumulation-function derivative numerically, write the general statement g'(x) = f(x) (with chain rule adjustment if needed) as its own explicit step.",
+  "quick_take": "The answer move: Write g'(x) = f(x) as a general statement first, applying the chain rule if the bound is a function of x, then substitute the x-value.\nHow points are lost: Replacing the accumulation function with a number, or forgetting the chain rule for variable bounds.",
+  "what_students_need_to_understand": "- A real documented AP error confuses the derivative of an accumulation function with a difference quotient -- writing g'(8) = f(8) - f(6) instead of the correct g'(8) = f(8).\n- That error can still earn the answer point if numerically consistent, but never the separate FTC-statement point, because it never actually states the theorem's claim."
+ },
+ "6.5": {
+  "answer_move": "Explicitly relabel the given integrand as F'(x), then use its sign for increasing/decreasing and its own increasing/decreasing behavior for F's concavity.",
+  "common_point_loss": "Judging the accumulation function directly from the area picture without using the integrand as its derivative.",
+  "core_idea": "- Reading an accumulation function's increasing/decreasing or concavity behavior directly off the area picture answers the question using the wrong object's behavior.\n- The integrand should be treated as the accumulation function's own derivative first.",
+  "how_this_becomes_points": "1. Treat the given integrand as the derivative of the accumulation function.\n2. Apply standard sign-of-derivative reasoning to reach conclusions about the accumulation function itself.",
+  "practice_bridge": "Whenever a question gives the graph of an integrand and asks about the accumulation function's behavior, relabel the integrand as F' explicitly before applying any increasing/decreasing or concavity rule.",
+  "quick_take": "The answer move: Relabel the given integrand as F'(x). Use its sign for increasing or decreasing, and its own increasing or decreasing behavior for F's concavity.\nHow points are lost: Judging the accumulation function from the area picture without using the integrand as its derivative.",
+  "what_students_need_to_understand": "- The integrand f is literally F' for the accumulation function F(x) = integral from a to x of f(t)dt.\n- Every increasing/decreasing and concavity fact about F must be derived through f's sign and f's own increasing/decreasing behavior, exactly like any other first- and second-derivative analysis."
+ },
+ "6.6": {
+  "answer_move": "Write the requested integral as an explicit sum or difference of the given sub-integrals, naming which property (additivity, sign reversal, constant multiple) justifies each step.",
+  "common_point_loss": "Adding areas without accounting for sign or reversed bounds.",
+  "core_idea": "- Combining partial areas from a graph or table using definite integral properties requires explicitly tracking sign and interval direction.\n- Adding magnitudes together without checking whether an interval was traversed backward or whether a piece lies below the axis treats every area as automatically positive, which the properties do not guarantee.",
+  "how_this_becomes_points": "1. Rewrite the requested integral explicitly in terms of the given sub-integrals.\n2. Name the specific property invoked (additivity, reversal, or constant multiple).\n3. Do not give a combined number with no visible property-based justification.",
+  "practice_bridge": "Before combining any partial areas, name explicitly which property, additivity, sign reversal, or constant multiple, justifies each step in rewriting the requested integral.",
+  "quick_take": "The answer move: Write the requested integral as a sum or difference of the given sub-integrals, naming the property (additivity, sign reversal, constant multiple) behind each step.\nHow points are lost: Adding areas without accounting for sign or reversed bounds.",
+  "what_students_need_to_understand": "- Interval additivity, sign reversal on reversed bounds, and constant-multiple scaling are algebraic properties of the integral itself, not just bookkeeping conventions.\n- Misapplying any one of them produces a genuinely wrong total, not just an imprecise one."
+ },
+ "6.7": {
+  "answer_move": "Find an antiderivative F explicitly, compute F(b) minus F(a) in that exact order, then attach the contextual units and sign interpretation.",
+  "common_point_loss": "Subtracting in the wrong order or forgetting that a definite integral can be negative when it represents signed change.",
+  "core_idea": "- Evaluating a definite integral via the Fundamental Theorem requires subtracting the antiderivative's value at the lower bound from its value at the upper bound in that specific order.\n- Reversing the order changes the sign and, when the integral represents signed change, silently converts a real decrease into a reported increase or vice versa.",
+  "how_this_becomes_points": "1. Write an explicit antiderivative F.\n2. Evaluate F(b) minus F(a) in that order.\n3. Interpret the result in context, including units when the integral represents a real-world change.",
+  "practice_bridge": "Always write the subtraction explicitly as F(upper bound) minus F(lower bound) in that order, and accept a negative result as meaningful when the integrand can be negative.",
+  "quick_take": "The answer move: Find an antiderivative F, compute F(b) minus F(a) in that exact order, then attach the contextual units and sign interpretation.\nHow points are lost: Subtracting in the wrong order, or forgetting a definite integral can be negative when it represents signed change.",
+  "what_students_need_to_understand": "- A definite integral can be negative when the integrand represents a rate that is negative over part or all of the interval.\n- A negative final answer is not automatically a sign of an arithmetic error -- it may be exactly what a decreasing accumulated quantity should produce."
+ },
+ "6.8": {
+  "answer_move": "Ask explicitly what function differentiates to the given integrand, verify by differentiating the proposed antiderivative, then append +C since no bounds restrict the family to one member.",
+  "common_point_loss": "Forgetting +C or applying derivative rules forward instead of reversing them.",
+  "core_idea": "- An indefinite integral names an entire family of antiderivatives, not one specific function.\n- Omitting the constant of integration when no bounds are given reports only one member of that family as if it were the unique answer, which is not what the indefinite integral notation actually represents.",
+  "how_this_becomes_points": "1. Apply the correct reverse-derivative rule.\n2. Include the constant of integration, +C, whenever no bounds are given.",
+  "practice_bridge": "After finding any indefinite integral, check explicitly whether bounds were given -- if not, append +C before considering the answer complete.",
+  "quick_take": "The answer move: Ask what function differentiates to the integrand, verify by differentiating your antiderivative, then append +C since no bounds restrict the family.\nHow points are lost: Forgetting +C, or applying derivative rules forward instead of reversing them.",
+  "what_students_need_to_understand": "- Finding an antiderivative is the reverse operation of differentiation.\n- Check it by differentiating the proposed answer and confirming it reproduces the original integrand exactly, not by pattern-matching to a memorized rule alone."
+ },
+ "6.9": {
+  "answer_move": "Define u and du explicitly, rewrite the whole integral with no x remaining, and for a definite integral convert the bounds to u-values before evaluating in u.",
+  "common_point_loss": "Leaving a mix of x and u in the same integral or forgetting to adjust definite bounds.",
+  "core_idea": "- Substitution requires every instance of the original variable to be rewritten in terms of the new variable u, including the differential.\n- Leaving a mixed expression with both x and u present part way through is not a valid intermediate step; it is an unfinished substitution that cannot be integrated as written.",
+  "how_this_becomes_points": "1. Define u and du explicitly.\n2. Rewrite the entire integral purely in terms of u with no x remaining.\n3. For definite integrals, convert the bounds to u-values before evaluating.",
+  "practice_bridge": "For any definite integral solved by substitution, convert the bounds to u-values as an explicit step at the same time u and du are defined, before integrating.",
+  "quick_take": "The answer move: Define u and du, rewrite the whole integral with no x remaining, and for a definite integral convert the bounds to u-values before evaluating.\nHow points are lost: Leaving a mix of x and u in the same integral, or forgetting to adjust definite bounds.",
+  "what_students_need_to_understand": "- For a definite integral, the bounds themselves must be converted from x-values to the corresponding u-values at the moment of substitution.\n- Integrating in terms of u while still using the original x-bounds evaluates the wrong quantity entirely."
+ },
+ "7.1": {
+  "answer_move": "Identify the quantity and what its rate depends on, then write dy/dx (or dy/dt) equals that dependency as the model, stopping there rather than solving it.",
+  "common_point_loss": "Writing a formula for y instead of an equation for the rate of change.",
+  "core_idea": "- A differential equation models a rate relationship, so the equation itself must be written in terms of dy/dx (or dy/dt) equal to an expression.\n- Writing a formula for y directly, without ever expressing the rate, skips past what a differential equation model actually is.",
+  "how_this_becomes_points": "- Write the differential equation explicitly as dy/dx (or dy/dt) equals an expression in the relevant variables.\n- Do not give a solved formula for y.",
+  "practice_bridge": "Before answering any modeling question, check whether the response is an equation for a rate (dy/dx or dy/dt equals something) or an already-solved formula, and stop at the rate equation unless solving is explicitly asked for.",
+  "quick_take": "The answer move: Identify the quantity and what its rate depends on, then write dy/dx (or dy/dt) equal to that dependency as the model. Stop there; do not solve it.\nHow points are lost: Writing a formula for y instead of an equation for the rate of change.",
+  "what_students_need_to_understand": "- The modeling step asks only for the rate relationship as an equation, not yet its solution.\n- Solving that equation is a separate, later step handled by other topics in this unit."
+ },
+ "7.2": {
+  "answer_move": "When asked to verify a particular solution, perform both checks as separate explicit steps: differentiate-and-substitute for the equation, then plug in the initial point for the condition.",
+  "common_point_loss": "Checking only the initial condition or only the equation, rather than verifying both when both are asked.",
+  "core_idea": "- Verifying a solution to a differential equation with an initial condition requires checking two separate things.\n- The derivative of the proposed solution must match the equation's right-hand side, and the proposed solution must actually pass through the given initial point.\n- Confirming only one does not verify the whole claim.",
+  "how_this_becomes_points": "1. Differentiate and substitute to verify the equation.\n2. Separately substitute the initial x and y values to verify the condition.\n3. Show both checks explicitly when both are part of the claim.",
+  "practice_bridge": "Whenever a proposed solution comes with an initial condition, verify the differential equation and the initial condition as two separate, explicitly shown steps.",
+  "quick_take": "The answer move: To verify a particular solution, do two separate checks: differentiate and substitute into the equation, then plug in the initial point for the condition.\nHow points are lost: Checking only the initial condition or only the equation when both are asked.",
+  "what_students_need_to_understand": "- These are two independent checks.\n- The differentiation-and-substitution check confirms the equation is satisfied everywhere.\n- The initial-condition check confirms this particular member of the solution family is the one asked about."
+ },
+ "7.3": {
+  "answer_move": "Compute dy/dx independently at each given point, then draw a short segment with that exact sign and steepness, without connecting it visually to neighboring points.",
+  "common_point_loss": "Drawing solution curves when the task asks for field segments, or ignoring the sign of the slope.",
+  "core_idea": "- Each segment in a slope field represents only the local slope, computed from dy/dx at that single point.\n- The segment's length or its connection to neighboring segments carries no meaning.\n- A slope field is a grid of independent local directions, not a sketch of any one solution curve.",
+  "how_this_becomes_points": "1. Compute the slope correctly at each specified point.\n2. Draw it as a short segment with the correct sign and relative steepness.\n3. Do not draw it as part of a continuous curve.",
+  "practice_bridge": "Before sketching any slope field, compute dy/dx independently at each required point and draw only a short segment there, resisting the urge to connect segments into a smooth curve.",
+  "quick_take": "The answer move: Compute dy/dx separately at each given point, then draw a short segment with that exact sign and steepness, not connected to neighboring points.\nHow points are lost: Drawing solution curves when the task asks for field segments, or ignoring the sign of the slope.",
+  "what_students_need_to_understand": "- Sketching a field correctly means treating every point as its own independent slope calculation.\n- A segment drawn too long, or drawn to visually connect with the next one, misrepresents what the field is actually showing."
+ },
+ "7.4": {
+  "answer_move": "Starting from the given point, trace the solution curve by following the local slope directions step by step, and describe behavior in terms of what those directions imply.",
+  "common_point_loss": "Reading the slope field as a graph of y-values rather than as directions for solution curves.",
+  "core_idea": "- A slope field's segments describe directions a solution curve would follow, not the values of y itself.\n- Reading the field as if it were a direct graph of y against x, rather than as instructions for how a solution moves, answers the wrong question about the picture.",
+  "how_this_becomes_points": "1. Describe the behavior (increasing, decreasing, leveling off, or changing direction).\n2. Tie it explicitly to following the field's local slope directions from the given starting point, not just a description of the picture's general appearance.",
+  "practice_bridge": "Before describing any slope-field behavior, explicitly trace a solution curve from the given starting point by following local directions, rather than reading the field as a plotted graph.",
+  "quick_take": "The answer move: From the given point, trace the solution curve by following the local slope directions step by step, and describe behavior in terms of those directions.\nHow points are lost: Reading the slope field as a graph of y-values rather than as directions for solution curves.",
+  "what_students_need_to_understand": "- Qualitative reasoning from a slope field means tracing how a solution curve would move by following the local directions point to point.\n- This includes recognizing where segments flatten toward an equilibrium or where the direction reverses."
+ },
+ "7.5": {
+  "answer_move": "At every step, recompute the slope using the point you currently have, multiply by the step size to get the change in y, update to the new point, and repeat without skipping any intermediate step.",
+  "common_point_loss": "Using the slope from the endpoint instead of the current point or skipping intermediate steps.",
+  "core_idea": "- Euler's Method has no single CED-mandated formula or step-size notation.\n- It is defined conceptually as repeated tangent-line approximation.\n- What actually earns credit is using the current point's own slope for each step, not any particular symbolic convention.",
+  "how_this_becomes_points": "1. Recompute the slope from the current (x,y) point at every single step.\n2. Make each step's change in y equal to that current slope times the step size.\n3. Skip no steps between the start and the target x-value.",
+  "practice_bridge": "For every Euler's Method step, explicitly recompute the slope at the point you currently have before moving to the next step, and never reuse an earlier step's slope value.",
+  "quick_take": "The answer move: At every step, recompute the slope at the current point. Multiply by the step size for the change in y, update the point, and skip no steps.\nHow points are lost: Using the slope from the endpoint instead of the current point, or skipping intermediate steps.",
+  "what_students_need_to_understand": "- This BC-only technique repeats the same tangent-line-approximation idea used in linearization, just applied step by step.\n- At each stage, the slope must come from the point you are currently standing at, not from where you are heading or from an earlier point."
+ },
+ "7.6": {
+  "answer_move": "Separate all y-terms with dy from all x-terms with dx as an explicit step, integrate each side using the rule matching its actual structure (not an assumed logarithmic form), and include +C.",
+  "common_point_loss": "Mixing x and y after separation or omitting the integration constant.",
+  "core_idea": "- The CED states directly that failing to separate variables, or omitting the constant of integration, severely limits the points a student can earn.\n- These are not minor stylistic slips; they are treated as substantive breaks in the required solution method.",
+  "how_this_becomes_points": "1. Fully separate the variables (all y-terms with dy, all x-terms with dx) as an explicit step.\n2. Integrate both sides using the antiderivative rule that actually matches each side's structure.\n3. Include +C.",
+  "practice_bridge": "After separating variables, check the actual structure of each side before choosing an antiderivative rule, rather than defaulting to a logarithmic form just because the original equation involved a fraction.",
+  "quick_take": "The answer move: Separate all y-terms with dy from all x-terms with dx. Integrate each side by the rule matching its actual structure (not an assumed logarithm), and include +C.\nHow points are lost: Mixing x and y after separation, or omitting the integration constant.",
+  "what_students_need_to_understand": "- A documented misconception is assuming every differential equation involving fractions has a logarithmic solution.\n- The actual antiderivative depends entirely on the specific separated expression.\n- Forcing a logarithmic form onto the wrong structure produces a genuinely incorrect antiderivative."
+ },
+ "7.7": {
+  "answer_move": "Solve generally, substitute the initial condition explicitly to solve for C, present the particular solution, then check whether the initial point restricts which piece of the domain is valid.",
+  "common_point_loss": "Leaving the answer with an undetermined C or applying the initial condition to the derivative instead of the solution.",
+  "core_idea": "- A general solution found by separation of variables can be subject to domain restrictions.\n- The algebraic solution formula may only be valid on the connected piece of its domain that actually contains the given initial point, not across its entire algebraic domain.",
+  "how_this_becomes_points": "1. Solve generally.\n2. Substitute the initial condition to determine C.\n3. Present the particular solution.\n4. Check whether the initial point restricts the solution's valid domain.",
+  "practice_bridge": "After determining C from the initial condition, check explicitly whether that same initial point restricts the particular solution to less than its full algebraic domain.",
+  "quick_take": "The answer move: Solve generally, then substitute the initial condition to solve for C. Present the particular solution and check whether the initial point restricts which piece of the domain is valid.\nHow points are lost: Leaving C undetermined, or applying the initial condition to the derivative instead of the solution.",
+  "what_students_need_to_understand": "- Solving for C using the initial condition determines one specific curve from the general family.\n- That curve's valid domain must also be checked against the initial point, since some particular solutions are legitimately restricted to less than their full algebraic domain."
+ },
+ "7.8": {
+  "answer_move": "Confirm the rate is proportional to the current amount (dy/dt = ky), then apply y = y0*e^(kt) directly using the given initial value and interpret the sign of k.",
+  "common_point_loss": "Using a linear model when the rate depends on the current amount.",
+  "core_idea": "- The exponential model dy/dt = ky with solution y = y0*e^(kt) may be used or interpreted directly, without re-deriving it from the differential equation each time.\n- A response is not required to re-solve the differential equation by separation whenever the exponential form is already the appropriate model.",
+  "how_this_becomes_points": "1. Recognize the dy/dt = ky structure explicitly.\n2. Apply the exponential solution form with the correct initial value.\n3. Interpret the sign of k correctly in context.",
+  "practice_bridge": "Once a rate is confirmed proportional to the current amount, apply the exponential solution form directly with the correct initial value rather than re-deriving it every time.",
+  "quick_take": "The answer move: Confirm the rate is proportional to the current amount (dy/dt = ky). Then apply y = y0*e^(kt) with the given initial value and interpret the sign of k.\nHow points are lost: Using a linear model when the rate depends on the current amount.",
+  "what_students_need_to_understand": "- Recognizing the dy/dt = ky structure (rate proportional to the current amount) is what identifies this as an exponential model in the first place.\n- The sign of k then determines growth (k>0) versus decay (k<0), which must be interpreted in the context given."
+ },
+ "7.9": {
+  "answer_move": "Set the logistic differential equation's right-hand side to zero to find both equilibria, identify the nonzero one as the carrying capacity, and locate fastest growth at half that value.",
+  "common_point_loss": "Treating logistic growth as ordinary exponential growth with no upper limit.",
+  "core_idea": "- A logistic model's rate of change depends on both the current population size and its distance from the carrying capacity.\n- Setting the rate expression equal to zero identifies the two equilibrium values (zero and the carrying capacity).\n- Growth is fastest exactly halfway between them, not at either equilibrium.",
+  "how_this_becomes_points": "1. Find the equilibrium values by setting the logistic rate expression to zero.\n2. Identify the carrying capacity as the nonzero equilibrium.\n3. Identify the fastest-growth point as half of the carrying capacity, not confused with either equilibrium.",
+  "practice_bridge": "For any logistic model, set the rate expression to zero to find both equilibria first, then locate fastest growth at half the carrying capacity rather than assuming it occurs near either equilibrium.",
+  "quick_take": "The answer move: Set the logistic equation's right-hand side to zero to find both equilibria. Take the nonzero one as the carrying capacity and place fastest growth at half that value.\nHow points are lost: Treating logistic growth as ordinary exponential growth with no upper limit.",
+  "what_students_need_to_understand": "- This BC-only model is genuinely different from ordinary exponential growth.\n- The rate factor includes a term that shrinks toward zero as the population approaches carrying capacity, so the growth rate itself changes shape rather than staying proportional to population size alone."
+ },
+ "8.1": {
+  "answer_move": "Before computing, write out the average-value formula with the integral symbol present, confirming it is not the endpoint-slope formula for average rate of change.",
+  "common_point_loss": "Confusing average value with slope between endpoints.",
+  "core_idea": "- Average value, (1/(b-a)) times the integral of f from a to b, is a genuinely different quantity from average rate of change, (f(b)-f(a))/(b-a).\n- Computing the second when the first was requested is a documented, real AP scoring error, not just an unfortunate name collision.",
+  "how_this_becomes_points": "Full credit requires the average-value formula, with the definite integral explicitly present, not the two-point slope formula between endpoints.",
+  "practice_bridge": "Before computing an average-value question, check explicitly whether the formula involves an integral (average value) or just the two endpoint values (average rate of change).",
+  "quick_take": "The answer move: Write out the average-value formula with the integral symbol present, confirming it is not the endpoint-slope formula for average rate of change.\nHow points are lost: Confusing average value with the slope between endpoints.",
+  "what_students_need_to_understand": "- Average rate of change only needs the two endpoint values of f.\n- Average value needs the entire integral of f across the interval, so a response using only f(a) and f(b) has not actually engaged with what average value asks for."
+ },
+ "8.10": {
+  "answer_move": "Write the radius as the function value adjusted by the shift to the actual rotation line, confirm it as a distance, then square it inside the volume integral.",
+  "common_point_loss": "Using f(x) as the radius when the axis is shifted away from the coordinate axis.",
+  "core_idea": "- When a region revolves around a non-coordinate line, the radius must be the distance between the curve and that specific rotation line, not the function value itself.\n- Reusing the function value directly silently assumes the axis is y=0 or x=0.",
+  "how_this_becomes_points": "1. Write the radius explicitly as the distance from the curve to the stated rotation line (function value adjusted by the shift, not the function value alone).\n2. Square it inside the integral.",
+  "practice_bridge": "Whenever the axis of rotation is not a coordinate axis, write the radius explicitly as the function value adjusted by the shift to that specific line, before squaring it.",
+  "quick_take": "The answer move: Write the radius as the function value adjusted by the shift to the actual rotation line. Confirm it is a distance, then square it in the volume integral.\nHow points are lost: Using f(x) as the radius when the axis is shifted away from the coordinate axis.",
+  "what_students_need_to_understand": "- The radius-as-distance idea is the same geometric concept used for a coordinate-axis disc method, just generalized.\n- Subtract (or add) the shift amount to the function value to get the actual distance to the given rotation line before squaring it."
+ },
+ "8.11": {
+  "answer_move": "Identify the outer radius R and inner radius r explicitly, write R^2 - r^2 as the structural form, then confirm the result is resolved to a positive volume by sign or bounds if the subtraction was reversed.",
+  "common_point_loss": "Subtracting radii before squaring or reversing inner and outer radii.",
+  "core_idea": "- A washer's R-squared-minus-r-squared form earns its own structural point, separate from having correct radii.\n- An accidental r-squared-minus-R-squared reversal is self-correcting and still earns full credit once resolved, by a leading negative sign or by flipped bounds.",
+  "how_this_becomes_points": "1. Include the R-squared-minus-r-squared structural form.\n2. Identify the correct outer and inner radius expressions.\n3. If the subtraction is accidentally reversed, resolve that reversal explicitly by a sign or by the integration bounds, not left as an unresolved negative volume.",
+  "practice_bridge": "If a washer setup's subtraction order comes out reversed, resolve it explicitly with a sign or flipped bounds rather than treating the reversal itself as disqualifying, since the radius identification underneath may still be entirely correct.",
+  "quick_take": "The answer move: Identify outer radius R and inner radius r, and write R^2 - r^2 as the structural form. If the subtraction was reversed, confirm the volume comes out positive by sign or bounds.\nHow points are lost: Subtracting radii before squaring, or reversing inner and outer radii.",
+  "what_students_need_to_understand": "- The subtraction order (outer squared minus inner squared) and the specific radius values being correct are scored as genuinely separate components.\n- Getting the radii right but reversing which one is squared-and-subtracted-from-which is a real, distinct error from having the wrong radius values entirely."
+ },
+ "8.12": {
+  "answer_move": "Adjust both the outer and inner function values by the same shift to the actual rotation line before squaring either one, preserving the R^2 - r^2 washer structure.",
+  "common_point_loss": "Forgetting to adjust radii for the shifted axis.",
+  "core_idea": "- Revolving a region around a shifted (non-axis) line requires every radius to include that line's constant shift.\n- Omitting the shift breaks the washer integrand's recognized R-squared-minus-r-squared pattern entirely, which is a documented, real scoring failure distinct from simply computing a wrong final numeric answer.",
+  "how_this_becomes_points": "1. Write both the outer and inner radii as distances to the actual shifted rotation line (each function value adjusted by the same shift).\n2. Preserve the recognized R-squared-minus-r-squared washer form.",
+  "practice_bridge": "Whenever revolving around a shifted line, apply the same constant adjustment to both the outer and inner radius before squaring either one, and check both radii were adjusted, not just one.",
+  "quick_take": "The answer move: Adjust both outer and inner function values by the same shift to the actual rotation line before squaring either. Keep the R^2 - r^2 washer structure.\nHow points are lost: Forgetting to adjust the radii for the shifted axis.",
+  "what_students_need_to_understand": "- The shift must be applied to both the outer and inner radii consistently.\n- Both distances are being measured from the same shifted rotation line, not from the original coordinate axis the functions were originally defined against."
+ },
+ "8.13": {
+  "answer_move": "Find the derivative first, square it and add 1 inside a square root, then integrate that expression over the correct bounds.",
+  "common_point_loss": "Using area under the curve instead of the arc length formula.",
+  "core_idea": "- Arc length is BC-only content, carrying its own dedicated Enduring Understanding separate from the area-and-volume group the rest of this unit belongs to.\n- It is not an AB-eligible topic despite sharing the same unit as area and volume applications.",
+  "how_this_becomes_points": "1. Find the derivative explicitly.\n2. Square it inside the square-root expression sqrt(1 + (dy/dx)^2).\n3. Integrate over the correct interval.\n4. Recognize the topic as BC-only content.",
+  "practice_bridge": "Before setting up any arc length integral, find the derivative explicitly first, and confirm it (not the original function) is what gets squared inside the square root.",
+  "quick_take": "The answer move: Find the derivative, square it and add 1 inside a square root, then integrate that expression over the correct bounds.\nHow points are lost: Using area under the curve instead of the arc length formula.",
+  "what_students_need_to_understand": "- The arc length integral, the integral of the square root of 1 plus the derivative squared, needs the derivative found first and squared inside the square root before integrating over the correct bounds.\n- Treating the base function's own value as part of the formula, rather than its derivative, produces a completely different (and wrong) integrand."
+ },
+ "8.2": {
+  "answer_move": "Differentiate the antiderivative back to check every leading constant is correct before using it to compute a final position or displacement value.",
+  "common_point_loss": "Reporting displacement when the question asks for total distance traveled.",
+  "core_idea": "- When position is recovered from velocity by antidifferentiation, the antiderivative's leading constant must be exactly correct.\n- A wrong constant carried through otherwise-clean arithmetic disqualifies the final position value outright, unlike some other units' more forgiving wrong-value-but-consistent-process credit.",
+  "how_this_becomes_points": "- Compute the antiderivative's leading constant correctly (matching the actual antiderivative rule applied).\n- An incorrect constant blocks eligibility for the final position or displacement value even if every other step is executed cleanly.",
+  "practice_bridge": "Before using any antiderivative for a motion problem's final answer, differentiate it back to confirm every leading constant is exactly correct.",
+  "quick_take": "The answer move: Differentiate the antiderivative to check every leading constant is correct before using it to compute a final position or displacement.\nHow points are lost: Reporting displacement when the question asks for total distance traveled.",
+  "what_students_need_to_understand": "- This is a stricter rule than the linearization or related-rates follow-through pattern seen elsewhere.\n- A motion problem's antiderivative constant is treated as a correctness gate for the final answer, not just one input that can be wrong and still earn downstream credit."
+ },
+ "8.3": {
+  "answer_move": "When a later part depends on an earlier accumulated-change result, reuse that earlier value or expression exactly as established, applying the correct final-amount logic on top of it.",
+  "common_point_loss": "Forgetting the initial amount or attaching the rate's units instead of the accumulated quantity's units.",
+  "core_idea": "- In a multi-part applied-context question, a later part is explicitly allowed to import a value computed in an earlier part.\n- This holds even for a value that turned out to be numerically wrong, and the later part can still earn full credit as long as it is used consistently.",
+  "how_this_becomes_points": "- Use the earlier value or expression consistently with correct accumulated-change logic, even when that earlier value was itself wrong.\n- A later part is not penalized for an error that originated upstream.",
+  "practice_bridge": "When a later part depends on an earlier numeric result, check whether that earlier value is being used consistently and correctly, rather than assuming an earlier error automatically costs credit again downstream.",
+  "quick_take": "The answer move: When a later part depends on an earlier accumulated-change result, reuse that value or expression exactly, applying the correct final-amount logic on top of it.\nHow points are lost: Forgetting the initial amount, or attaching the rate's units instead of the accumulated quantity's units.",
+  "what_students_need_to_understand": "- This cross-part consistency rule means the accumulated-change setup in this topic does not need to be recomputed from scratch in a later part.\n- Using the previously established value or expression consistently is what earns credit, not re-deriving a fresh number."
+ },
+ "8.4": {
+  "answer_move": "Solve explicitly for where the two functions are equal to get the bounds, verify which function is on top by testing a point, then integrate top minus bottom.",
+  "common_point_loss": "Reversing top and bottom or failing to split intervals when the top function changes.",
+  "core_idea": "- Finding the area between two x-functions requires the actual intersection x-values as the integration bounds, found by solving where the functions are equal.\n- Guessing bounds from a rough sketch, rather than solving for them, risks integrating over the wrong interval entirely.",
+  "how_this_becomes_points": "1. Solve explicitly for the intersection x-values as the bounds.\n2. Confirm the top-minus-bottom subtraction order by checking function values (not just a sketch) before integrating.",
+  "practice_bridge": "Before setting up any area-between-curves integral, solve explicitly for the intersection x-values rather than assuming the given interval's endpoints are the correct bounds.",
+  "quick_take": "The answer move: Solve for where the two functions are equal to get the bounds. Test a point to see which is on top, then integrate top minus bottom.\nHow points are lost: Reversing top and bottom, or failing to split the interval when the top function changes.",
+  "what_students_need_to_understand": "- Which function is on top can change partway through the interval.\n- The bounds and the top-minus-bottom order both need to be confirmed by the functions' actual values, not assumed from a quick visual impression."
+ },
+ "8.5": {
+  "answer_move": "Solve each curve explicitly for x in terms of y, identify which expression is rightmost by testing a value, then integrate right minus left with respect to y.",
+  "common_point_loss": "Using dx bounds or top-minus-bottom logic when the setup requires horizontal slices.",
+  "core_idea": "- Area between curves as functions of y requires both curves rewritten with x isolated as a function of y.\n- Then integrate the rightmost x-expression minus the leftmost x-expression with respect to y.\n- Relabeling an x-based setup instead skips the actual rewrite this setup requires.",
+  "how_this_becomes_points": "1. Solve each curve explicitly for x as a function of y.\n2. Identify the rightmost minus leftmost x-expression by testing a value.\n3. Take the integral with respect to y over the correct y-bounds.",
+  "practice_bridge": "Before choosing a vertical or horizontal slice setup, check whether both curves are naturally functions of x or of y, and use whichever setup avoids splitting a curve into unnecessary branches.",
+  "quick_take": "The answer move: Solve each curve for x in terms of y and test a value to see which expression is rightmost. Then integrate right minus left with respect to y.\nHow points are lost: Using dx bounds or top-minus-bottom logic when the setup requires horizontal slices.",
+  "what_students_need_to_understand": "- This topic is chosen specifically when solving for x in terms of y is easier or required (such as when a curve is not a function of x, like a sideways parabola).\n- Simply reusing an x-based setup with variable names swapped skips the genuine rewrite needed."
+ },
+ "8.6": {
+  "answer_move": "Solve for every intersection point between the two curves, split the region at each one, verify the top-bottom order separately on each sub-interval, then add the resulting integrals.",
+  "common_point_loss": "Using one integral across the whole interval when the upper and lower functions switch.",
+  "core_idea": "- When two curves cross more than twice, the top-minus-bottom relationship can flip between intersection points.\n- The region has to be split at every intersection point, with the subtraction order re-checked on each resulting sub-interval.\n- A single subtraction order carried across the whole span will be wrong on at least one piece.",
+  "how_this_becomes_points": "1. Identify every intersection point as a boundary between sub-intervals.\n2. Re-verify the top-minus-bottom order (by testing a point) on each individual sub-interval.\n3. Then add the separate integrals.",
+  "practice_bridge": "Before integrating, solve for every intersection point between the two curves and treat each one as a boundary between sub-intervals, re-checking the top-bottom order within each piece separately.",
+  "quick_take": "The answer move: Solve for every intersection of the two curves, split the region at each one, check the top-bottom order on each sub-interval, then add the integrals.\nHow points are lost: Using one integral across the whole interval when the upper and lower functions switch.",
+  "what_students_need_to_understand": "- Finding all the intersection points is itself part of the setup work being tested here, not just a preliminary step.\n- Missing even one intersection point means missing the sub-interval where the top-bottom order changes."
+ },
+ "8.7": {
+  "answer_move": "Identify the base length as a boundary-function expression at each x, square it (for a square) or multiply by height (for a rectangle) to get the area formula, then integrate that area expression over the region's bounds.",
+  "common_point_loss": "Integrating a length instead of an area or using the wrong side length for the cross section.",
+  "core_idea": "- A cross-sectional slice's area formula must use the actual base length taken from the region at that specific x (or y).\n- The resulting area expression is what gets integrated.\n- The differential itself is not what earns the structural-form point, so its presence or absence in an intermediate expression is not what is being checked at this step.",
+  "how_this_becomes_points": "1. Identify the cross-section's base length explicitly from the region's boundary functions at each x.\n2. Write the area formula (side squared for a square, base times height for a rectangle) using that base length.\n3. Take the integral of that area formula over the correct bounds.",
+  "practice_bridge": "After finding a cross section's base length from the region's boundary functions, apply the correct area formula for that shape (squaring for a square, or the shape-specific formula) before integrating, rather than integrating the base length itself.",
+  "quick_take": "The answer move: Write the base length as a boundary-function expression at each x. Square it (square) or multiply by height (rectangle) for the area, then integrate over the region's bounds.\nHow points are lost: Integrating a length instead of an area, or using the wrong side length for the cross section.",
+  "what_students_need_to_understand": "- The setup earns its point for producing a genuine area expression: a base length squared for a square cross section or base times height for a rectangle.\n- It must be built from the region's actual boundary functions, not from a memorized formula applied without reference to the specific region."
+ },
+ "8.8": {
+  "answer_move": "Identify the named cross-section shape first, write its area formula in terms of the base length (using half the base as radius for a semicircle), then substitute the region's actual base-length expression.",
+  "common_point_loss": "Using square cross-section area when the problem specifies triangles or semicircles.",
+  "core_idea": "- Triangular and semicircular cross sections require substituting the region's base length into the correct shape-specific area formula.\n- A semicircle's radius is half the base, not the base itself.\n- Applying the wrong formula produces a structurally wrong integrand even with a correct base length.",
+  "how_this_becomes_points": "1. Identify the shape-specific area formula correctly for the named cross section.\n2. Substitute the region's base length correctly into that formula (using half the base as the radius for a semicircle).\n3. Take the integral over the correct bounds.",
+  "practice_bridge": "Before substituting into any cross-section area formula, confirm whether the region's base length represents a diameter, a side length, or a radius for the specific shape named, since each shape's formula expects a different one of these.",
+  "quick_take": "The answer move: Identify the named cross-section shape and write its area formula in terms of the base length (half the base as radius for a semicircle). Then substitute the region's base-length expression.\nHow points are lost: Using square cross-section area when the problem specifies triangles or semicircles.",
+  "what_students_need_to_understand": "- The shape named in the problem (isosceles right triangle, equilateral triangle, semicircle) determines which area formula applies.\n- The base length from the region is only the input to that formula.\n- Substituting it into the wrong formula breaks the setup regardless of how correctly the base length itself was found."
+ },
+ "8.9": {
+  "answer_move": "Identify the radius perpendicular to the axis of rotation, write radius squared as the integrand, then attach pi and the correct bounds as the final structural piece.",
+  "common_point_loss": "Using diameter as radius or choosing a radius parallel to the axis of rotation.",
+  "core_idea": "- Omitting the constant pi from a disc-method volume integral costs exactly the one point tied to the limits-and-constant structure.\n- It does not disqualify the setup or integrand points, since those are scored on the radius and integrand structure being correct, independent of whether pi was ever written down.",
+  "how_this_becomes_points": "1. Identify the radius as the perpendicular distance from the axis of rotation to the curve.\n2. Write the integrand as radius squared.\n3. Include the constant pi with the correct bounds as a separate, explicit component of the setup.",
+  "practice_bridge": "After setting up any disc-method integral, check the constant pi and the bounds as their own separate step, since a missing pi is graded as its own specific deduction rather than invalidating a correctly identified radius.",
+  "quick_take": "The answer move: Identify the radius perpendicular to the axis of rotation, write radius squared as the integrand, then attach pi and the correct bounds.\nHow points are lost: Using diameter as radius, or choosing a radius parallel to the axis of rotation.",
+  "what_students_need_to_understand": "- Volume setup is scored in separable pieces.\n- Identifying the correct radius (perpendicular to the axis of rotation) is one piece; attaching the constant pi with the correct bounds is a separate piece.\n- A missing pi is a specific, isolated deduction rather than a sign the whole volume computation is wrong."
+ },
+ "9.1": {
+  "answer_move": "Differentiate x(t) and y(t) separately first; then divide dy/dt by dx/dt only after confirming the denominator is nonzero.",
+  "common_point_loss": "Treating dy/dx as dy/dt or dividing in the wrong order.",
+  "core_idea": "Parametric differentiation converts component rates into slope with respect to x by comparing y-change per parameter to x-change per parameter.",
+  "how_this_becomes_points": "1. Find the component derivatives.\n2. Use the correct quotient order.\n3. State the dx/dt nonzero condition.",
+  "practice_bridge": "Back in practice, write dx/dt and dy/dt on separate lines before forming dy/dx.",
+  "quick_take": "The answer move: Differentiate x(t) and y(t) separately, then divide dy/dt by dx/dt only after confirming the denominator is nonzero.\nHow points are lost: Treating dy/dx as dy/dt, or dividing in the wrong order.",
+  "what_students_need_to_understand": "- Students need to keep the parameter visible until the end.\n- A slope at a point on the curve is not just y prime of t; it is how y changes relative to x as t changes."
+ },
+ "9.2": {
+  "answer_move": "After finding dy/dx(t), compute d/dt of that expression, then divide by dx/dt.",
+  "common_point_loss": "Differentiating dy/dx with respect to t and stopping before the second division by dx/dt.",
+  "core_idea": "Parametric concavity requires one more conversion from parameter-change to x-change after differentiating the slope expression.",
+  "how_this_becomes_points": "1. Find the slope.\n2. Take the parameter derivative of the slope.\n3. Divide by dx/dt.\n4. Interpret the sign if asked.",
+  "practice_bridge": "Back in practice, circle the final divide-by-dx/dt step before interpreting concavity.",
+  "quick_take": "The answer move: After finding dy/dx(t), compute d/dt of that expression, then divide by dx/dt.\nHow points are lost: Differentiating dy/dx with respect to t and stopping before the second division by dx/dt.",
+  "what_students_need_to_understand": "- Students need to avoid the tempting shortcut of treating d/dt(dy/dx) as the final second derivative.\n- The formula has the extra division by dx/dt because the derivative requested is with respect to x."
+ },
+ "9.3": {
+  "answer_move": "Find dx/dt and dy/dt, combine their rates into the arc-length integrand, and integrate over the parameter interval.",
+  "common_point_loss": "Using only one component rate or integrating displacement instead of path length.",
+  "core_idea": "Parametric arc length accumulates tiny pieces of distance along the path, using both horizontal and vertical component rates.",
+  "how_this_becomes_points": "1. Use correct parameter bounds.\n2. Find the component derivatives.\n3. Form a distance-rate integrand.\n4. Set up a definite integral.",
+  "practice_bridge": "Back in practice, check that both component derivatives appear before evaluating an arc-length integral.",
+  "quick_take": "The answer move: Find dx/dt and dy/dt, combine their rates into the arc-length integrand, and integrate over the parameter interval.\nHow points are lost: Using only one component rate, or integrating displacement instead of path length.",
+  "what_students_need_to_understand": "- Path length is not the same as net displacement.\n- Both x and y component rates contribute to how fast the point moves along the curve."
+ },
+ "9.4": {
+  "answer_move": "Differentiate each component with respect to the parameter and keep the result in vector form.",
+  "common_point_loss": "Differentiating only one component or turning a vector derivative into a scalar without being asked.",
+  "core_idea": "A vector-valued derivative describes how the whole vector output changes, component by component.",
+  "how_this_becomes_points": "1. Differentiate each component.\n2. Use vector notation.\n3. Give a context-specific interpretation.",
+  "practice_bridge": "Back in practice, leave angle brackets in place until a scalar such as speed or magnitude is requested.",
+  "quick_take": "The answer move: Differentiate each component with respect to the parameter and keep the result in vector form.\nHow points are lost: Differentiating only one component, or turning a vector derivative into a scalar without being asked.",
+  "what_students_need_to_understand": "- Students need to preserve vector structure.\n- The derivative may represent velocity when the vector-valued function is position, but the interpretation depends on context."
+ },
+ "9.5": {
+  "answer_move": "Integrate component by component, then interpret the vector result as displacement or accumulated vector change.",
+  "common_point_loss": "Calling the integral of velocity total distance instead of displacement.",
+  "core_idea": "A vector-valued integral accumulates each component separately into one vector result.",
+  "how_this_becomes_points": "1. Integrate each component.\n2. Use the bounds.\n3. Give the correct displacement-versus-distance interpretation.",
+  "practice_bridge": "Back in practice, write vector integral equals displacement and speed integral equals distance.",
+  "quick_take": "The answer move: Integrate component by component, then interpret the vector result as displacement or accumulated vector change.\nHow points are lost: Calling the integral of velocity total distance instead of displacement.",
+  "what_students_need_to_understand": "- Students need to distinguish vector accumulation from scalar distance.\n- The definite integral of a velocity vector gives net displacement; the integral of speed gives total distance."
+ },
+ "9.6": {
+  "answer_move": "Name the quantity first: position, velocity, acceleration, displacement, speed, or distance; then choose derivative, vector integral, or speed integral accordingly.",
+  "common_point_loss": "Using displacement when the question asks for total distance traveled, or vice versa.",
+  "core_idea": "Motion questions are mostly about matching the requested physical quantity to the correct calculus operation.",
+  "how_this_becomes_points": "1. Choose the right operation.\n2. Interpret the result with units and direction when appropriate.",
+  "practice_bridge": "Back in practice, underline whether the prompt asks for net change or total amount traveled.",
+  "quick_take": "The answer move: Name the quantity first (position, velocity, acceleration, displacement, speed, or distance), then choose derivative, vector integral, or speed integral accordingly.\nHow points are lost: Using displacement when the question asks for total distance traveled, or vice versa.",
+  "what_students_need_to_understand": "- Students need to read wording closely.\n- Position is a vector.\n- Velocity is position derivative.\n- Acceleration is velocity derivative.\n- Displacement is net vector change.\n- Total distance accumulates speed."
+ },
+ "9.7": {
+  "answer_move": "Translate polar to x and y when the question asks for rectangular position or horizontal/vertical behavior.",
+  "common_point_loss": "Using r alone as x, or forgetting the cosine factor in x(theta).",
+  "core_idea": "Polar calculus tracks a curve through radius and angle, but x- and y-behavior often requires translating through cosine and sine.",
+  "how_this_becomes_points": "1. Translate correctly from polar to rectangular.\n2. Set up the derivative.\n3. Interpret the derivative information.",
+  "practice_bridge": "Back in practice, write x=r cos theta and y=r sin theta before any polar derivative or coordinate claim.",
+  "quick_take": "The answer move: Translate polar to x and y when the question asks for rectangular position or horizontal or vertical behavior.\nHow points are lost: Using r alone as x, or forgetting the cosine factor in x(theta).",
+  "what_students_need_to_understand": "- Students need to follow the CED convention r=f(theta) and use theta as the independent variable.\n- Horizontal or vertical distance from an axis usually needs x(theta) or y(theta), not r by itself."
+ },
+ "9.8": {
+  "answer_move": "Find the interval that traces the region once, set up the polar area integral with the correct constant, and evaluate carefully.",
+  "common_point_loss": "Omitting the one-half constant or using bounds that trace the region more than once.",
+  "core_idea": "A polar area integral accumulates area swept as theta changes, not vertical rectangles or horizontal slices.",
+  "how_this_becomes_points": "1. Choose correct bounds.\n2. Use the polar-area structure.\n3. Include the one-half factor.\n4. Evaluate.",
+  "practice_bridge": "Back in practice, check both: traced once and one-half r squared.",
+  "quick_take": "The answer move: Find the interval that traces the region once, set up the polar area integral with the correct constant, and evaluate carefully.\nHow points are lost: Omitting the one-half constant, or using bounds that trace the region more than once.",
+  "what_students_need_to_understand": "- Students need to choose bounds from the actual tracing of the curve and include the polar area constant.\n- The correct setup can fail if the curve is traced twice or if the constant is missing."
+ },
+ "9.9": {
+  "answer_move": "Find theta bounds from intersections, test which curve is outside, and integrate one-half times outer squared minus inner squared.",
+  "common_point_loss": "Subtracting radii instead of squared radii, or failing to split when outer and inner switch.",
+  "core_idea": "Polar area between curves compares squared radii because sector area depends on radius squared.",
+  "how_this_becomes_points": "1. Find the intersection bounds.\n2. Set the outer/inner order.\n3. Use squared radii.\n4. Include the one-half constant.\n5. Split when needed.",
+  "practice_bridge": "Back in practice, test an angle between intersections to decide outer and inner before writing the integral.",
+  "quick_take": "The answer move: Find theta bounds from intersections, test which curve is outside, and integrate one-half times outer squared minus inner squared.\nHow points are lost: Subtracting radii instead of squared radii, or not splitting when outer and inner switch.",
+  "what_students_need_to_understand": "- Students need to solve intersections in theta and test intervals.\n- If the outside curve changes, the integral must be split just like top-bottom switching in rectangular area."
+ }
+}
