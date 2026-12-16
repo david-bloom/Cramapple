@@ -4,6 +4,11 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0303 (2026-12-16): Cheat Sheet v3, AP Calculus AB 1.12 piecewise-boundary row fixed in Development and Production
+- APPROVAL-0302 (2026-12-16): Cheat Sheet v3, AP Biology (60 topics) applied to Development and Production
+- APPROVAL-0301 (2026-12-16): Cheat Sheet v3, AP Precalculus (58 topics) applied to Development and Production
+- APPROVAL-0300 (2026-12-16): Cheat Sheet v3, AP Calculus BC (111 topics) applied to Development and Production
+- APPROVAL-0299 (2026-12-16): Cheat Sheet v3, AP Physics 1 (43 topics) applied to Development and Production
 - APPROVAL-0298 (2026-12-16): Cheat Sheet v3, AP Calculus AB (81 topics) applied to Development and Production
 - APPROVAL-0297 (2026-12-16): Cheat Sheet v3, AP Chemistry (91 topics) applied to Development and Production
 - APPROVAL-0296 (2026-12-15): Cheat Sheet v3, AP Statistics (55 topics) applied to Production
@@ -247,6 +252,56 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0303 — Cheat Sheet v3: AP Calculus AB 1.12 row fixed in Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve fixing the AB 1.12 row in dev and production".
+
+**What changed:** one `app.topic_explainers` row (`ap_calculus_ab` 1.12): "Piecewise boundary" became "Interior piecewise boundary", Development then Production.
+
+**Evidence:** guarded on before md5 `31010f5f…`; read-back `c5c96ca6…` on both. Record: `APPROVAL-0303_CHEAT_SHEET_V3_CALCULUS_AB_1_12_FIX_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply the 1.12 row from `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_calculus_ab/proposed_all.json`.
+
+## APPROVAL-0302 — Cheat Sheet v3: AP Biology applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Precalculus and Biology to dev then production". Scope: AP Biology (this record); Precalculus is APPROVAL-0301.
+
+**What changed:** 60 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; 0 other subjects touched. Record: `APPROVAL-0302_CHEAT_SHEET_V3_BIOLOGY_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_biology/current.json`.
+
+## APPROVAL-0301 — Cheat Sheet v3: AP Precalculus applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Precalculus and Biology to dev then production". Scope: AP Precalculus (this record); Biology is APPROVAL-0302.
+
+**What changed:** 58 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; 0 other subjects touched. Record: `APPROVAL-0301_CHEAT_SHEET_V3_PRECALCULUS_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_precalculus/current.json`.
+
+## APPROVAL-0300 — Cheat Sheet v3: AP Calculus BC applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Physics 1 and Calc BC to dev then production". Scope: AP Calculus BC (this record); Physics 1 is APPROVAL-0299.
+
+**What changed:** 111 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; 0 other subjects touched. Record: `APPROVAL-0300_CHEAT_SHEET_V3_CALCULUS_BC_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_calculus_bc/current.json`.
+
+## APPROVAL-0299 — Cheat Sheet v3: AP Physics 1 applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Physics 1 and Calc BC to dev then production". Scope: AP Physics 1 (this record); Calculus BC is APPROVAL-0300.
+
+**What changed:** 43 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; 0 other subjects touched. Record: `APPROVAL-0299_CHEAT_SHEET_V3_PHYSICS_1_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_physics_1/current.json`.
 
 ## APPROVAL-0298 — Cheat Sheet v3: AP Calculus AB applied to Development and Production
 

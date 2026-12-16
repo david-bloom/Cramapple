@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: Cheat Sheet v3: AP Physics 1 (43), Calculus BC (111), Precalculus (58) and Biology (60) applied to Development, then Production (`APPROVAL-0299`-`0302`), guarded on snapshot md5s, read back equal on both; AB 1.12 row fixed (`APPROVAL-0303`). Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-16: Cheat Sheet v3: all 91 AP Chemistry and 81 AP Calculus AB topics applied to Development, then Production (`APPROVAL-0297`, `APPROVAL-0298`), guarded on snapshot md5s, read back equal on both. Evidence: `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/`.
 - 2026-12-15: Cheat Sheet v3: all 55 AP Statistics topics applied to Production (`APPROVAL-0296`), guarded on snapshot md5s, read back 55/55. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/prod_apply_2026_12_15/`.
 - 2026-12-15: Cheat Sheet v3 pilot: all 55 AP Statistics topics applied to Development only (`APPROVAL-0295`), guarded on snapshot md5s, read back 55/55; Production unchanged. Evidence: `scripts/content-seed/cheat-sheet-statistics-v3-2026-12-15/dev_apply_2026_12_15/`.
@@ -392,6 +393,14 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — Cheat Sheet v3: Physics 1, Calculus BC, Precalculus and Biology applied; AB 1.12 fixed (`APPROVAL-0299`-`0303`)
+
+- Owner: "I approve applying Physics 1 and Calc BC to dev then production"; "I approve applying Precalculus and Biology to dev then production"; "I approve fixing the AB 1.12 row in dev and production".
+- Both projects matched the snapshots before each write; 40 guarded blocks (one per draft folder) ran on Development, then Production; none raised.
+- Read-back on both: aggregates equal to the drafts for all four subjects, `quick_take` null on 272/272, 603 published explainers; Statistics, Physics 2 and Physics C untouched.
+- AB 1.12: the "Piecewise boundary" row flagged in the BC SUMMARY had gone out with the AB apply; fixed by one guarded row on both projects.
+- Open: signed-in render and human read not yet done (Physics 1 uses underscore subscripts such as `F_N`; check they render); Lovable publish status of ap-prep-blueprint PR #67 unknown.
 
 ## 2026-12-16 — Cheat Sheet v3: AP Chemistry and AP Calculus AB applied (`APPROVAL-0297`, `APPROVAL-0298`)
 

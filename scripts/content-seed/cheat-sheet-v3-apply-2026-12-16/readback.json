@@ -1,7 +1,53 @@
 {
  "hash": "md5(string_agg(topic_code || ':' || md5(concat_ws('|', core_idea, what_students_need_to_understand, how_this_becomes_points, answer_move, common_point_loss, practice_bridge, quick_take)), ',' order by topic_code collate \"C\")) over published rows",
- "snapshot_aggregate": {"ap_chemistry": "4068bc510837a69dda2136df1182dddc", "ap_calculus_ab": "589aebacf146508429bb0c2b577509e7"},
- "expected_aggregate": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"},
- "development": {"before": "row-by-row 172/172 and aggregate = snapshot", "after": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"}, "quick_take_nonnull": 0, "published_total": 603, "other_subjects_updated": 0},
- "production": {"before": "row-by-row 172/172 and aggregate = snapshot (rechecked right before the write)", "after": {"ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e", "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18"}, "quick_take_nonnull": 0, "published_total": 603, "other_subjects_updated": 0}
+ "snapshot_aggregate": {
+  "ap_chemistry": "4068bc510837a69dda2136df1182dddc",
+  "ap_calculus_ab": "589aebacf146508429bb0c2b577509e7",
+  "ap_physics_1": "b2360ac08d28e4ac78b141965efa2e31",
+  "ap_calculus_bc": "fdd0384544f89fa66a3b9d106cc82198",
+  "ap_precalculus": "2ad5540c496b19874469d12feca70c8c",
+  "ap_biology": "7dc5f77953481da622f56167e852ddc9"
+ },
+ "expected_aggregate": {
+  "ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e",
+  "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18",
+  "ap_physics_1": "71c582f49a8d781e4c0047e0d95bb515",
+  "ap_calculus_bc": "d973a1443120dc60fad095c263951a1e",
+  "ap_precalculus": "662fdff4fc4ad26b58b1143a755a6405",
+  "ap_biology": "80772701c182266a60abb09c7e419d24"
+ },
+ "development": {
+  "before": "row-by-row 172/172 and aggregate = snapshot",
+  "after": {
+   "ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e",
+   "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18",
+   "ap_physics_1": "71c582f49a8d781e4c0047e0d95bb515",
+   "ap_calculus_bc": "d973a1443120dc60fad095c263951a1e",
+   "ap_precalculus": "662fdff4fc4ad26b58b1143a755a6405",
+   "ap_biology": "80772701c182266a60abb09c7e419d24"
+  },
+  "quick_take_nonnull": 0,
+  "published_total": 603,
+  "other_subjects_updated": 0
+ },
+ "production": {
+  "before": "row-by-row 172/172 and aggregate = snapshot (rechecked right before the write)",
+  "after": {
+   "ap_chemistry": "a425d8358d60f27437c2a39a86eccc3e",
+   "ap_calculus_ab": "0803a3e5740134b483e4229bcf963c18",
+   "ap_physics_1": "71c582f49a8d781e4c0047e0d95bb515",
+   "ap_calculus_bc": "d973a1443120dc60fad095c263951a1e",
+   "ap_precalculus": "662fdff4fc4ad26b58b1143a755a6405",
+   "ap_biology": "80772701c182266a60abb09c7e419d24"
+  },
+  "quick_take_nonnull": 0,
+  "published_total": 603,
+  "other_subjects_updated": "0 (Statistics, Physics 2, Physics C: 0 rows updated in the window)"
+ },
+ "ap_calculus_ab_1_12_fix": {
+  "before": "31010f5f62c4e5ec886938a0c90c9937",
+  "after_development": "c5c96ca6838276bb873e3378bd4c5171",
+  "after_production": "c5c96ca6838276bb873e3378bd4c5171",
+  "ap_calculus_ab_aggregate_after_fix": "03581d9fe8c98154bd26c897d0022ca6 on both projects (expected_md5.json with 1.12 replaced by the fixed row hash)"
+ }
 }
