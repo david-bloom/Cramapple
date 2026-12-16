@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0313 (2026-12-16): AP Biology 6.3 "5′ GTP cap" wording corrected to "5′ cap" in Development and Production
 - APPROVAL-0312 (2026-12-16): AP Biology 1.1 water-properties Reference entry renamed in Development and Production
 - APPROVAL-0311 (2026-12-16): Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired (two of three copies) in Development and Production
 - APPROVAL-0310 (2026-12-16): Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, and the BC 2.7 Score card, applied to Development and Production
@@ -261,6 +262,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0313 — AP Biology 6.3 "5′ GTP cap" wording corrected
+
+**Approved by:** David, in chat, 2026-12-16: "Fix the Bio 6.3 GTP cap wording".
+
+**Scope:** "5′ GTP cap" → "5′ cap" in 6.3's core idea, point-earner and worked-example answer.
+
+**Evidence:** guarded on before-hash; after-hash `167a4411…` equal on both projects; Biology v3 aggregate `cee7766a`. Record: `APPROVAL-0313_BIOLOGY_6_3_CAP_WORDING_DEV_AND_PRODUCTION_2026_12_16.md`.
 
 ## APPROVAL-0312 — AP Biology 1.1 water-properties Reference entry renamed
 

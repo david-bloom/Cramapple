@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2026-12-16: AP Biology 6.3 "5′ GTP cap" wording corrected in Development, then Production (`APPROVAL-0313`)
 - 2026-12-16: AP Biology 1.1 water-properties Reference entry renamed in Development, then Production (`APPROVAL-0312`)
 - 2026-12-16: Physics 1 topic 1.5 duplicate SOH-CAH-TOA hook retired in Development, then Production (`APPROVAL-0311`)
 - 2026-12-16: Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, plus the BC 2.7 Score card, applied to Development, then Production (`APPROVAL-0310`)
@@ -401,6 +402,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2026-12-16 — AP Biology 6.3 cap wording (`APPROVAL-0313`)
+
+Bio 6.3 said "5′ GTP cap" in its core idea, point-earner and worked-example answer (the open owner note from APPROVAL-0309). Now "5′ cap": the cap is a modified guanine added with GTP, not GTP itself. Guarded; Development, then Production; after-hash equal on both; Biology v3 aggregate `80772701` → `cee7766a`. Evidence: `scripts/content-seed/biology-6-3-cap-wording-2026-12-16/`.
 
 ## 2026-12-16 — AP Biology water entry title (`APPROVAL-0312`)
 
