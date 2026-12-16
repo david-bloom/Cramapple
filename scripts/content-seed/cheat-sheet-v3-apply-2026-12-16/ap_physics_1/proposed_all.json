@@ -1,0 +1,433 @@
+{
+ "1.1": {
+  "answer_move": "Full credit: (1) Positive is the +x direction of the given axis. (2) Distance is a scalar; displacement is a vector. (3) Distance = 7 m + 6 m = 13 m. Displacement = final − initial = 3 m − 2 m = +1 m, so 1 m in the positive direction: the backward leg adds to distance but subtracts from displacement.",
+  "common_point_loss": "Weak: “The ball moved 13 m, and its displacement is also 13 m since that's how far it moved.” It breaks step 2: it treats displacement, a vector, as the scalar distance.",
+  "core_idea": "- Distance and speed are scalars; position, displacement, velocity and acceleration are vectors.\n- In 1-D a signed component carries the direction: v_x = −4 m/s needs no arrow.",
+  "folder": "u1",
+  "how_this_becomes_points": "1. State the positive direction.\n2. Sort each quantity asked for: scalar (distance, speed) or vector (displacement, velocity, acceleration).\n3. Distance adds the leg lengths; displacement is a signed value, final minus initial position.",
+  "practice_bridge": "Every later vector sum along an axis, such as net force in Unit 2 and total momentum in Unit 4, is added as signed values in the same way.",
+  "title": "Scalars and Vectors in One Dimension",
+  "what_students_need_to_understand": "One trip with a backward leg, two different answers:\n\n| Quantity | Type | A leg in the negative direction |\n| Distance | Scalar | Adds its length |\n| Displacement | Vector | Subtracts (final minus initial position) |"
+ },
+ "1.2": {
+  "answer_move": "Full credit: (1) Δx = 24 m − 4 m = 20 m over Δt = 5 s − 1 s = 4 s. (2) Average velocity = 20 m ÷ 4 s = 5 m/s. (3) Two endpoint positions do not fix the velocity at t = 3 s: unless the car moves at constant velocity throughout, it can differ from 5 m/s. The instantaneous value is what the average approaches as the interval around t = 3 s shrinks.",
+  "common_point_loss": "Weak: “20 ÷ 4 = 5 m/s, which is also the car's speed at t = 3 s since that's the midpoint.” It breaks step 3: a 4 s average is not automatically the value at one instant.",
+  "core_idea": "- Average velocity and average acceleration use only the initial and final states of the interval.\n- An instantaneous value is very close to the average over a very small time interval; this course never uses derivatives.\n- An object accelerates when its speed, its direction of motion, or both change.",
+  "folder": "u1",
+  "how_this_becomes_points": "1. Write each change as final minus initial (Δx = x − x₀, or Δv).\n2. Divide by the elapsed time Δt to get the average.\n3. Do not equate the average with an instantaneous value unless the given information establishes it; a very small interval gives a close approximation.",
+  "practice_bridge": "Topic 1.3's constant-acceleration equations and graph slopes both reduce back to these two ratios.",
+  "title": "Displacement, Velocity, and Acceleration",
+  "what_students_need_to_understand": "What the data can give:\n\n| Asked for | What to do |\n| Average over an interval | Change (final − initial) ÷ elapsed time |\n| Value at one instant | Approximately the average over a very small interval around it, or a tangent slope (1.3) |\n| Instant, from two widely spaced points | Not fixed by the data; constant velocity would make it equal the average |"
+ },
+ "1.3": {
+  "answer_move": "Full credit: (1) a = 4 m/s² is constant for the 5 s, so the equations apply. (2) Knowns v₀ = 0, a = 4 m/s², t = 5 s; unknowns v and x − x₀. Use v = v₀ + at (leaves out displacement) and x = x₀ + v₀t + ½at² (leaves out v). (3) v = 0 + (4 m/s²)(5 s) = 20 m/s; x − x₀ = 0 + ½(4 m/s²)(5 s)² = 50 m. Check: v² = (20 m/s)² = 400 m²/s², and 2a(x − x₀) = 2(4 m/s²)(50 m) = 400 m²/s².",
+  "common_point_loss": "Weak: “v = 4 × 5 = 20 m/s, and distance = 20 m/s × 5 s = 100 m.” It breaks step 2: distance = vt assumes the car moved at 20 m/s the whole time, but it started from rest and sped up.",
+  "core_idea": "- The three kinematic equations hold only for constant acceleration, along any single dimension.\n- Not tested: quantitative analysis of nonuniform acceleration; you still analyze it qualitatively, sketch its graphs and discuss it.\n- g = 10 m/s² in numeric work; 9.8 or 9.81 m/s² is not penalized.",
+  "folder": "u1",
+  "how_this_becomes_points": "1. Check that the acceleration is constant over the interval; if it is not, do not use the equations: reason qualitatively, with graphs.\n2. List the knowns and the unknown; pick the equation from the table.\n3. Substitute with signs and units, then check with a second equation.",
+  "practice_bridge": "Topic 1.5 runs these equations once per axis of a projectile, with acceleration g downward vertically and zero horizontally.",
+  "title": "Representing Motion",
+  "what_students_need_to_understand": "Each equation leaves out one quantity; pick the one without the quantity you neither know nor need:\n\n| Left out | Equation |\n| Displacement x − x₀ | v = v₀ + at |\n| Final velocity v | x = x₀ + v₀t + ½at² |\n| Time t | v² = v₀² + 2a(x − x₀) |"
+ },
+ "1.4": {
+  "answer_move": "Full credit: (1) Both velocities point forward along the walkway, one line; forward is positive. (2) v = +1.2 m/s + 1.5 m/s = +2.7 m/s. (3) The passenger moves 2.7 m/s forward relative to the airport floor; simple addition works because the motion is one-dimensional.",
+  "common_point_loss": "Weak: “The passenger's velocity relative to the floor is 1.2 m/s, since that's their own walking speed.” It skips step 2: the walkway's 1.5 m/s is never added.",
+  "core_idea": "- Velocity depends on the observer's frame; acceleration is the same in every inertial frame.\n- Assume the frame is inertial unless the problem says otherwise.\n- Not tested: adding or subtracting vectors for relative velocity beyond motion along one dimension (for example, a boat crossing a river).",
+  "folder": "u1",
+  "how_this_becomes_points": "1. Confirm both velocities lie along one line; choose the positive direction.\n2. Add the signed velocity relative to the frame and the frame's signed velocity relative to the ground.\n3. Report the result with its sign and the frame it is measured in.",
+  "practice_bridge": "Because acceleration is the same in every inertial frame, Newton's second law in Unit 2 gives the same net force whichever inertial frame you analyze from.",
+  "title": "Reference Frames and Relative Motion",
+  "what_students_need_to_understand": "v(object, ground) = v(object, frame) + v(frame, ground), all signed along one line:\n\n| Object moves, relative to the frame | Ground-frame velocity |\n| Same direction as the frame | Sum of the two speeds, in that shared direction |\n| Opposite direction | Difference of the speeds, in the direction of the larger; zero if equal |"
+ },
+ "1.5": {
+  "answer_move": "Full credit: (1) v_x0 = (20 m/s) cos 30° ≈ 17.3 m/s; v_y0 = (20 m/s) sin 30° = 10 m/s. (2) Time to the peak = v_y0/g = (10 m/s)/(10 m/s²) = 1 s; same launch and landing height, so 2 s in the air. Range ≈ 17.3 m/s × 2 s ≈ 34.6 m. (3) Gravity slows the upward motion until the vertical velocity is zero and then reverses sign; that instant is the peak.",
+  "common_point_loss": "Weak: “Time in the air is 20 ÷ 10 = 2 s, and range is 20 × 2 = 40 m.” It skips step 1: it uses the 20 m/s launch speed directly instead of its components.",
+  "core_idea": "- Projectile motion: zero acceleration horizontally, constant acceleration g downward vertically.\n- The two axes are independent 1-D problems; only the time is shared.\n- Components of the launch velocity: v_x0 = v₀ cos θ and v_y0 = v₀ sin θ, with θ measured from the horizontal.",
+  "folder": "u1",
+  "hook": "SOH-CAH-TOA",
+  "how_this_becomes_points": "1. Resolve the launch velocity into v_x0 and v_y0.\n2. Solve the vertical axis for the time and the horizontal axis for the distance, sharing t.\n3. When asked, explain in words why the motion behaves as it does; this reasoning can be scored separately from the math.",
+  "practice_bridge": "Unit 2 resolves forces on an incline into perpendicular components with the same sine and cosine.",
+  "title": "Vectors and Motion in Two Dimensions",
+  "what_students_need_to_understand": "Each axis, with up as positive:\n\n| Quantity | Horizontal | Vertical |\n| Acceleration | 0 | −g |\n| Velocity | v_x0, constant | v_y0 − gt; zero at the peak |\n| Usually gives | Range = v_x0 × t | Time in the air |"
+ },
+ "2.1": {
+  "answer_move": "Full credit: (1) System: three equal-mass carts at x = 0 m, 6 m and 6 m. (2) x(cm) = (m·0 m + m·6 m + m·6 m) ÷ 3m = 4 m. (3) 4 m is past the 3 m midpoint, toward x = 6 m, because two of the three equal masses sit there.",
+  "common_point_loss": "Weak: “It is at x = 3 m, halfway between the endpoints 0 m and 6 m.” It skips step 2: it takes the geometric middle without weighting each position by its mass.",
+  "core_idea": "- The system is the set of objects you choose to model together; only masses inside it enter the center-of-mass sum.\n- As a mass-weighted average, it shifts toward larger masses or clusters of mass.\n- Calculations are expected only for five or fewer particles in two dimensions, or for highly symmetrical systems.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name the system and list each mass in it with its position.\n2. Weight each position by its mass: x(cm) = Σmᵢxᵢ ÷ Σmᵢ, or the y version.\n3. Interpret: say which masses pull the center of mass away from the geometric middle.",
+  "practice_bridge": "Topic 2.5 gives the acceleration of a system's center of mass from the forces exerted from outside the system you chose here.",
+  "title": "Systems and Center of Mass",
+  "what_students_need_to_understand": "Where the center of mass lands:\n\n| Mass arrangement | Center of mass |\n| Equal masses | Plain average of every mass's position, each mass counted once |\n| Two unequal masses | Between them, closer to the larger mass |\n| Symmetric distribution | On a line of symmetry |"
+ },
+ "2.2": {
+  "answer_move": "Full credit: No. (1) The diagram is for the block. (2) Draw the whole weight mg straight down, the normal force perpendicular to the ramp, and friction along the ramp if present. (3) mg sin θ is the weight's component along a ramp-parallel axis; it belongs in the equations, not as another arrow.",
+  "common_point_loss": "Weak: “Yes, add mg sin θ down the ramp, because it is the force pulling the block down.” It breaks step 2: a component drawn as an extra arrow double-counts gravity.",
+  "core_idea": "- One free-body diagram per object or system: every force the environment exerts on it, each once.\n- Labels: gravity as F_g, W or mg (never g alone); normal force F_N or N; tension F_T.\n- AP Physics 1 expects the diagram to show forces, not force components.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Choose one object or system and draw its dot.\n2. Draw each force on it as one whole, labelled arrow from the dot in its physical direction.\n3. Resolve forces into components only in the equations, with one axis along the acceleration.",
+  "practice_bridge": "Topic 2.5 turns this diagram into one force equation per axis; an extra arrow here becomes an extra term there.",
+  "title": "Forces and Free-Body Diagrams",
+  "what_students_need_to_understand": "| On the diagram | Not on the diagram |\n| Gravity, normal, friction, tension, spring and applied forces | Velocity, acceleration, kinetic energy, momentum |\n| The whole weight mg, straight down | Its components mg sin θ and mg cos θ |\n| Forces exerted on this object | Forces this object exerts on others |"
+ },
+ "2.3": {
+  "answer_move": "Full credit: (1) The interaction is the book pushing down on the table. (2) Swapping names gives the table pushing up on the book: equal in size, opposite in direction, acting on a different object; the weight is a separate interaction. (3) In the book's own net-force equation, only the table-on-book member of this pair appears, beside the weight; for a book-and-table system the pair is internal and cancels.",
+  "common_point_loss": "Weak: “The partner is the book's weight, since both act along the same line around the book.” It breaks step 2: swapping the names in “book on table” gives “table on book”, not “Earth on book”.",
+  "core_idea": "- A third-law pair is one interaction: A on B and B on A, equal in magnitude, opposite in direction, on different objects.\n- Tension in a string, cable or chain with mass is described only qualitatively.\n- Forces at a distance are limited to gravitational forces in AP Physics 1.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name the interaction as “force by ___ on ___”.\n2. Swap the two names to get the partner; put each force on the diagram of the object it acts on.\n3. Use the system boundary to decide whether the pair is internal or external.",
+  "practice_bridge": "Unit 4 rests on these pairs: they cancel inside a system, so the system's momentum is conserved when the net external force on it is zero.",
+  "title": "Newton's Third Law",
+  "what_students_need_to_understand": "Whether the pair enters a net-force equation depends on the system:\n\n| The chosen system holds | The pair is | In the system's net force |\n| Both objects | Internal | Cancels; drops out |\n| One of the two objects | One force is external | Only the force on that object |"
+ },
+ "2.4": {
+  "answer_move": "Full credit: (1) The sled moves right at constant velocity, so its horizontal acceleration is zero. (2) The net horizontal force is zero: the pull's horizontal part is balanced by friction. (3) The forces are balanced, not absent, so the velocity stays constant.",
+  "common_point_loss": "Weak: “There are no horizontal forces because the velocity is constant.” It breaks steps 2 and 3: the pull and friction disappear instead of balancing.",
+  "core_idea": "- In an inertial frame, velocity stays constant (rest included) exactly when the net force is zero.\n- Zero net force means the forces balance, not that there are none.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. State whether the acceleration along each axis is zero.\n2. Where it is zero, set the net force along that axis to zero and name the forces that balance.\n3. Conclude that the forces are balanced, not absent.",
+  "practice_bridge": "Topic 2.7 uses this balance to find the static friction needed when nothing slides.",
+  "title": "Newton's First Law",
+  "what_students_need_to_understand": "Decide axis by axis:\n\n| Along this axis, acceleration is | So along this axis |\n| Zero (rest or constant velocity) | Net force = 0: the forces balance |\n| Not zero | Net force ≠ 0: use the second law, not equilibrium |\n\nA block can be balanced vertically while it accelerates horizontally."
+ },
+ "2.5": {
+  "answer_move": "Full credit: The equation mixes objects. (1) Choose block A alone, with only the forces on A, or both blocks as one system, with only the external forces on both, such as friction on B. (3) Use m(A) for A alone, or m(A) + m(B) for the system; the shared acceleration is a constraint, not permission to mix force lists.",
+  "common_point_loss": "Weak: “Friction on B plus tension on A equals m(A)·a; that is fine because the blocks share an acceleration.” It breaks step 3: forces on two objects are matched to one block's mass.",
+  "core_idea": "- The net external force on the chosen object or system equals its mass times its acceleration, axis by axis.\n- The forces, the mass and the acceleration must all belong to that same object or system.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Choose one object or system and list only the forces exerted on it (its free-body diagram).\n2. Sum those forces along each axis, one axis along the acceleration.\n3. Set each sum equal to the mass of that same object or system times its acceleration.",
+  "practice_bridge": "Topic 2.9 reuses this equation along the radius: net inward force = mv²/r.",
+  "title": "Newton's Second Law",
+  "what_students_need_to_understand": "Blocks A and B, connected and accelerating together: two valid equations, never a mix:\n\n| Equation for | Forces in it | Mass |\n| Block A alone | Only forces exerted on A | m(A) |\n| A and B together | Only external forces; forces between A and B are internal | m(A) + m(B) |\n\nThe shared acceleration links the equations; it does not merge their force lists."
+ },
+ "2.6": {
+  "answer_move": "Full credit: (1) Asked: the planet's gravitational field strength. (2) The m in g = F_g/m is the test object's mass; for the planet, g = GM/r², so a larger planet mass M at the same radius gives a larger g.",
+  "common_point_loss": "Weak: “Dividing by mass in g = F_g/m makes g smaller when the planet's mass is larger.” It breaks step 2: that m is the test object's mass, not the planet's.",
+  "core_idea": "- Gravity is attractive and acts along the line joining the two centers of mass; model it as a force or as a field.\n- Near Earth's surface, g = 10 N/kg.\n- Apparent weight is the normal-force magnitude (what a scale reads); it can differ from mg when the system accelerates, as in an elevator speeding up or slowing down.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Name what is asked: gravitational force, field strength, weight or apparent weight.\n2. Pick the matching relation and say which mass is the object's and which is the planet's.\n3. For apparent weight, find the normal force from Newton's second law, not from mg alone.",
+  "practice_bridge": "Topic 6.6 applies Gm₁m₂/r² as the only inward force on an object in a circular orbit, with the circular-motion equation from topic 2.9.",
+  "title": "Gravitational Force",
+  "what_students_need_to_understand": "Which mass is which:\n\n| Relation | The mass in it is |\n| g = F_g/m | The test object's; g does not depend on it |\n| g = GM/r² | The planet's: more M at the same r gives a larger g |\n| Weight = mg | The object's, times the local field |"
+ },
+ "2.7": {
+  "answer_move": "Full credit: (1) The box stays at rest, so no sliding: static friction. (2) Horizontal acceleration is zero, so static friction has magnitude P, opposite the push. (3) P is below the slipping threshold, so P < μₛF_N; the maximum is a limit, not the automatic value.",
+  "common_point_loss": "Weak: “It is μₛF_N because the box is static.” It skips step 2: it uses the maximum instead of the value needed to balance P.",
+  "core_idea": "- Sliding: kinetic friction μₖF_N, opposite the relative motion, independent of contact area.\n- Not sliding: static friction takes whatever value prevents slipping, up to μₛF_N; it can be zero.\n- μₛ is typically greater than μₖ.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Decide whether the surfaces slide.\n2. Sliding: use μₖF_N. Not sliding: find the static friction needed from the net-force equation.\n3. Compare the needed value with μₛF_N.",
+  "practice_bridge": "In topic 2.9, static friction can supply the inward net force on a level curve, found as a needed value just as here; on a banked curve that needs friction, the analysis is qualitative only.",
+  "title": "Kinetic and Static Friction",
+  "what_students_need_to_understand": "Static friction: compare the needed value with the maximum μₛF_N:\n\n| Needed static friction is | Result |\n| Less than μₛF_N | No slipping; friction equals the needed value |\n| Equal to μₛF_N | At the threshold of slipping |\n| More than μₛF_N | The surfaces slip; switch to kinetic friction |"
+ },
+ "2.8": {
+  "answer_move": "Full credit: (1) The object is displaced to the right of equilibrium. (2) The spring force on it points left, back toward equilibrium: a restoring force, opposite the displacement.",
+  "common_point_loss": "Weak: “To the right, because the spring has been stretched to the right.” It breaks step 2: the force is drawn along the displacement instead of opposite it.",
+  "core_idea": "- For an ideal spring, Δx is the stretch or compression from its relaxed length, never the spring's total length.\n- The minus sign in F = −kΔx makes the spring force a restoring force: opposite Δx, back toward the relaxed length.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Mark the relaxed length (equilibrium when only the spring acts along its line) and find Δx from that mark.\n2. Draw the spring force opposite Δx, back toward that mark, with magnitude k times the size of Δx.\n3. Use that force in the net-force equation when the object accelerates.",
+  "practice_bridge": "Unit 7's oscillations start from this restoring force: a force opposite the displacement and proportional to it.",
+  "title": "Spring Forces",
+  "what_students_need_to_understand": "Ideal spring, no other force along its line, so equilibrium is the relaxed length:\n\n| Object's position | Spring force on the object |\n| Right of equilibrium | Points left, magnitude k × distance |\n| Left of equilibrium | Points right, magnitude k × distance |\n| At equilibrium | Zero |\n| Displacement doubled | Force magnitude doubled |"
+ },
+ "2.9": {
+  "answer_move": "Full credit: (1) At the top the center is below the object, so inward is downward. (2) The track pushes perpendicular to its surface, from the track toward the object: downward, toward the center; gravity also points down. (3) So F_N + mg = mv²/r, both terms inward.",
+  "common_point_loss": "Weak: “Upward, because normal force usually points up from a surface.” It skips step 1: at the top of the loop the center is below the object.",
+  "core_idea": "- Circular motion needs a centripetal acceleration v²/r toward the center; a tangential acceleration changes the speed.\n- Centripetal force is not an extra force: real forces or their components supply the inward net force.\n- Banked curves that need friction: qualitative only. Kepler's first and second laws: not expected.",
+  "folder": "u2",
+  "how_this_becomes_points": "1. Mark the center and take toward it as positive.\n2. Draw real forces only and resolve them along the radius.\n3. Set the net inward force equal to mv²/r.",
+  "practice_bridge": "Topic 6.6 makes gravity the only inward force on an object in a circular orbit, the case behind T² = (4π²/GM)R³.",
+  "title": "Circular Motion",
+  "what_students_need_to_understand": "| Situation | Inward net force comes from |\n| Top of a vertical loop, riding inside the track | Gravity and the normal force, both downward |\n| Same point, at the minimum speed √(gr) to keep contact | Gravity alone |\n| Conical pendulum | A component of the tension |\n| Banked curve, no friction needed | A component of the normal force |"
+ },
+ "3.1": {
+  "answer_move": "Full credit: (1) Ground frame: v = 6 m/s; runner moving at 4 m/s the same way: v = 6 − 4 = 2 m/s. (2) Ground: K = ½(2 kg)(6 m/s)² = 36 J; runner: K = ½(2 kg)(2 m/s)² = 4 J. (3) The values differ because K depends on speed relative to the observer's frame; both are correct.",
+  "common_point_loss": "Weak: “K = ½(2)(6)² = 36 J for the ground and for the running observer, since it is the same ball.” It skips step 1: the ball's speed relative to the runner is not 6 m/s.",
+  "core_idea": "- K = ½mv²: a scalar that is never negative; the direction of the velocity does not enter.\n- v is the speed measured in the reference frame the question names, so different observers can find different K for the same object; no frame is the \"correct\" one.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Find the object's speed relative to the frame named (in 1-D, subtract the observer's velocity, signs included).\n2. Compute K = ½mv² with that speed; K is never negative.\n3. Compare frames: different relative speeds give different K, and each value is valid in its own frame.",
+  "practice_bridge": "6.1 adds rotational kinetic energy, ½Iω², to this translational K for an object that spins as it moves.",
+  "title": "Translational Kinetic Energy",
+  "what_students_need_to_understand": "K depends on the square of the speed:\n\n| Change | Effect on K |\n| Speed doubled | K × 4 (K ∝ v²) |\n| Mass doubled | K × 2 |\n| Velocity reversed, same speed | K unchanged |\n| Speed changes from v₁ to v₂ | ΔK = ½m(v₂² − v₁²), not ½m(Δv)² |"
+ },
+ "3.2": {
+  "answer_move": "Full credit: (1) The 50 N force is 37° above the horizontal displacement. (2) F∥ = (50 N)(cos 37°) ≈ (50 N)(0.8) = 40 N. (3) W = (40 N)(10 m) = 400 J, positive because F∥ points along the motion.",
+  "common_point_loss": "Weak: “Work is force times distance: 50 N × 10 m = 500 J.” It skips step 2: part of the 50 N points upward and does no work on a horizontal displacement.",
+  "core_idea": "- Only the force component parallel to the displacement does work: W = F∥d = Fd cos θ for a constant force (never a dot product in this course).\n- Force that changes with position: W = area under the F∥-versus-displacement graph.\n- Work-energy theorem: ΔK = ΣW.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Find the angle θ between the force and the displacement.\n2. Take the parallel component, F∥ = F cos θ.\n3. Multiply by the displacement, W = F∥d, keeping the sign; for a force that varies with position, use the signed area under the F∥-versus-displacement graph instead.",
+  "practice_bridge": "6.2 uses the rotational version: a constant torque does work W = τΔθ; a varying torque, the signed area under a torque-versus-angular-position graph.",
+  "title": "Work",
+  "what_students_need_to_understand": "The angle θ between force and displacement sets the sign:\n\n| θ | cos θ | Work by that force |\n| 0° | 1 | +Fd, the whole force does work |\n| between 0° and 90° | between 0 and 1 | positive, less than Fd |\n| 90° | 0 | zero (normal force on a level floor) |\n| 180° | −1 | −Fd (kinetic friction on an object sliding across a stationary surface) |"
+ },
+ "3.3": {
+  "answer_move": "Full credit: (1) Spring interaction; Uₛ = 0 chosen at the natural length, a choice rather than a universal rule. (2) Δx = 0.3 m of compression. (3) Uₛ = ½(200 N/m)(0.3 m)² = ½(200)(0.09) = 9 J, relative to that chosen zero.",
+  "common_point_loss": "Weak: “200 × 0.3 = 60 J, measured from the ground, where potential energy is zero.” It breaks step 1 (the ground is not a fixed zero for a spring) and step 3 (no ½ and no square).",
+  "core_idea": "- Potential energy belongs to a system whose objects interact by conservative forces; it depends on their configuration.\n- U = 0 is the observer's choice; the physics depends only on changes in U.\n- Near a planet's surface, changes in the general U_g = −Gm₁m₂/r (spherical masses) are approximately mgΔy.\n- More than two objects: total U sums every pair.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Name the interaction (gravitational or spring) and state where you set U = 0.\n2. Find the configuration change: Δy for gravity, Δx from natural length for a spring.\n3. Compute ΔU_g = mgΔy or Uₛ = ½k(Δx)², squaring Δx.",
+  "practice_bridge": "6.6 analyzes satellites with the general form U_g = −Gm₁m₂/r (zero at infinite separation), needed when the separation changes enough that g is not constant.",
+  "title": "Potential Energy",
+  "what_students_need_to_understand": "| System | Formula | Where U = 0 |\n| Object and Earth, near the surface | ΔU_g = mgΔy | any height you choose; only Δy enters |\n| Object and spring | Uₛ = ½k(Δx)² | natural length; compression and stretch both give Uₛ ≥ 0 |"
+ },
+ "3.4": {
+  "answer_move": "Full credit: (1) System: block and Earth, frictionless ramp, U_g = 0 at the ground; at rest at the top, so K = 0 there. (2) E at top = mgh = (2 kg)(10 m/s²)(5 m) = 100 J = E at 2 m. (3) At 2 m: U_g = (2)(10)(2) = 40 J, so K = 100 − 40 = 60 J; the split is 60/40, not 50/50.",
+  "common_point_loss": "Weak: “Partway down, kinetic and potential energy split evenly: 50 J each.” It skips step 3: U at 2 m was never computed from the actual height.",
+  "core_idea": "- A single object modeled as a point mass has only K; U needs conservative interactions inside a system (object–Earth, object–spring) or reversible shape change.\n- No work on the system, no nonconservative forces inside: K + U constant.\n- Otherwise ΔE(total) = energy transferred in or out; friction can dissipate mechanical energy as thermal energy or sound.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Choose the system and list its energies (K, U_g, Uₛ) at the start and at the point asked.\n2. Write initial energy + energy transferred in = final energy + energy transferred out or dissipated.\n3. Compute each energy at the point asked from its own height or speed; never assume an even K/U split.",
+  "practice_bridge": "7.4 runs this K + U bookkeeping on a spring oscillator, where K and Uₛ trade back and forth each cycle.",
+  "title": "Conservation of Energy",
+  "what_students_need_to_understand": "Block on a frictionless ramp (the normal force does no work), two valid system choices:\n\n| System | Gravity enters as | Energy equation |\n| Block alone | work by an external force, W_g = −mgΔy | ΔK = −mgΔy |\n| Block and Earth | internal energy, ΔU_g = mgΔy | ΔK + ΔU_g = 0 |"
+ },
+ "3.5": {
+  "answer_move": "Full credit: (1) A constant lifting force at a known speed: instantaneous power. (3) Constant velocity, so the net force is zero and F = mg = (50 kg)(10 m/s²) = 500 N, parallel to v (θ = 0). P = Fv cos θ = (500 N)(2 m/s)(1) = 1000 W.",
+  "common_point_loss": "Weak: “The power is the weight of the crate, 500 N, since that force does the lifting.” It skips step 3: a force is never a power; F∥ must be multiplied by the speed.",
+  "core_idea": "- Power is the rate of energy transfer: P_avg = ΔE/Δt = W/Δt.\n- Constant force: P = F∥v = Fv cos θ, derived from the rate of work.\n- The course gives no treatment of instantaneous power when force or velocity changes with time.",
+  "folder": "u3",
+  "how_this_becomes_points": "1. Decide which power is asked: average (energy over an interval) or instantaneous (a force acting at a speed).\n2. Average: P = ΔE/Δt or W/Δt, with the actual elapsed time.\n3. Instantaneous, constant force: find F∥ (Newton's second law if needed), then P = F∥v.",
+  "practice_bridge": "3.4 links the two forms: lifting at constant speed v raises U_g by mgΔy in time Δt, so average power = mgΔy/Δt = mgv.",
+  "title": "Power",
+  "what_students_need_to_understand": "Power compares rate, not amount:\n\n| Energy transferred | Time | Average power |\n| W | Δt | W/Δt |\n| W | Δt/2 | 2W/Δt: twice the power |\n| 2W | 4Δt | W/(2Δt): half the power, despite twice the work |"
+ },
+ "4.1": {
+  "answer_move": "Full credit: (1) Right is positive. (2) Cart A: p = (2 kg)(+3 m/s) = +6 kg·m/s; cart B: p = (1 kg)(−6 m/s) = −6 kg·m/s. (3) System total = +6 + (−6) = 0 kg·m/s.",
+  "common_point_loss": "Weak: “Both carts have momentum 6 kg·m/s, so the total is 12 kg·m/s.” It breaks step 2: cart B moves left, so its momentum is −6 kg·m/s; adding magnitudes loses the direction.",
+  "core_idea": "- p = mv: momentum is a vector in the direction of the velocity.\n- In one dimension, choose a positive direction; each momentum is then a signed value in kg·m/s.\n- System momentum is the sum of the objects' momenta.\n- \"Momentum\" means linear momentum unless a question states otherwise.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Choose a positive direction.\n2. Write p = mv for each object, giving each velocity its sign.\n3. Add the signed momenta to get the system total.",
+  "practice_bridge": "4.3 sets this signed system total before a collision or explosion equal to the total after it, when the external impulse on the system is negligible.",
+  "title": "Linear Momentum",
+  "what_students_need_to_understand": "Why momentum suits interactions:\n\n- Collision model: the forces between the objects are much larger than the net external force during the interaction, so only the states just before and just after need analysis.\n- Explosion model: internal forces push objects within the system apart."
+ },
+ "4.2": {
+  "answer_move": "Full credit: (1) Right is positive: initial p = (0.50 kg)(+4 m/s) = +2 kg·m/s; final p = 0 (the cart stops). (2) Δp = 0 − (+2) = −2 kg·m/s. (3) J = −2 N·s: 2 N·s leftward, the direction of the net force.",
+  "common_point_loss": "Weak: “The impulse is (0.50)(4) = +2 kg·m/s, the cart's starting momentum.” It skips step 2: it never subtracts, so it reports p, not Δp, and gets the sign wrong.",
+  "core_idea": "- Impulse: J = FΔt = Δp, with F the average net force over Δt and Δp = final momentum − initial momentum.\n- J points in the direction of the net force; 1 N·s = 1 kg·m/s.\n- Not required: quantitative analysis of systems whose mass changes with time.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Choose a positive direction; write the initial and final momentum with signs.\n2. Find Δp = final − initial (or the signed area under a net force-vs-time graph).\n3. State the impulse as Δp, in N·s, with its sign or direction.",
+  "practice_bridge": "4.3 shows that the equal and opposite impulses two colliding objects exert on each other cancel, so the system's total momentum stays constant when the external impulse is negligible.",
+  "title": "Change in Momentum and Impulse",
+  "what_students_need_to_understand": "Read impulse and force from graphs:\n\n| Graph | Feature | Gives |\n| Net force vs time | signed area | impulse = Δp |\n| Momentum vs time | slope | net force |\n\nWith constant mass, Δp/Δt = mΔv/Δt = ma: Newton's second law follows from the impulse-momentum theorem."
+ },
+ "4.3": {
+  "answer_move": "Full credit: (1) System: carts A and B; on the nearly frictionless track, external impulse from friction is negligible during the short collision. (2) A's impulse on B is equal and opposite to B's impulse on A, so A's loss equals B's gain: total before = total after. (3) The claim is wrong: momentum is conserved for the two-cart system, not for each cart separately.",
+  "common_point_loss": "Weak: “The student is right: cart A lost momentum, so conservation was broken.” It skips step 1: it treats cart A alone as the system, so B's equal gain is never counted.",
+  "core_idea": "- Zero net external force on a chosen system: total momentum and center-of-mass velocity (Σmv/Σm) stay constant.\n- A nonzero net external force transfers momentum to or from the environment.\n- Scope: 1-D quantitative; 2-D semiquantitative (set up equations, reason how a changed mass, speed or angle affects others); no simultaneous-equation solving.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. Name the system and check that the external impulse on it is negligible during the interaction.\n2. Set total momentum just before = total just after, each term signed.\n3. Solve that system equation for the unknown, or judge the claim for the whole system, not for one object.",
+  "practice_bridge": "4.4 keeps this equation for elastic, inelastic and stick-together collisions; total kinetic energy separates elastic from inelastic, and sticking together marks perfectly inelastic.",
+  "title": "Conservation of Linear Momentum",
+  "what_students_need_to_understand": "The system choice decides what is conserved:\n\n| System | Impulse from the other cart | Momentum during the collision |\n| Cart A alone | external | changes |\n| Carts A + B | internal, equal and opposite pair (Newton's third law) | total constant if external impulse is negligible |"
+ },
+ "4.4": {
+  "answer_move": "Full credit: (1) On the nearly frictionless track, treat the net external impulse during the collision as negligible: total momentum of the two-cart system is conserved, and it gives the shared final velocity. (2) The carts stick, so the collision is perfectly inelastic: some KE is transformed into other forms, and total KE decreases. (3) So KE conservation cannot be used here, and the KE loss does not mean momentum was lost.",
+  "common_point_loss": "Weak: “The student is right: if kinetic energy is lost, momentum must be lost too.” It skips step 1: losing KE only classifies the collision; it says nothing about whether momentum is conserved.",
+  "core_idea": "- Elastic: total system kinetic energy after = before (each object's KE can still change).\n- Inelastic: total system KE decreases; nonconservative forces transform it into other forms of energy.\n- Perfectly inelastic: the objects stick and share one final velocity.",
+  "folder": "u4",
+  "how_this_becomes_points": "1. With negligible external impulse, use momentum conservation for the system to find or compare final velocities.\n2. Compare total KE before and after to classify the collision.\n3. Use KE conservation as an equation only if the collision is elastic.",
+  "practice_bridge": "6.4 runs the same system test for rotation: angular momentum stays constant when the net external torque is zero.",
+  "title": "Elastic and Inelastic Collisions",
+  "what_students_need_to_understand": "Two separate tests:\n\n| Question | Test | Depends on collision type? |\n| Is momentum conserved? | Is external impulse negligible? | No |\n| Elastic or inelastic? | Compare total KE before and after | Yes: it defines the type |\n| Center-of-mass velocity? | Σmv/Σm | No: same in elastic and inelastic versions of an isolated collision |"
+ },
+ "5.1": {
+  "answer_move": "Full credit: (1) About the wheel's axis, CCW is positive. (2) The wheel turns CCW and speeds up from rest, so α > 0. (3) ω = ω₀ + αt = 0 + αt > 0, so ω is positive. Had CW been chosen positive, the same motion would give a negative ω.",
+  "common_point_loss": "Weak: “ω is negative because rotation is usually negative.” It breaks step 2: the sign comes from the stated +CCW convention, not from a universal rule.",
+  "core_idea": "- Δθ = θ − θ₀ in radians; average ω = Δθ/Δt, average α = Δω/Δt.\n- Constant α: ω = ω₀ + αt; θ = θ₀ + ω₀t + ½αt²; ω² = ω₀² + 2α(θ − θ₀).\n- Directions are CW or CCW about a given axis only; neither is positive by rule.\n- One object can be a point for one motion and a rotating rigid body for another.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Name the axis and write +CW or +CCW before substituting anything.\n2. Give ω₀, ω and α their signs from that choice, with angles in radians.\n3. Use the constant-α equation that links the knowns to the unknown.",
+  "practice_bridge": "5.2 turns this ω and α, shared by every point of a rigid body, into each point's own speed and tangential acceleration.",
+  "title": "Rotational Kinematics",
+  "what_students_need_to_understand": "Each linear quantity has an angular twin, and the graphs read the same way:\n\n| Linear | Rotational |\n| x (m) | θ (rad) |\n| v (m/s) | ω (rad/s) |\n| a (m/s²) | α (rad/s²) |\n| Slope of x–t graph is v | Slope of θ–t graph is ω |\n| Area under a–t graph is Δv | Area under α–t graph is Δω |\n| Sign from the +x choice | Sign from the +CW or +CCW choice |"
+ },
+ "5.2": {
+  "answer_move": "Full credit: (1) The marks are at r = R and r = 2R and share the angular speed ω. (2) Inner mark: v = Rω; outer mark: v = 2Rω. (3) 2Rω ÷ Rω = 2: the outer mark moves twice as fast. Shared ω does not mean shared v.",
+  "common_point_loss": "Weak: “They have the same speed because they are on the same rigid disk.” It skips step 1: it never uses each mark's own radius, so it treats a shared ω as a shared v.",
+  "core_idea": "- Δs = rΔθ; v = rω; a_T = rα, as magnitudes, with θ in radians.\n- a_T = rα is the tangential acceleration only, not the total acceleration.\n- Every point of a rigid system shares the same ω and α; s, v and a_T depend on the point's distance r from the axis.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Identify the point and measure its r from the axis.\n2. Apply the shared Δθ, ω or α with Δs = rΔθ, v = rω or a_T = rα for that point.\n3. Compare points through the ratio of their radii.",
+  "practice_bridge": "5.6 uses a_T = rα as the constraint that ties a linear acceleration to an angular one.",
+  "title": "Connecting Linear and Rotational Motion",
+  "what_students_need_to_understand": "Two points on one rigid disk, same instant:\n\n| Quantity | Point at r | Point at 2r |\n| Δθ, ω, α | same | same |\n| Arc length Δs | Δs | 2Δs |\n| Speed v | v | 2v |\n| Tangential acceleration a_T | a_T | 2a_T |"
+ },
+ "5.3": {
+  "answer_move": "Full credit: (1) Axis at the hinge; the force acts at distance r, and its line of action runs along the rod through the hinge. (2) The lever arm is 0 (equivalently θ = 180°, so F⊥ = F sin 180° = 0), so τ = r × 0 = 0.",
+  "common_point_loss": "Weak: “The torque is rF because the force acts a distance r from the hinge.” It breaks step 2: it uses the full distance when the force points along the rod, where F⊥ = 0.",
+  "core_idea": "- τ = rF⊥ = rF sin θ, with r from the axis to where the force acts and θ the angle between r and F.\n- Lever arm = perpendicular distance from the axis to the force's line of action.\n- A force whose line of action passes through the axis exerts zero torque.\n- Not tested: the direction of torque as a vector; magnitude with a CW or CCW sign is expected.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Choose the axis, mark where each force acts and draw its line of action.\n2. Find F⊥ or the perpendicular lever arm, then τ = rF sin θ.\n3. Give each torque a CW or CCW sign for the net-torque sum.",
+  "practice_bridge": "5.5 sets the signed torques found here to a zero sum for equilibrium, and 5.6 divides their nonzero sum by I to get α.",
+  "title": "Torque",
+  "what_students_need_to_understand": "Same force F, same point at distance r, different direction:\n\n| Force direction relative to r | F⊥ | τ |\n| Perpendicular (θ = 90°) | F | rF, the largest |\n| At angle θ | F sin θ | rF sin θ |\n| Along r, toward or away from the axis | 0 | 0 |"
+ },
+ "5.4": {
+  "answer_move": "Full credit: (1) Masses m at R and m at 2R from the axis. (2) mR² and m(2R)² = 4mR². (3) I = mR² + 4mR² = 5mR²; the farther mass contributes four times as much.",
+  "common_point_loss": "Weak: “The total is 2mR² because there are two masses and the radius is R.” It breaks step 1: the second mass is 2R from the axis, not R.",
+  "core_idea": "- Point mass: I = mr²; several masses: I = Σmᵢrᵢ², each r from the axis.\n- Among parallel axes, I is smallest through the center of mass; parallel axis: I′ = I_cm + Md², d = distance from the center-of-mass axis.\n- Not tested: calculating I for more than five objects or outside a 2-D arrangement; extended-object I values are provided on the exam.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Locate the axis and measure each mass's own r from it.\n2. Square each r and form mr² for every mass.\n3. Add the contributions to get the total I.",
+  "practice_bridge": "5.6 uses this I, about the same axis, as the rotational resistance in α = Στ/I.",
+  "title": "Rotational Inertia",
+  "what_students_need_to_understand": "Distance from the axis counts squared:\n\n| Change | Effect on I |\n| One point mass moved from r to 2r | Its mr² quadruples |\n| Hoop vs solid disk, same mass and radius, central axis | Hoop is larger: more of its mass is far from the axis |"
+ },
+ "5.5": {
+  "answer_move": "Full credit: Not necessarily. (1) Axis at the pivot. (2) With both forces on one side of the pivot at perpendicular lever arms d₁ ≠ d₂, their torques Fd₁ and Fd₂ are in opposite senses, so Στ has magnitude F|d₂ − d₁| ≠ 0; on opposite sides the torques are in the same sense and add. (3) ΣF = 0 shows translational balance only.",
+  "common_point_loss": "Weak: “Yes, because equal and opposite forces mean the forces balance.” It skips step 2: it checks ΣF only and never sums torques.",
+  "core_idea": "- Rotational equilibrium: Στ = 0 about the axis, so ω is constant (an object that is not rotating stays not rotating).\n- Unbalanced torques mean ω must be changing.\n- Rotational and translational equilibrium are separate conditions: either can hold without the other.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Choose an axis; a force acting at that axis exerts zero torque about it.\n2. Sum torques with CW/CCW signs and test or set Στ = 0.\n3. Write ΣF = 0 on a separate line only if translational equilibrium is also asked.",
+  "practice_bridge": "When Στ is not zero, 5.6 gives the resulting angular acceleration, α = Στ/I.",
+  "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+  "what_students_need_to_understand": "Force balance and torque balance control different motions:\n\n| ΣF | Στ | Result |\n| 0 | 0 | Center-of-mass velocity and ω both constant |\n| 0 | not 0 | ω changes, e.g. equal, opposite forces at different lever arms |\n| not 0 | 0 | Center of mass accelerates; ω constant |"
+ },
+ "5.6": {
+  "answer_move": "Full credit: (1) CW is positive; the net torque has magnitude τ and is clockwise, so Στ = +τ. (2) α = Στ/I = +τ/I, a clockwise angular acceleration.",
+  "common_point_loss": "Weak: “α is τ divided by mass because torque is a force-like quantity.” It breaks step 2: the rotational resistance is I about the axis, not the mass.",
+  "core_idea": "- α = Στ/I, with the net torque and I about the same axis.\n- For the same I, a larger net torque gives a larger α; for the same torque, a larger I gives a smaller α.\n- A rotating rigid system may need a linear analysis and a rotational analysis done separately.",
+  "folder": "u5",
+  "how_this_becomes_points": "1. Sum torques about the rotation axis with a stated +CW or +CCW.\n2. Use I about that same axis and solve α = Στ/I.\n3. Connect to a linear acceleration only through a valid constraint such as a_T = rα.",
+  "practice_bridge": "6.3 multiplies a constant (or average) net torque by Δt to get the change in angular momentum (angular impulse).",
+  "title": "Newton's Second Law in Rotational Form",
+  "what_students_need_to_understand": "The same force can appear in both analyses, in different roles:\n\n| Asked for | Equation | Resistance |\n| Linear acceleration of the center of mass | ΣF = ma | Mass m |\n| Angular acceleration | Στ = Iα | I about the axis |\n| Link, e.g. a string that does not slip on a pulley | a_T = rα | A constraint between the two |"
+ },
+ "6.1": {
+  "answer_move": "Full credit: (1) The solid object rolls without slipping, so it translates and rotates. (2) At the bottom, K = ½mv_cm² (center of mass) + ½Iω² (rotation about the center). (3) Rolling without slipping relates v_cm and ω, but it does not remove the rotational term.",
+  "common_point_loss": "Weak: “Only ½mv² appears, because the whole object moves down the ramp.” It breaks step 2: the rolling object also rotates, so the ½Iω² term is missing and a speed or height found from that energy equation will generally be wrong.",
+  "core_idea": "- K_rot = ½Iω², a scalar, with I about the rotation axis.\n- Total K of a rigid system = ½mv_cm² (center of mass) + ½Iω² (rotation about the center of mass).\n- A system can have K_rot while its center of mass is at rest: its points still have linear speed.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Mark the object as translating, rotating, or both.\n2. Write every kinetic-energy term that motion carries, with I about the correct axis.\n3. Use any link between v_cm and ω only to relate the terms, never to drop ½Iω².",
+  "practice_bridge": "6.5 supplies the link v_cm = rω for rolling without slipping, so both terms can be written with one unknown speed.",
+  "title": "Rotational Kinetic Energy",
+  "what_students_need_to_understand": "Classify the motion, then write every term it carries:\n\n| Motion | Kinetic-energy terms |\n| Translating only | ½mv_cm² |\n| Spinning in place (center of mass at rest) | ½Iω² only |\n| Rolling across a surface | ½mv_cm² + ½Iω² |"
+ },
+ "6.2": {
+  "answer_move": "Full credit: (1) A constant torque τ acts CCW through Δθ while the object turns CCW. (2) Constant torque, so W = τΔθ. (3) With CCW positive, τ and Δθ have the same sense, so W > 0: the torque transfers energy into the rotating system.",
+  "common_point_loss": "Weak: “W = τ/Δθ, because the torque is spread over the angle.” It breaks step 2: work is the product τΔθ (an area under τ vs angle), not a quotient.",
+  "core_idea": "- Constant torque over an angular displacement: W = τΔθ, with Δθ in radians.\n- Varying torque: W = area under a torque-vs-angular-position graph.\n- Pair rotational variables: torque with angular displacement, never with a linear distance.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Identify the torque and the angular displacement it acts through, in radians.\n2. Use W = τΔθ for a constant torque, or the area under τ vs angular position for a varying one.\n3. Sign the work from a stated positive sense (CW or CCW): same sense as Δθ is positive.",
+  "practice_bridge": "In the energy equations of 6.1 and 6.5, τΔθ is the work term through which a torque adds energy to, or removes it from, a rotating system.",
+  "title": "Torque and Work",
+  "what_students_need_to_understand": "Read the axes and the sense of rotation before using a number:\n\n| Situation | What it gives |\n| Area under τ vs angular position | Work (energy transfer) |\n| Area under τ vs time | Angular impulse, not work |\n| τ in the same sense as Δθ | W > 0: energy into the system |\n| τ opposite to Δθ | W < 0: energy out of the system |"
+ },
+ "6.3": {
+  "answer_move": "Full credit: (1) Angular momentum about P. (2) An object moving past a point: L = rmv sin θ. At closest approach, r from P is perpendicular to v, so sin θ = 1 and L = dmv; a point at another perpendicular distance from the line would give a different L.",
+  "common_point_loss": "Weak: “It is just mv, because angular momentum is the same as linear momentum.” It breaks steps 1 and 2: no reference point is named, and mv is linear momentum, missing r sin θ.",
+  "core_idea": "- Rigid system about an axis: L = Iω.\n- Object about a point: L = rmv sin θ, θ between r and v.\n- Constant net torque: angular impulse τ_netΔt = ΔL.\n- Not tested: “the direction of angular momentum and angular impulse”; magnitudes with one-dimensional (CW or CCW) signs are expected.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Name the axis or point first: write “about P” or “about the axis”.\n2. Choose L = Iω (rigid rotation about an axis) or L = rmv sin θ (object moving past a point).\n3. For a change in L, use angular impulse = ΔL (τ_netΔt if τ_net is constant, else the area under τ_net vs t) with a stated CW or CCW positive sense.",
+  "practice_bridge": "6.4 adds the parts' angular momenta about one axis and keeps the total constant when the net external torque is zero.",
+  "title": "Angular Momentum and Angular Impulse",
+  "what_students_need_to_understand": "| Situation | What sets the value |\n| Object moving in a straight line past P | r sin θ = perpendicular distance from P to the line (d at closest approach) |\n| Same object, another point | L can differ (it does if r sin θ differs): name the point |\n| Net torque-vs-time graph | Area = angular impulse = ΔL |\n| L-vs-time graph | Slope = net torque |"
+ },
+ "6.4": {
+  "answer_move": "Full credit: (1) System: student, platform and held masses; the external torque about the axis is negligible (low friction), so L is constant. (2) I₀ω₀ = Iω. (3) Pulling the masses inward lowers I, so ω increases to keep Iω constant.",
+  "common_point_loss": "Weak: “Angular momentum and angular speed both stay the same because no external torque acts.” It breaks step 3: it holds ω constant even though pulling the masses inward reduces I.",
+  "core_idea": "- Total L about an axis = sum of the parts' L about that axis.\n- Net external torque on the system zero: total L constant; nonzero: L transfers to or from the surroundings.\n- Internal angular impulses are equal and opposite: they redistribute L among the parts but do not change the total.",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Define the system and justify that the net external torque about the axis is zero or negligible.\n2. Write total L before = total L after (sum over the parts); with one shared ω, I₀ω₀ = Iω.\n3. Solve for the new ω or I; do not assume either stays constant.",
+  "practice_bridge": "6.6: a satellite's angular momentum about the central object is constant in circular and elliptical orbits, the same conservation applied to a gravitational system.",
+  "title": "Conservation of Angular Momentum",
+  "what_students_need_to_understand": "A nonrigid system can change ω with L constant, because L = Iω:\n\n| Change in shape | I | ω | L |\n| Mass moved closer to the axis | decreases | increases | constant |\n| Mass moved farther from the axis | increases | decreases | constant |"
+ },
+ "6.5": {
+  "answer_move": "Full credit: (1) The cylinder rolls without slipping, so the rolling constraint applies. (2) ω = v_cm/R. (3) K = ½mv_cm² + ½Iω², with ω = v_cm/R in the rotational term.",
+  "common_point_loss": "Weak: “Use any angular speed, because the translational kinetic energy already accounts for the rolling.” It breaks step 2: rolling without slipping fixes ω = v_cm/R, and ½mv_cm² does not contain the rotational energy.",
+  "core_idea": "- K_total = ½mv_cm² + ½I_cmω², with I about the center of mass.\n- Rolling without slipping: Δx_cm = rΔθ, v_cm = rω, a_cm = rα.\n- Not tested: “Rolling friction”; the “precise mathematical relationships between linear and angular quantities” while rolling while slipping (qualitative explanation is expected).",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Check whether rolling without slipping is stated or can be justified.\n2. If it is, use ω = v_cm/r to link the two kinetic-energy terms.\n3. Keep both ½mv_cm² and ½Iω²; if the object slips, explain the changes qualitatively, with no rω link.",
+  "practice_bridge": "With 5.6 (τ_net = Iα) and Newton's second law for the center of mass, a_cm = rα joins the two equations for the acceleration of an object rolling without slipping.",
+  "title": "Rolling",
+  "what_students_need_to_understand": "| Condition | Without slipping | Slipping |\n| v_cm and ω | Linked: v_cm = rω | Not directly related |\n| Friction | Static; dissipates no energy (ideal case) | Kinetic; dissipates energy |\n| What you give | Quantitative answers | Qualitative explanation |"
+ },
+ "6.6": {
+  "answer_move": "Full credit: (1) Elliptical orbit; the system is the satellite and the central object. (2) As r decreases, U_g = −Gm₁m₂/r becomes more negative. (3) K + U_g stays constant, so K increases: yes, the kinetic energy changes.",
+  "common_point_loss": "Weak: “No. If total mechanical energy is conserved, kinetic energy must be constant too.” It breaks step 3: it conserves K, which stays constant only in a circular orbit.",
+  "core_idea": "- U_g = −Gm₁m₂/r, zero at infinite separation, so U_g < 0 at any finite r.\n- Satellite of negligible mass: the central object's motion is negligible.\n- Escape speed: total mechanical energy = 0, so v_esc = √(2GM/r), M the central mass.\n- Not tested: Kepler's first or second laws (CED 2.9).",
+  "folder": "u6",
+  "how_this_becomes_points": "1. Choose the satellite-central-object system and name the orbit type.\n2. Use U_g = −Gm₁m₂/r (zero at infinity), not a zero at the planet's surface.\n3. Conserve only what the orbit keeps constant: in an ellipse, K + U_g, not K.",
+  "practice_bridge": "Back in 2.9, gravity alone is the centripetal net force on a satellite in a circular orbit (Gm₁m₂/r² = m₂v²/r); that sets the speed, and so the constant K used here.",
+  "title": "Motion of Orbiting Satellites",
+  "what_students_need_to_understand": "Name the orbit type, then read off what is constant:\n\n| Quantity | Circular orbit | Elliptical orbit |\n| Total mechanical energy | Constant | Constant |\n| Satellite's angular momentum | Constant | Constant |\n| U_g, K and speed | Constant | Change with r |"
+ },
+ "7.1": {
+  "answer_move": "Full credit: (1) Equilibrium is where the net force on the cart is zero. (2) With the cart to the right of equilibrium, the spring force points left, toward equilibrium. (3) Its magnitude is proportional to the displacement from equilibrium, so the motion is SHM.",
+  "common_point_loss": "Weak: “The spring force has to make the cart move back and forth, so any changing force works.” It skips steps 2 and 3: back-and-forth motion alone does not show a restoring force proportional to displacement.",
+  "core_idea": "- SHM is a special case of periodic motion: repeating back and forth is not enough.\n- Equilibrium: the position where the net force is zero.\n- SHM condition: the restoring force points opposite the displacement from equilibrium, with magnitude proportional to it: ma_x = −kΔx.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Mark equilibrium, where the net force is zero.\n2. Give the displacement from equilibrium and show the restoring force points the opposite way.\n3. State that the force's magnitude is proportional to the displacement.",
+  "practice_bridge": "7.2: once this condition holds, the same k sets the period, Tₛ = 2π√(m/k).",
+  "title": "Defining Simple Harmonic Motion (SHM)",
+  "what_students_need_to_understand": "Which restoring interaction to name:\n\n| Oscillator | Restoring interaction |\n| Spring-object | spring force opposite Δx, magnitude ∝ Δx |\n| Pendulum, small angle | restoring torque ∝ angular displacement |\n\nThe minus sign means acceleration points opposite the displacement, whichever way the object is moving."
+ },
+ "7.2": {
+  "answer_move": "Full credit: (1) Mass on a spring: Tₛ = 2π√(m/k). (2) m → 4m with k unchanged, so m/k grows by 4: 2π√(4m/k) = 2 × 2π√(m/k), so the period doubles to 2T, not 4T. (3) f = 1/(2T): the frequency halves.",
+  "common_point_loss": "Weak: “The period becomes four times as large because the mass is four times as large.” It breaks step 2: T ∝ √m, so the period changes by √4, not 4.",
+  "core_idea": "- T = 1/f: period and frequency are reciprocals.\n- Spring-object oscillator: Tₛ = 2π√(m/k).\n- Simple pendulum, small angle: Tₚ = 2π√(ℓ/g).\n- Amplitude appears in neither period equation.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Identify the oscillator type and its period equation.\n2. Find the factor change in the whole quantity inside the root (m/k or ℓ/g); T changes by the square root of that factor.\n3. Use f = 1/T if frequency is asked.",
+  "practice_bridge": "2.6 Gravitational Force sets g on another planet; Tₚ = 2π√(ℓ/g) turns that into a period change.",
+  "title": "Frequency and Period of SHM",
+  "what_students_need_to_understand": "Read the dependence from the square root (other variables fixed):\n\n| Oscillator | T ∝ | Not in T |\n| Spring-object | √m and 1/√k | amplitude |\n| Small-angle pendulum | √ℓ and 1/√g | amplitude, mass |\n\nf = 1/T, so f changes by the inverse factor."
+ },
+ "7.3": {
+  "answer_move": "Full credit: (1) Both graphs have the same horizontal spacing between peaks, so the periods are equal; doubling the amplitude only doubles the peak height. (2) At each peak or trough v = 0 and a has maximum magnitude toward equilibrium; at each equilibrium crossing a = 0 and speed is maximum. The larger-amplitude motion has greater total energy and can have greater maximum speed, but the cycle time is unchanged.",
+  "common_point_loss": "Weak: “The larger-amplitude graph has the larger period because the object travels farther.” It breaks step 1: it reads the vertical size as time, but the period is the horizontal spacing of one cycle.",
+  "core_idea": "- x = A cos(2πft) or x = A sin(2πft).\n- On an x–t graph, amplitude A is read vertically (maximum displacement from equilibrium) and period horizontally (one full cycle, back to the same point moving the same way).\n- Changing the amplitude does not change the period.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Read the period horizontally (one full cycle) and the amplitude vertically.\n2. Map each zero and extreme of x to a physical state (turning point or equilibrium) and give v and a there.",
+  "practice_bridge": "1.3 explains the table: velocity is the slope of the x–t graph, zero at each peak and trough and steepest where the graph crosses equilibrium.",
+  "title": "Representing and Analyzing SHM",
+  "what_students_need_to_understand": "Where the zeros and extremes fall:\n\n| Point in the cycle | x | v | a |\n| Turning point (x = ±A) | maximum magnitude | 0 | maximum magnitude, toward equilibrium |\n| Equilibrium (x = 0) | 0 | maximum magnitude | 0 |"
+ },
+ "7.4": {
+  "answer_move": "Full credit: (1) The spring-object system's total energy is constant, so compare at a turning point. (2) There K = 0, so E = U = ½kA². (3) A → 2A: E = ½k(2A)² = 4(½kA²), so the total energy quadruples.",
+  "common_point_loss": "Weak: “The energy doubles because the object moves twice as far from equilibrium.” It breaks step 3: E ∝ A², so doubling A multiplies E by 4, not 2.",
+  "core_idea": "- Total energy E = U + K stays constant for an ideal oscillator.\n- Spring-object system: E = ½kA².\n- Changing the amplitude changes the maximum U, and therefore the total energy.",
+  "folder": "u7",
+  "how_this_becomes_points": "1. Treat the oscillator's total energy E = U + K as constant through the cycle.\n2. Locate the extremes: K = 0 and U maximum at turning points; K maximum at equilibrium.\n3. For amplitude comparisons, use E = ½kA², so E ∝ A².",
+  "practice_bridge": "3.3 gives spring U = ½k(Δx)² at any position, so for a horizontal spring-object system E = U + K also finds the speed between the turning points.",
+  "title": "Energy of Simple Harmonic Oscillators",
+  "what_students_need_to_understand": "Energy trades between K and U while the total stays fixed:\n\n| Position | K | U |\n| Turning point (x = ±A) | 0 | maximum (= E) |\n| Equilibrium (x = 0) | maximum | minimum |\n\nMomentary rest at a turning point is not energy loss: the energy is stored as U."
+ },
+ "8.1": {
+  "answer_move": "Full credit: (1) B holds mass m in volume V, so ρ = m/V; A holds 2m in 2V, so ρ = 2m/(2V) = m/V. (2) The ratios are equal: the densities are the same (uniform liquid); doubling both mass and volume leaves ρ unchanged.",
+  "common_point_loss": "Weak: “Container A has greater density because it has more mass.” It skips step 2: it compares mass alone, not mass to volume.",
+  "core_idea": "- Solids, liquids and gases differ because of the interactions between their atoms and molecules.\n- A fluid has no fixed shape.\n- Density: ρ = m/V (kg/m³).\n- Ideal fluid: incompressible AND no viscosity, both together.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Write ρ = m/V with units for each sample.\n2. Compare the ratios, not the masses or the volumes alone.",
+  "practice_bridge": "8.2 and 8.4 rest on the ideal-fluid model: incompressible keeps ρ constant in P = P₀ + ρgh and A₁v₁ = A₂v₂, and no viscosity lets Bernoulli ignore viscous energy losses.",
+  "title": "Internal Structure and Density",
+  "what_students_need_to_understand": "| Idea | What it fixes |\n| ρ of a uniform material | the same for any sample size; mass or volume alone does not set it |\n| Incompressible | volume and density stay constant under pressure |\n| No viscosity | no viscous energy losses in flow |"
+ },
+ "8.2": {
+  "answer_move": "Full credit: (1) The plate is horizontal, so its whole face, area A, sits at depth h; the water's force on it is perpendicular to that face. (2) Absolute pressure at depth h is P₀ + ρgh. (3) F = PA = (P₀ + ρgh)A; if only the extra force from the water column compared with atmosphere is asked, F = ρghA.",
+  "common_point_loss": "Weak: “The force is ρgh because pressure already includes the force of the water.” It skips step 3: ρgh is a pressure (and only the gauge part), and without the area it is not a force.",
+  "core_idea": "- P = F⊥/A: only the force component perpendicular to the surface; unit Pa = N/m².\n- Pressure is a scalar.\n- At depth h in a fluid at rest: P = P₀ + ρgh (P₀ a reference pressure, e.g. atmospheric); gauge P = ρgh.\n- Incompressible fluid: ρ is the same at every depth, so P rises linearly with h.",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Identify the contact surface and use the force component perpendicular to it.\n2. Choose absolute (P₀ + ρgh) or gauge (ρgh) pressure, as the prompt asks.\n3. Convert pressure to force with the contact area: F⊥ = PA, where P is uniform over the surface (e.g. a horizontal surface at one depth).",
+  "practice_bridge": "8.3 builds the buoyant force from this depth dependence: the fluid pushes harder on an object's lower surface than on its upper one, so the net fluid force points up.",
+  "title": "Pressure",
+  "what_students_need_to_understand": "Pressure grows with depth h (measured vertically below the reference level) and with fluid density ρ.\n\n| Asked for | Pressure | Force on area A at one depth |\n| Absolute | P₀ + ρgh | (P₀ + ρgh)A |\n| Gauge (the fluid column's part only) | ρgh | ρghA |"
+ },
+ "8.3": {
+  "answer_move": "Full credit: (1) Forces on the block: weight mg down, F_b up, and the string force F_T. (2) F_b = ρVg, with ρ the water's density and V the block's full volume, since it is fully submerged. (3) At rest, ΣF = 0 among F_b, F_T and mg; that sets F_T, not F_b. F_b equals mg only if F_T = 0.",
+  "common_point_loss": "Weak: “The buoyant force is the block's mass times g because the block is at rest.” It breaks step 2: it puts the block's mass in F_b instead of the displaced water's density and volume.",
+  "core_idea": "- Newton's laws apply to fluids and to objects in them.\n- Buoyant force: the net upward force a fluid exerts on an object, from the fluid particles' collective forces.\n- F_b = ρVg = weight of the displaced fluid (ρ of the fluid, V the displaced volume).",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Draw the force diagram: weight down, F_b up, plus any string, applied or contact force.\n2. Write F_b = ρVg with the fluid's density and the displaced volume.\n3. Apply Newton's second law to the chosen object: ΣF = 0 in equilibrium, ΣF = ma otherwise.",
+  "practice_bridge": "8.4 uses conservation of mass flow and of energy to relate fluid speed, pressure and height in ideal-fluid flow.",
+  "title": "Fluids and Newton's Laws",
+  "what_students_need_to_understand": "Keep the two force lines separate, then compare them:\n\n| Line | Built from |\n| Buoyant force F_b = ρVg | the fluid's density and the displaced volume |\n| Weight mg | the object's mass |\n| Floating, sinking or accelerating | the net force: F_b compared with the weight and any other forces |"
+ },
+ "8.4": {
+  "answer_move": "Full credit: (1) Ideal fluid, full horizontal pipe; point 1 in the 2A section, point 2 in the A section. (2) (2A)v = A·v₂, so v₂ = 2v: the same volume per time passes each section. (3) Horizontal, so the ρgy terms cancel: P₁ − P₂ = ½ρ(2v)² − ½ρv² = (3/2)ρv², so pressure is lower in the narrow section.",
+  "common_point_loss": "Weak: “The speed stays v because the same fluid is flowing through the pipe.” It skips step 2: the same fluid keeps the volume flow rate Av equal, not the speed.",
+  "core_idea": "- A pressure difference makes a fluid flow; volume flow rate V/t = Av.\n- Continuity: A₁v₁ = A₂v₂.\n- Bernoulli: P₁ + ρgy₁ + ½ρv₁² = P₂ + ρgy₂ + ½ρv₂².\n- Torricelli: v = √(2gΔy) for an opening Δy below the surface; surface and opening at the same pressure, surface speed negligible.\n- Fluids ideal and pipes completely filled unless otherwise stated (CED).",
+  "folder": "u8",
+  "how_this_becomes_points": "1. Check the assumptions and pick two points in the same flow.\n2. Link the speeds at the two points with continuity.\n3. For pressure or height, apply Bernoulli between the same two points with one height reference; never use “faster means lower pressure” before the height terms are counted.",
+  "practice_bridge": "Bernoulli is Unit 3's energy conservation per unit volume (ρgy for mgy, ½ρv² for ½mv²), and Torricelli's v = √(2gΔy) is the speed of an object falling freely from rest through Δy.",
+  "title": "Fluids and Conservation Laws",
+  "what_students_need_to_understand": "| Question links | Use | Conserved |\n| Area and speed | Continuity | volume (mass) flow rate, incompressible fluid |\n| Pressure, height and speed | Bernoulli | mechanical energy per volume |\n| Exit speed from an opening below the surface | Torricelli | energy (Bernoulli special case) |"
+ }
+}

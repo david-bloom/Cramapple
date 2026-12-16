@@ -1,0 +1,583 @@
+{
+ "1.1": {
+  "answer_move": "Full credit: (3) Neither form is required. \"Increasing on [2, 5]\" and \"increasing on (2, 5)\" are both acceptable, because discriminating between open and closed intervals for increasing or decreasing behavior is outside the scope of the AP Precalculus course and exam.",
+  "common_point_loss": "Weak: \"The classmate is right: it must be the open interval (2, 5) for full credit.\" It adds a requirement to step 3 that the course excludes.",
+  "core_idea": "- As a function, each input has exactly one output; one output may come from several inputs.\n- Not tested: \"Discriminating between open intervals and closed intervals as it relates to intervals on which a function is increasing or intervals on which a function is decreasing.\"",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Name the input (independent) and output (dependent) quantities.\n2. Confirm each input gives exactly one output.\n3. Describe, interval by interval, whether the output increases or decreases as the input increases; open or closed endpoints are both acceptable.",
+  "practice_bridge": "1.4 uses these intervals: where a polynomial switches between increasing and decreasing, it has a local maximum or minimum.",
+  "title": "Change in Tandem",
+  "what_students_need_to_understand": "Read a table, graph or verbal description like this:\n\n| You see | Conclusion |\n| One input paired with two outputs | Not a function of that input |\n| Outputs rise as inputs increase on an interval | Increasing there |\n| Outputs fall as inputs increase on an interval | Decreasing there |"
+ },
+ "1.10": {
+  "answer_move": "Full credit: (1) f(x) = (x − 3)(x + 2)/(x − 3): (x − 3) appears once in each, so there is a hole at x = 3. (2) Simplified: x + 2 for x ≠ 3; at x = 3, 3 + 2 = 5. (3) The hole is at (3, 5); f(3) itself is undefined.",
+  "common_point_loss": "Weak: “The hole's y-value is undefined, since f(3) = 0/0.” It skips step 2: 0/0 only shows that x = 3 is excluded; the height comes from the simplified expression.",
+  "core_idea": "- A hole at x = c is the point (c, L), where L is the value the outputs approach as x → c from both sides.\n- r(c) itself stays undefined: c is not in r's domain, so the hole is drawn as an open circle at (c, L).",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Find c from the shared factor (x − c), with multiplicity in the numerator ≥ multiplicity in the denominator.\n2. Cancel every denominator copy of (x − c) and evaluate the simplified expression at x = c to get L.\n3. State the hole as the point (c, L).",
+  "practice_bridge": "1.12 moves the hole with the graph: for g(x) = f(x − 1) + 2, the hole (3, 5) moves to (4, 7).",
+  "title": "Rational Functions and Holes",
+  "what_students_need_to_understand": "- Cancel every copy of (x − c) in the denominator: the simplified expression then equals r(x) at every other input in r's domain and is defined at c, so outputs near c approach its value there: that value is L.\n- The domain still comes from the original r, which is why c stays excluded."
+ },
+ "1.11": {
+  "answer_move": "Full credit: (1) x² + 3 = (x − 1)(x + 1) + 4. (2) The remainder 4 has degree 0 < 1, so the division is complete. (3) (x² + 3)/(x − 1) = x + 1 + 4/(x − 1); as x → ±∞, 4/(x − 1) → 0, so y = x + 1 is a slant asymptote.",
+  "common_point_loss": "Weak: “x² + 3 = (x − 1)·x + (x + 3) is a valid final result.” It skips step 2: the remainder x + 3 has degree 1, not less than the divisor's degree 1, so the division is not finished.",
+  "core_idea": "- A rewrite changes the form, not the function; each form shows different features: factored (zeros, holes, asymptotes, domain), standard (end behavior), quotient f/g = q + r/g (behavior for large |x|).\n- Division is finished only when deg r < deg g.\n- For a positive integer n, (x + c)ⁿ expands with one row of Pascal's Triangle.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Divide to get the quotient q and remainder r with f = g·q + r.\n2. Check deg r < deg g; if not, keep dividing.\n3. Write f/g = q + r/g and read y = q(x) as the large-|x| behavior.",
+  "practice_bridge": "2.4 rewrites exponentials the same way: b^(x+k) = bᵏ·bˣ is the same function, now showing the initial value bᵏ.",
+  "title": "Equivalent Representations",
+  "what_students_need_to_understand": "- Because deg r < deg g, r(x)/g(x) → 0 as x → ±∞, so the graph approaches y = q(x) at both ends; a linear q gives a slant asymptote.\n- A remainder with deg r ≥ deg g does not shrink to 0, so the quotient so far is not yet the end behavior."
+ },
+ "1.12": {
+  "answer_move": "Full credit: (1) In g(x) = f(x + 3), the +3 is inside, so it acts on x. (2) Reverse it: the graph of f shifts 3 units left, not right (a right shift would be f(x − 3)). (3) Check: (c, f(c)) moves to (c − 3, f(c)), and g(c − 3) = f(c − 3 + 3) = f(c).",
+  "common_point_loss": "Weak: “f(x + 3) is f shifted 3 units right, since +3 means the positive direction.” It breaks step 2: +3 is inside the function, so the shift is by −3, which is left.",
+  "core_idea": "- A point (x, y) on the graph of f maps to: (x, y + k) for f(x) + k; (x − h, y) for f(x + h); (x, a·y) for a·f(x); (x/b, y) for f(bx), b ≠ 0.\n- Outside changes act on outputs as written; inside changes act on inputs in reverse (subtract h, divide by b).",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Mark each change as inside (acts on x) or outside (acts on y).\n2. Apply outside changes as written; apply inside changes in reverse: shift by −h, dilate by 1/b (reflecting over the y-axis if b < 0).\n3. Check one image point: it must satisfy y = g(x).",
+  "practice_bridge": "3.6 reads sinusoids the same way: in a·sin(b(θ + c)) + d the inside c gives a phase shift of −c and b gives the period 2π/|b| (with a ≠ 0, b ≠ 0).",
+  "title": "Transformations of Functions",
+  "what_students_need_to_understand": "Why inside changes reverse: g must feed f the same input c to get the output f(c).\n\n| g(x) | g(x) = f(c) when | So the graph |\n| f(x + h) | x = c − h | shifts by −h |\n| f(bx), b ≠ 0 | x = c/b | is dilated horizontally by a factor of 1/b; b < 0 adds a reflection over the y-axis |"
+ },
+ "1.13": {
+  "answer_move": "Full credit: (1) 50/100 = 0.5, 25/50 = 0.5, 12.5/25 = 0.5. (2) The ratio is constant, which supports an exponential (decay) model. (3) Assumption: over each equal input step, the output is multiplied by 0.5.",
+  "common_point_loss": "Weak: “Decreasing exponentially at a factor of 2, since the values are halving.” It skips step 1 and breaks step 3: no ratio is computed, and 2 is the reciprocal of the actual ratio 0.5.",
+  "core_idea": "- For data over equal input steps, back the model type with a computed pattern (roughly constant differences or ratios), not the look of the trend or a regression statistic such as r or r²; context (area, volume, symmetry) can also support a type.\n- State the assumption with the computed value, plus any domain or range restrictions the context suggests.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Compute the pattern from the data over equal input steps: differences (successive differences if needed) or ratios of consecutive outputs.\n2. Name the model type that the constant (or roughly constant) pattern supports.\n3. State the assumption with the exact computed value (the ratio itself, not its reciprocal).",
+  "practice_bridge": "2.6 tests a chosen model against the data with residuals, a check beyond the pattern computed here.",
+  "title": "Function Model Selection and Assumption Articulation",
+  "what_students_need_to_understand": "A computed ratio of consecutive outputs is the multiplier per equal step; it and its reciprocal describe different models:\n\n| Constant ratio | Each output is |\n| 0.5 | half the previous one: decay |\n| 2 | double the previous one: growth |"
+ },
+ "1.14": {
+  "answer_move": "Full credit: (Illustrative prediction year x = 5, chosen for this model answer.) (1) Linear: $10,000 at the start, +$2,000 each year. (2) b = 10,000 and m = 2,000: f(x) = 2000x + 10000 dollars, x years after the start. (3) f(5) = 2000(5) + 10000 = 20,000, so $20,000 after 5 years.",
+  "common_point_loss": "Weak: “Linear, f(x) = mx + b, is enough to answer the prediction.” It skips step 2: m and b are never set, so no prediction can be computed.",
+  "core_idea": "- Choosing the type (say, linear) is not constructing the model: it is constructed only when every parameter has a number taken from the context.\n- Define the input and output with units from the context, and restrict the domain to inputs the context allows.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Choose the function type, then list each numeric detail in the context with its unit.\n2. Assign each detail to a parameter and write the full equation, with no parameter left unset.\n3. Use the equation to answer, with units.",
+  "practice_bridge": "2.5 builds exponential models the same way: the context's initial value and growth factor fix a and b in f(x) = a·bˣ.",
+  "title": "Function Model Construction and Application",
+  "what_students_need_to_understand": "Which given detail fixes which parameter:\n\n| Context gives | Fixes |\n| Starting value (at x = 0) | b in mx + b |\n| Constant change per unit of x | m in mx + b |\n| Vertex (h, k) of a quadratic | h and k in a(x − h)² + k; one more point with x ≠ h fixes a |"
+ },
+ "1.2": {
+  "answer_move": "Full credit: (1) a = 1, b = 4. (2) f(1) = 1² = 1, f(4) = 4² = 16. (3) (16 − 1)/(4 − 1) = 15/3 = 5, the average rate of change of f(x) = x² on [1, 4].",
+  "common_point_loss": "Weak: \"Judging by how steep the curve looks halfway between x = 1 and x = 4, the rate is about ...\" It skips step 2: no output is evaluated, and the steepness near one point is not a rate over [1, 4].",
+  "core_idea": "An average rate of change needs two inputs: it describes an interval [a, b], not a single point.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Name the two distinct inputs a and b.\n2. Evaluate f(a) and f(b) from the rule, table or graph.\n3. Compute [f(b) − f(a)]/(b − a) and state it as the rate over [a, b].",
+  "practice_bridge": "1.3 puts several of these rates side by side, over consecutive equal-length intervals, to describe increasing behavior and concavity.",
+  "title": "Rates of Change",
+  "what_students_need_to_understand": "The average rate uses only the endpoint outputs:\n\n| Average rate on [a, b] | What it says |\n| Positive | f(b) > f(a): the output rose overall |\n| Negative | f(b) < f(a): the output fell overall |\n| Zero | f(b) = f(a); the output may still vary between a and b |"
+ },
+ "1.3": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) (1) For f(x) = x² on [0, 1], [1, 2], [2, 3]: average rates 1, 3, 5. (2) All positive, and getting larger. (3) On [0, 3], f(x) = x² is increasing and concave up: its average rates of change increase over consecutive equal-length intervals.",
+  "common_point_loss": "Weak: \"The rate of change of the function is increasing at an increasing rate.\" It breaks step 3: a rate of a rate is calculus language and does not earn the point.",
+  "core_idea": "- Use this course's words: increasing, decreasing, concave up, concave down, or \"the average rates of change increase over consecutive equal-length intervals\".\n- Not credited: describing a rate of change of a rate of change (\"increasing at an increasing rate\"); that language requires calculus.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Compute average rates of change over consecutive equal-length intervals.\n2. Use their sign for increasing or decreasing, and their trend for concavity.\n3. State the result in that vocabulary, never as a rate of a rate.",
+  "practice_bridge": "1.4 reads the switches: where a polynomial's graph switches between concave up and concave down, it has a point of inflection.",
+  "title": "Rates of Change and Behavior of Graphs",
+  "what_students_need_to_understand": "What average rates over consecutive equal-length intervals support (a firm concavity claim needs the pattern on all small-length intervals):\n\n| Average rates | Supports |\n| All positive | Increasing |\n| All negative | Decreasing |\n| Getting larger | Concave up |\n| Getting smaller | Concave down |"
+ },
+ "1.4": {
+  "answer_move": "Full credit: (1) First differences: 2, 6, 12, 20. (2) Second differences: 4, 6, 8, not constant; third differences: 2, 2. (3) The third round is the first constant one, so the data fit a degree-3 (cubic) polynomial.",
+  "common_point_loss": "Weak: \"First differences 2, 6, 12, 20 are not constant, so the data are not polynomial.\" It stops before step 2: non-constant first differences only rule out degree 1.",
+  "core_idea": "- For outputs over equally spaced inputs, the least degree that fits is the least n for which the nth differences are constant (constant outputs: degree 0).\n- Non-constant first differences rule out degree 1, not a polynomial.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Subtract consecutive outputs to get first differences.\n2. If a round is not constant, take differences of that round; repeat.\n3. The first constant round gives the degree: the least degree that fits the data.",
+  "practice_bridge": "2.2 runs the same table test with ratios: over equally spaced inputs, outputs that change by a constant positive factor other than 1 support an exponential model.",
+  "title": "Polynomial Functions and Rates of Change",
+  "what_students_need_to_understand": "Each round of differences lowers the degree by one, so, for nonconstant outputs:\n\n| First constant round | Degree |\n| 1st differences | 1 (linear) |\n| 2nd differences | 2 (quadratic) |\n| 3rd differences | 3 (cubic) |\n| nth differences | n |"
+ },
+ "1.5": {
+  "answer_move": "Full credit: (1) Degree 4, so exactly 4 zeros counting multiplicity. (2) The coefficients are real, so 3 − 2i is a zero too. (3) Zeros: 2, −1, 3 + 2i, 3 − 2i, four in all, matching the degree.",
+  "common_point_loss": "Weak: \"2, −1 and 3 + 2i are the complete set of zeros.\" It skips step 2: 3 − 2i must also be a zero, and three zeros cannot complete a degree-4 polynomial.",
+  "core_idea": "- Count zeros with multiplicity: a degree-n polynomial has exactly n complex zeros.\n- The conjugate pairing (a + bi and a − bi) needs real coefficients.\n- So with real coefficients, nonreal zeros come in pairs, and an odd-degree polynomial has at least one real zero.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Use the degree: that many zeros, counting multiplicity.\n2. With real coefficients, add the conjugate of every nonreal zero.\n3. Check that the list matches the degree.",
+  "practice_bridge": "1.6 adds the ends: with the real zeros and their multiplicities fixed, the leading term decides where the graph comes from and where it goes.",
+  "title": "Polynomial Functions and Complex Zeros",
+  "what_students_need_to_understand": "Which zeros show on the graph:\n\n| Zero | Graph near it |\n| Real, odd multiplicity | Output changes sign; crosses the x-axis |\n| Real, even multiplicity | Output keeps its sign; tangent to the x-axis |\n| Nonreal | No x-intercept |"
+ },
+ "1.6": {
+  "answer_move": "Full credit: (1) For f(x) = −2x³ + 100x² + 5, the leading term is −2x³. (2) Odd degree, negative coefficient. (3) lim x→−∞ f(x) = ∞ and lim x→∞ f(x) = −∞; the 100x² term does not change the ends.",
+  "common_point_loss": "Weak: \"Focus on 100x², since it has the biggest coefficient.\" It breaks step 1: the highest-degree term is −2x³.",
+  "core_idea": "- End behavior (x → ±∞) comes from the leading term aₙxⁿ: the highest degree, not the largest coefficient.\n- Lower-degree terms shape the middle of the graph, not the ends.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Identify the leading term: the highest power of x, with its coefficient.\n2. Note whether the degree is even or odd, and the sign of the coefficient.\n3. State both ends, in limit notation.",
+  "practice_bridge": "1.7 applies the same leading-term idea to a quotient: a rational function's end behavior comes from the ratio of its numerator's and denominator's leading terms.",
+  "title": "Polynomial Functions and End Behavior",
+  "what_students_need_to_understand": "For a nonconstant polynomial (degree n ≥ 1), degree parity and the sign of aₙ give four patterns:\n\n| Leading term | As x → −∞ | As x → ∞ |\n| Even degree, aₙ > 0 | p(x) → ∞ | p(x) → ∞ |\n| Even degree, aₙ < 0 | p(x) → −∞ | p(x) → −∞ |\n| Odd degree, aₙ > 0 | p(x) → −∞ | p(x) → ∞ |\n| Odd degree, aₙ < 0 | p(x) → ∞ | p(x) → −∞ |"
+ },
+ "1.7": {
+  "answer_move": "Full credit: (1) 3x² + 1 and 5x² − 4 both have degree 2. (2) Equal degrees: the ratio of leading coefficients. (3) lim x→±∞ f(x) = 3/5, so the horizontal asymptote is y = 3/5.",
+  "common_point_loss": "Weak: \"The denominator grows without bound, so f(x) → 0.\" It skips step 1: that holds only when the denominator's degree is larger, and here both are 2.",
+  "core_idea": "- End behavior of r(x) = p(x)/q(x) comes from the quotient of the leading terms of p and q.\n- A horizontal asymptote describes the ends only: the graph may cross it at moderate x-values.",
+  "folder": "u1a",
+  "how_this_becomes_points": "1. Find the degrees of the numerator and the denominator.\n2. Match the comparison to its case.\n3. State the end behavior, with the asymptote's value where there is one.",
+  "practice_bridge": "In a rational model (1.14), the horizontal asymptote is the long-run value the modeled quantity approaches.",
+  "title": "Rational Functions and End Behavior",
+  "what_students_need_to_understand": "Compare the degrees first:\n\n| Degrees | End behavior |\n| Numerator < denominator | Horizontal asymptote y = 0 |\n| Numerator = denominator | Horizontal asymptote y = ratio of leading coefficients |\n| Numerator > denominator | No horizontal asymptote; ends follow the quotient of leading terms |"
+ },
+ "1.8": {
+  "answer_move": "Full credit: (1) f(x) = (x − 2)(x + 3)/(x − 2): numerator zeros x = 2 and x = −3. (2) At x = 2 the denominator is 0, so 2 is excluded: (x − 2) cancels and leaves a hole. At x = −3 the denominator is −5 ≠ 0, so the only zero is x = −3.",
+  "common_point_loss": "Weak: “x = 2 and x = −3 are both zeros, since both make the numerator 0.” It skips step 2: x = 2 also makes the denominator 0, so it is not in the domain and cannot be a zero.",
+  "core_idea": "- A real zero of r is an input where the numerator is 0 and the denominator is not: a real zero of the numerator that lies in r's domain.\n- A numerator zero that also makes the denominator 0 is outside the domain, so it is never a zero of r (it gives a hole or a vertical asymptote).",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Factor the numerator and denominator; list the numerator's real zeros.\n2. Test each one in the denominator: it is a zero of r only if the denominator is not 0 there.",
+  "practice_bridge": "1.10 finds the point an excluded numerator zero leaves behind: for this f, the hole at (2, 5).",
+  "title": "Rational Functions and Zeros",
+  "what_students_need_to_understand": "Solving r(x) ≥ 0 or r(x) ≤ 0: the real zeros of the numerator and the denominator split the number line.\n\n| Input a | In the solution set? |\n| Zero of r (numerator 0, denominator not) | Yes: r(a) = 0 satisfies ≥ 0 and ≤ 0 |\n| Zero of the denominator | No: r(a) is undefined |"
+ },
+ "1.9": {
+  "answer_move": "Full credit: (1) f(x) = (x + 1)/[(x + 1)(x − 5)]: denominator zeros x = −1 and x = 5. (2) x = −1 has multiplicity 1 in the numerator and 1 in the denominator; x = 5 has 0 and 1. (3) The only vertical asymptote is x = 5; x = −1 is a hole.",
+  "common_point_loss": "Weak: “Vertical asymptotes at x = −1 and x = 5, since both make the denominator 0.” It skips step 2: (x + 1) appears in the numerator with the same multiplicity, so x = −1 is a hole.",
+  "core_idea": "- Every vertical asymptote of r is at a real zero of its denominator, but not every denominator zero gives one.\n- Near an asymptote x = a the outputs are unbounded: each one-sided limit, x → a⁻ and x → a⁺, is ∞ or −∞.",
+  "folder": "u1b",
+  "how_this_becomes_points": "1. Factor fully; list the real zeros of the denominator.\n2. For each zero, compare its multiplicity in the numerator and in the denominator.\n3. Name x = a a vertical asymptote only where the denominator's multiplicity is greater; otherwise it is a hole.",
+  "practice_bridge": "3.8 finds the vertical asymptotes of tan θ = sin θ/cos θ the same way: where cos θ = 0 and sin θ ≠ 0.",
+  "title": "Rational Functions and Vertical Asymptotes",
+  "what_students_need_to_understand": "Compare the multiplicity of the zero a in the numerator (m) and the denominator (n):\n\n| Multiplicities at a | Graph at x = a |\n| m = 0, n ≥ 1 | Vertical asymptote |\n| 0 < m < n | Vertical asymptote: the factor cancels only in part |\n| m ≥ n ≥ 1 | Hole |"
+ },
+ "2.1": {
+  "answer_move": "Full credit: (1) 3, 6, 12, 24: differences 3, 6, 12 are not constant, so not arithmetic. (2) Ratios 6/3 = 2, 12/6 = 2, 24/12 = 2 are constant. (3) Geometric, common ratio 2.",
+  "common_point_loss": "Weak: “3, 6, 12, 24 is arithmetic, since the terms increase steadily.” It skips step 1: no difference is computed, and the differences 3, 6, 12 are not constant.",
+  "core_idea": "- Arithmetic: consecutive terms differ by a constant d. Geometric: consecutive terms have a constant ratio r.\n- Appearance misleads: steadily rising terms can be either type, and a sequence can fail both checks (neither).",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Compute every consecutive difference given; if all are equal, it is arithmetic with that d.\n2. If not, compute every consecutive ratio; if all are equal, it is geometric with that r.\n3. State the type with the computed value, or neither if both checks fail.",
+  "practice_bridge": "2.2 carries the same difference and ratio checks from whole-number sequences to linear and exponential functions on real-number inputs.",
+  "title": "Change in Arithmetic and Geometric Sequences",
+  "what_students_need_to_understand": "Positive, increasing terms:\n\n| Feature | Arithmetic | Geometric |\n| Each step | adds d | multiplies by r |\n| Size of each step | the same every step | larger every step |\n| From terms k and n | d = (aₙ − aₖ)/(n − k) | rⁿ⁻ᵏ = gₙ/gₖ |"
+ },
+ "2.10": {
+  "answer_move": "Full credit: (1) y = 3ˣ; swapping gives x = 3ʸ. (2) By the definition of a logarithm, y = log₃ x, so f⁻¹(x) = log₃ x.",
+  "common_point_loss": "Weak: “Handle the general a·3ˣ first, since that is the fully general form, then solve for a.” It breaks step 1: f(x) = 3ˣ has initial value 1, so the swap starts from y = 3ˣ; an extra constant a builds a different function.",
+  "core_idea": "- f(x) = bˣ (initial value 1, b > 0, b ≠ 1) has inverse f⁻¹(x) = log_b x.\n- This topic derives the inverse from bˣ, not from the general abˣ.\n- ln x is the inverse of eˣ.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Write y = bˣ and swap x and y: x = bʸ.\n2. Rewrite with the definition of a logarithm to get y = log_b x, and state it as f⁻¹(x).",
+  "practice_bridge": "2.11 scales this inverse by a nonzero coefficient: f(x) = a·log_b x.",
+  "title": "Inverses of Exponential Functions",
+  "what_students_need_to_understand": "The swap exchanges inputs and outputs, so every feature trades places:\n\n| Feature | y = bˣ | y = log_b x |\n| Domain | all reals | x > 0 |\n| Range | y > 0 | all reals |\n| Anchor point | (0, 1) | (1, 0) |\n| Asymptote | y = 0 | x = 0 |"
+ },
+ "2.11": {
+  "answer_move": "Full credit: (1) f(x) = −2·log₃ x has a = −2 and base b = 3. (2) |a| = 2: vertical stretch by a factor of 2; a < 0: reflection over the x-axis. (3) a < 0 and b = 3 > 1, so f is decreasing.",
+  "common_point_loss": "Weak: “For f(x) = −2·log₃ x, the base is −2, the number attached to the logarithm.” It breaks step 1: −2 is the coefficient a; the base is the subscript 3, and a base is never negative.",
+  "core_idea": "- In f(x) = a·log_b x, a is the coefficient (a vertical dilation; a < 0 adds a reflection over the x-axis) and b is the base, written as the subscript.\n- a and b are separate parameters; here a may be any nonzero number, unlike 2.10's initial-value-1 derivation.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Match the model to a·log_b x: a is the coefficient in front, b the subscript base.\n2. Describe a: |a| > 1 stretches, 0 < |a| < 1 compresses, a < 0 reflects over the x-axis.\n3. Combine a's sign with b > 1 or 0 < b < 1 to state increasing or decreasing.",
+  "practice_bridge": "2.14 fits this form to context data whose increases shrink over equal input steps.",
+  "title": "Logarithmic Functions",
+  "what_students_need_to_understand": "The signs of a and the side of 1 that b is on set the shape:\n\n| a | b | Graph of a·log_b x |\n| a > 0 | b > 1 | increasing, concave down |\n| a > 0 | 0 < b < 1 | decreasing, concave up |\n| a < 0 | b > 1 | decreasing, concave up |\n| a < 0 | 0 < b < 1 | increasing, concave down |"
+ },
+ "2.12": {
+  "answer_move": "Full credit: (1) A coefficient times a log matches the power property, log_b(xⁿ) = n·log_b x. (2) Read right to left: 3·log_b x = log_b(x³). By the product property, log_b(3x) = log_b 3 + log_b x, a different expression.",
+  "common_point_loss": "Weak: “3·log_b x = log_b(3x), the power property in reverse.” It breaks step 2: reversed, the power property makes the coefficient an exponent, x³, not a factor, 3x.",
+  "core_idea": "- For x, y > 0 the quotient rewrite is derived, not given: log_b(x/y) = log_b(x·y⁻¹) = log_b x + (−1)·log_b y = log_b x − log_b y.\n- For k > 0, log_b(kx) = log_b k + log_b x: a horizontal dilation of a log graph is a vertical translation.\n- No-calculator answers combine logs: ln 3 + ln 5 = ln 15.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Name the property that matches the expression's form (product, power or change of base).\n2. Apply it as a written step; for a quotient, write x/y as x·y⁻¹ and use the product, then the power property.",
+  "practice_bridge": "2.15 uses the product and power properties to turn log(abˣ) into log a + x·log b, a straight line in x.",
+  "title": "Logarithmic Function Manipulation",
+  "what_students_need_to_understand": "Look-alikes that are not equal (x, y > 0):\n\n| Expression | Equals | Does not equal |\n| n·log_b x | log_b(xⁿ) | log_b(nx) |\n| log_b(x/y) | log_b x − log_b y | log_b x ÷ log_b y |\n| log_b(x + y) | no property splits a sum | log_b x + log_b y |"
+ },
+ "2.13": {
+  "answer_move": "Full credit: (1) With u = eˣ: u² − u − 12 = 0, so (u − 4)(u + 3) = 0 and u = 4 or u = −3. (2) eˣ = −3 is impossible since eˣ > 0: reject u = −3. (3) eˣ = 4, so x = ln 4.",
+  "common_point_loss": "Weak: “(u − 4)(u + 3) = 0, so x = ln 4 or x = ln(−3); the factoring was correct.” It skips step 2: u = −3 would need eˣ = −3, which is impossible, and ln(−3) is not a real number.",
+  "core_idea": "- e²ˣ = (eˣ)², so e²ˣ − eˣ − 12 = 0 is a quadratic in u = eˣ.\n- eˣ > 0 for every real x: a root u ≤ 0 is rejected in writing, never carried as ln(−3).\n- In log equations, reject any x that makes a log argument ≤ 0.\n- No-calculator solutions must be real numbers.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Substitute u = eˣ (so e²ˣ = u²) and solve the quadratic in u.\n2. Reject any u ≤ 0 in writing, because eˣ > 0.\n3. Solve eˣ = u for each remaining u: x = ln u.",
+  "practice_bridge": "2.14 uses the same inverse rewrite to solve a model for the input that gives a target output.",
+  "title": "Exponential and Logarithmic Equations and Inequalities",
+  "what_students_need_to_understand": "Each root of the quadratic in u gives:\n\n| Root u = eˣ | Solutions for x |\n| u > 0 | exactly one: x = ln u |\n| u ≤ 0 | none: eˣ is never 0 or negative |"
+ },
+ "2.14": {
+  "answer_move": "Full credit: (1) Over equal time steps, the increases are 90, 900 and 9000: each is 10 times the last. (2) The increases grow (outputs × 10 each step), which is exponential growth, not logarithmic; a logarithmic model needs increases that shrink.",
+  "common_point_loss": "Weak: “For 10, 100, 1000, 10000, logarithmic fits, since the data is clearly increasing quickly.” It skips step 1: no increases are computed, and rising quickly fits both families.",
+  "core_idea": "- For increasing data, increases that shrink over equal input steps (a fast rise that slows) point to a logarithmic model; increases that grow point to exponential growth.\n- “Increasing quickly” does not separate them: both can rise fast over a short stretch.\n- Read model outputs in the context's units, within the contextual domain.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Compute the successive increases over equal input steps.\n2. Name the pattern as the reason: growing increases point to exponential growth, shrinking increases to a logarithmic model.",
+  "practice_bridge": "2.15 confirms the same call on a semi-log plot: log₁₀ of 10, 100, 1000, 10000 is 1, 2, 3, 4, a straight line.",
+  "title": "Logarithmic Function Context and Data Modeling",
+  "what_students_need_to_understand": "| Check | Exponential growth (a > 0, b > 1) | Logarithmic (a > 0, b > 1) |\n| Successive increases over equal input steps | grow | shrink |\n| Concavity | up | down |\n| Constant pattern | equal input steps: outputs × same ratio | inputs × same factor: outputs + same difference |"
+ },
+ "2.15": {
+  "answer_move": "Full credit: (1) y = 5·2ˣ with base n = 10 > 1: log y = log 5 + x·log 2. (2) Slope = log 2, intercept = log 5. (3) With a calculator: slope ≈ 0.301, intercept ≈ 0.699.",
+  "common_point_loss": "Weak: “For y = 5·2ˣ, base n = 1/2 is fine, since the only requirement is n ≠ 1.” It breaks step 1: a semi-log plot uses n > 1. With n = 1/2 the algebra still holds, but the slope, log base 1/2 of 2, is −1, so growing data plot as a falling line.",
+  "core_idea": "- A semi-log plot log-scales the y-axis with a base n > 1; exponential data with positive outputs (a > 0) then appear linear.\n- log_n y = (log_n b)x + log_n a holds for any valid base; n > 1 is the semi-log plot's convention, not an algebraic need.\n- Logs of outputs trending linear for large inputs support an exponential model.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Take log_n of both sides with n > 1 (10 or e) and expand with the product and power properties.\n2. Read the slope as log_n b and the intercept as log_n a.\n3. Report them exactly without a calculator, or to three decimal places with one.",
+  "practice_bridge": "2.5 and 2.6 build and justify exponential models from data; a linear semi-log plot is the graphical case, and its slope and intercept give back b and a.",
+  "title": "Semi-log Plots",
+  "what_students_need_to_understand": "Read the line back into y = abˣ:\n\n| Part of the line | Encodes | Recover it |\n| Slope log_n b | base b | b = n raised to the slope |\n| Intercept log_n a | initial value a | a = n raised to the intercept |"
+ },
+ "2.2": {
+  "answer_move": "Full credit: (1) The x-values are equally spaced; outputs 5, 10, 20, 40. (2) 10/5 = 2, 20/10 = 2, 40/20 = 2. (3) The outputs change by a constant ratio of 2 over equal-length intervals, so the data are exponential.",
+  "common_point_loss": "Weak: “Exponential, because exponential regression gave r² = 0.999.” It skips step 2: no ratio is computed from the data, and a fit statistic does not show proportional change.",
+  "core_idea": "- Over equal-length input intervals: outputs changing by a constant amount mean linear; outputs changing by a constant factor (positive, not 1) mean exponential.\n- The justification is the computed differences or ratios; a regression statistic such as r² is not the reason.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Confirm the input values are equally spaced.\n2. Compute consecutive output differences or ratios from the data and show them.\n3. Name the constant one as the reason: constant difference, linear; constant ratio (positive, not 1), exponential.",
+  "practice_bridge": "2.5 uses the constant ratio per unit of input as the growth factor b of a model in context.",
+  "title": "Change in Linear and Exponential Functions",
+  "what_students_need_to_understand": "Sequences use whole-number inputs; these functions use all real inputs, with the same structure:\n\n| Sequence | Function | Structure |\n| aₙ = a₀ + dn | f(x) = b + mx | initial value plus repeated addition of d or m |\n| gₙ = g₀rⁿ | f(x) = abˣ (a ≠ 0, b > 0, b ≠ 1) | initial value times repeated multiplication by r or b |"
+ },
+ "2.3": {
+  "answer_move": "Full credit: (1) a = 200 and the proposed b = 1. (2) b = 1 fails b ≠ 1: 1ˣ = 1 for every x, so f(x) = 200, a constant. (3) Not exponential; a valid model needs b > 0, b ≠ 1, such as f(x) = 200(1.05)ˣ for 5% growth.",
+  "common_point_loss": "Weak: “f(x) = 200(1)ˣ is a valid exponential model, since it starts at 200.” It skips step 2: b = 1 is excluded.",
+  "core_idea": "- f(x) = abˣ needs a ≠ 0, b > 0 and b ≠ 1.\n- b = 1 gives the constant function a; b ≤ 0 leaves bˣ undefined for some real x, such as x = 1/2 when b = −4.\n- a = f(0), the initial value.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Identify a (the value at x = 0) and b (the factor per unit of x) from the given information.\n2. Check a ≠ 0, b > 0 and b ≠ 1.\n3. Accept f(x) = abˣ as exponential only if every restriction holds.",
+  "practice_bridge": "2.13 relies on bˣ > 0 for every x (from b > 0) to reject a solution such as eˣ = −3.",
+  "title": "Exponential Functions",
+  "what_students_need_to_understand": "Signs of a and b fix the shape:\n\n| a and b | Graph |\n| a > 0, b > 1 | increasing, concave up (growth) |\n| a > 0, 0 < b < 1 | decreasing, concave up (decay) |\n| a < 0, b > 1 | decreasing, concave down |\n| a < 0, 0 < b < 1 | increasing, concave down |"
+ },
+ "2.4": {
+  "answer_move": "Full credit: (1) 2^(x+3) has a sum in the exponent. (2) Product property: 2^(x+3) = 2ˣ·2³ = 8·2ˣ. (3) At x = 0 the original gives 2³ = 8, while 2ˣ + 2³ gives 1 + 8 = 9, so that rewrite is a different function; 8·2⁰ = 8 matches.",
+  "common_point_loss": "Weak: “2^(x+3) = 2ˣ + 2³, since the exponent was expanded.” It breaks step 2: a sum in the exponent gives a product, 2ˣ·2³, not a sum.",
+  "core_idea": "- A sum in the exponent becomes a product of powers; a product in the exponent becomes a power of a power.\n- In general bˣ + bᵏ ≠ b^(x+k) and (u + v)ⁿ ≠ uⁿ + vⁿ: no exponent law applies to a sum of terms.\n- A test input that gives different outputs proves two forms differ; matching at one input does not prove they are equivalent.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Name the structure: a sum or a product in the exponent.\n2. Apply the matching exponent law, one step at a time.\n3. Check: substitute one input into both forms; different outputs mean they are not equivalent.",
+  "practice_bridge": "2.5 uses the power law to restate a model's rate over a different input unit, as in 2ᵈ = (2⁷)^(d/7).",
+  "title": "Exponential Function Manipulation",
+  "what_students_need_to_understand": "For b > 0, each rewrite reads as a graph transformation:\n\n| Rewrite | Meaning |\n| b^(x+k) = bᵏ·bˣ | horizontal shift = vertical dilation by bᵏ |\n| b^(cx) = (bᶜ)ˣ, c ≠ 0 | horizontal dilation = new base bᶜ |\n| b⁻ˣ = (1/b)ˣ | reflection over the y-axis = base 1/b |"
+ },
+ "2.5": {
+  "answer_move": "Full credit: (1) 5% growth per year: b = 1 + 0.05 = 1.05. (2) a = 200, the population at the start (x = 0). (3) f(x) = 200(1.05)ˣ is the population x years after the start.",
+  "common_point_loss": "Weak: “f(x) = 200(0.05)ˣ, since 0.05 is the 5% rate.” It skips step 1: the bare rate as b keeps only 5% each year, modeling rapid decay instead of growth.",
+  "core_idea": "- A percent change per unit of input gives the base: b = 1 + rate for growth, b = 1 − rate for decay (rate as a decimal).\n- a is the value when the input is 0.\n- The power law restates the rate over another input unit: 2ᵈ = (2⁷)^(d/7) = 128^(d/7), a factor of 128 per 7 units of d.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Convert the stated percent rate to b: 1 + rate for growth, 1 − rate for decay.\n2. Take a as the value when the input is 0.\n3. Write f(x) = abˣ and interpret outputs in the context's units and domain.",
+  "practice_bridge": "2.6 checks whether a model like this one is appropriate for real data, using residuals.",
+  "title": "Exponential Function Context and Data Modeling",
+  "what_students_need_to_understand": "| Stated change per unit | b | Model |\n| grows 5% | 1 + 0.05 = 1.05 | a(1.05)ˣ |\n| decays 5% | 1 − 0.05 = 0.95 | a(0.95)ˣ |\n| bare rate as b (error) | 0.05 | a(0.05)ˣ keeps 5% per unit: a 95% decay |"
+ },
+ "2.6": {
+  "answer_move": "Full credit: (1) Outputs 4, 7, 12, 19: differences 3, 5, 7; ratios 7/4 = 1.750, 12/7 ≈ 1.714, 19/12 ≈ 1.583. (2) Neither list is constant, so neither linear nor exponential fits exactly; the differences rise by a constant 2, a quadratic pattern. (3) Reason: the computed differences and ratios above.",
+  "common_point_loss": "Weak: “Exponential, since the outputs grow faster and faster.” It skips step 1: speeding-up growth does not show a constant ratio, and here the ratios are not constant.",
+  "core_idea": "- residual = actual − predicted: positive means the model underestimates, negative means it overestimates.\n- A residual plot without a pattern supports the model; a pattern suggests another model type.\n- Context can favor one model; r² alone does not justify a choice.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Compute consecutive differences, the differences of those, and consecutive ratios from the data.\n2. Choose the model whose pattern is constant; if none is, say none fits exactly and use residuals and context.\n3. Cite the computed values as the reason.",
+  "practice_bridge": "2.15 gives one more check for an exponential model of positive data: the data look linear on a semi-log plot.",
+  "title": "Competing Function Model Validation",
+  "what_students_need_to_understand": "Over equal-length input intervals:\n\n| Pattern in the outputs | Suggests |\n| constant differences | linear |\n| differences change by a constant nonzero amount | quadratic |\n| constant ratios (positive, not 1) | exponential |\n| none constant | none of these fits exactly: use residuals and context |"
+ },
+ "2.7": {
+  "answer_move": "Full credit: (1) In f(g(x)), g(x) = x − 3 is inner and f(x) = x² + 1 is outer. (2) f(g(x)) = (x − 3)² + 1. (3) = x² − 6x + 9 + 1 = x² − 6x + 10, a different function from x² − 2.",
+  "common_point_loss": "Weak: “f(g(x)) = (x² + 1) − 3 = x² − 2, since order does not matter.” It breaks step 1: that is g(f(x)), with f applied first.",
+  "core_idea": "- f(g(x)) = (f∘g)(x): g acts first, and its whole output replaces every x in f.\n- f(g(x)) and g(f(x)) are usually different functions.\n- Decompose by naming the inner expression: (x − 3)² + 1 is f(g(x)) with g(x) = x − 3 and f(x) = x² + 1.",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Read the notation: the innermost function acts first.\n2. Substitute the inner function's whole expression for every x in the outer function.\n3. Simplify.",
+  "practice_bridge": "2.8 uses composition to confirm an inverse: f⁻¹(f(x)) = x for every x in the domain where f is invertible.",
+  "title": "Composition of Functions",
+  "what_students_need_to_understand": "| Notation | Inner (first) | Outer (second) |\n| f(g(x)) | g | f |\n| g(f(x)) | f | g |\n| f(g(2)) from tables | read g(2) | read f at that value |"
+ },
+ "2.8": {
+  "answer_move": "Full credit: (1) f(2) = f(−2) = 4, so f(x) = x² on all real numbers is not one-to-one and has no inverse. (2) Restrict to x ≥ 0. (3) x = y² with y ≥ 0 gives y = √x: f⁻¹(x) = √x, x ≥ 0, the inverse of x² for x ≥ 0 only.",
+  "common_point_loss": "Weak: “y = √x is the inverse of f(x) = x² over all real numbers, since the swap-and-solve algebra is correct.” It skips step 1: x² on all reals is not one-to-one, so it has no inverse there.",
+  "core_idea": "- f has an inverse on a domain only if each output there comes from exactly one input (one-to-one).\n- If not, restrict the domain first; the inverse's domain is the restricted function's range.\n- f⁻¹(x) means the inverse function, not 1/f(x).",
+  "folder": "u2a",
+  "how_this_becomes_points": "1. Check that f is one-to-one on the given domain.\n2. If it is not, restrict the domain so it is, and state the restriction.\n3. Swap x and y, solve for y, and give the inverse with its domain.",
+  "practice_bridge": "2.10 applies this to bˣ (b > 0, b ≠ 1), which is one-to-one on all real numbers, so its inverse needs no domain restriction.",
+  "title": "Inverse Functions",
+  "what_students_need_to_understand": "| f(x) = x² on | One-to-one? | Inverse |\n| all real numbers | no: f(2) = f(−2) = 4 | none |\n| x ≥ 0 | yes | f⁻¹(x) = √x |\n| x ≤ 0 | yes | f⁻¹(x) = −√x |"
+ },
+ "2.9": {
+  "answer_move": "Full credit: (1) log₂ 8 = y means 2ʸ = 8. (2) 8 = 2³, so 2ʸ = 2³ and y = 3. (3) log₂ 8 = 3 exactly, shown without a calculator.",
+  "common_point_loss": "Weak: “About 3, found by calculator trial; the value is right, so any method is fine.” It skips steps 1 and 2: with no exponential rewrite, nothing shows the value is exact rather than an estimate.",
+  "core_idea": "- log_b c is an exponent: the power of b that gives c (b > 0, b ≠ 1, c > 0).\n- log_b 1 = 0 and log_b b = 1 for every valid base.\n- No-calculator answers must be exact: log₂ 8 = 3, written as 3, not ≈ 3.",
+  "folder": "u2b",
+  "how_this_becomes_points": "1. Set the log equal to y and rewrite it in exponential form: log_b c = y becomes bʸ = c.\n2. When base and argument are powers of one number, write both sides as powers of it and equate the exponents.\n3. State the exact value, with no decimal estimate.",
+  "practice_bridge": "2.13 uses this rewrite to finish solving an exponential equation once the power is isolated: eˣ = 4 gives x = ln 4.",
+  "title": "Logarithmic Expressions",
+  "what_students_need_to_understand": "Exact or approximate? (illustrative values)\n\n| Argument and base | Value |\n| Powers of one number: log₄ 8 → 4ʸ = 8, so 2²ʸ = 2³ | exact: 3/2 |\n| Argument a power of the base: log₃(1/9) → 3ʸ = 3⁻² | exact: −2 |\n| No common-power rewrite: log₂ 5 | between 2 and 3 (4 < 5 < 8); calculator ≈ 2.322 |"
+ },
+ "3.1": {
+  "answer_move": "Full credit: (1) “5 times per second” is a frequency of 5 cycles per second. (2) Period = 1/5 = 0.2 seconds per cycle.",
+  "common_point_loss": "Weak: “The signal repeats 5 times per second, so its period is 5 seconds.” It skips step 1: 5 is in cycles per second, a frequency, so the reciprocal in step 2 is never taken.",
+  "core_idea": "- Period: input length per cycle (seconds per cycle, radians per cycle). Frequency: cycles per unit of input.\n- frequency = 1/period, so using one as the other inverts the value; it is not a rounding difference.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Read the units of the given number: input per cycle is a period; cycles per unit of input is a frequency.\n2. If the question asks for the other quantity, take the reciprocal and state its units.",
+  "practice_bridge": "In 3.7 this decision comes first: a period P gives |b| = 2π/P, while a frequency f gives |b| = 2πf.",
+  "title": "Periodic Phenomena",
+  "what_students_need_to_understand": "The units of the given number decide which one it is:\n\n| Context says | It is | The other one |\n| One rotation every 4 seconds | Period: 4 s per rotation | Frequency: 1/4 rotation per second |\n| n cycles per second | Frequency: n per second | Period: 1/n s per cycle |"
+ },
+ "3.10": {
+  "answer_move": "Full credit: (1) sin θ = 1/2 gives reference angle π/6. (2) Sine is positive in Quadrants I and II: θ = π/6 and θ = π − π/6 = 5π/6. (3) [0, 2π) is exactly one period, so the solution set is θ = π/6, 5π/6.",
+  "common_point_loss": "Weak: “θ = π/6 satisfies sin θ = 1/2, so the solution on [0, 2π) is π/6.” It skips step 2: sine is also positive in Quadrant II, so the second solution is missing.",
+  "core_idea": "- An inverse gives one solution; symmetry and periodicity give the rest: list all in the stated interval or contextual domain.\n- In one period, sin θ = k or cos θ = k (−1 < k < 1, k ≠ 0) has exactly two solutions with one reference angle.\n- Inequality: split the interval at the equation's solutions and any undefined points; keep the pieces where it holds.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Find the reference angle α (from the inverse or a known value).\n2. Use every quadrant where the sign condition holds to get the solutions in one period.\n3. Add or subtract whole periods to reach every solution in the stated interval, and no others.",
+  "practice_bridge": "3.15 needs the θ-intervals where r = f(θ) is positive or negative: solve f(θ) = 0 and test the pieces, as for an inequality here.",
+  "title": "Trigonometric Equations and Inequalities",
+  "what_students_need_to_understand": "For 0 < k < 1 with reference angle α, solutions in [0, 2π):\n\n| Equation | Solutions |\n| sin θ = k | α and π − α (QI, QII) |\n| sin θ = −k | π + α and 2π − α (QIII, QIV) |\n| cos θ = k | α and 2π − α (QI, QIV) |\n| cos θ = −k | π − α and π + α (QII, QIII) |"
+ },
+ "3.11": {
+  "answer_move": "Full credit: (1) cos(π/3) = 1/2. (2) sec(π/3) = 1/(1/2) = 2.",
+  "common_point_loss": "Weak: “sec(π/3) = arccos(π/3), since secant is related to cosine.” It skips step 1: secant needs cos(π/3) first; arccos is a different function and does not even accept π/3 ≈ 1.047, which is outside [−1, 1].",
+  "core_idea": "- sec θ = 1/cos θ, csc θ = 1/sin θ: evaluate the base function first, then take the reciprocal of that output.\n- cot θ = cos θ/sin θ; it equals 1/tan θ only where tan θ is defined and nonzero (cot(π/2) = 0).\n- Notation: cos⁻¹ x = arccos x (the inverse function), but (cos θ)⁻¹ = 1/cos θ = sec θ (the reciprocal).",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Evaluate the base function at the given angle: cos θ for sec, sin θ for csc, both for cot.\n2. Form 1/cos θ, 1/sin θ or cos θ/sin θ; where the denominator is 0, the function is undefined.",
+  "practice_bridge": "3.12 uses secant in tan²θ = sec²θ − 1, which is the Pythagorean identity divided by cos²θ.",
+  "title": "The Secant, Cosecant, and Cotangent Functions",
+  "what_students_need_to_understand": "Reciprocal and inverse answer different questions:\n\n| Feature | sec θ (reciprocal) | arccos x (inverse) |\n| Input | an angle θ | a value x in [−1, 1] |\n| Output | 1/cos θ, with absolute value ≥ 1 | an angle in [0, π] |\n| Undefined when | cos θ = 0 | x is outside [−1, 1] |"
+ },
+ "3.12": {
+  "answer_move": "Full credit: (1) Start from the given cos(α + β) = cos α cos β − sin α sin β. (2) Replace β with −β: cos(α − β) = cos α cos(−β) − sin α sin(−β) = cos α cos β + sin α sin β.",
+  "common_point_loss": "Weak: “cos(α − β) is not given anywhere, so it cannot be used.” It skips step 1: cos(α − β) comes from the given sum identity for cos(α + β).",
+  "core_idea": "- Given: the Pythagorean identity and the sine and cosine sum identities.\n- Difference and double-angle forms are valid and usable but not given: derive them from the sum identities and show the step.\n- Cosine is even and sine is odd: cos(−β) = cos β, sin(−β) = −sin β.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Name the given identity (Pythagorean or sum) that the needed form comes from.\n2. Show the substitution (−β for β, or β = α) and simplify, using cos(−β) = cos β and sin(−β) = −sin β.",
+  "practice_bridge": "3.10: when an equation mixes forms such as sin 2θ and cos θ, these identities can often rewrite it in a single function before solving.",
+  "title": "Equivalent Representations of Trigonometric Functions",
+  "what_students_need_to_understand": "| Needed form | Comes from | Move |\n| cos(α − β) = cos α cos β + sin α sin β | cos(α + β) | β → −β |\n| sin(α − β) = sin α cos β − cos α sin β | sin(α + β) | β → −β |\n| sin 2α = 2 sin α cos α | sin(α + β) | β = α |\n| cos 2α = cos²α − sin²α | cos(α + β) | β = α |"
+ },
+ "3.13": {
+  "answer_move": "Full credit: (1) r = √((−3)² + 3²) = √18 = 3√2. (2) arctan(3/(−3)) = arctan(−1) = −π/4. (3) x < 0, so θ = −π/4 + π = 3π/4, in Quadrant II like (−3, 3): polar (3√2, 3π/4).",
+  "common_point_loss": "Weak: “(−3, 3) has θ = arctan(−1) = −π/4.” It skips step 3: x = −3 < 0, and −π/4 points into Quadrant IV, opposite the point.",
+  "core_idea": "- arctan returns only angles in (−π/2, π/2), so arctan(y/x) alone gives the right θ only when x > 0.\n- When x < 0, θ = arctan(y/x) + π. The course formula gives no case for x = 0 (points on the y-axis).\n- r = √(x² + y²) needs no adjustment.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Find r = √(x² + y²).\n2. Find arctan(y/x).\n3. Check the sign of x: keep the value if x > 0, add π if x < 0; the angle's quadrant must match the point's.",
+  "practice_bridge": "3.14 graphs r = f(θ) by placing each (θ, r) pair at x = r cos θ, y = r sin θ, so a negative r lands opposite θ.",
+  "title": "Trigonometry and Polar Coordinates",
+  "what_students_need_to_understand": "Opposite points share y/x, so arctan alone cannot tell them apart:\n\n| Point | y/x | arctan(y/x) | θ |\n| (3, 3) | 1 | π/4 | π/4 |\n| (−3, −3) | 1 | π/4 | π/4 + π = 5π/4 |"
+ },
+ "3.14": {
+  "answer_move": "Full credit: (1) At θ = 0, r = −2 < 0. (2) Plot 2 units from the origin on the opposite ray, angle π: the point on the negative x-axis, the same point as polar (2, π).",
+  "common_point_loss": "Weak: “Polar (−2, 0) is 2 units along the positive x-axis.” It breaks step 2: r < 0, so the point lies on the ray opposite angle 0.",
+  "core_idea": "- (r, θ) and (−r, θ + π) name the same point: polar (−2, 0) is the same point as polar (2, π), on the negative x-axis.\n- To graph r = f(θ), tabulate (θ, r) pairs over the θ-interval and plot each with its sign; a restricted θ-interval draws only that piece.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Find r = f(θ) at each angle and note its sign.\n2. Plot r > 0 at distance r on the θ ray; plot r < 0 at distance |r| on the opposite ray (θ + π).",
+  "practice_bridge": "3.15 combines r's sign with whether r increases or decreases to say if the point moves toward or away from the origin.",
+  "title": "Polar Function Graphs",
+  "what_students_need_to_understand": "| Sign of r = f(θ) | Where the point goes |\n| r > 0 | distance r along the ray at angle θ |\n| r = 0 | the origin |\n| r < 0 | distance −r along the opposite ray, angle θ + π |"
+ },
+ "3.15": {
+  "answer_move": "Full credit: (1) For r = 3 + cos θ: r(0) = 3 + 1 = 4 and r(π/2) = 3 + 0 = 3. (2) Average rate of change of r with respect to θ on [0, π/2] = (3 − 4)/(π/2 − 0) = −2/π.",
+  "common_point_loss": "Weak: “The rate on [0, π/2] is the derivative of r with respect to θ.” It breaks step 2: the answer is a difference quotient over the interval; derivative language belongs to calculus, not this course.",
+  "core_idea": "- A rate of change of r = f(θ) here is an average rate of change of r with respect to θ over a θ-interval: change in r ÷ change in θ.\n- State it as an average rate of change; no derivative or instantaneous-rate language.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Evaluate r = f(θ) at both endpoints of the θ-interval.\n2. Divide the change in r by the change in θ and state the result as the average rate of change of r with respect to θ.",
+  "practice_bridge": "4.3 applies the same difference quotient to a parametric function's x(t) and y(t) (Unit 4: course content, not on the AP Exam).",
+  "title": "Rates of Change in Polar Functions",
+  "what_students_need_to_understand": "- Distance from the origin is |r|, so it grows when |r| grows: r > 0 and increasing, or r < 0 and decreasing.\n- The sign of the average rate says only whether r went up or down over the interval; pair it with the sign of r before saying toward or away from the origin."
+ },
+ "3.2": {
+  "answer_move": "Full credit: (1) sin θ (y) and cos θ (x) are defined for every angle. (2) tan θ = sin θ/cos θ divides by cos θ, which is 0 at θ = π/2 + kπ for any integer k, so tan θ is undefined exactly there.",
+  "common_point_loss": "Weak: “tan θ is undefined at the same angles as sin θ, since both are trig functions.” It skips step 2: sine is never undefined, and the zeros of cos θ are never located.",
+  "core_idea": "- On the unit circle, cos θ is the x-coordinate and sin θ the y-coordinate of the point where the terminal ray meets the circle; both are defined for every angle.\n- tan θ = sin θ/cos θ is undefined exactly where cos θ = 0: θ = π/2 + kπ, k an integer.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Read cos θ as the x-coordinate and sin θ as the y-coordinate of the unit-circle point.\n2. Before computing tan θ, check whether cos θ = 0; tan θ is undefined exactly there.",
+  "practice_bridge": "In 3.8 these angles, θ = π/2 + kπ, become the vertical asymptotes of the graph of y = tan θ.",
+  "title": "Sine, Cosine, and Tangent",
+  "what_students_need_to_understand": "On a circle of radius r, each function is a ratio, so it is undefined only where its denominator is 0:\n\n| Function | Ratio | Undefined when |\n| sin θ | y/r | never (r > 0) |\n| cos θ | x/r | never (r > 0) |\n| tan θ | y/x, the terminal ray's slope | x = 0: the ray is vertical |"
+ },
+ "3.3": {
+  "answer_move": "Full credit: (1) Reference angle π − 2π/3 = π/3, and cos(π/3) = 1/2. (2) 2π/3 is in Quadrant II, where x (cosine) is negative, so cos(2π/3) = −1/2.",
+  "common_point_loss": "Weak: “The reference angle of 2π/3 is π/3, so cos(2π/3) = 1/2.” It skips step 2: the magnitude is right, but Quadrant II's sign is never applied.",
+  "core_idea": "- For an angle whose terminal ray is not on an axis, the magnitude of sin θ or cos θ comes from the reference angle (the acute angle between the terminal ray and the x-axis); the sign comes from its quadrant. Axis angles: read the unit-circle point directly.\n- These are two separate steps: a correct reference angle with the wrong sign is a wrong value.",
+  "folder": "u3a",
+  "hook": "Cosine and sine go in alphabetical order, like x and y",
+  "how_this_becomes_points": "1. Find the reference angle and its exact value for the magnitude.\n2. Find the quadrant of the original angle and apply its sign (cosine is x, sine is y) as a separate step.",
+  "practice_bridge": "3.10 runs this in reverse: cos θ = −1/2 has reference angle π/3 and a negative x, so on [0, 2π) θ = 2π/3 or 4π/3.",
+  "title": "Sine and Cosine Function Values",
+  "what_students_need_to_understand": "Reference angle for 0 < θ < 2π, by the quadrant of the terminal ray:\n\n| Quadrant of θ | Reference angle |\n| I | θ |\n| II | π − θ |\n| III | θ − π |\n| IV | 2π − θ |"
+ },
+ "3.4": {
+  "answer_move": "Full credit: (Illustrative question, chosen for this model answer.) (1) cos θ is the x-coordinate of the unit-circle point. (2) x is smallest, −1, at the point (−1, 0). (3) That point is at θ = π, so on 0 ≤ θ < 2π the minimum is cos π = −1.",
+  "common_point_loss": "Weak: (Illustrative question: on 0 ≤ θ < 2π, where is cos θ smallest?) “At θ = 3π/2, the lowest point of the circle.” It breaks step 1: the lowest point minimizes y = sin θ, not x = cos θ.",
+  "core_idea": "- y = sin θ graphs the unit-circle point's vertical coordinate and y = cos θ its horizontal coordinate, as θ runs over all real numbers.\n- Both have range [−1, 1], and each output repeats every 2π as the point goes around again.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Name the coordinate the function tracks: cos θ is x, sin θ is y.\n2. Find the unit-circle point where that coordinate has the asked value or extreme.\n3. Read the angle θ at that point, within the interval asked.",
+  "practice_bridge": "3.6 transforms these base graphs: in y = 3 sin θ + 5 the range [−1, 1] becomes [2, 8], so the midline is y = 5 and the amplitude is 3.",
+  "title": "Sine and Cosine Function Graphs",
+  "what_students_need_to_understand": "One revolution read off the unit circle gives each graph's key points:\n\n| θ | 0 | π/2 | π | 3π/2 | 2π |\n| sin θ (y) | 0 | 1 | 0 | −1 | 0 |\n| cos θ (x) | 1 | 0 | −1 | 0 | 1 |"
+ },
+ "3.5": {
+  "answer_move": "Full credit: (1) The data start at the midline and are increasing. (2) That is sine's own start, so model with y = a sin(bt) + d (a > 0, b > 0) and no phase shift; a cosine model would need a phase shift to match.",
+  "common_point_loss": "Weak: “Use y = a cos(bt) + d, since cosine is the usual default.” It skips step 1: the data start at the midline and increase, but this cosine model starts at its maximum.",
+  "core_idea": "- Either sine or cosine can model the same sinusoidal data once a phase shift is allowed, since cos θ = sin(θ + π/2); neither is the default.\n- The data's starting value and direction decide which one needs no phase shift.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Read the data's starting value (midline, maximum or minimum) and direction (increasing or decreasing).\n2. Choose the function whose own start matches it, so no phase shift is needed; otherwise include the shift.",
+  "practice_bridge": "3.7 builds the full model from data: after choosing sine or cosine here, read the period, amplitude and midline from the data.",
+  "title": "Sinusoidal Functions",
+  "what_students_need_to_understand": "Match the data's start (a > 0, b > 0):\n\n| Data start | Model with no phase shift |\n| Midline, increasing | a sin(bt) + d |\n| Maximum | a cos(bt) + d |\n| Midline, decreasing | −a sin(bt) + d |\n| Minimum | −a cos(bt) + d |"
+ },
+ "3.6": {
+  "answer_move": "Full credit: (1) y = sin(4θ) has b = 4. (2) Period = 2π/|4| = π/2, shorter than 2π because a larger |b| compresses the graph.",
+  "common_point_loss": "Weak: “y = sin(4θ) has period 4, since b = 4.” It skips step 2: b sets the period through 2π/|b|; it is not the period.",
+  "core_idea": "- In y = a sin(b(θ + c)) + d (a ≠ 0, b ≠ 0), b sets a horizontal dilation by the factor 1/|b|; b is not a length, and the period is 2π/|b|.\n- Factor b out before reading c: sin(2θ + π) = sin(2(θ + π/2)), so the phase shift is −π/2, not −π.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Write the function as a sin(b(θ + c)) + d and read b, factoring it out if needed.\n2. Compute the period as 2π/|b|, as its own step; never report b itself as the period.",
+  "practice_bridge": "3.7 runs this backwards from data: a period measured between consecutive maxima gives |b| = 2π/period.",
+  "title": "Sinusoidal Function Transformations",
+  "what_students_need_to_understand": "A larger absolute value of b packs more cycles into 2π, so the period shrinks:\n\n| b | Period | Graph compared with sin θ |\n| 1/2 | 4π | stretched horizontally |\n| 1 | 2π | same period |\n| 4 | π/2 | compressed horizontally |\n| −4 | π/2 | compressed horizontally; the sign of b does not change the period |"
+ },
+ "3.7": {
+  "answer_move": "Full credit: (1) 200 cycles per second is a frequency. (2) b = 2π × 200 = 400π (period 1/200 s). (3) The model is y = a sin(400π(t + c)) + d, with a, c and d from the context.",
+  "common_point_loss": "Weak: “The frequency is 200 cycles per second, so b = 200.” It skips step 2: b = 200 gives a period of 2π/200 = π/100 s, not 1/200 s.",
+  "core_idea": "- |b| = 2π × frequency: frequency counts cycles per unit of input, and b is not the frequency.\n- Describe a model's behavior as increasing or decreasing and concave up or down; “the rate is increasing at an increasing rate” requires calculus and is not credited.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Identify the given rate as a frequency (cycles per unit of input) or a period.\n2. Convert: |b| = 2π × frequency (= 2π/period), as its own shown step.\n3. Use that b in the sinusoidal model.",
+  "practice_bridge": "3.10 solves equations built on these models, and the contextual domain (the inputs the model applies to) limits how many solutions count.",
+  "title": "Sinusoidal Function Context and Data Modeling",
+  "what_students_need_to_understand": "Frequency, period and b are three different quantities for one repetition (input in seconds):\n\n| Quantity | Units | From frequency f |\n| Frequency | cycles per second | f |\n| Period | seconds per cycle | 1/f |\n| b (up to sign) | radians per second | 2πf |"
+ },
+ "3.8": {
+  "answer_move": "Full credit: (1) y = tan(2θ) has b = 2. (2) Tangent's base period is π. (3) Period = π/|2| = π/2.",
+  "common_point_loss": "Weak: “y = tan(2θ) has period 2π/2 = π.” It breaks step 2: it uses the sine and cosine base period 2π, which doubles tangent's period.",
+  "core_idea": "- tan θ is the slope of the terminal ray; rotating the ray by π keeps its slope, so tan(θ + π) = tan θ and the base period is π, not 2π.\n- y = a tan(b(θ + c)) + d (a ≠ 0, b ≠ 0) has period π/|b|, half of the sine and cosine period 2π/|b|.",
+  "folder": "u3a",
+  "how_this_becomes_points": "1. Read b from y = a tan(b(θ + c)) + d.\n2. Use tangent's base period π, not 2π.\n3. Compute the period as π/|b|.",
+  "practice_bridge": "3.9 inverts one branch of this graph: between the asymptotes θ = −π/2 and θ = π/2 tangent takes every value once, so arctan's range is (−π/2, π/2).",
+  "title": "The Tangent Function",
+  "what_students_need_to_understand": "Tangent compared with sine and cosine:\n\n| Feature | sin θ, cos θ | tan θ |\n| Base period | 2π | π |\n| Range | [−1, 1] | all real numbers |\n| Vertical asymptotes | none | θ = π/2 + kπ, where cos θ = 0 |"
+ },
+ "3.9": {
+  "answer_move": "Full credit: (1) sin(3π/4) = √2/2, so 3π/4 is a candidate. (2) 3π/4 is outside arcsin's range [−π/2, π/2]; the angle in that range with sine √2/2 is π/4, so arcsin(√2/2) = π/4.",
+  "common_point_loss": "Weak: “arcsin(√2/2) = 3π/4, since sin(3π/4) = √2/2.” It skips step 2: 3π/4 is outside [−π/2, π/2], so it cannot be arcsin's output.",
+  "core_idea": "- arcsin x, arccos x, arctan x (also sin⁻¹ x, cos⁻¹ x, tan⁻¹ x) take a trig value and return one angle.\n- Each returns only the angle in its own restricted range; another angle with the same sine, cosine or tangent is not the inverse's output.\n- arcsin and arccos accept only inputs in [−1, 1]; arctan accepts every real input.",
+  "folder": "u3b",
+  "how_this_becomes_points": "1. Find an angle whose sine, cosine or tangent equals the input.\n2. Check it against that function's range; if it is outside, replace it with the angle inside the range that has the same value.",
+  "practice_bridge": "3.10 starts from this one in-range value and adds the equation's other solutions; 3.13 adds π to arctan's value when x < 0.",
+  "title": "Inverse Trigonometric Functions",
+  "what_students_need_to_understand": "Where the output lands:\n\n| Function | Input > 0 gives | Input < 0 gives |\n| arcsin, range [−π/2, π/2] | (0, π/2] | [−π/2, 0) |\n| arccos, range [0, π] | [0, π/2) | (π/2, π] |\n| arctan, range (−π/2, π/2) | (0, π/2) | (−π/2, 0) |"
+ },
+ "4.1": {
+  "answer_move": "Full credit: (1) For x(t) = t + 1, y(t) = t² at t = 3: x(3) = 4 and y(3) = 9. (2) The point is (4, 9). (3) x(t) increases as t increases, so the curve is traced left to right.",
+  "common_point_loss": "Weak: “Use x = 3, so the point is (3, 9).” It skips step 1: it sets x equal to t instead of substituting t = 3 into x(t).",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A parametric function gives each t one point (x(t), y(t)): both coordinates come from the same t.\n- t is the shared input, not automatically x or y; the curve's direction is the way it is traced as t increases.",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Substitute the same t into x(t) and into y(t).\n2. Report the point as (x(t), y(t)).\n3. For path behavior, compare points as t increases to state the direction.",
+  "practice_bridge": "4.2 reads the same pair (x(t), y(t)) as an object's position at time t, with units on each coordinate.",
+  "title": "Parametric Functions",
+  "what_students_need_to_understand": "A table of t-values shows the path and its direction (x(t) = t + 1, y(t) = t²):\n\n| t | −1 | 0 | 1 | 2 |\n| (x, y) | (0, 1) | (1, 0) | (2, 1) | (3, 4) |"
+ },
+ "4.10": {
+  "answer_move": "Full credit: (1) The matrices are 2 × 3 and 3 × 2. (2) Addition needs identical dimensions, and 2 × 3 is not 3 × 2, so the sum is not defined. (Their product is a separate test: (2 × 3)(3 × 2) is defined and is 2 × 2.)",
+  "common_point_loss": "Weak: “Yes, a 2 × 3 and a 3 × 2 matrix can be added, because both contain six numbers.” It breaks step 2: addition needs the same dimensions, not the same number of entries.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- m × n means m rows and n columns; aᵢⱼ sits in row i, column j.\n- In AB, entry (i, j) = row i of A times column j of B: multiply matching entries and add.\n- AB and BA are generally different, and one may be undefined.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Write the dimensions of each matrix.\n2. Use the table to decide whether the operation is defined; if not, say so and stop.\n3. If it is defined, compute entry by entry and give the result's dimensions.",
+  "practice_bridge": "4.11's determinant and inverse exist only for square n × n matrices, so the dimension check comes first there too.",
+  "title": "Matrices",
+  "what_students_need_to_understand": "Dimensions decide whether an operation exists:\n\n| Operation | Defined when | Result size |\n| A + B or A − B | A and B are both m × n | m × n |\n| kA (scalar) | always | same as A |\n| AB | columns of A = rows of B | rows of A × columns of B |"
+ },
+ "4.11": {
+  "answer_move": "Full credit: (Illustrative matrix, chosen for this model answer.) (1) A is 2 × 2, so it is square. (2) det A = 0 is given; for example, rows (1, 2) and (2, 4) have no zero entry, yet 1·4 − 2·2 = 0. (3) det A = 0, so A has no inverse, and inverse-based solving or reversal is not valid.",
+  "common_point_loss": "Weak: “Yes, every matrix has an inverse if its entries are nonzero.” It skips steps 2 and 3: it ignores the determinant, and nonzero entries do not make det A nonzero.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- For A with rows (a, b) and (c, d): det A = ad − bc.\n- If det A ≠ 0: A⁻¹ = (1/(ad − bc)) × the matrix with rows (d, −b) and (−c, a), and AA⁻¹ = A⁻¹A = I.\n- Only square matrices can have inverses.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Check that the matrix is square (the formula here is for 2 × 2).\n2. Compute det A = ad − bc.\n3. If det A = 0, state that there is no inverse; otherwise build A⁻¹ and check AA⁻¹ = I.",
+  "practice_bridge": "When det A ≠ 0, 4.13 uses A⁻¹ as the matrix function that undoes v ↦ Av: A⁻¹(Av) = v.",
+  "title": "The Inverse and Determinant of a Matrix",
+  "what_students_need_to_understand": "The determinant decides whether A can be reversed:\n\n| det A | A⁻¹ | Effect on the plane |\n| ≠ 0 | exists | areas scaled by the absolute value of det A; reversible |\n| = 0 | does not exist | plane collapsed onto a line or a point; not reversible |"
+ },
+ "4.12": {
+  "answer_move": "Full credit: (1) A⟨1, 0⟩ = ⟨2, 0⟩ and A⟨0, 1⟩ = ⟨0, 3⟩. (2) Each output lies along its input's axis, 2 and 3 times as long. (3) A scales horizontal components by 2 and vertical components by 3: A⟨x, y⟩ = ⟨2x, 3y⟩. It adds no translation; ⟨0, 0⟩ stays fixed.",
+  "common_point_loss": "Weak: “It translates every point right and up.” It breaks step 3: a matrix keeps ⟨0, 0⟩ fixed, so it cannot translate; the outputs show stretching, not shifting.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A 2 × 2 matrix A sends each vector v to Av.\n- The columns of A are the images of ⟨1, 0⟩ and ⟨0, 1⟩.\n- A(u + v) = Au + Av and A(kv) = kAv; A⟨0, 0⟩ = ⟨0, 0⟩, so a matrix never translates.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Multiply A by both ⟨1, 0⟩ and ⟨0, 1⟩.\n2. Compare each output with its input.\n3. Name the effect (scale, reflect, rotate) from those outputs, not from a guess at the entries.",
+  "practice_bridge": "4.13 chains transformations: applying B and then A is the single matrix AB.",
+  "title": "Linear Transformations and Matrices",
+  "what_students_need_to_understand": "| Matrix (rows) | Effect on the plane |\n| (2, 0), (0, 3) | horizontal ×2, vertical ×3 |\n| (k, 0), (0, k), k > 0 | dilation by k |\n| (1, 0), (0, −1) | reflection over the x-axis |\n| (0, −1), (1, 0) | rotation 90° counterclockwise |\n| (cos θ, −sin θ), (sin θ, cos θ) | rotation θ counterclockwise |"
+ },
+ "4.13": {
+  "answer_move": "Full credit: (1) A is 2 × 3. (2) In Av, A's 3 columns must match v's entries, so v is a 3-entry column vector: (2 × 3)(3 × 1). (3) Av is 2 × 1, a vector with 2 entries.",
+  "common_point_loss": "Weak: “A 2-entry vector, because A has 2 rows.” It breaks step 2: the rows set the output size; the input has to match the columns.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- An m × n matrix A gives the function v ↦ Av: inputs are n-entry column vectors, outputs are m-entry column vectors.\n- Composition: A(Bv) = (AB)v, so B acts first; AB and BA generally differ.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Read A's dimensions, m × n.\n2. Match the input to the columns: with A on the left (Av), v needs n entries.\n3. State the output: a vector with m entries, not a scalar.",
+  "practice_bridge": "4.14 uses v ↦ Av as a model: each multiplication moves a state vector one step forward in time.",
+  "title": "Matrices as Functions",
+  "what_students_need_to_understand": "Columns of A fix the input size; rows fix the output size:\n\n| A is | Input v | Output Av |\n| 2 × 2 | 2 entries | 2 entries |\n| 2 × 3 | 3 entries | 2 entries |\n| 3 × 2 | 2 entries | 3 entries |"
+ },
+ "4.14": {
+  "answer_move": "Full credit: (Illustrative numbers, chosen for this model answer.) (1) The state vector counts customers at stores X and Y this week, ⟨50, 50⟩; A has rows (0.6, 0.2) and (0.4, 0.8), and column j says where store j's customers go next week. (2) A is 2 × 2 and the vector has 2 entries: A⟨50, 50⟩ = ⟨0.6·50 + 0.2·50, 0.4·50 + 0.8·50⟩ = ⟨40, 60⟩. (3) Next week, 40 customers shop at store X and 60 at store Y.",
+  "common_point_loss": "Weak: “⟨40, 60⟩. Nothing else; the vector is the final answer.” It skips step 3: the numbers never say what 40 and 60 count.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- The same numbers can model different situations; the labels, not the entries, set the meaning.\n- Transition model with column state vectors: next state = A × current state; after k steps, Aᵏ × starting state.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Label what each row, column and vector entry represents, with units.\n2. Check the dimensions and multiply in the order the labels require.\n3. Interpret each output entry in context: category, units or counts, and time step.",
+  "practice_bridge": "Repeated multiplication by A is the matrix version of a geometric sequence (2.1): one factor per step, k factors after k steps.",
+  "title": "Matrices Modeling Contexts",
+  "what_students_need_to_understand": "With column state vectors (next = A × now):\n\n| Piece | Means |\n| Entry aᵢⱼ | the fraction of category j that moves to category i in one step |\n| Column j of A | where category j goes; its entries add to 1 when nothing enters or leaves |\n| Input vector | the count in each category now |\n| Output Av | the count in each category one step later |"
+ },
+ "4.2": {
+  "answer_move": "Full credit: (1) t is seconds since the start. (2) Both coordinates use t = 5: (x(5), y(5)). (3) It is the drone's position 5 seconds after the start: x(5) meters east and y(5) meters north of the reference point.",
+  "common_point_loss": "Weak: “It gives the drone speed at 5 seconds.” It skips step 3: one coordinate pair is a location, not a speed.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- In planar motion t is usually time, and (x(t), y(t)) is the object's position at time t.\n- Each coordinate carries its own unit and direction (for example meters east, meters north).",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. State what t measures (unit and starting moment).\n2. Evaluate both coordinates at the same t.\n3. Interpret the pair in context, with each coordinate's unit.",
+  "practice_bridge": "4.3 turns two such positions into an average velocity over a time interval.",
+  "title": "Parametric Functions Modeling Planar Motion",
+  "what_students_need_to_understand": "| Question asks | Use |\n| Where is it at t = a? | (x(a), y(a)), both at the same a |\n| When is it at a given x (or y)? | Solve x(t) = that value (or y(t)) for t |\n| Average velocity? | Each coordinate's change over a time interval (4.3), not one point |"
+ },
+ "4.3": {
+  "answer_move": "Full credit: (1) Use t = 1 and t = 4 for both x and y. (2) Average change of y with respect to x = (y(4) − y(1))/(x(4) − x(1)), the change in y over the change in x (x(4) ≠ x(1)).",
+  "common_point_loss": "Weak: “(y(4) − y(1))/(4 − 1).” It breaks step 2: dividing by the change in t gives y per unit time, not y per unit x.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- Rates here are average rates over a parameter interval from t = a to t = b, built from x(t) and y(t) at both ends.",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Fix the interval t = a to t = b and use it for every component.\n2. Put the change in the quantity asked about on top and the change in the “per” quantity below.",
+  "practice_bridge": "In 4.4, a line x = x₀ + at, y = y₀ + bt (a ≠ 0) gives the same y-per-x rate, b/a, on every interval.",
+  "title": "Parametric Functions and Rates of Change",
+  "what_students_need_to_understand": "| Rate asked (velocities when t is time) | Over t = a to t = b, a ≠ b |\n| x per unit t (average horizontal velocity) | (x(b) − x(a))/(b − a) |\n| y per unit t (average vertical velocity) | (y(b) − y(a))/(b − a) |\n| y per unit x (average slope along the path) | (y(b) − y(a))/(x(b) − x(a)), x(b) ≠ x(a) |"
+ },
+ "4.4": {
+  "answer_move": "Full credit: (1) x = 2 + 3cos t, y = −1 + 3sin t: cosine and sine with the same coefficient 3, so a circle. (2) Center (2, −1), radius 3. (3) At t = 0 the point is (5, −1); as t increases it moves counterclockwise.",
+  "common_point_loss": "Weak: “A line because x and y both change with t.” It skips step 1: both coordinates changing with t does not make a line; cos t and sin t with the same coefficient signal a circle.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- x = h + r cos t, y = k + r sin t (r > 0): circle, center (h, k), radius r.\n- x = x₀ + at, y = y₀ + bt (a, b not both 0): line through (x₀, y₀) with direction vector ⟨a, b⟩.",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Identify the shape from the component formulas.\n2. Identify the center and radius, or a point and direction vector.\n3. Use parameter values to state the starting point and direction.",
+  "practice_bridge": "4.7 runs this backward: it starts from an equation such as x² + y² = 9 and checks a parametrization of it by substitution.",
+  "title": "Parametrically Defined Circles and Lines",
+  "what_students_need_to_understand": "The same shape can be traced in different ways:\n\n| Feature | How to read it |\n| Starting point | Evaluate at the first t; the circle above at t = 0 is (h + r, k) |\n| Direction | Circle above: counterclockwise as t increases; line: along ⟨a, b⟩ |\n| Portion | 0 ≤ t ≤ 2π: the full circle once; a shorter interval: an arc |"
+ },
+ "4.5": {
+  "answer_move": "Full credit: (1) No: for −5 < x < 5, y = ±√(25 − x²) gives two values (at x = 3, y = 4 or y = −4), so the whole circle is not one function y = f(x). (2) Each branch, y = √(25 − x²) or y = −√(25 − x²), is a function.",
+  "common_point_loss": "Weak: “Yes, because y can be solved from the equation.” It skips step 1: solving gives y = ±√(25 − x²), two values for most x.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- An implicit relation is an equation in x and y, such as x² + y² = 25, not solved for y.\n- It defines y as a function of x only where each x gives exactly one y; otherwise restrict to a branch.",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Test whether some x gives more than one y (solve for y, or check a vertical line).\n2. If one does, restrict to a branch or domain on which each x gives one y.",
+  "practice_bridge": "4.7 traces this whole circle with one parametrization, x = 5cos t, y = 5sin t, with no split into branches.",
+  "title": "Implicitly Defined Functions",
+  "what_students_need_to_understand": "Solving x² + y² = 25 for y splits the circle into two functions:\n\n| Branch | Function | Graph |\n| Upper | y = √(25 − x²), −5 ≤ x ≤ 5 | Top semicircle |\n| Lower | y = −√(25 − x²), −5 ≤ x ≤ 5 | Bottom semicircle |"
+ },
+ "4.6": {
+  "answer_move": "Full credit: (1) x²/9 + y²/4 = 1 is already in standard form. (2) Squared terms added, denominators 9 ≠ 4: an ellipse. (3) Center (0, 0); horizontal half-axis 3 (x-intercepts ±3), vertical half-axis 2 (y-intercepts ±2).",
+  "common_point_loss": "Weak: “A circle because both variables are squared.” It skips step 2: ellipses and hyperbolas also have x² and y²; the unequal denominators 9 and 4 rule out a circle.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- Complete the square to reveal the form: x² − 4x = (x − 2)² − 4.\n- (x − h)²/a² + (y − k)²/b² = 1 (a, b > 0): ellipse, center (h, k), horizontal half-axis a, vertical half-axis b; a = b gives a circle of radius a.",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Rewrite in standard form, completing the square if needed.\n2. Name the conic from the full squared-term structure.\n3. State features suited to the type, not the name alone (for example center and radius or half-axes; vertex for a parabola).",
+  "practice_bridge": "4.7 parametrizes conics like this one: x²/9 + y²/4 = 1 becomes x = 3cos t, y = 2sin t.",
+  "title": "Conic Sections",
+  "what_students_need_to_understand": "In standard form (= 1 for ellipses and hyperbolas), the squared terms name the conic:\n\n| Squared terms | Conic |\n| x² and y² added, equal denominators | Circle |\n| x² and y² added, unequal denominators | Ellipse |\n| x² and y² subtracted | Hyperbola |\n| One variable squared, the other linear: y − k = a(x − h)², a ≠ 0 | Parabola |"
+ },
+ "4.7": {
+  "answer_move": "Full credit: (1) (3cos t)² + (3sin t)² = 9(cos²t + sin²t) = 9, so every generated point lies on x² + y² = 9. (2) Taking 0 ≤ t ≤ 2π traces the whole circle once.",
+  "common_point_loss": "Weak: “It looks circular, so it works.” It skips step 1: with no substitution, it never shows that the points satisfy x² + y² = 9.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A parametrization works when every (x(t), y(t)) satisfies the equation and the t-interval traces the part wanted.\n- Circle x² + y² = r²: x = r cos t, y = r sin t, since cos²t + sin²t = 1.\n- Graph y = f(x): x = t, y = f(t).",
+  "folder": "u4a",
+  "how_this_becomes_points": "1. Substitute x(t) and y(t) into the implicit equation and simplify to a true identity.\n2. State which part of the curve the t-interval traces.",
+  "practice_bridge": "4.9 packages a parametrization like this as one vector-valued function, ⟨3cos t, 3sin t⟩.",
+  "title": "Parametrization of Implicitly Defined Functions",
+  "what_students_need_to_understand": "The t-interval decides how much is traced (x = 3cos t, y = 3sin t on x² + y² = 9):\n\n| t-interval | Part traced |\n| 0 ≤ t ≤ 2π | Whole circle, once |\n| 0 ≤ t ≤ π | Upper half (y ≥ 0) |\n| 0 ≤ t ≤ π/2 | Quarter in quadrant I |"
+ },
+ "4.8": {
+  "answer_move": "Full credit: (1) The displacement has components 3 and −4. (3) ‖⟨3, −4⟩‖ = √(3² + (−4)²) = √(9 + 16) = √25 = 5. The length is 5; the signs belong to the direction (3 right, 4 down).",
+  "common_point_loss": "Weak: “The magnitude of ⟨3, −4⟩ is −1, because 3 + (−4) = −1.” It breaks step 3: it adds the components instead of squaring them, so the “length” comes out negative.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- A vector has a magnitude and a direction; component form ⟨a, b⟩.\n- Magnitude: ‖⟨a, b⟩‖ = √(a² + b²).\n- Componentwise: ⟨a, b⟩ + ⟨c, d⟩ = ⟨a + c, b + d⟩; k⟨a, b⟩ = ⟨ka, kb⟩.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Write each vector in components, keeping the signs.\n2. For a resultant, add (or scale) matching components first.\n3. Find magnitude or direction from the final components, with units in context.",
+  "practice_bridge": "In 4.9 each component becomes a function of t, so a vector-valued function outputs one of these vectors for every input.",
+  "title": "Vectors",
+  "what_students_need_to_understand": "Signs carry direction; the magnitude drops them:\n\n| Quantity | Signs matter? |\n| Components a, b | Yes: left or right, down or up |\n| Magnitude √(a² + b²) | No: squaring removes signs, so length ≥ 0 |\n| Resultant u + v | Add components; ‖u + v‖ = ‖u‖ + ‖v‖ only when u and v point the same way (or one is the zero vector) |"
+ },
+ "4.9": {
+  "answer_move": "Full credit: (1) For r(t) = ⟨t², 2t⟩: x(3) = 3² = 9 and y(3) = 2·3 = 6. (2) r(3) = ⟨9, 6⟩, a vector, not a scalar. (3) If r(t) gives position, the object is at the point (9, 6) when t = 3.",
+  "common_point_loss": "Weak: “r(3) = 3, because t is 3.” It skips steps 1 and 2: it never evaluates the components and reports a scalar.",
+  "core_idea": "- Course content; not assessed on the AP Exam.\n- r(t) = ⟨x(t), y(t)⟩: one input t, one vector output.\n- Both components are evaluated at the same t; the pair x(t), y(t) is a set of parametric functions.",
+  "folder": "u4b",
+  "how_this_becomes_points": "1. Substitute the same t into every component.\n2. Write the result as one vector ⟨x, y⟩, not a single number.\n3. Say what the vector means in context, with units.",
+  "practice_bridge": "A matrix function in 4.13 also returns a vector, and each output entry can combine several input entries.",
+  "title": "Vector-Valued Functions",
+  "what_students_need_to_understand": "What the output means depends on what r models:\n\n| r(t) models | ⟨x, y⟩ at t is | Its magnitude is |\n| Position | the point (x, y) at time t | the distance from the origin |\n| Velocity | the horizontal and vertical velocity components | the speed |"
+ }
+}
