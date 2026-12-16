@@ -18,24 +18,28 @@ These tools make **drafts only**. Nothing here writes to Development or Producti
 
 Every script call uses `python3 -I` (isolated mode). The scripts add their own folder to the import path, so they run from any directory. The checker reads the AI Gateway key from the gitignored `scripts/vercel-gateway-check/.env.local` and never prints it. In a worktree, symlink that file in from the main checkout; never copy or print it.
 
-## Subjects and what is left (Production, 2026-12-15)
+## Subjects and what is left (Production, 2026-12-16)
 
-| subject_key | Published topics | Units in Production | v3 state |
-|---|---|---|---|
-| `ap_chemistry` | 91 | 1-9 | Drafted and checked (2026-11-21 to 12-14), applied to Development and Production (APPROVAL-0297), 2026-12-16 |
-| `ap_calculus_ab` | 81 | 1-8 | Drafted and checked (2026-12-14, PR 710 merged), applied to Development and Production (APPROVAL-0298), 2026-12-16; 1.12 row fixed (APPROVAL-0303) |
-| `ap_calculus_bc` | 111 | 1-10 | Applied to Development and Production 2026-12-16 (APPROVAL-0300) |
-| `ap_biology` | 60 | 1-8 | Applied to Development and Production 2026-12-16 (APPROVAL-0302) |
-| `ap_precalculus` | 58 | 1-4 | Applied to Development and Production 2026-12-16 (APPROVAL-0301) |
-| `ap_statistics` | 55 | 1-5 | Drafted and checked (2026-12-15); applied to Development (APPROVAL-0295) and Production (APPROVAL-0296), 2026-12-15 |
-| `ap_physics_1` | 43 | 1-8 | Applied to Development and Production 2026-12-16 (APPROVAL-0299) |
-| `ap_physics_2` | 46 | 9-15 | Drafted and checked (2026-12-16), not applied |
-| `ap_physics_c_mechanics` | 41 | 1-7 | Drafted and checked (2026-12-16), not applied |
-| `ap_physics_c_em` | 17 | 8, 9, 10, 12 | Drafted and checked (2026-12-16; Units 11 and 13 have no published topics), not applied |
+| subject_key | Published topics | Units in Production | Drafted and checked | Applied (Development, then Production) |
+|---|---|---|---|---|
+| `ap_statistics` | 55 | 1-5 | 2026-12-15 | 2026-12-15 (APPROVAL-0295, 0296) |
+| `ap_chemistry` | 91 | 1-9 | 2026-11-21 to 12-14 | 2026-12-16 (APPROVAL-0297) |
+| `ap_calculus_ab` | 81 | 1-8 | 2026-12-14 | 2026-12-16 (APPROVAL-0298; 1.12 row fixed, APPROVAL-0303) |
+| `ap_physics_1` | 43 | 1-8 | 2026-12-15 | 2026-12-16 (APPROVAL-0299) |
+| `ap_calculus_bc` | 111 | 1-10 | 2026-12-15 (AB Learn text reused for 81 shared topics) | 2026-12-16 (APPROVAL-0300) |
+| `ap_precalculus` | 58 | 1-4 | 2026-12-15 | 2026-12-16 (APPROVAL-0301) |
+| `ap_biology` | 60 | 1-8 | 2026-12-15 | 2026-12-16 (APPROVAL-0302) |
+| `ap_physics_2` | 46 | 9-15 | 2026-12-16 | Not applied; needs owner approval |
+| `ap_physics_c_mechanics` | 41 | 1-7 | 2026-12-16 | Not applied; needs owner approval |
+| `ap_physics_c_em` | 17 | 8, 9, 10, 12 (11 and 13 unpublished) | 2026-12-16 | Not applied; needs owner approval |
+
+Every published subject has v3 drafts; each draft folder's `SUMMARY.md` holds the owner decisions and the Production source defects (reported, not edited). Apply evidence: `../cheat-sheet-v3-apply-2026-12-16/` (Statistics: `../cheat-sheet-statistics-v3-2026-12-15/`).
+
+Not done for any subject: a signed-in render and a human read of the v3 text (check underscore subscripts such as `F_N` and `F_f,s`), and confirmation that ap-prep-blueprint PR #67 is published through Lovable.
 
 Unit numbers are the ones Production stores. Physics 2 continues Physics 1's numbering (Units 9-15), and Physics C: E&M continues Physics C: Mechanics' numbering (Units 8-13). Use those numbers, not 1-n.
 
-CED excerpt check (2026-12-15): every unit above produces an excerpt. Physics 2 Units 14 and 15 reach the 16,000-character cap, so the end of the excerpt is cut. Look at what is cut (`subjects.py ap_physics_2 14 20000`) before relying on the checkers for those units. A fact pack without `### Unit N`-style headings needs a parser change in `ced_excerpt`.
+CED excerpt check (2026-12-15): every unit above produces an excerpt. Physics 2 Units 14 and 15 come close to the 16,000-character cap; checked 2026-12-16 with a 40,000 limit, the cap cuts little or nothing, and every scope statement sits in the first 10,300 characters. A fact pack without `### Unit N`-style headings needs a parser change in `ced_excerpt`.
 
 ## Running one subject
 
