@@ -4,6 +4,7 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0310 (2026-12-16): Worked examples for AB 1.4, AB 4.6, BC 2.7 and Precalculus 3.4, and the BC 2.7 Score card, applied to Development and Production
 - APPROVAL-0309 (2026-12-16): Authored worked examples for 62 placeholder topics (Biology Units 5-8, Calculus AB Units 6-8) applied to Development and Production
 - APPROVAL-0308 (2026-12-16): Source-defect remediation, seven subjects (63 worked examples, 18 Reference entries) applied to Development and Production
 - APPROVAL-0307 (2026-12-16): Physics source-defect fixes (12 worked examples, 5 Reference entries) applied to Development and Production
@@ -258,6 +259,14 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0310 — Worked examples for AB 1.4, AB 4.6, BC 2.7, Precalculus 3.4 and the BC 2.7 Score card
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying all four, including the BC 2.7 Score card replacement".
+
+**Scope:** four worked examples. BC 2.7's core idea, steps, Weak and Full credit are replaced with AB 2.7's v3 text, which removes the chain-rule (e^(x²)) content.
+
+**Evidence:** guarded on before-hashes; read-back equal on both projects (`3ac32cbe…`); BC v3 aggregate `96c7509f`, the other nine unchanged. Record: `APPROVAL-0310_WORKED_EXAMPLES_AB_BC_PRECALC_DEV_AND_PRODUCTION_2026_12_16.md`.
 
 ## APPROVAL-0309 — Authored worked examples (Biology U5-8, Calculus AB U6-8) applied to Development and Production
 

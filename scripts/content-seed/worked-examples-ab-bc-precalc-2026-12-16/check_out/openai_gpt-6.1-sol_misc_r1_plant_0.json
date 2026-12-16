@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "id": "AB 1.4",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "AB 4.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "field": "p",
+          "issue": "Step 3 contains an arithmetic error and contradicts its final approximation. Replace 3.9 with 3.7.",
+          "evidence": "The draft states L(1.9) = 4 + 3(−0.1) = 3.9, but 4 − 0.3 = 3.7, as correctly stated in the source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "BC 2.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "PC 3.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "field": "p",
+          "issue": "Step 3 gives the wrong angle for (−1, 0), contradicting both the source and the draft's concluding expression. Replace θ = π/2 with θ = π.",
+          "evidence": "The draft says the point (−1, 0) is at θ = π/2; the source correctly identifies θ = π."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
