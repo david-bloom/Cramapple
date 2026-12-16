@@ -4,6 +4,9 @@ This log records approvals, rejections, Done decisions, and risk acceptances.
 
 ## Index
 
+- APPROVAL-0306 (2026-12-16): Cheat Sheet v3, AP Physics C: E&M (17 topics) applied to Development and Production
+- APPROVAL-0305 (2026-12-16): Cheat Sheet v3, AP Physics C: Mechanics (41 topics) applied to Development and Production
+- APPROVAL-0304 (2026-12-16): Cheat Sheet v3, AP Physics 2 (46 topics) applied to Development and Production
 - APPROVAL-0303 (2026-12-16): Cheat Sheet v3, AP Calculus AB 1.12 piecewise-boundary row fixed in Development and Production
 - APPROVAL-0302 (2026-12-16): Cheat Sheet v3, AP Biology (60 topics) applied to Development and Production
 - APPROVAL-0301 (2026-12-16): Cheat Sheet v3, AP Precalculus (58 topics) applied to Development and Production
@@ -252,6 +255,36 @@ Most recent entries (full chronological list follows below):
 - [APPROVAL-0270 — Author the missing prompt parts of apcalcbc-frq-u13-020, publish and label (granted 2026-11-13)](APPROVAL-0270_AUTHOR_PROMPT_PARTS_APCALCBC_FRQ_U13_020_PRODUCTION_2026_11_13.md)
 - [APPROVAL-0271 — Label five of the seven residue items, Units 1-5 label-gap audit (granted 2026-11-13)](APPROVAL-0271_LABEL_5_RESIDUE_ITEMS_UNITS_1_5_PRODUCTION_2026_11_13.md)
 <!-- INDEX_END -->
+
+## APPROVAL-0306 — Cheat Sheet v3: AP Physics C: E&M applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Physics 2 and Physics C to dev then production". Scope: AP Physics C: E&M (this record); the three records APPROVAL-0304 (Physics 2), 0305 (Physics C: Mechanics) and 0306 (Physics C: E&M) share one approval.
+
+**What changed:** 17 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; other subjects untouched. Record: `APPROVAL-0306_CHEAT_SHEET_V3_PHYSICS_C_EM_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_physics_c_em/current.json`.
+
+## APPROVAL-0305 — Cheat Sheet v3: AP Physics C: Mechanics applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Physics 2 and Physics C to dev then production". Scope: AP Physics C: Mechanics (this record); the three records APPROVAL-0304 (Physics 2), 0305 (Physics C: Mechanics) and 0306 (Physics C: E&M) share one approval.
+
+**What changed:** 41 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; other subjects untouched. Record: `APPROVAL-0305_CHEAT_SHEET_V3_PHYSICS_C_MECHANICS_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_physics_c_mechanics/current.json`.
+
+## APPROVAL-0304 — Cheat Sheet v3: AP Physics 2 applied to Development and Production
+
+**Approved by:** David, in chat, 2026-12-16: "I approve applying Physics 2 and Physics C to dev then production". Scope: AP Physics 2 (this record); the three records APPROVAL-0304 (Physics 2), 0305 (Physics C: Mechanics) and 0306 (Physics C: E&M) share one approval.
+
+**What changed:** 46 published `app.topic_explainers` rows, Development then Production, now carry the v3 text in six fields, with `quick_take` null.
+
+**Evidence:** both projects matched the snapshot before the write; read-back aggregate equal to the drafts on both; other subjects untouched. Record: `APPROVAL-0304_CHEAT_SHEET_V3_PHYSICS_2_DEV_AND_PRODUCTION_2026_12_16.md`.
+
+**Rollback:** re-apply `scripts/content-seed/cheat-sheet-v3-apply-2026-12-16/ap_physics_2/current.json`.
 
 ## APPROVAL-0303 — Cheat Sheet v3: AP Calculus AB 1.12 row fixed in Development and Production
 
