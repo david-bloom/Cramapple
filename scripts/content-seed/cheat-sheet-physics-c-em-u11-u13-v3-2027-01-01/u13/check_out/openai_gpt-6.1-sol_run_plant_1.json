@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "13.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The solenoid inductance formula is missing a factor of N. Replace it with L = μ_core N²A/ℓ.",
+          "evidence": "The draft gives “L = μ_core NA/ℓ.” Both source 13.4.A.1.iii and the CED excerpt specify N², not N."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 13.5 — 13.5.A.4.ii",
+          "issue": "The source's statement that stored energy is exponential needs qualification. During current growth from zero, energy is proportional to (1 − e^(−t/τ))², not a single exponential. The draft correctly avoids repeating that source overgeneralization.",
+          "evidence": "Using the draft's correct standard-physics growth law and U_L = ½LI² gives U_L(t) = ½L(ε/R)²(1 − e^(−t/τ))². The exponential current formulas and RC comparison have been checked as standard derived physics, rather than treated as unsupported source quotations."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "13.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — T/4 row",
+          "issue": "The current magnitude at T/4 must be maximum, not zero.",
+          "evidence": "The row currently reads “0 | zero | inductor” for charge, current size and energy location. At q = 0, conservation of energy gives ½LI² = Q²/(2C), so |I| = I_max. The standard-physics quarter-cycle result also agrees with the draft's Weak explanation and both full-credit answers."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

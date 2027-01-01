@@ -8,10 +8,13 @@ Usage (from anywhere):
   python3 -I check_unit.py <folder> report               summarise check_out/: plant catches per model, flags per file
 plants.json: [{"t":"3.2","k":"answer_move","a":"text present","b":"planted wrong text"}, ...] (2 to 4; every target must exist).
 Key read from the gitignored scripts/vercel-gateway-check/.env.local, never printed. Raw output in <folder>/check_out/.
+New topics (nothing published yet): the snapshot entry has "new": true and "ced_pages": [pdf page numbers], the snapshot has "ced_pdf"
+(repo path). The topic's CED pages are read with pdftotext at run time and shown to the checkers as the source; the text is never saved.
+New topics also carry a worked example in proposed.json (mini_example_question, weak_answer, point_attaining_answer), which is checked too.
 CHECK_DRY=<chars> prints the system prompt and the first prompt, spends nothing.
 Models: CHECK_MODELS env var, default openai/gpt-6.1-sol,moonshotai/kimi-k3.1-pro.
 """
-import json, pathlib, urllib.request, time, sys, os
+import json, pathlib, urllib.request, time, sys, os, re, subprocess
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from subjects import ROOT, subject, ced_excerpt
@@ -48,9 +51,19 @@ P = json.load(open(D / "proposed.json"))
 unit = int(SRC.get("unit") or next(iter(P)).split(".")[0])
 CED = ced_excerpt(SKEY, unit)
 NAME, DISC, NOTE = SUB["name"], SUB["discipline"], SUB.get("note", "")
-LABEL = {"core_idea": "KNOW core_idea", "what_students_need_to_understand": "KNOW mechanism (what_students_need_to_understand)", "how_this_becomes_points": "SCORE steps", "common_point_loss": "SCORE weak", "answer_move": "SCORE full credit", "practice_bridge": "LINK", "hook": "HOOK"}
+LABEL = {"core_idea": "KNOW core_idea", "what_students_need_to_understand": "KNOW mechanism (what_students_need_to_understand)", "how_this_becomes_points": "SCORE steps", "common_point_loss": "SCORE weak", "answer_move": "SCORE full credit", "practice_bridge": "LINK", "hook": "HOOK",
+         "mini_example_question": "WORKED EXAMPLE question", "weak_answer": "WORKED EXAMPLE weak answer", "point_attaining_answer": "WORKED EXAMPLE full-credit answer"}
+def ced_pages(pages):
+    out = []
+    for n in pages:
+        t = subprocess.run(["pdftotext", "-layout", "-f", str(n), "-l", str(n), str(ROOT / SRC["ced_pdf"]), "-"], capture_output=True, text=True, check=True).stdout
+        out.append(re.sub(r"\n\s*\n+", "\n", re.sub(r" {2,}", "  ", t)))
+    return "\n".join(out)
 def src_block(t):
-    e = next(x for x in SRC["ex"] if x["t"] == t); w = next((x for x in SRC["w"] if x["t"] == t), {"q": "(none)", "weak": "(none)", "strong": "(none)"})
+    e = next(x for x in SRC["ex"] if x["t"] == t); w = None
+    if e.get("new"):
+        return f"=== SOURCE {t} {e['title']}\nNo published text exists; the draft is new writing. The source is the official CED page text below. Some spaces are lost in extraction and most equations are images that do not extract: take the equations from the CED EXCERPT.\n{ced_pages(e['ced_pages'])}"
+    w = next((x for x in SRC["w"] if x["t"] == t), {"q": "(none)", "weak": "(none)", "strong": "(none)"})
     ref = [f"{r['kind']}: {r['title']}: {r['body']}" + (f" items={json.dumps(r['items'], ensure_ascii=False)}" if r.get("items") else "") for r in SRC["ref"] if t in r["codes"]]
     hooks = [h["hook"] for h in SRC["hooks"] if t in h["codes"]]
     return f"=== SOURCE {t} {e['title']}\ncore_idea: {e['core']}\nwhat_to_understand: {e['wsu']}\nsteps: {e['hp']}\nanswer_move: {e['am']}\ncommon_point_loss: {e['cpl']}\npractice_bridge: {e['pb']}\nHOOKS: {json.dumps(hooks, ensure_ascii=False)}\nWORKED EXAMPLE question: {w['q']}\nWORKED weak answer: {w['weak']}\nWORKED point-attaining answer: {w['strong']}\nREFERENCE entries: {json.dumps(ref, ensure_ascii=False)}"
@@ -66,7 +79,8 @@ def prompt(topics, d):
 CED EXCERPT:
 {CED}
 
-For each topic check: (1) every {DISC} fact, every number and every piece of notation in the draft is correct, including all arithmetic, algebra and rounding in the Full-credit answer and every table cell; (2) nothing contradicts, inverts or loses meaning against that topic's sources, and any 'not tested' line matches the CED exclusions; (3) the Weak answer really breaks the step it names, and the Full-credit (1), (2), (3) really correspond to steps 1 to 3; (4) any claim that would mislead a student, including rules stated more absolutely than the source states them or without the conditions they need. Facts in a draft that are not in the sources are derived or standard {DISC}: judge them as {DISC} only and say so. If a source itself looks wrong, say so as a suggestion naming the source field; do not mark the draft wrong for correcting it. Also list, with severity "overlap", any two cards in one topic that make the same claim, in the same situation, for the same purpose (pure rewording); a concept stated, then used in a table, then demonstrated in a worked answer is NOT overlap. {FMT}"""
+For each topic check: (1) every {DISC} fact, every number and every piece of notation in the draft is correct, including all arithmetic, algebra and rounding in the Full-credit answer and every table cell; (2) nothing contradicts, inverts or loses meaning against that topic's sources, and any 'not tested' line matches the CED exclusions; (3) the Weak answer really breaks the step it names, and the Full-credit (1), (2), (3) really correspond to steps 1 to 3; {NEWCHK}(4) any claim that would mislead a student, including rules stated more absolutely than the source states them or without the conditions they need. Facts in a draft that are not in the sources are derived or standard {DISC}: judge them as {DISC} only and say so. If a source itself looks wrong, say so as a suggestion naming the source field; do not mark the draft wrong for correcting it. Also list, with severity "overlap", any two cards in one topic that make the same claim, in the same situation, for the same purpose (pure rewording); a concept stated, then used in a table, then demonstrated in a worked answer is NOT overlap. {FMT}"""
+NEWCHK = ("(3b) the worked example's question gives everything needed to answer it, its weak answer makes the same mistake as the Weak card, and its full-credit answer agrees with the Full-credit card (the worked example deliberately repeats the Score case on another screen: that is not overlap); " if any(e.get("new") for e in SRC["ex"]) else "")
 def plant(d):
     d = json.loads(json.dumps(d)); pl = json.load(open(D / "plants.json"))
     assert 2 <= len(pl) <= 4, "plants.json needs 2 to 4 plants"

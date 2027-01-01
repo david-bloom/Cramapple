@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "13.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The capacitor entry under “Size of ΔV” needs an absolute value or an explicit definition of q as a nonnegative charge magnitude.",
+          "evidence": "For signed capacitor charge q, ΔV = q/C with corresponding reference conventions, but |ΔV| = |q|/C. Change the entry to |q|/C or define q as the charge magnitude. This is a standard-physics notation check, not a discrepancy with the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Replacing only the resistor with a capacitor leaves the battery connected, so it does not produce the isolated LC circuit described in 13.6.",
+          "evidence": "With the battery retained, the loop equation is L d²q/dt² + q/C = ε. Energy can be exchanged with the battery rather than only between the capacitor and inductor. Replace the link with: “Disconnect the battery and connect the energized ideal inductor to a capacitor with negligible resistance (13.6); energy then oscillates between their magnetic and electric fields.” This follows from standard circuit physics."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 13.5 — Essential Knowledge 13.5.A.4.ii",
+          "issue": "The source's description of stored energy as exponential needs qualification; the draft does not repeat this problem.",
+          "evidence": "During growth from zero current, U_L = ½L(ε/R)²(1 − e^(−t/τ))², which is not a single exponential approach. During source-free decay, U_L = U_L,0 e^(−2t/τ), so its decay time constant is τ/2, not the current's τ."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism / SCORE full credit",
+          "issue": "Physics-only verification: the cycle table and quarter-period timing are correct standard-physics deductions, rather than statements explicitly tabulated in the supplied source. No correction is needed.",
+          "evidence": "The stated initial conditions give q = Q cos(ωt), so the current magnitude first peaks at T/4. The numerical results Q = 2.0 × 10⁻⁴ C, U = 1.0 × 10⁻³ J, I_max = 0.20 A, ω = 1.0 × 10³ rad/s, and t = 1.6 × 10⁻³ s are correct."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "13.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "State the source-free condition for the decay formula. Having an initial current does not by itself imply exponential decay to zero, particularly after introducing a circuit containing a battery.",
+          "evidence": "“Decay from I₀: I = I₀e^(−t/τ)” applies when the battery is disconnected or bypassed and a closed resistive discharge path remains. With a constant battery still connected, the general solution is I = ε/R + (I₀ − ε/R)e^(−t/τ)."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The full-credit rendering omits numerical substitutions required by the supplied scoring convention. The separate worked-example answer supplies them, but it appears on another screen.",
+          "evidence": "The card jumps from dI/dt = ε/L to 60 A/s, from I = ε/R to 3.0 A, and from τ = L/R to 0.050 s. Show the intermediate substitutions 12 V/(0.20 H), 12 V/(4.0 Ω), and 0.20 H/(4.0 Ω), respectively. The resulting values are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 13.5 — Essential Knowledge 13.5.A.4.ii",
+          "issue": "The source's blanket description of inductor energy as exponential is mathematically imprecise for current growth. The draft correctly avoids repeating it.",
+          "evidence": "For growth from zero, standard circuit physics gives U_L = ½L(ε/R)²(1 − e^(−t/τ))², not a single exponential approach. During source-free decay, U_L = ½LI₀²e^(−2t/τ)."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.6",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit; WORKED EXAMPLE full-credit answer",
+          "issue": "Some numerical calculations omit the substitution stage despite the supplied requirement that equation, substitution, and evaluation be separately visible. All reported numerical results are correct.",
+          "evidence": "The Score card gives Q = CΔV = 2.0 × 10⁻⁴ C and ω = 1/√(LC) = 1.0 × 10³ rad/s without numerical substitutions. Both renderings also skip numerical substitution when evaluating Q²/(2C) and π/(2ω). Add, for example, (2.0 × 10⁻⁴ C)²/[2(20 × 10⁻⁶ F)] and π/[2(1.0 × 10³ s⁻¹)] before their evaluated results."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

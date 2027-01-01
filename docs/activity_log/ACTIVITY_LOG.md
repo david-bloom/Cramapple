@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2027-01-01: Cheat Sheet v3: AP Physics C: E&M Units 11 and 13 (14 topics, never published) drafted as new content and checked; drafts only, no Development or Production write. `scripts/content-seed/cheat-sheet-physics-c-em-u11-u13-v3-2027-01-01/SUMMARY.md`
 - 2026-12-16: Cheat Sheet v3 session closed. v3 live in all 10 subjects in Development and Production, with worked examples and fixes (APPROVAL-0295 to 0313, PRs 720-728); signed-in render not verified from this container. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_16_CHEAT_SHEET_V3_LIVE_ALL_SUBJECTS.md`.
 - 2026-12-16: AP Biology 6.3 "5′ GTP cap" wording corrected in Development, then Production (`APPROVAL-0313`)
 - 2026-12-16: AP Biology 1.1 water-properties Reference entry renamed in Development, then Production (`APPROVAL-0312`)
@@ -403,6 +404,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2027-01-01 — Cheat Sheet v3: AP Physics C: E&M Units 11 and 13 drafted
+
+A read-only Production check found all 603 published topics on v3, and 14 course topics with no cheat sheet at all: E&M 11.1-11.8 and 13.1-13.6. David: "Draft them". All 14 were written from the CED PDF and the fact pack, each with a worked example. Both checker models caught all 8 planted errors; an independent reviewer, two finishing agents and a parent pass followed. Three GPT-only disagreements are documented. Gateway cost about $3.60. The checker, validator and draft writer now support topics with no published source. Nothing was written to Development or Production. Open: David's review, then an approved apply. Summary: `scripts/content-seed/cheat-sheet-physics-c-em-u11-u13-v3-2027-01-01/SUMMARY.md`.
 
 ## 2026-12-16 — AP Biology 6.3 cap wording (`APPROVAL-0313`)
 

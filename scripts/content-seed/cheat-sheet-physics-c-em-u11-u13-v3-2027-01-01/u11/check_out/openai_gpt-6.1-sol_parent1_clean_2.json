@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The boundary summary preserves the CED's meaning, so this is not a content defect. For exact-quotation compliance, replace it with the complete boundary statement.",
+          "evidence": "\"Unless otherwise stated, all batteries, wires, and meters are assumed to be ideal. Circuits with batteries of different potential differences connected in parallel will not be assessed.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Physics verification only; no change needed. The comparison table is correct derived physics rather than a table explicitly supplied by the source.",
+          "evidence": "Adding a parallel resistor lowers the external equivalent resistance and increases battery current. For fixed positive internal resistance, the increased Ir lowers terminal voltage and therefore lowers currents in the existing resistive branches. For an ideal battery, terminal voltage and those branch currents remain unchanged."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; LINK",
+          "issue": "Physics verification only; no change needed. The element-crossing signs and the RC/inductor differential-equation connection are correct standard physics, although not explicitly supplied in this topic's source.",
+          "evidence": "Crossing a capacitor from its negative plate to its positive plate gives +Q/C when Q denotes the positive-plate charge. Using I = dq/dt for a capacitor or the inductor voltage relation introduces derivatives into the loop equation. The worked example's signs, arithmetic, current direction, and final units are correct."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

@@ -33,6 +33,8 @@ Every script call uses `python3 -I` (isolated mode). The scripts add their own f
 | `ap_physics_c_mechanics` | 41 | 1-7 | 2026-12-16 | 2026-12-16 (APPROVAL-0305) |
 | `ap_physics_c_em` | 17 | 8, 9, 10, 12 (11 and 13 unpublished) | 2026-12-16 | 2026-12-16 (APPROVAL-0306) |
 
+Physics C: E&M Units 11 and 13 (14 topics, never published) were drafted as new content on 2027-01-01: `../cheat-sheet-physics-c-em-u11-u13-v3-2027-01-01/`. Not applied.
+
 Every published subject has v3 drafts; each draft folder's `SUMMARY.md` holds the owner decisions and the Production source defects (reported, not edited). Apply evidence: `../cheat-sheet-v3-apply-2026-12-16/` (Statistics: `../cheat-sheet-statistics-v3-2026-12-15/`).
 
 Not done for any subject: a signed-in render and a human read of the v3 text (check underscore subscripts such as `F_N` and `F_f,s`), and confirmation that ap-prep-blueprint PR #67 is published through Lovable.
@@ -146,6 +148,10 @@ If you find a rule error while agents are running (for example a wrong scope lis
 2. Convention and boundary sections that are exam-wide, name no unit, or cover N in a unit range.
 3. Any Chemistry-style `- **N.x` topic bullets not already included.
 - Snapshots made before 2026-12-14 have no `subject` key and are read as AP Chemistry.
+
+**New topics (nothing published yet)**
+- In `source_snapshot.json`, set `"new": true` and `"ced_pages": [PDF page numbers]` on each `ex` entry, leave the published fields empty, and set `ced_pdf` to the CED's repo path. `check_unit.py` reads those pages with `pdftotext` at run time and gives them to the checkers as the source. Most equations are images that do not extract, so the fact pack must carry them.
+- `proposed.json` also needs `mini_example_question`, `weak_answer` and `point_attaining_answer`; `validate.py` requires them and `drafts_md.py` prints them.
 
 ## Lessons from the two runs
 - Primes were lost in Production storage (`f''` stored as `f'`). Write Unicode `′` and `″`. Read every prime in the source, and report a wrong one as a source defect.

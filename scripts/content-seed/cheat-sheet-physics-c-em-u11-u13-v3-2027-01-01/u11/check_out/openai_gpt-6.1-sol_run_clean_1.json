@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "11.4",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The boundary summary preserves the source's meaning, but use the complete verbatim statement to satisfy the requested treatment of boundaries.",
+          "evidence": "The source states: \"AP Physics C: Electricity & Magnetism only expects students to analyze the transfer of mechanical and electrical energy, although students should be aware that electrical energy can also be dissipated in the form of thermal energy.\""
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Make the resistive-loop model and fixed-resistance comparison explicit: for a purely resistive loop, P = ε²/R, so power is proportional to ε² when R is fixed.",
+          "evidence": "This is standard physics beyond the supplied topic source. The stated formula uses I = ε/R; an inductive loop generally requires accounting for the inductive emf as well."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "\"Unequal batteries\" makes the exclusion broader and less precise than the source. The excluded configuration is batteries with different potential differences connected in parallel, not batteries differing in any property. Replace the summary with the exact boundary statement.",
+          "evidence": "The source states: \"Unless otherwise stated, all batteries, wires, and meters are assumed to be ideal. Circuits with batteries of different potential differences connected in parallel will not be assessed.\""
+        },
+        {
+          "severity": "defect",
+          "card": "WORKED EXAMPLE full-credit answer",
+          "issue": "The reciprocal-resistance substitution needs parentheses around each complete resistance, including its unit. As written, \"1/6.0 Ω\" does not clearly represent 1/(6.0 Ω), and its literal multiplication/division reading has the wrong dimensions.",
+          "evidence": "Replace \"R₂₃ = 1/(1/6.0 Ω + 1/12 Ω) = 4.0 Ω\" with \"R₂₃ = [1/(6.0 Ω) + 1/(12 Ω)]⁻¹ = 4.0 Ω.\" The numerical result is correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE steps",
+          "issue": "Introduce the procedure as applying to networks reducible by series/parallel combinations. This makes its intended scope explicit without suggesting that every resistor network can be reduced this way.",
+          "evidence": "Standard circuit theory, beyond the supplied examples: some networks require Kirchhoff equations rather than repeated series/parallel reduction. The particular worked circuit is reducible, and its method and results are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}
