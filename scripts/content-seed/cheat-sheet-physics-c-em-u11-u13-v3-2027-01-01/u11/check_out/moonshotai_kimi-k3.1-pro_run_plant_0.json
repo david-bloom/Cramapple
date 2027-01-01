@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) mis-evaluates the slope as 1.2 Ω/m. It should be 1.4 Ω/m. This also makes the card internally inconsistent because step (3) uses 1.4 Ω/m, and it disagrees with the worked-example full-credit answer, which correctly gives 1.4 Ω/m.",
+          "evidence": "Slope = (1.17 − 0.33) Ω/(0.80 − 0.20) m = 0.84/0.60 Ω/m = 1.4 Ω/m. Then ρ = (1.4 Ω/m)(7.85 × 10⁻⁷ m²) = 1.1 × 10⁻⁶ Ω·m, so the final resistivity is already correct."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

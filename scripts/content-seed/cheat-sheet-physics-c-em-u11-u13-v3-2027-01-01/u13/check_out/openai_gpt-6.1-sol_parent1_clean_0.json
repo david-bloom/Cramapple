@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "13.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism; SCORE full credit",
+          "issue": "No correction needed: the rotating-loop formula, closed-surface result, and long-wire flux derivation are valid standard-physics additions beyond the supplied topic-specific source.",
+          "evidence": "With the stated rotation geometry and initial orientation, Φ_B = BA cos(ωt). Gauss’s law for magnetism gives zero net flux through a closed surface. Integrating μ₀Iℓ/(2πr) from a to b gives (μ₀Iℓ/2π) ln(b/a), as shown."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "13.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The derivation exclusion is accurately summarized, but the supplied instructions require boundary statements to be quoted exactly.",
+          "evidence": "Replace the paraphrase with: \"AP Physics C: Electricity & Magnetism does not expect students to mathematically derive the speed of light in free space from Maxwell's equations. This relationship is included above solely as an indication of the further applications, implications, and connections to physical phenomena that students may study in more advanced physics courses.\""
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE full credit; WORKED EXAMPLE full-credit answer",
+          "issue": "Step 2 skips the explicit substitution into the derivative. The result is correct, but the requested equation–substitution–evaluation sequence is not fully visible.",
+          "evidence": "Both renderings jump from |ε| = |dΦ_B/dt| directly to the evaluated exponential expression. Show the intermediate substitution |ε| = |d[πa²B₀e^(−t/T)]/dt| before evaluating it and then using I = |ε|/R."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "11.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The series row identifies the wrong bulb as brighter. Replace “smaller R” with “larger R.”",
+          "evidence": "Series bulbs carry the same current, so P = I²R increases with resistance. The draft’s full-credit example correctly gives the 8.0 Ω bulb greater power, contradicting this table cell."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement is paraphrased rather than quoted exactly, contrary to the supplied requirement.",
+          "evidence": "Use the complete statement: “AP Physics C: Electricity & Magnetism only expects students to analyze the transfer of mechanical and electrical energy, although students should be aware that electrical energy can also be dissipated in the form of thermal energy.”"
+        },
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The induced-emf power rule needs its resistive-loop condition, and the square-law comparison needs fixed resistance.",
+          "evidence": "Standard circuit physics, beyond the supplied topic source: P = ε²/R applies when the induced emf drives a purely resistive loop, with self-inductance negligible. With appreciable inductance, ε = IR + L dI/dt, so resistor power is not generally ε²/R. Revise to specify a purely resistive loop of fixed resistance R."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The internal-resistance term has the wrong sign for a battery supplying current. Replace ΔV_terminal = ε + Ir with ΔV_terminal = ε − Ir.",
+          "evidence": "The confirmed CED equation is ΔV_terminal = ε − Ir. The draft’s full-credit answer correctly uses this subtraction to obtain 10.5 V, contradicting the Know card."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement must be quoted exactly. “Unequal batteries” is also less precise than the source’s restriction to different potential differences.",
+          "evidence": "Use: “Unless otherwise stated, all batteries, wires, and meters are assumed to be ideal. Circuits with batteries of different potential differences connected in parallel will not be assessed.”"
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.5 — Essential Knowledge 11.5.B.3",
+          "issue": "The source’s statement that current reduces terminal voltage should specify a battery supplying current, rather than any current through a battery.",
+          "evidence": "Standard circuit physics: a discharging battery has ΔV_terminal = ε − Ir, whereas a battery being charged has ΔV_terminal = ε + Ir when I denotes the positive charging-current magnitude. This source qualification does not excuse the draft’s plus sign, because the draft explicitly says “supplying current.”"
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

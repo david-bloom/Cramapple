@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "id": "11.7",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps, steps 2–3",
+          "issue": "The procedure uses only one junction equation and then relies entirely on independent loop equations. This works for the example's two-junction circuit, but not for general multijunction circuits. Either explicitly restrict the procedure to two-junction circuits or instruct students to write enough independent junction and loop equations to solve for all unknown currents.",
+          "evidence": "Step 2 says to write the junction rule “at a junction”; step 3 then says to “Add independent loop equations until you have one equation per unknown.” Standard circuit analysis requires N−1 independent junction equations and B−N+1 independent loop equations for a connected network with N nodes and B branch-current unknowns. With more than two nodes, one junction equation plus the independent loop equations is insufficient. This is a standard-physics check beyond the source's explicit junction-rule statement; the worked example's equations and numerical results are correct."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.8",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

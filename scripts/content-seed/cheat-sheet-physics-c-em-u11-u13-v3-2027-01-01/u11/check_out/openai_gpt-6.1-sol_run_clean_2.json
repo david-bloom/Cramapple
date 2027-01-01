@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "11.7",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "State the conditions for τ = R_eq C_eq. An arbitrary network of resistors and capacitors need not have one time constant or reduce to one equivalent RC pair.",
+          "evidence": "By standard circuit physics, networks with multiple independent capacitor states can have multiple exponential modes. For the single-equivalent-capacitor case, R_eq is the resistance seen by that capacitor with independent ideal voltage sources shorted and independent ideal current sources opened. A suitable revision is: “For a circuit reducible to one equivalent RC charging/discharging mode, τ = R_eq C_eq.” The supplied CED excerpt’s “RC time constant” formula and source field 11.8.B.2.i would also benefit from this scope clarification."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "Make the subject of “less than the smallest” explicit: it is C_eq, not its reciprocal.",
+          "evidence": "The intended standard-physics statement is correct: for two or more finite positive capacitances in series, C_eq < min(C_i). Write this separately from 1/C_eq = Σ(1/C_i) to avoid an ambiguous attachment."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "Label the t ≫ τ row as a steady-state approximation, or use approximate-equality signs.",
+          "evidence": "The exponential solutions approach their limiting values asymptotically. The source explicitly permits steady-state modeling for times much greater than τ, so the table is acceptable as that approximation; labeling it would distinguish the approximation from exact equality at finite time."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "11.7",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit; WORKED EXAMPLE full-credit answer",
+          "issue": "The resistor-network example adds standard physics beyond the supplied topic source; it is correct. No change is required.",
+          "evidence": "The loop equations imply I₃ = 2I₂ and I₁ = 3I₂. Substitution gives 12 V = (12 Ω)I₂, hence I₂ = 1.0 A, I₃ = 2.0 A, and I₁ = 3.0 A. The example correctly demonstrates why the junction rule alone does not determine the current division."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.8",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism, t = τ row, discharging column",
+          "issue": "After one time constant, approximately 37% of the initial charge remains, not 63%. Replace the cell with “q ≈ 37% of Q₀.”",
+          "evidence": "The draft's own discharge equation gives q(τ) = Q₀e⁻¹ ≈ 0.368Q₀. Source 11.8.B.2.iii explicitly specifies approximately 37 percent of the initial charge."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea, first bullet",
+          "issue": "Name C_eq explicitly as the quantity that is less than the smallest individual capacitance, rather than leaving “less than the smallest” immediately after the reciprocal equation.",
+          "evidence": "The intended rule is correct: 1/C_eq = Σ(1/Cᵢ), and C_eq < min(Cᵢ). The current shorthand could be read as attaching the inequality to 1/C_eq."
+        },
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism, t ≫ τ row",
+          "issue": "Consider using approximate equalities or labeling this row “steady-state approximation” to distinguish the long-time model from exact values at finite time.",
+          "evidence": "The exponential solutions approach their limiting values asymptotically. Source 11.8.B.3.vii permits steady-state modeling for times much greater than τ, so the row is acceptable as that approximation."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SCORE full credit; WORKED EXAMPLE full-credit answer; LINK",
+          "issue": "The explicit charging derivation and LR comparison extend beyond the supplied source equations but are correct standard physics. No change is required.",
+          "evidence": "Both derivations yield q = Cε(1 − e^(−t/RC)) and I = (ε/R)e^(−t/RC), with correct initial and limiting values. A series LR circuit has the analogous first-order charging response for current, with time constant L/R."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
