@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.1 — Essential Knowledge 11.1.A.2",
+          "issue": "The source's verbal definition of current density omits the time rate. This is a source issue, not a draft defect.",
+          "evidence": "“Current density is the flow of charge per unit area” should specify current per unit cross-sectional area, or charge crossing per unit time per unit area. The draft's equations are correct. Its narrowing-wire table and current integral also agree with standard physics under the stated steady-current, single-material model."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE steps — step 1",
+          "issue": "The instruction conflates a terminal-to-terminal path with a closed loop. A path from one battery terminal to the other is not closed until a return path is included. Also, not every closed loop in a circuit must contain the battery.",
+          "evidence": "“Trace every closed loop from one battery terminal to the other” should instead say, for this example, “Trace the conducting paths between the battery terminals before and after the change; include the battery to complete each loop.” This is a standard circuit-topology correction, not a source restriction. The bulb-brightness conclusions and the series/parallel table are otherwise correct standard-physics deductions."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "13.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know mechanism; Score full credit; Link; Worked example question and full-credit answer",
+          "issue": "State that self-inductance is neglected. Without that assumption, the current does not necessarily vanish as soon as the loop is fully inside the field, and the rod's current, braking force, speed, and instantaneous energy balance do not generally follow the expressions given.",
+          "evidence": "These are standard-physics additions rather than equations supplied by the topic source. With appreciable circuit inductance, the rod circuit obeys L dI/dt + RI = Bℓv, not simply I = Bℓv/R. Magnetic energy storage must also enter the power balance. Adding 'neglect self-inductance' to the loop-table setup and both rod setups makes the intended resistive model explicit and validates the stated results."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "Know mechanism; Link",
+          "issue": "The continuity statements need their finite-current or finite-emf conditions. They are currently presented as unconditional prohibitions on instantaneous changes.",
+          "evidence": "The capacitor comparison and switching-continuity link are standard physics additions, not statements supplied by the topic source. From Δq = ∫I dt, capacitor charge is continuous when current remains finite. From ΔI = −(1/L)∫ε_L dt, inductor current is continuous when the emf remains finite. Ideal impulsive current or emf can produce jumps. Qualify the table with 'for finite current/emf' and the Link with 'For finite inductor emf, the current immediately after switching equals the current immediately before switching.'"
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}
