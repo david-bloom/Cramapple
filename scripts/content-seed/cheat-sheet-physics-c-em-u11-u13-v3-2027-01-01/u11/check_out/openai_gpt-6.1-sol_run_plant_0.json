@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The instruction to use the Amperian loop's radius as the upper limit needs the condition that the loop lies inside the wire.",
+          "evidence": "For a coaxial circular loop with r ≤ R, integrate the given current density from 0 to r. For r > R, integrate only to R, since the wire's current density does not extend outside the wire. This is a standard-physics qualification of the derived link, not a contradiction of the supplied source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.2",
+      "findings": [],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "Step (2) evaluates the slope incorrectly as 1.2 Ω/m, contradicting both step (3) and the worked-example answer.",
+          "evidence": "(1.17 − 0.33)/(0.80 − 0.20) = 0.84/0.60 = 1.4 Ω/m. Replace 1.2 Ω/m with 1.4 Ω/m. The subsequent substitution and final resistivity, 1.1 × 10⁻⁶ Ω·m, are correct."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The position-dependent-resistivity formula omits its constant-cross-sectional-area condition.",
+          "evidence": "Source 11.3.A.2.iii explicitly specifies uniform geometry. State: 'For constant cross-sectional area A and resistivity varying along the length, R = ∫₀^ℓ [ρ(x)/A] dx.' Without that condition, taking A outside the integral is not generally valid."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.3 — 11.3.B.1.ii",
+          "issue": "The source's claim that an ohmic material's resistivity is constant regardless of temperature is scientifically misleading. The draft appropriately does not repeat it.",
+          "evidence": "Ohmic behavior means a linear current–voltage relationship under fixed physical conditions, including temperature. A material can behave ohmically at each fixed temperature while its resistivity changes with temperature. This is a source issue, not a draft defect."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

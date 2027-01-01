@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "11.5",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The boundary statement is paraphrased rather than quoted exactly, and “Ideal parts” broadens the stated default beyond the named batteries, wires, and meters.",
+          "evidence": "Replace the last bullet with the exact supplied boundary: “Unless otherwise stated, all batteries, wires, and meters are assumed to be ideal. Circuits with batteries of different potential differences connected in parallel will not be assessed.”"
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "Step 1 needs the condition that the resistor network is reducible by series/parallel combinations. Not every compound resistor circuit can be reduced by repeatedly combining such groups.",
+          "evidence": "A bridge network need not contain any series or parallel pair. Begin with “For a series/parallel-reducible network...” The particular worked example satisfies this condition, and its arithmetic and answers are correct."
+        },
+        {
+          "severity": "suggestion",
+          "card": "LINK",
+          "issue": "Clarify which equivalent resistance enters an RC time constant so students do not automatically reuse the resistance calculated for battery current.",
+          "evidence": "By standard circuit physics, beyond the explicit detail in these topic sources, the relevant resistance is the resistance seen by the capacitor with independent ideal voltage sources replaced by shorts; retain any internal resistance. The series/parallel reduction rules themselves remain the same."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.6",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism (what_students_need_to_understand)",
+          "issue": "Define the capacitor-charge symbol to distinguish it from the moving charge q used in the preceding energy equation.",
+          "evidence": "The capacitor entry is correct standard physics, although not explicitly supplied in the 11.6 source: crossing from the negative to the positive plate gives +Q/C, where Q is the nonnegative magnitude of the charge on either plate. Using Q and defining it would remove the notation ambiguity."
+        }
+      ],
+      "verdict": "pass"
+    }
+  ]
+}

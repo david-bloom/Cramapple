@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "The upper-limit rule needs the condition that the Amperian loop is inside the wire. For an exterior loop, integrate only to R; the enclosed current is then the total wire current.",
+          "evidence": "“Stop at the Amperian loop's radius r” is valid for r ≤ R. In general, I_enc = ∫₀^{min(r,R)} J₀(1 − s/R)2πs ds. This follows from standard physics: the stated current-density profile applies within the wire."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW core_idea",
+          "issue": "The schematic convention preserves the source's meaning, but use the exact boxed wording to satisfy the quotation instruction.",
+          "evidence": "The source states: “Unless otherwise specified, all circuit schematic diagrams will be drawn using conventional current.”"
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "State that the position-dependent-resistivity formula assumes a constant cross-sectional area. As written, the separate bullet appears to apply whenever resistivity varies along the length.",
+          "evidence": "The draft gives “Resistivity varying along the length: R = ∫ρ(x) dx/A.” Source 11.3.A.2.iii explicitly requires uniform geometry. Under the standard one-dimensional model, a varying area instead requires R = ∫₀^ℓ [ρ(x)/A(x)] dx."
+        },
+        {
+          "severity": "suggestion",
+          "card": "SOURCE 11.3 — 11.3.B.1.ii",
+          "issue": "The source's assertion that an ohmic material's resistivity is independent of temperature is not generally correct. Do not add it to the draft; optionally clarify that an ohmic element's linear current–voltage relationship is assessed at fixed temperature and other physical conditions.",
+          "evidence": "Ohmic behavior does not imply temperature-independent resistivity: a metal can exhibit a linear current–voltage relationship at each fixed temperature while its resistivity changes with temperature. The draft appropriately does not repeat the source's temperature-independence assertion."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "13.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — rotating-loop row",
+          "issue": "Constant angular speed and θ = 0 initially do not alone guarantee Φ_B = BA cos(ωt). The rotation axis must also make the area vector rotate through the field direction at angular rate ω.",
+          "evidence": "For the stated formula, specify a fixed rotation axis perpendicular to the uniform, time-independent field, with constant loop area and the initial area vector parallel to B. Rotation about an axis parallel to B instead leaves the flux constant. This is a standard-physics addition, not a claim supplied by the topic source."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism — spatially varying field row; SCORE steps — step 2",
+          "issue": "The instructions present constant-field strips as a general method for arbitrary spatial variation. Such strips are available for suitable symmetry, but not for every field distribution.",
+          "evidence": "Use differential surface elements dA in general, and recommend strips when the field's relevant component is constant along each strip. The long-wire worked example correctly satisfies that condition. The source's general rule is the surface integral, not a universally applicable strip reduction."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea — Maxwell–Faraday statement",
+          "issue": "The statement needs a fixed-contour condition. A changing flux caused solely by a loop moving through a static magnetic field does not necessarily produce a circulating electric field.",
+          "evidence": "For a fixed contour, ∮E · dℓ = −dΦ_B/dt. For a moving material loop, the emf generally includes the magnetic contribution: ε = ∮(E + v × B) · dℓ. Qualify the electric-field statement so students do not apply it indiscriminately to the changing-area situations introduced in SCORE step 1. This qualification is standard physics; the source's displayed Maxwell–Faraday equation leaves the fixed-contour condition implicit."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea — boundary statement",
+          "issue": "The exclusion is paraphrased despite the instruction to quote boundary statements exactly, and it omits the source's 'in free space' qualification.",
+          "evidence": "Use the supplied wording: \"AP Physics C: Electricity & Magnetism does not expect students to mathematically derive the speed of light in free space from Maxwell’s equations. This relationship is included above solely as an indication of the further applications, implications, and connections to physical phenomena that students may study in more advanced physics courses.\""
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps — step 2",
+          "issue": "Multiplying a single-turn emf by N requires the same changing flux through every turn; the number of turns alone is insufficient.",
+          "evidence": "Replace 'multiply by N if there are N turns' with 'multiply by N when the same flux threads each of the N series-connected turns.' Otherwise use ε = −d(ΣΦ_B,i)/dt with consistent winding orientations. The source states the multiplier for a long solenoid, where the equal-flux approximation is appropriate."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.3",
+      "findings": [],
+      "verdict": "pass"
+    }
+  ]
+}

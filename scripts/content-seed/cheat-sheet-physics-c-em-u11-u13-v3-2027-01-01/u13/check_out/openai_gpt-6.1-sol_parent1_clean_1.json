@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "13.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps and full credit; WORKED EXAMPLE question and full-credit answer; LINK",
+          "issue": "State that circuit self-inductance is neglected. The immediate current changes in the table, the use of I = ε/R, the exponential speed solution, and the instantaneous equality of mechanical power loss and resistive heating all require that approximation.",
+          "evidence": "By standard physics, a circuit with appreciable self-inductance obeys L dI/dt + RI = ε_motional. Current can persist while the loop is fully inside the uniform field, and it need not reverse immediately upon leaving. For the rod, some mechanical energy can enter magnetic-field energy rather than immediately become resistive heating. The stated solution is correct in the negligible-self-inductance model, but neither the setup nor the worked-example question specifies it. This is a physics qualification beyond the supplied 13.3 source, not a contradiction of that source."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.4",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; LINK",
+          "issue": "Qualify the continuity rules: capacitor charge cannot jump under finite current, and inductor current cannot jump under finite voltage/emf. Apply the Link specifically to ordinary finite-voltage switching situations.",
+          "evidence": "The table states unconditionally that q and I cannot jump, and the Link repeats the unconditional inductor rule. Standard physics gives Δq = ∫I dt and LΔI = ∫V_L dt for constant L. An impulsive current or voltage can produce the corresponding jump in an idealized model. The continuity claims are standard additions rather than claims supplied by the 13.4 source, and need their finite-drive conditions."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

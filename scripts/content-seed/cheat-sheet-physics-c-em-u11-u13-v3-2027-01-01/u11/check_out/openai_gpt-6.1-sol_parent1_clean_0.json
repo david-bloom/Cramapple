@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "11.1",
+      "findings": [
+        {
+          "severity": "suggestion",
+          "card": "KNOW mechanism",
+          "issue": "Consider explicitly stating that carrier density n and resistivity ρ are unchanged between the two sections. The table is correct under those standard assumptions.",
+          "evidence": "Judged as a standard-physics derivation rather than a separately sourced claim: steady-current continuity gives the same I; halving A doubles J. Doubling v_d and E then follows from v_d = J/(nq) and E = ρJ when n and ρ remain unchanged."
+        }
+      ],
+      "verdict": "pass"
+    },
+    {
+      "id": "11.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "LINK",
+          "issue": "Tracing loops is not a sufficient test for series versus parallel, and calling it the first move in every equivalent-resistance problem overgeneralizes the method. Replace this with identifying nodes and connections: series elements share an unbranched current path; parallel elements connect across the same two nodes.",
+          "evidence": "Judged against standard circuit physics: elements can belong to the same loop without being in series, and bridge networks need not reduce through series/parallel combinations. The source's statement that one element may belong to multiple loops does not support the claimed universal procedure."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

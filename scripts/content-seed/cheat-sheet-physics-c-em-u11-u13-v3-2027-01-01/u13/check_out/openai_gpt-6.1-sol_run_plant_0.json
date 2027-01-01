@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "13.1",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "SCORE full credit",
+          "issue": "The logarithm is inverted. Replace ln(a/b) with ln(b/a). The current expression is negative despite choosing the area vector along B, and it disagrees with the worked-example answer.",
+          "evidence": "∫ from a to b of dr/r = ln(b) − ln(a) = ln(b/a). Since b > a, this is positive."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "Constant angular speed and θ = 0 initially do not alone guarantee Φ_B = BA cos(ωt). State that B and A are constant and the rotation axis is perpendicular to B, so θ = ωt.",
+          "evidence": "This added rotating-loop rule is assessed as standard physics. Rotation about an axis parallel to B, for example, leaves the initially aligned area vector unchanged and produces constant flux."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism; SCORE steps",
+          "issue": "The instruction to use strips on which B is constant is not generally available for an arbitrary position-dependent field. Use infinitesimal surface elements generally, and identify strips as a useful choice when the field has the required symmetry.",
+          "evidence": "The source gives the general surface integral ∫B · dA. A field can vary in both surface coordinates, so it need not be constant along an entire strip. The strip method is valid for the straight-wire worked example."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.2",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The decreasing-flux row reverses Lenz’s law. Change its induced field to 'into the page' and its current to 'clockwise'.",
+          "evidence": "When flux into the page decreases, the induced current reinforces the into-page field to oppose that decrease. Both full-credit answers already give the correct direction."
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "The exclusion is paraphrased rather than quoted exactly, and it drops the qualifications 'mathematically' and 'in free space'. Replace it with the exact boundary statement.",
+          "evidence": "“AP Physics C: Electricity & Magnetism does not expect students to mathematically derive the speed of light in free space from Maxwell’s equations. This relationship is included above solely as an indication of the further applications, implications, and connections to physical phenomena that students may study in more advanced physics courses.”"
+        },
+        {
+          "severity": "defect",
+          "card": "KNOW core_idea",
+          "issue": "Qualify the electric-field circulation equation as applying to a fixed contour. As written alongside changing-area and rotating-loop cases, it suggests that motion-induced flux change necessarily produces a circulating electric field.",
+          "evidence": "For a fixed contour, ∮E · dℓ = −dΦ_B/dt. For a moving circuit, total emf also includes the magnetic-force contribution ∮(v × B) · dℓ. This condition follows from standard physics; the source’s compact equation does not distinguish these cases."
+        },
+        {
+          "severity": "defect",
+          "card": "SCORE steps",
+          "issue": "The instruction to multiply by N needs the condition that the same flux threads every turn, with consistent winding orientation. Otherwise differentiate the total flux linkage.",
+          "evidence": "The source gives the N multiplier for a long solenoid. In general, ε = −d(ΣΦ_i)/dt; this becomes −N dΦ_B/dt when each turn has the same flux."
+        }
+      ],
+      "verdict": "fail"
+    },
+    {
+      "id": "13.3",
+      "findings": [
+        {
+          "severity": "defect",
+          "card": "KNOW mechanism",
+          "issue": "The entering/leaving force direction needs a geometry condition. Specify the usual symmetric setup, such as a rectangular loop moving normally across a straight field boundary. For an unspecified loop and boundary, the net force need not be exactly opposite to v.",
+          "evidence": "This added table is assessed as standard physics. A loop crossing a straight field boundary obliquely can experience a force normal to that boundary, opposing the crossing component of its motion without being antiparallel to its full velocity. The source does not establish the table’s unrestricted direction rule."
+        }
+      ],
+      "verdict": "fail"
+    }
+  ]
+}

@@ -41,6 +41,10 @@ for t, f in P.items():
     if not 2 <= steps <= 3: print("steps must be 2 or 3", t, steps); bad += 1
     labels = set(re.findall(r"(?<![\w′″)\]])\((\d)\)", f["answer_move"]))  # f(4), g′(2) are not step labels
     if not labels or not labels <= set(map(str, range(1, steps + 1))): print("Full credit (n) labels must match the steps", t, sorted(labels), steps); bad += 1
+    if next(x for x in S["ex"] if x["t"] == t).get("new"):  # nothing published: the draft must bring its own worked example
+        for k in ("mini_example_question", "weak_answer", "point_attaining_answer"):
+            if not f.get(k, "").strip(): print("EMPTY (new topic needs a worked example)", t, k); bad += 1
+            if MATH and ASCII_PRIME.search(f.get(k, "")): print("ASCII prime (use ′ or ″)", t, k); bad += 1
     if "quick_take" in f: print("quick_take must not be in proposed.json (retired)", t); bad += 1
     if "hooks" in S and "hook" in f and f["hook"] not in srchooks.get(t, []): print("hook is not a published hook for this topic, verbatim", t); bad += 1
     if "hooks" in S and "hook" not in f and srchooks.get(t): print("WARN topic has a published hook not carried", t); warn += 1
