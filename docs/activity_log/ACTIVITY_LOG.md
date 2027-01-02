@@ -4,6 +4,7 @@ This log records meaningful operating activity, approvals, closeouts, blockers, 
 
 ## Index
 
+- 2027-01-02: Cheat Sheet narrow checks: 43 topics of sheet fixes drafted, and all ten subjects' fact packs corrected against the CEDs (21 A, 78 B); no Development or Production write. `scripts/content-seed/cheat-sheet-narrow-fixes-2027-01-02/SUMMARY.md`
 - 2027-01-01: Cheat Sheet v3: AP Physics C: E&M Units 11 and 13 (14 topics, never published) drafted as new content and checked; drafts only, no Development or Production write. `scripts/content-seed/cheat-sheet-physics-c-em-u11-u13-v3-2027-01-01/SUMMARY.md`
 - 2026-12-16: Cheat Sheet v3 session closed. v3 live in all 10 subjects in Development and Production, with worked examples and fixes (APPROVAL-0295 to 0313, PRs 720-728); signed-in render not verified from this container. Handoff: `docs/handoffs/SESSION_CLOSE_2026_12_16_CHEAT_SHEET_V3_LIVE_ALL_SUBJECTS.md`.
 - 2026-12-16: AP Biology 6.3 "5′ GTP cap" wording corrected in Development, then Production (`APPROVAL-0313`)
@@ -404,6 +405,10 @@ Most recent entries (full reverse-chronological list follows below):
 **Rotation rule:** once this log exceeds ~400 lines, archive the older (bottom-of-file) entries to `docs/activity_log/archive/ACTIVITY_LOG-<range>.md` and update this index. Keep the index itself to the last ~10 entries.
 
 <!-- INDEX_END -->
+
+## 2027-01-02 — Cheat Sheet narrow checks, sheet fixes and fact-pack corrections
+
+David asked why reviews keep finding errors and chose four narrow checks on live sheets: Precalculus blind re-solve, Biology exam reader, Physics 1 overclaiming, Calculus BC number tracing. They found 7 A and 26 B across 272 topics. Main cause: the checkers were given our fact packs as the source, and the packs had errors. All ten subjects' packs were then compared with the CED PDFs (21 A, 78 B) and corrected. Fixes for 43 topics are drafted and checked by two models. Live Precalculus rubrics were searched read-only for two of the pack errors: none found. Nothing was written to Development or Production. Open: David's review and a per-subject apply; questions and rubrics written from the old packs. Evidence: `scripts/content-seed/cheat-sheet-narrow-fixes-2027-01-02/SUMMARY.md`.
 
 ## 2027-01-01 — Cheat Sheet v3: AP Physics C: E&M Units 11 and 13 drafted
 

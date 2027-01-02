@@ -1,0 +1,616 @@
+{
+ "ap_precalculus": {
+  "1.3": {
+   "title": "Rates of Change and Behavior of Graphs",
+   "live_md5": "2db5c2f610fca5df541759463fc5b358",
+   "fields": {
+    "core_idea": {
+     "old": "- Use this course's words: increasing, decreasing, concave up, concave down, or \"the average rates of change increase over consecutive equal-length intervals\".\n- Not credited: describing a rate of change of a rate of change (\"increasing at an increasing rate\"); that language requires calculus.",
+     "new": "- Use this course's words: increasing, decreasing, concave up, concave down, or \"the average rates of change increase over consecutive equal-length intervals\".\n- \"The function is increasing at an increasing rate\" is fine: it means increasing and concave up.\n- Not credited: saying its rate of change is increasing at an increasing rate. That needs calculus."
+    },
+    "how_this_becomes_points": {
+     "old": "1. Compute average rates of change over consecutive equal-length intervals.\n2. Use their sign for increasing or decreasing, and their trend for concavity.\n3. State the result in that vocabulary, never as a rate of a rate.",
+     "new": "1. Compute average rates of change over consecutive equal-length intervals.\n2. Use their sign for increasing or decreasing, and their trend for concavity.\n3. State the result for the function; do not say how fast its rate of change is itself changing."
+    },
+    "common_point_loss": {
+     "old": "Weak: \"The rate of change of the function is increasing at an increasing rate.\" It breaks step 3: a rate of a rate is calculus language and does not earn the point.",
+     "new": "Weak: \"The rate of change of the function is increasing at an increasing rate.\" It breaks step 3: concave up shows that the rate of change is increasing, not that it increases faster and faster. That claim needs calculus."
+    },
+    "answer_move": {
+     "old": "Full credit: (Illustrative numbers, chosen for this model answer.) (1) For f(x) = x² on [0, 1], [1, 2], [2, 3]: average rates 1, 3, 5. (2) All positive, and getting larger. (3) On [0, 3], f(x) = x² is increasing and concave up: its average rates of change increase over consecutive equal-length intervals.",
+     "new": "Full credit: (Illustrative numbers, chosen for this model answer.) (1) For f(x) = x² on [0, 1], [1, 2], [2, 3]: average rates 1, 3, 5. (2) All positive, and getting larger. (3) On [0, 3], f(x) = x² is increasing and concave up: its average rates of change increase over consecutive equal-length intervals. They rise by a steady 2, so they do not increase at an increasing rate."
+    },
+    "point_attaining_answer": {
+     "old": "- This phrasing does not earn credit.\n- Language describing a rate of change of a rate of change requires calculus and is not accepted in this course.\n- The correct description states the section is concave up, or that the average rate of change is increasing across consecutive intervals, without ever describing a rate of a rate.",
+     "new": "- This phrasing does not earn credit.\n- Concave up shows that the rate of change is increasing. Saying that the rate of change increases at an increasing rate is a further claim, and it needs calculus.\n- Correct: the section is concave up, or the average rates of change increase over consecutive equal-length intervals. If the function is also rising, \"the function is increasing at an increasing rate\" is correct too."
+    }
+   }
+  },
+  "2.14": {
+   "title": "Logarithmic Function Context and Data Modeling",
+   "live_md5": "07928c564314687ab1c974ab664b0248",
+   "fields": {
+    "core_idea": {
+     "old": "- For increasing data, increases that shrink over equal input steps (a fast rise that slows) point to a logarithmic model; increases that grow point to exponential growth.\n- “Increasing quickly” does not separate them: both can rise fast over a short stretch.\n- Read model outputs in the context's units, within the contextual domain.",
+     "new": "- Increasing data, equal input steps: increases that shrink (a fast rise that slows) point to a logarithmic model; outputs multiplied by a constant ratio mean exponential growth.\n- Growing increases alone do not prove exponential: a quadratic's can too.\n- “Increasing quickly” does not separate the families.\n- Read outputs in the context's units and domain."
+    },
+    "how_this_becomes_points": {
+     "old": "1. Compute the successive increases over equal input steps.\n2. Name the pattern as the reason: growing increases point to exponential growth, shrinking increases to a logarithmic model.",
+     "new": "1. Over equal input steps, compute the successive increases and the ratios of consecutive outputs.\n2. Name the pattern as the reason: a constant ratio means exponential growth; shrinking increases point to a logarithmic model. Growing increases alone prove neither."
+    },
+    "common_point_loss": {
+     "old": "Weak: “For 10, 100, 1000, 10000, logarithmic fits, since the data is clearly increasing quickly.” It skips step 1: no increases are computed, and rising quickly fits both families.",
+     "new": "Weak: “For 10, 100, 1000, 10000, logarithmic fits, since the data is clearly increasing quickly.” It skips step 1: no increases or ratios are computed, and rising quickly fits both families."
+    },
+    "answer_move": {
+     "old": "Full credit: (1) Over equal time steps, the increases are 90, 900 and 9000: each is 10 times the last. (2) The increases grow (outputs × 10 each step), which is exponential growth, not logarithmic; a logarithmic model needs increases that shrink.",
+     "new": "Full credit: (1) Over equal time steps, the increases are 90, 900 and 9000, and each output is 10 times the last. (2) The constant ratio of 10 means exponential growth. It is not logarithmic: the increases grow, and an increasing model y = a + b ln x has increases that shrink."
+    },
+    "point_attaining_answer": {
+     "old": "1. This data's rate of increase is accelerating (each jump is 10 times the last), which is exactly exponential behavior, not logarithmic.\n2. A logarithmic model instead fits data whose rate of increase slows down over time.\n3. 'Increasing quickly' alone doesn't distinguish the two families, since both can increase quickly in the short term.",
+     "new": "1. Over equal time steps, each output is 10 times the last: 100/10 = 1000/100 = 10000/1000 = 10. A constant ratio means the data is exponential.\n2. The increases are 90, 900 and 9000. They grow, but an increasing model y = a + b ln x has increases that shrink over equal steps.\n3. 'Increasing quickly' alone doesn't distinguish the two families, since both can increase quickly in the short term."
+    }
+   }
+  },
+  "3.13": {
+   "title": "Trigonometry and Polar Coordinates",
+   "live_md5": "ade0e28549bdacfa5572876ac91516ea",
+   "fields": {
+    "mini_example_question": {
+     "old": "A student converts the point (-3,3) to polar coordinates and reports θ = arctan(3/-3) = arctan(-1) = -π/4.",
+     "new": "A student converts the point (-3,3) to polar coordinates and reports θ = arctan(3/-3) = arctan(-1) = -π/4. Is the angle correct? Explain, and give polar coordinates for the point with r > 0."
+    },
+    "point_attaining_answer": {
+     "old": "1. Since x=-3 is negative, π must be added to the raw arctan result: θ = -π/4 + π = 3π/4, not -π/4.\n2. The point (-3,3) lies in the second quadrant (135°), while -π/4 points into the fourth quadrant, exactly the opposite direction.\n3. This confirms the required adjustment for negative x.",
+     "new": "1. r = √((-3)² + 3²) = √18 = 3√2.\n2. arctan(3/(-3)) = -π/4, but x = -3 is negative, so the reported angle is wrong: add π to get θ = -π/4 + π = 3π/4.\n3. Check: with r positive, 3π/4 points into the second quadrant, where (-3, 3) lies; -π/4 points the opposite way. Polar coordinates: (3√2, 3π/4)."
+    }
+   }
+  },
+  "4.2": {
+   "title": "Parametric Functions Modeling Planar Motion",
+   "live_md5": "7e1488e07d0ce7c56f275db4cb7b6150",
+   "fields": {
+    "mini_example_question": {
+     "old": "A drone has x(t) in meters east and y(t) in meters north. What does (x(5),y(5)) represent?",
+     "new": "A drone has x(t) in meters east and y(t) in meters north of its launch point, t seconds after launch. What does (x(5),y(5)) represent?"
+    },
+    "answer_move": {
+     "old": "Full credit: (1) t is seconds since the start. (2) Both coordinates use t = 5: (x(5), y(5)). (3) It is the drone's position 5 seconds after the start: x(5) meters east and y(5) meters north of the reference point.",
+     "new": "Full credit: (1) t is seconds since launch. (2) Both coordinates use t = 5: (x(5), y(5)). (3) It is the drone's position 5 seconds after launch: x(5) meters east and y(5) meters north of its launch point."
+    },
+    "point_attaining_answer": {
+     "old": "It gives the drone position 5 seconds after the start, with x(5) meters east and y(5) meters north of the reference point.",
+     "new": "It gives the drone's position 5 seconds after launch: x(5) meters east and y(5) meters north of its launch point."
+    }
+   }
+  },
+  "4.7": {
+   "title": "Parametrization of Implicitly Defined Functions",
+   "live_md5": "f1eea3d5e6e12de0d86a68cf9d35ef80",
+   "fields": {
+    "mini_example_question": {
+     "old": "How can you check whether x=3cos(t), y=3sin(t) parametrizes x^2+y^2=9?",
+     "new": "How can you check whether x=3cos(t), y=3sin(t), for 0 ≤ t ≤ 2π, parametrizes the whole circle x^2+y^2=9?"
+    },
+    "answer_move": {
+     "old": "Full credit: (1) (3cos t)² + (3sin t)² = 9(cos²t + sin²t) = 9, so every generated point lies on x² + y² = 9. (2) Taking 0 ≤ t ≤ 2π traces the whole circle once.",
+     "new": "Full credit: (1) (3cos t)² + (3sin t)² = 9(cos²t + sin²t) = 9, so every generated point lies on x² + y² = 9. (2) As t goes from 0 to 2π, the point makes one full turn, so the whole circle is traced once."
+    },
+    "point_attaining_answer": {
+     "old": "1. Substitute: (3cos t)^2+(3sin t)^2=9(cos^2 t+sin^2 t)=9.\n2. So every generated point satisfies the circle equation.",
+     "new": "1. Substitute: (3cos t)^2+(3sin t)^2=9(cos^2 t+sin^2 t)=9.\n2. So every generated point lies on the circle.\n3. As t goes from 0 to 2π, the point makes one full turn, so the whole circle is traced once."
+    }
+   }
+  },
+  "2.12": {
+   "title": "Logarithmic Function Manipulation",
+   "live_md5": "9aa9f8affd87d045c2d2b652112b5919",
+   "fields": {
+    "core_idea": {
+     "old": "- For x, y > 0 the quotient rewrite is derived, not given: log_b(x/y) = log_b(x·y⁻¹) = log_b x + (−1)·log_b y = log_b x − log_b y.\n- For k > 0, log_b(kx) = log_b k + log_b x: a horizontal dilation of a log graph is a vertical translation.\n- No-calculator answers combine logs: ln 3 + ln 5 = ln 15.",
+     "new": "- For x, y > 0 the quotient rewrite is derived, not given: log_b(x/y) = log_b(x·y⁻¹) = log_b x + (−1)·log_b y = log_b x − log_b y.\n- For k > 0, log_b(kx) = log_b k + log_b x: a horizontal dilation of a log graph is a vertical translation.\n- On FRQ 4 (no calculator), combine logs in the answer: ln 3 + ln 5 = ln 15."
+    }
+   }
+  },
+  "2.13": {
+   "title": "Exponential and Logarithmic Equations and Inequalities",
+   "live_md5": "383178e8c5c3a8dd565dc9c2828865fe",
+   "fields": {
+    "core_idea": {
+     "old": "- e²ˣ = (eˣ)², so e²ˣ − eˣ − 12 = 0 is a quadratic in u = eˣ.\n- eˣ > 0 for every real x: a root u ≤ 0 is rejected in writing, never carried as ln(−3).\n- In log equations, reject any x that makes a log argument ≤ 0.\n- No-calculator solutions must be real numbers.",
+     "new": "- e²ˣ = (eˣ)², so e²ˣ − eˣ − 12 = 0 is a quadratic in u = eˣ.\n- eˣ > 0 for every real x: a root u ≤ 0 is rejected in writing, never carried as ln(−3).\n- In log equations, reject any x that makes a log argument ≤ 0.\n- On FRQ 4 (no calculator), solutions must be real numbers."
+    }
+   }
+  }
+ },
+ "ap_biology": {
+  "7.2": {
+   "title": "Natural Selection",
+   "live_md5": "4a0704a8325ddaee291e0e7130a53878",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (1) Owls hunt the mice by sight (the selective pressure); coat color varies in the population and is heritable. (2) On dark lava, dark mice are camouflaged, are caught less often, survive and leave more offspring. (3) Over generations the dark-coat allele becomes more common on the lava; on light sand the same allele lowers fitness and tends to stay rare.",
+     "new": "Full credit: (1) Owls hunt the mice by sight (the selective pressure); coat color varies in the population and is heritable. (2) On dark lava, dark mice are camouflaged, are caught less often, survive and leave more offspring. (3) Over generations the dark-coat allele becomes more common on the lava; on light sand, dark mice stand out, are caught more often and leave fewer offspring, so the allele becomes less common there."
+    },
+    "point_attaining_answer": {
+     "old": "1. Owls hunting the mice by sight are the selective pressure; coat color varies in the population and is heritable.\n2. On dark lava, dark mice are camouflaged, are caught less often, survive and leave more offspring.\n3. Over generations the dark-coat allele becomes more common on the lava; on light sand the same allele lowers fitness and tends to stay rare.",
+     "new": "1. Owls hunting the mice by sight are the selective pressure; coat color varies in the population and is heritable.\n2. On dark lava, dark mice are camouflaged, are caught less often, survive and leave more offspring.\n3. Over generations the dark-coat allele becomes more common on the lava; on light sand, dark mice stand out, are caught more often and leave fewer offspring, so the allele becomes less common there."
+    }
+   }
+  },
+  "1.4": {
+   "title": "Carbohydrates",
+   "live_md5": "dab4f943d4b4fa2d633e517269c0d081",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (1) Starch and cellulose are both polysaccharides built from glucose. (2) They differ in how the glucose monomers are covalently joined and arranged into linear or branched chains. (3) Starch's organization lets it be readily broken down for energy storage and release; cellulose's resists breakdown and gives the plant cell wall structural rigidity.",
+     "new": "Full credit: (1) Starch and cellulose are both polysaccharides built from glucose. (2) The glucose monomers are joined and arranged differently. Enzymes that digest starch cannot break cellulose's bonds, and cellulose's straight chains pack side by side into strong fibers. (3) So starch is readily broken down to glucose for energy, while cellulose resists breakdown and stiffens the plant cell wall."
+    },
+    "point_attaining_answer": {
+     "old": "Both are glucose polysaccharides; they differ in how the monomers are covalently joined and arranged into linear or branched chains.\n\n| Polysaccharide | Monomer | Result of its organization |\n| Starch | glucose | readily broken down for energy storage and release |\n| Cellulose | glucose | resistant to breakdown; gives the plant cell wall structural rigidity |\n\nThe exam does not require naming the specific bond geometry, only that organization determines function.",
+     "new": "1. Both are polysaccharides built from glucose, but the monomers are joined and arranged differently.\n2. Starch: common digestive enzymes can break its bonds, so it is readily broken down to release glucose for energy.\n3. Cellulose: the enzymes that digest starch cannot break its bonds, and its straight chains pack side by side into strong fibers, so it resists breakdown and stiffens the plant cell wall.\n\nThe exam does not require naming the specific bond geometry, only how organization determines function."
+    }
+   }
+  },
+  "1.7": {
+   "title": "Proteins",
+   "live_md5": "45ec954f090d1060c5a0205cded70d4b",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (A chemical breaks the disulfide bridges in one chain of a two-chain protein; the chains stay associated, but the protein loses function.) (1) Tertiary structure of one chain is disrupted; primary is unaffected (no peptide bonds broke); secondary may be disrupted if hydrogen-bonded regions are pulled apart. (2) Disulfide bridges are R-group interactions holding that chain's 3D shape. (3) The chains are still together, but one has the wrong shape, which explains why the quaternary complex no longer functions.",
+     "new": "Full credit: (A chemical breaks the disulfide bridges in one chain of a two-chain protein; the chains stay associated, but the protein loses function.) (1) Tertiary structure of one chain is disrupted. Primary is intact, secondary is not directly disrupted, and the quaternary association remains. (2) Disulfide bridges are R-group interactions holding that chain's 3D shape; no peptide bonds broke, and backbone hydrogen bonds hold secondary structure. (3) The chains are still together, but one has the wrong shape, which explains why the quaternary complex no longer functions."
+    },
+    "point_attaining_answer": {
+     "old": "| Level | Effect of breaking the disulfide bridges |\n| Primary | unaffected; no peptide bonds were broken |\n| Secondary | likely disrupted if the distortion pulls apart hydrogen-bonded regions |\n| Tertiary | disrupted; disulfide bridges are R-group interactions holding one chain's 3D shape |\n| Quaternary | chains stay associated, but one chain's tertiary shape is wrong, so the functional complex is compromised |",
+     "new": "1. Tertiary structure of one chain is disrupted: disulfide bridges are R-group interactions that hold its 3D shape.\n2. Primary structure is intact, because no peptide bonds were broken. Secondary structure is not directly disrupted, because backbone hydrogen bonds hold it, not disulfide bridges.\n3. The quaternary association remains, because the two chains stay together. The complex still loses function, because one chain has the wrong shape."
+    }
+   }
+  },
+  "7.1": {
+   "title": "Introduction to Natural Selection",
+   "live_md5": "d49a60956c0271c4e43f5ca518fc8760",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (1) Beak depth varies among the birds and is heritable; after a drought mostly large, hard seeds remain, so birds compete for scarce food. (2) Deep-beaked birds crack the hard seeds, survive and leave more offspring: higher fitness. (3) Alleles for deep beaks become more common in later generations; if wet years return and small seeds dominate, selection can reverse direction.",
+     "new": "Full credit: (1) Beak depth varies among the birds and is heritable; after a drought mostly large, hard seeds remain, so food is scarce for birds that cannot crack them. (2) Deep-beaked birds crack the hard seeds, survive and leave more offspring: higher fitness. (3) Alleles for deep beaks become more common, so average beak depth increases over generations; if wet years return and small seeds dominate, selection can reverse direction."
+    },
+    "point_attaining_answer": {
+     "old": "1. Beak depth varies among the birds and is heritable; after the drought mostly large, hard seeds remain, so birds compete for scarce food.\n2. Deep-beaked birds crack the hard seeds, survive and leave more offspring, so they have higher fitness.\n3. Alleles for deep beaks become more common in later generations; if wet years return and small seeds dominate, selection can reverse direction.",
+     "new": "1. Beak depth varies among the birds and is heritable; after the drought mostly large, hard seeds remain, so food is scarce for birds that cannot crack them.\n2. Deep-beaked birds crack the hard seeds, survive and leave more offspring, so they have higher fitness.\n3. Alleles for deep beaks become more common, so average beak depth increases over generations; if wet years return and small seeds dominate, selection can reverse direction."
+    }
+   }
+  },
+  "8.5": {
+   "title": "Community Ecology",
+   "live_md5": "021e13ca65291b0e1277c65d85a0888f",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (Illustrative scenario, chosen for this model answer: after an insect-eating bird is removed, caterpillars increase and shrub leaves decrease.) (1) Bird and caterpillar: predation; caterpillar and shrub: herbivory (caterpillar +, shrub −). (2) Predation was + for birds and − for caterpillars; without it, more caterpillars survive and their population grows, so the shrubs lose more leaves. (3) A trophic cascade: removing one predator raised the herbivore population and cut plant foliage, an effect across two lower trophic levels.",
+     "new": "Full credit: (Illustrative scenario, chosen for this model answer: after an insect-eating bird is removed, caterpillars increase and shrub leaves decrease.) (1) Bird and caterpillar: predation; caterpillar and shrub: herbivory (caterpillar +, shrub −). (2) Predation fed the birds, supporting their population, and held the caterpillar population down. Herbivory feeds the caterpillars and can limit shrub growth and reproduction. Without the birds, more caterpillars survive and their population grows, so the shrubs lose more leaves. (3) A trophic cascade: removing one predator raised the herbivore population and cut plant foliage, an effect across two lower trophic levels."
+    },
+    "point_attaining_answer": {
+     "old": "1. Bird and caterpillar: predation; caterpillar and shrub: herbivory (caterpillar +, shrub −).\n2. Predation was + for birds and − for caterpillars; without it, more caterpillars survive and their population grows, so the shrubs lose more leaves.\n3. This is a trophic cascade: removing one predator raised the herbivore population and cut plant foliage, an effect across two lower trophic levels.",
+     "new": "1. Bird and caterpillar: predation; caterpillar and shrub: herbivory (caterpillar +, shrub −).\n2. Predation fed the birds, supporting their population, and held the caterpillar population down. Herbivory feeds the caterpillars and can limit shrub growth and reproduction. Without the birds, more caterpillars survive and their population grows, so the shrubs lose more leaves.\n3. This is a trophic cascade: removing one predator raised the herbivore population and cut plant foliage, an effect across two lower trophic levels."
+    }
+   }
+  },
+  "2.3": {
+   "title": "Plasma Membrane",
+   "live_md5": "00ca67e56c2ee2fd2d88f10865900560",
+   "fields": {
+    "common_point_loss": {
+     "old": "Weak: “The protein sits in the membrane because membrane proteins are embedded in the bilayer.” It skips step 1: it never says which regions are polar or nonpolar, so it cannot predict orientation.",
+     "new": "Weak: “The protein sits in the membrane because membrane proteins are embedded in the bilayer.” It skips steps 2 and 3: it never says that the nonpolar middle sits among the tails and the ends face water, or why."
+    },
+    "point_attaining_answer": {
+     "old": "| Protein region | Position | Why |\n| Nonpolar middle stretch | hydrophobic interior of the bilayer, among the fatty-acid tails | repelled by water; stabilized by hydrophobic interactions with the tails |\n| Polar and charged ends | outward, contacting the hydrophilic phospholipid heads and the watery cytoplasm or extracellular fluid on either side | stabilized by contact with water rather than lipid tails |",
+     "new": "1. The middle stretch is nonpolar, so it is hydrophobic; the ends are polar or charged, so they are hydrophilic.\n2. The middle spans the hydrophobic interior of the bilayer, among the fatty-acid tails. The ends face the watery cytoplasm and the extracellular fluid.\n3. The middle is stabilized by hydrophobic interactions with the tails, and the ends by contact with water."
+    }
+   }
+  },
+  "2.4": {
+   "title": "Membrane Permeability",
+   "live_md5": "9b02880f24efefd5024f6cf5cfc15ceb",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "| Molecule | Properties | How it crosses |\n| CO2 | small, nonpolar | dissolves through the hydrophobic fatty-acid tails and diffuses across; no protein needed |\n| Glucose | large, polar | repelled by the hydrophobic interior; cannot pass the hydrocarbon tails alone, so needs a specific transport protein (carrier or channel) |",
+     "new": "1. CO2 is small and nonpolar, while glucose is large and polar.\n2. CO2 dissolves through the hydrophobic fatty-acid tails and diffuses across, so it needs no protein.\n3. Glucose is repelled by the hydrophobic interior and cannot pass the tails alone, so it needs a specific transport protein."
+    }
+   }
+  },
+  "4.2": {
+   "title": "Introduction to Signal Transduction",
+   "live_md5": "3cf75123a34508b99ecc8f0ec4041695",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "| Feature | Steroid hormone | Peptide hormone |\n| Property | lipid-soluble | hydrophilic; cannot cross the membrane |\n| Receptor | inside the cytoplasm or nucleus | G-protein-coupled receptor on the cell surface |\n| Effect | diffuses across the phospholipid bilayer; directly affects gene expression | triggers an intracellular cascade, often with a second messenger like cAMP, without the hormone itself entering |",
+     "new": "1. The steroid hormone is lipid-soluble, so it diffuses across the phospholipid bilayer. Its receptor can be inside the cell, in the cytoplasm or nucleus, and the hormone-receptor complex directly affects gene expression.\n2. The peptide hormone is hydrophilic and cannot cross the membrane, so its receptor (here a GPCR) must be on the cell surface.\n3. The GPCR triggers an intracellular cascade, often with a second messenger like cAMP, without the hormone itself entering."
+    }
+   }
+  },
+  "6.1": {
+   "title": "DNA and RNA Structure",
+   "live_md5": "954d04a5fe83a7d44bfddd89651a9377",
+   "fields": {
+    "common_point_loss": {
+     "old": "Weak: “DNA is the hereditary material because it stores genetic information.” It skips step 3: it never says how base order stores the information or how pairing lets it be copied.",
+     "new": "Weak: “T is 30%, so G and C are 30% each too. DNA is copied accurately because it stores genetic information.” It breaks step 2: G + C must be 40%, so each is 20%. It also skips step 3: it never says that each strand is a template for the other."
+    },
+    "weak_answer": {
+     "old": "DNA is the hereditary material because it stores genetic information.",
+     "new": "T is 30%, so G and C are 30% each too. DNA is copied accurately because it stores genetic information."
+    }
+   }
+  },
+  "6.2": {
+   "title": "DNA Replication",
+   "live_md5": "ec5f3123c5af8e8458ab421f8ed65d6c",
+   "fields": {
+    "common_point_loss": {
+     "old": "Weak: “DNA unzips and copies itself.” It skips step 1: it never says each old strand is a template for a complementary new strand.",
+     "new": "Weak: “The new strand is ATGCCT, and without ligase replication stops.” It breaks step 2: the 5′ and 3′ ends are not labeled. It also breaks step 3: lagging-strand fragments are still made, but they stay unjoined."
+    },
+    "weak_answer": {
+     "old": "DNA unzips and copies itself.",
+     "new": "The new strand is ATGCCT, and without ligase replication stops."
+    }
+   }
+  },
+  "8.3": {
+   "title": "Population Ecology",
+   "live_md5": "cc2017289d3ded9947228d458e966057",
+   "fields": {
+    "common_point_loss": {
+     "old": "Weak: “The population went from 500 to 550, so it is growing exponentially.” It skips step 1: one increase cannot show whether growth per interval rises with N, and nothing checks for limiting factors.",
+     "new": "Weak: “dN/dt is 50 per day at N = 500, so it is still 50 per day at N = 1,000.” It breaks step 3: in exponential growth the per capita rate (0.1 per day) stays constant, so dN/dt doubles to 100 per day when N doubles."
+    },
+    "weak_answer": {
+     "old": "The population went from 500 to 550, so it is growing exponentially.",
+     "new": "dN/dt is 50 per day at N = 500, so it is still 50 per day at N = 1,000."
+    }
+   }
+  },
+  "2.1": {
+   "title": "Cell Structure and Function",
+   "live_md5": "82ce38d27eba1c1868f423e8606dfea7",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "1. Ribosomes attached to the rough ER synthesize the enzyme; the ER folds the growing polypeptide into the ER lumen.\n2. Transport vesicles carry it to the Golgi apparatus, whose stacked flattened sacs modify and package it into a secretory vesicle.\n3. The vesicle moves to the plasma membrane and fuses with it, releasing the enzyme outside the cell by exocytosis.",
+     "new": "1. Ribosomes attached to the rough ER synthesize the enzyme; the growing polypeptide enters the ER lumen, where it folds.\n2. Transport vesicles carry it to the Golgi apparatus, whose stacked flattened sacs modify and package it into a secretory vesicle.\n3. The vesicle moves to the plasma membrane and fuses with it, releasing the enzyme outside the cell by exocytosis."
+    },
+    "core_idea": {
+     "old": "- Explain a role through the structural feature behind it, not the organelle's name alone: folded inner membrane → more efficient ATP synthesis; enzyme-filled sac → digestion and apoptosis.\n- Not tested: specific smooth-ER functions in specialized cells; specific Golgi roles in lysosome, peroxisome or secretory-vesicle enzyme synthesis.",
+     "new": "- Explain a role through the structural feature behind it, not the organelle's name alone: folded inner membrane → more efficient ATP synthesis; enzyme-filled sac → digestion and apoptosis.\n- Not tested: specific smooth-ER functions in specialized cells; the Golgi's role in making specific phospholipids or packaging specific enzymes."
+    }
+   }
+  },
+  "3.1": {
+   "title": "Enzymes",
+   "live_md5": "461b0ff5786763126e791a8fb9d9f0b9",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "| Substrate | Fit with sucrase's active site | Result |\n| Sucrose | complementary shape and charge distribution | binds; enzyme-substrate complex forms |\n| Lactose | different molecular shape and charge arrangement | cannot bind; no reaction occurs |\n\nThis specificity is what makes sucrase effective only on its matching substrate, not sugars in general.",
+     "new": "1. Sucrase's active site is complementary in shape and charge distribution to sucrose. Lactose has a different shape and charge arrangement.\n2. Sucrose binds and forms an enzyme-substrate complex. Lactose cannot bind, so no complex forms.\n3. Binding lowers the activation energy for breaking down sucrose, so that reaction is catalyzed; lactose's is not."
+    }
+   }
+  },
+  "3.5": {
+   "title": "Cellular Respiration",
+   "live_md5": "fe03de7fd4d028ec70a5508426148ff8",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (1) With too little O₂ as the final electron acceptor, the ETC backs up. (2) NADH cannot be reoxidized to NAD⁺ fast enough, and glycolysis (cytosol, no O₂ needed) needs NAD⁺. (3) Fermentation converts pyruvate to lactic acid or alcohol, regenerating NAD⁺, so glycolysis keeps producing its smaller amount of ATP.",
+     "new": "Full credit: (1) With too little O₂ as the final electron acceptor, the ETC backs up. (2) NADH cannot be reoxidized to NAD⁺ fast enough, and glycolysis (cytosol, no O₂ needed) needs NAD⁺. (3) Fermentation converts pyruvate to lactic acid or alcohol, regenerating NAD⁺, so glycolysis keeps making its small amount of ATP. Total ATP output falls sharply, because reduced electron flow cannot maintain the proton gradient that drives ATP synthase."
+    },
+    "point_attaining_answer": {
+     "old": "1. Glycolysis does not require oxygen and continues in the cytosol, producing a small amount of ATP and NADH directly from glucose.\n2. Without oxygen as the final electron acceptor, the electron transport chain backs up and NADH cannot be reoxidized to NAD+ fast enough to keep glycolysis running.\n3. The cell shifts to fermentation, converting pyruvate to lactic acid or alcohol, which regenerates NAD+ so glycolysis keeps producing its smaller amount of ATP.",
+     "new": "1. Glycolysis does not require oxygen and continues in the cytosol, producing a small amount of ATP and NADH directly from glucose.\n2. Without oxygen as the final electron acceptor, the electron transport chain backs up and NADH cannot be reoxidized to NAD+ fast enough to keep glycolysis running.\n3. The cell shifts to fermentation, converting pyruvate to lactic acid or alcohol, which regenerates NAD+ so glycolysis keeps making its small amount of ATP. Total ATP output falls sharply, because reduced electron flow cannot maintain the proton gradient that drives ATP synthase."
+    },
+    "core_idea": {
+     "old": "- Respiration and fermentation make ATP from organic molecules in all life forms.\n- O₂ is the terminal electron acceptor in aerobic respiration (anaerobic prokaryotes use others).\n- Not tested: specific electron-carrier names, intermediates, enzyme names (ATP synthase is required), memorized glycolysis or Krebs steps.",
+     "new": "- Respiration and fermentation make ATP from organic molecules in all life forms.\n- O₂ is the terminal electron acceptor in aerobic respiration (anaerobic prokaryotes use others).\n- Not tested: the full names of electron-transport-chain carriers; specific steps, intermediates and enzyme names (ATP synthase is required). Know NADH and FADH₂."
+    }
+   }
+  },
+  "8.6": {
+   "title": "Biodiversity",
+   "live_md5": "2c7510246fa3bc864019267e05dbb82e",
+   "fields": {
+    "how_this_becomes_points": {
+     "old": "1. Specify the level of diversity (genetic, species or ecosystem) that changed.\n2. Explain the mechanism: how more or less diversity changes the response to the change.\n3. Predict the effect on resilience or structure; for a keystone species, expect an effect out of proportion to its numbers.",
+     "new": "1. Specify the level of diversity (genetic, species or ecosystem) that changed.\n2. Explain the mechanism: why the change raised or lowered diversity.\n3. Predict the effect on resilience or structure; for a keystone species, expect an effect out of proportion to its numbers."
+    },
+    "core_idea": {
+     "old": "- Levels: genetic, species and ecosystem diversity.\n- Less diverse ecosystems are less resilient to change.\n- Keystone species, producers and essential abiotic and biotic factors maintain diversity.\n- A keystone species' effect is disproportionate to its abundance; its removal often leads to collapse.",
+     "new": "- Levels: genetic, species and ecosystem diversity.\n- Less diverse ecosystems are often less resilient to change.\n- Keystone species, producers and essential abiotic and biotic factors maintain diversity.\n- A keystone species' effect is disproportionate to its abundance; its removal often leads to collapse."
+    }
+   }
+  },
+  "3.4": {
+   "title": "Photosynthesis",
+   "live_md5": "43886a0ab8aaaa6f13f24c3739c13361",
+   "fields": {
+    "core_idea": {
+     "old": "- CO₂ + H₂O + light → carbohydrates + O₂.\n- First evolved in prokaryotes; evidence supports that cyanobacteria oxygenated Earth's atmosphere.\n- Light reactions (thylakoids) yield ATP and NADPH; the Calvin cycle (stroma) uses them.\n- Not tested: Calvin-cycle steps, molecule structures and enzyme names beyond ATP synthase; specific electron-carrier names.",
+     "new": "- CO₂ + H₂O + light → carbohydrates + O₂.\n- First evolved in prokaryotes; evidence supports that cyanobacteria oxygenated Earth's atmosphere.\n- Light reactions (thylakoids) yield ATP and NADPH; the Calvin cycle (stroma) uses them.\n- Not tested: Calvin-cycle steps; molecule structures; enzymes other than ATP synthase; carriers' full names."
+    }
+   }
+  },
+  "8.4": {
+   "title": "Effect of Density of Populations",
+   "live_md5": "0b69e0458551df7ee103070d2567c8f5",
+   "fields": {
+    "title": {
+     "old": "Effect of Density of Populations",
+     "new": "Effect of Density on Populations"
+    }
+   }
+  }
+ },
+ "ap_physics_c_mechanics": {
+  "5.5": {
+   "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "live_md5": "944ee2610b99b8e9e36aac141216ad18",
+   "fields": {
+    "core_idea": {
+     "old": "- Rotational equilibrium: Στ = 0, so ω is constant (possibly zero); unbalanced torques mean ω is changing.\n- Translational equilibrium: ΣF = 0. A system can have either one without the other.\n- Not expected: analyzing rotation in multiple planes at the same time.",
+     "new": "- Rotational equilibrium: Στ = 0, so a rigid body's ω is constant (possibly zero); unbalanced torques on a rigid body mean its ω is changing.\n- Translational equilibrium: ΣF = 0. A system can have either one without the other.\n- Not expected: analyzing rotation in multiple planes at the same time."
+    }
+   }
+  }
+ },
+ "ap_physics_c_em": {
+  "10.1": {
+   "title": "Electrostatics with Conductors",
+   "live_md5": "6c042f7fcf319960808942aabbedba5d",
+   "fields": {
+    "core_idea": {
+     "old": "- Electrostatic equilibrium: E = 0 inside the conductor; excess charge sits on its surface.\n- The whole conductor is one equipotential; E just outside is perpendicular to the surface.\n- Isolated irregular conductor: σ is not uniform; it is greater at points and edges than on flat or gently curved regions.\n- Tested in words; no formula is given.",
+     "new": "- Electrostatic equilibrium: E = 0 inside the conductor; excess charge sits on its surface.\n- The whole conductor is one equipotential; E just outside is perpendicular to the surface.\n- Isolated irregular conductor: σ is not uniform; it is greater at points and edges than on flat or gently curved regions.\n- No formula is given."
+    }
+   }
+  }
+ },
+ "ap_physics_1": {
+  "2.4": {
+   "title": "Newton's First Law",
+   "live_md5": "d3f373a4ab4076b8822facc5a8111af0",
+   "fields": {
+    "core_idea": {
+     "old": "- In an inertial frame, velocity stays constant (rest included) exactly when the net force is zero.\n- Zero net force means the forces balance, not that there are none.",
+     "new": "- In an inertial frame, velocity stays constant (rest included) exactly when the net force is zero.\n- Zero net force does not mean no forces: any forces present balance. It does not require forces either: a puck gliding on frictionless ice has no horizontal force."
+    },
+    "how_this_becomes_points": {
+     "old": "1. State whether the acceleration along each axis is zero.\n2. Where it is zero, set the net force along that axis to zero and name the forces that balance.\n3. Conclude that the forces are balanced, not absent.",
+     "new": "1. State whether the acceleration along each axis is zero.\n2. Where it is zero, set the net force along that axis to zero and name any forces that balance.\n3. Conclude that the net force along that axis is zero; never invent a force to explain constant velocity."
+    },
+    "common_point_loss": {
+     "old": "Weak: “There are no horizontal forces because the velocity is constant.” It breaks steps 2 and 3: the pull and friction disappear instead of balancing.",
+     "new": "Weak: “There are no horizontal forces because the velocity is constant.” It breaks step 2: the sled is being pulled, so friction must balance the pull. Zero net force is not the same as no forces."
+    },
+    "answer_move": {
+     "old": "Full credit: (1) The sled moves right at constant velocity, so its horizontal acceleration is zero. (2) The net horizontal force is zero: the pull's horizontal part is balanced by friction. (3) The forces are balanced, not absent, so the velocity stays constant.",
+     "new": "Full credit: (1) The sled moves right at constant velocity, so its horizontal acceleration is zero. (2) The net horizontal force is zero: the pull's horizontal part is balanced by friction. (3) The net force is zero, so the velocity stays constant; no extra forward force is needed."
+    },
+    "point_attaining_answer": {
+     "old": "- The net horizontal force is zero.\n- The pulling force can be balanced by friction, so the sled continues at constant velocity.\n- Constant velocity means balanced forces, not no forces.",
+     "new": "- The net horizontal force is zero.\n- The sled is being pulled, so the pull's horizontal part is balanced by friction.\n- Constant velocity means zero net force; it does not mean that there are no forces."
+    }
+   }
+  },
+  "3.5": {
+   "title": "Power",
+   "live_md5": "a4f7c6218a4937eaa803af5298fcc9f2",
+   "fields": {
+    "core_idea": {
+     "old": "- Power is the rate of energy transfer: P_avg = ΔE/Δt = W/Δt.\n- Constant force: P = F∥v = Fv cos θ, derived from the rate of work.\n- The course gives no treatment of instantaneous power when force or velocity changes with time.",
+     "new": "- Power is the rate of energy transfer: P_avg = ΔE/Δt = W/Δt.\n- Constant force: P = F∥v = Fv cos θ, derived from the rate of work.\n- If v is changing, P = F∥v gives the power at one instant: use the value of v at that instant."
+    }
+   }
+  },
+  "2.5": {
+   "title": "Newton's Second Law",
+   "live_md5": "9f3fc3c1a5d38a2143bd14070b88e512",
+   "fields": {
+    "core_idea": {
+     "old": "- The net external force on the chosen object or system equals its mass times its acceleration, axis by axis.\n- The forces, the mass and the acceleration must all belong to that same object or system.",
+     "new": "- The net external force on the chosen object or system equals its mass times the acceleration of its center of mass, axis by axis.\n- The forces, the mass and the acceleration must all belong to that same object or system."
+    },
+    "what_students_need_to_understand": {
+     "old": "Blocks A and B, connected and accelerating together: two valid equations, never a mix:\n\n| Equation for | Forces in it | Mass |\n| Block A alone | Only forces exerted on A | m(A) |\n| A and B together | Only external forces; forces between A and B are internal | m(A) + m(B) |\n\nThe shared acceleration links the equations; it does not merge their force lists.",
+     "new": "Connected blocks A and B, same acceleration in the same direction: two valid equations, never a mix:\n\n| Equation for | Forces in it | Mass |\n| Block A alone | Only forces on A | m(A) |\n| A and B together | Only external forces | m(A) + m(B) |\n\nOver a pulley, the blocks accelerate in different directions: write one equation per block."
+    }
+   }
+  },
+  "5.5": {
+   "title": "Rotational Equilibrium and Newton's First Law in Rotational Form",
+   "live_md5": "7c0c6ed119a93c4a47e8c056f70bee60",
+   "fields": {
+    "core_idea": {
+     "old": "- Rotational equilibrium: Στ = 0 about the axis, so ω is constant (an object that is not rotating stays not rotating).\n- Unbalanced torques mean ω must be changing.\n- Rotational and translational equilibrium are separate conditions: either can hold without the other.",
+     "new": "- Rotational equilibrium: Στ = 0 about the axis, so a rigid object's ω is constant (if it is not rotating, it stays that way).\n- Unbalanced torques on a rigid object mean its ω is changing.\n- Rotational and translational equilibrium are separate conditions: either can hold without the other."
+    },
+    "how_this_becomes_points": {
+     "old": "1. Choose an axis; a force acting at that axis exerts zero torque about it.\n2. Sum torques with CW/CCW signs and test or set Στ = 0.\n3. Write ΣF = 0 on a separate line only if translational equilibrium is also asked.",
+     "new": "1. Choose an axis; a force acting at that axis exerts zero torque about it.\n2. Sum torques with CW/CCW signs and test or set Στ = 0.\n3. If the object is also in translational equilibrium, write ΣF = 0 separately; use it for forces the torque sum leaves out, such as the force at the axis."
+    },
+    "what_students_need_to_understand": {
+     "old": "Force balance and torque balance control different motions:\n\n| ΣF | Στ | Result |\n| 0 | 0 | Center-of-mass velocity and ω both constant |\n| 0 | not 0 | ω changes, e.g. equal, opposite forces at different lever arms |\n| not 0 | 0 | Center of mass accelerates; ω constant |",
+     "new": "For a rigid object, force balance and torque balance control different motions:\n\n| ΣF | Στ | Result |\n| 0 | 0 | Center-of-mass velocity and ω both constant |\n| 0 | not 0 | ω changes, e.g. equal, opposite forces at different lever arms |\n| not 0 | 0 | Center of mass accelerates; ω constant |"
+    }
+   }
+  },
+  "6.2": {
+   "title": "Torque and Work",
+   "live_md5": "e3d41aa97793f9b8da160275ff5d1bf7",
+   "fields": {
+    "what_students_need_to_understand": {
+     "old": "Read the axes and the sense of rotation before using a number:\n\n| Situation | What it gives |\n| Area under τ vs angular position | Work (energy transfer) |\n| Area under τ vs time | Angular impulse, not work |\n| τ in the same sense as Δθ | W > 0: energy into the system |\n| τ opposite to Δθ | W < 0: energy out of the system |",
+     "new": "Read the axes and the sense of rotation before using a number:\n\n| Situation | What it gives |\n| Area under τ vs angular position | Work (energy transfer) |\n| Area under τ vs time | Angular impulse, not work |\n| Fixed axis, τ in the same sense as Δθ | W > 0: energy into the system |\n| Fixed axis, τ opposite to Δθ | W < 0: energy out |"
+    },
+    "practice_bridge": {
+     "old": "In the energy equations of 6.1 and 6.5, τΔθ is the work term through which a torque adds energy to, or removes it from, a rotating system.",
+     "new": "For rotation about a fixed axis, τΔθ is the work term in the energy equation of 6.1. In ideal rolling without slipping on a fixed surface (6.5), static friction does zero total work: what its torque adds to the rotation, the force takes from the translation, or the reverse."
+    }
+   }
+  },
+  "7.1": {
+   "title": "Defining Simple Harmonic Motion (SHM)",
+   "live_md5": "ee6afeb066bce90c0a9f21ad4bbb28cb",
+   "fields": {
+    "what_students_need_to_understand": {
+     "old": "Which restoring interaction to name:\n\n| Oscillator | Restoring interaction |\n| Spring-object | spring force opposite Δx, magnitude ∝ Δx |\n| Pendulum, small angle | restoring torque ∝ angular displacement |\n\nThe minus sign means acceleration points opposite the displacement, whichever way the object is moving.",
+     "new": "Which restoring interaction to name:\n\n| Oscillator | Restoring interaction |\n| Spring-object | net force opposite Δx, magnitude ∝ Δx (if hanging, spring plus gravity) |\n| Pendulum, small angle | restoring torque ∝ angular displacement |\n\nThe minus sign means acceleration points opposite the displacement, whichever way the object is moving."
+    }
+   }
+  },
+  "1.5": {
+   "title": "Vectors and Motion in Two Dimensions",
+   "live_md5": "1deaec6398b2a0c41333b2d65ae96fe0",
+   "fields": {
+    "how_this_becomes_points": {
+     "old": "1. Resolve the launch velocity into v_x0 and v_y0.\n2. Solve the vertical axis for the time and the horizontal axis for the distance, sharing t.\n3. When asked, explain in words why the motion behaves as it does; this reasoning can be scored separately from the math.",
+     "new": "1. Resolve the launch velocity into v_x0 and v_y0.\n2. Find t from the axis with enough information (often the vertical), then use the same t on the other axis.\n3. When asked, explain in words why the motion behaves as it does; this reasoning can be scored separately from the math."
+    }
+   }
+  },
+  "2.6": {
+   "title": "Gravitational Force",
+   "live_md5": "de3f9e18586e80e5ef64de7631766a0d",
+   "fields": {
+    "core_idea": {
+     "old": "- Gravity is attractive and acts along the line joining the two centers of mass; model it as a force or as a field.\n- Near Earth's surface, g = 10 N/kg.\n- Apparent weight is the normal-force magnitude (what a scale reads); it can differ from mg when the system accelerates, as in an elevator speeding up or slowing down.",
+     "new": "- Gravity is attractive and acts along the line joining the two centers of mass; model it as a force or as a field.\n- Near Earth's surface, g ≈ 10 N/kg.\n- Apparent weight is the normal-force magnitude (what a scale reads); it can differ from mg when the system accelerates, as in an elevator speeding up or slowing down."
+    }
+   }
+  }
+ },
+ "ap_calculus_bc": {
+  "4.5": {
+   "title": "Solving Related Rates Problems",
+   "live_md5": "af3bbd8a5ecf77c919f20a861eb776a2",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (Constant corrected to 12 + e², so that the point (1, 2) is on the curve.) For 3xy² + eʸ = 12 + e² with x = 1, y = 2, dx/dt = 5: (1) 3y²(dx/dt) + 6xy(dy/dt) + eʸ(dy/dt) = 0. (2) 60 + 12(dy/dt) + e²(dy/dt) = 0. (3) dy/dt = −60/(12 + e²) ≈ −3.095.",
+     "new": "Full credit: For 3xy² + eʸ = 12 + e² with x = 1, y = 2, dx/dt = 5: (1) 3y²(dx/dt) + 6xy(dy/dt) + eʸ(dy/dt) = 0. (2) 60 + 12(dy/dt) + e²(dy/dt) = 0. (3) dy/dt = −60/(12 + e²) ≈ −3.095."
+    }
+   }
+  },
+  "7.4": {
+   "title": "Reasoning Using Slope Fields",
+   "live_md5": "d9c51905970c47038dfb23f461099d2b",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: (Assumed for this model answer, beyond what the question states: the slopes depend only on y, are positive below y = 5, and are 0 along y = 5.) The segments flatten toward slope 0 as y approaches 5 from below. (1) From a start below y = 5, the segments point upward and flatten as y nears 5. (2) The solution increases toward y = 5 and levels off as it nears it, since dy/dx > 0 below 5 and approaches 0 there; this is read from the field's directions, not from a graph of y.",
+     "new": "Full credit: (Given: the slopes depend only on y, are positive below y = 5, and are 0 along y = 5.) The segments flatten toward slope 0 as y approaches 5 from below. (1) From a start below y = 5, the segments point upward and flatten as y nears 5. (2) The solution increases toward y = 5 and levels off as it nears it, since dy/dx > 0 below 5 and approaches 0 there; this is read from the field's directions, not from a graph of y."
+    },
+    "mini_example_question": {
+     "old": "A slope field, whose slopes depend only on y, shows positive-slope segments that flatten toward zero slope as y approaches 5 from below, for all starting points with y less than 5, and horizontal segments along y = 5. A student says 'the graph has a horizontal asymptote at y=5.'",
+     "new": "The slope field of dy/dx = 5 − y, whose slopes depend only on y, shows positive-slope segments that flatten toward zero slope as y approaches 5 from below, for all starting points with y less than 5, and horizontal segments along y = 5. A student says 'the graph has a horizontal asymptote at y=5.' Evaluate the statement: explain what the field shows about a solution that starts below y = 5."
+    },
+    "weak_answer": {
+     "old": "This is a correct reading of the slope field.",
+     "new": "The statement is right: the field has a horizontal asymptote at y = 5."
+    },
+    "common_point_loss": {
+     "old": "Weak: “The graph has a horizontal asymptote at y = 5.” It skips step 1: it reads the field as a graph of y, not as slopes followed from a starting point.",
+     "new": "Weak: “The statement is right: the field has a horizontal asymptote at y = 5.” It skips step 1: it reads the field as a graph of y and follows no solution from a starting point. It also skips step 2: it gives no reason from dy/dx."
+    }
+   }
+  },
+  "10.12": {
+   "title": "Lagrange Error Bound",
+   "live_md5": "d97198059346b83c8bf0bab3998292a6",
+   "fields": {
+    "answer_move": {
+     "old": "Full credit: For P₂ centered at x = 1, with max |f‴(x)| = 60 for x between 1 and 1.1: (1) n = 2, so use f‴ with M = 60. (2) 60/3! · |1.1 − 1|³ = 10 × 0.001 = 0.01. (3) |f(1.1) − P₂(1.1)| ≤ 0.01: the error is at most 0.01.",
+     "new": "Full credit: (Illustrative numbers, chosen for this model answer.) For P₂ centered at x = 0, with |f‴(x)| ≤ 7.5 for x between 0 and 0.2: (1) n = 2, so use f‴ with M = 7.5. (2) 7.5/3! · |0.2 − 0|³ = 1.25 × 0.008 = 0.01. (3) |f(0.2) − P₂(0.2)| ≤ 0.01: the error is at most 0.01."
+    }
+   }
+  },
+  "4.1": {
+   "title": "Interpreting the Meaning of the Derivative in Context",
+   "live_md5": "8b501ec40defce1d8825e4b54caf93d3",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "- At t = 4 minutes after brewing, the coffee's temperature is decreasing at about 3.2 degrees Celsius per minute.\n- This names the quantity, the time, the direction, and the units together.",
+     "new": "- At t = 4 minutes after brewing, the coffee's temperature is decreasing at 3.2 degrees Celsius per minute.\n- This names the quantity, the time, the direction, and the units together."
+    }
+   }
+  },
+  "4.3": {
+   "title": "Rates of Change in Applied Contexts Other Than Motion",
+   "live_md5": "4b6f6a0d0c8de674ff0f4e6d1ee7292a",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "- At t = 8 minutes, the tank's volume is decreasing at about 15 gallons per minute.\n- This names the quantity, the time, the direction, and the units together, not the bare derivative value.",
+     "new": "- At t = 8 minutes, the tank's volume is decreasing at 15 gallons per minute.\n- This names the quantity, the time, the direction, and the units together, not the bare derivative value."
+    }
+   }
+  }
+ },
+ "ap_calculus_ab": {
+  "4.1": {
+   "title": "Interpreting the Meaning of the Derivative in Context",
+   "live_md5": "1b4a3678e6a724044692cda86f321f24",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "1. At t = 6 minutes, the water depth is decreasing at about 0.4 feet per minute.\n2. This names the quantity, the input value, the direction, and the units together, not just the bare number.",
+     "new": "1. At t = 6 minutes, the water depth is decreasing at 0.4 feet per minute.\n2. This names the quantity, the input value, the direction, and the units together, not just the bare number."
+    }
+   }
+  },
+  "4.3": {
+   "title": "Rates of Change in Applied Contexts Other Than Motion",
+   "live_md5": "ea6e576ebb2fc3485f8decc1e59ebb7b",
+   "fields": {
+    "point_attaining_answer": {
+     "old": "1. At t = 5 hours, the bacteria population is increasing at about 12 thousand bacteria per hour.\n2. This names the changing quantity, the specific time, the direction, and the units together, not the bare derivative value.",
+     "new": "1. At t = 5 hours, the bacteria population is increasing at 12 thousand bacteria per hour.\n2. This names the changing quantity, the specific time, the direction, and the units together, not the bare derivative value."
+    }
+   }
+  }
+ },
+ "ap_statistics": {
+  "3.13": {
+   "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+   "live_md5": "c71e7a3c1015dba79bf61398e4808294",
+   "fields": {
+    "core_idea": {
+     "old": "- p̂c goes in two places: the large-counts check (n₁p̂c, n₁(1 − p̂c), n₂p̂c, n₂(1 − p̂c), each ≥ 10) and the SE under the radical.\n- With success counts given, p̂c = (total successes)/(n₁ + n₂).\n- The interval's unpooled SE gives a different, generally incorrect z.",
+     "new": "- p̂c goes in two places: the large-counts check (n₁p̂c, n₁(1 − p̂c), n₂p̂c, n₂(1 − p̂c), each ≥ 10) and the SE under the radical.\n- With success counts given, p̂c = (total successes)/(n₁ + n₂).\n- Use the pooled SE for the test; the interval's unpooled SE can give a different z."
+    },
+    "common_point_loss": {
+     "old": "Weak: “SE = √(0.50(0.50)/60 + 0.30(0.70)/50) ≈ 0.0915, so z ≈ 2.19.” It breaks step 2: that is the interval's unpooled SE; the test's SE uses p̂c.",
+     "new": "Weak: “z ≈ 2.12 and the p-value ≈ 0.034, so the proportions are different.” It breaks step 3: it never compares the p-value with α, and it states the conclusion as certain."
+    },
+    "weak_answer": {
+     "old": "SE = sqrt(phat1(1-phat1)/n1 + phat2(1-phat2)/n2) = sqrt(0.50×0.50/60 + 0.30×0.70/50) ≈ 0.0915, so z=(0.50-0.30)/0.0915 ≈ 2.19.",
+     "new": "z ≈ 2.12 and the p-value ≈ 0.034, so the proportions are different."
+    },
+    "mini_example_question": {
+     "old": "Sample 1: n1=60, phat1=0.50 (30 successes). Sample 2: n2=50, phat2=0.30 (15 successes). A student tests H0: p1=p2 vs Ha: p1≠p2 using the unpooled standard error.",
+     "new": "Independent random samples, each less than 10% of its population, give 30 successes out of 60 in sample 1 and 15 out of 50 in sample 2. Test H₀: p₁ = p₂ against Hₐ: p₁ ≠ p₂ at α = 0.05."
+    },
+    "answer_move": {
+     "old": "Full credit: (Illustrative α = 0.05, chosen for this model answer.) (1) p̂c = (30 + 15)/110 ≈ 0.409. (2) Assuming independent random samples, each under 10% of its population: pooled counts ≈ 24.5, 35.5, 20.5, 29.5, all ≥ 10; SE = √(0.409(0.591)(1/60 + 1/50)) ≈ 0.0941; z = (0.50 − 0.30)/SE ≈ 2.12 (unrounded SE). (3) p-value = 2·P(Z ≥ 2.12) ≈ 0.034 ≤ 0.05: reject H₀. There is convincing evidence that the two population proportions differ (with context, name both populations and the response).",
+     "new": "Full credit: (1) p̂c = (30 + 15)/110 ≈ 0.409. (2) The samples are random and each is under 10% of its population; pooled counts ≈ 24.5, 35.5, 20.5, 29.5, all ≥ 10; SE = √(0.409(0.591)(1/60 + 1/50)) ≈ 0.0941; z = (0.50 − 0.30)/SE ≈ 2.12 (unrounded SE). (3) p-value = 2·P(Z ≥ 2.12) ≈ 0.034 ≤ 0.05: reject H₀. There is convincing evidence that the two population proportions differ (with context, name both populations and the response)."
+    },
+    "point_attaining_answer": {
+     "old": "H0 assumes p1=p2, so the SE uses the pooled proportion: phat_c=(30+15)/110≈0.409.\n\nSE=sqrt(0.409×0.591×(1/60+1/50))≈0.0941, giving z=(0.50-0.30)/0.0941≈2.12.\n\n| SE used | z |\n| Pooled (correct for a test) | 2.12 |\n| Each sample's own unpooled phat_i (interval formula) | 2.19 |\n\nThe unpooled SE is the wrong one for a test and gives a different, inflated z-value here.",
+     "new": "1. H₀ says p₁ = p₂, so pool: p̂c = (30 + 15)/110 ≈ 0.409.\n2. The samples are random and each is under 10% of its population. The pooled counts are about 24.5, 35.5, 20.5 and 29.5, all at least 10.\n3. SE = √(0.409 × 0.591 × (1/60 + 1/50)) ≈ 0.0941, so z = (0.50 − 0.30)/SE ≈ 2.12 (unrounded SE) and the two-sided p-value ≈ 0.034.\n4. Because 0.034 ≤ 0.05, reject H₀. There is convincing evidence that the two population proportions differ."
+    }
+   }
+  },
+  "5.4": {
+   "title": "Residuals",
+   "live_md5": "1910e45eadbbaa3be48e41c19d61b632",
+   "fields": {
+    "what_students_need_to_understand": {
+     "old": "The residual plot, not r, decides whether a straight line is the right shape:\n\n| Residual plot shows | Conclusion |\n| Apparent random scatter around 0 | Supports a linear model |\n| Clear curvature | A linear model is not appropriate, however large r is |",
+     "new": "The residual plot, not r, decides whether a straight line is the right shape:\n\n| Residual plot shows | Conclusion |\n| Apparent random scatter around 0 | Supports a linear model |\n| Clear curvature | Suggests a linear model is not the most appropriate, however large r is |"
+    }
+   }
+  }
+ }
+}

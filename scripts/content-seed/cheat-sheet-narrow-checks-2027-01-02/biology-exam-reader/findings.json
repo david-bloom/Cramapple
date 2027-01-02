@@ -1,0 +1,312 @@
+[
+ {
+  "severity": "A",
+  "topic": "1.4",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "Starch's organization lets it be readily broken down for energy storage and release; cellulose's resists breakdown and gives the plant cell wall structural rigidity.",
+   "point_attaining_answer": "resistant to breakdown; gives the plant cell wall structural rigidity"
+  },
+  "problem": "Loses the \"how\" point(s). The question already says starch is digested for energy and cellulose is rigid. The answer says the organization differs, then repeats those two facts; it never says what about the organization makes one digestible and the other strong.",
+  "evidence": "CED verb Explain = how or why. The 1.4.A exclusion covers specific polymer structure, and the question bans only bond geometry, so enzyme fit and strong fibers can be stated. GPT flagged the same (1 of 3). Confidence high.",
+  "replacement": "(3) Starch's chains are joined in a way digestive enzymes fit, so they can break the bonds and release glucose for energy. Cellulose's chains are joined in a way those enzymes do not fit, and they line up side by side into strong fibers that stiffen the cell wall."
+ },
+ {
+  "severity": "A",
+  "topic": "1.7",
+  "fields": [
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "point_attaining_answer": "likely disrupted if the distortion pulls apart hydrogen-bonded regions"
+  },
+  "problem": "Loses the \"which remain intact\" point. It calls secondary structure \"likely\" disrupted, and its quaternary row never says the association is intact; it says the complex is \"compromised\".",
+  "evidence": "CED 1.7.A.4: secondary structure is held by hydrogen bonds between backbone atoms. 1.7.A.5: disulfide bridges hold tertiary. 1.7.A.6: quaternary = interactions between polypeptides, and the question says the chains stay associated. GPT passed the answer, although its own rubric required separating possible from demonstrated secondary disruption. Confidence moderate to high.",
+  "replacement": "Secondary: not directly disrupted; it is held by backbone hydrogen bonds, not disulfide bridges. Quaternary: intact as an association (the two chains stay together), but the complex does not work because one chain has the wrong tertiary shape."
+ },
+ {
+  "severity": "A",
+  "topic": "7.1",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "Alleles for deep beaks become more common in later generations",
+   "point_attaining_answer": "Alleles for deep beaks become more common in later generations"
+  },
+  "problem": "Loses the prediction point. The question asks how beak depth changes; the answer predicts an allele frequency and leaves the reader to infer that beaks get deeper on average.",
+  "evidence": "CED verb Predict; the CED sample guideline credits a prediction that states the quantity asked about. GPT flagged the same (2 of 3). Confidence moderate: a lenient reader could accept it.",
+  "replacement": "Alleles for deep beaks become more common, so average beak depth in the population increases over generations; ..."
+ },
+ {
+  "severity": "A",
+  "topic": "7.2",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "on light sand the same allele lowers fitness and tends to stay rare",
+   "point_attaining_answer": "on light sand the same allele lowers fitness and tends to stay rare"
+  },
+  "problem": "Loses the light-sand prediction and its reason. \"Stay rare\" predicts no change and assumes the allele starts rare, which the question does not say. \"Lowers fitness\" is asserted with no cause.",
+  "evidence": "The question asks for the change and the reason in both habitats. CED 7.2.A.3: variation can raise or lower fitness by environment. GPT flagged the same (2 of 4). Confidence high.",
+  "replacement": "on light sand dark mice stand out, are caught more often and leave fewer offspring, so the dark-coat allele becomes less common."
+ },
+ {
+  "severity": "A",
+  "topic": "8.5",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "Predation was + for birds and − for caterpillars; without it, more caterpillars survive and their population grows, so the shrubs lose more leaves.",
+   "point_attaining_answer": "Predation was + for birds and − for caterpillars; without it, more caterpillars survive and their population grows, so the shrubs lose more leaves."
+  },
+  "problem": "Loses part of \"the effect of each on its participants and their populations\". Only the caterpillar population is covered; nothing is said about the bird or shrub population. Step 2 also asks for each participant's population.",
+  "evidence": "The question and step 2 both ask for it in words. Raised by GPT (3 of 4); I missed it on my own pass and agree. Confidence moderate.",
+  "replacement": "(2) Predation feeds the birds, which supports their population, and holds the caterpillar population down. Herbivory feeds the caterpillars and can reduce shrub growth and reproduction. Without the birds, more caterpillars survive and their population grows, so the shrubs lose more leaves."
+ },
+ {
+  "severity": "B",
+  "topic": "1.7",
+  "fields": [
+   "answer_move"
+  ],
+  "quotes": {
+   "answer_move": "primary is unaffected (no peptide bonds broke); secondary may be disrupted if hydrogen-bonded regions are pulled apart"
+  },
+  "problem": "The list of levels names only primary as intact. Quaternary association is left to (3), which says the \"quaternary complex no longer functions\", so the intact level is not labelled.",
+  "evidence": "Same CED lines as the 1.7 A finding. \"May be\" is an acceptable hedge here.",
+  "replacement": "(1) Tertiary structure of one chain is disrupted; primary (no peptide bonds broke) and the quaternary association of the two chains remain; secondary is not directly disrupted."
+ },
+ {
+  "severity": "B",
+  "topic": "2.1",
+  "fields": [
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "point_attaining_answer": "the ER folds the growing polypeptide into the ER lumen"
+  },
+  "problem": "Says folding is what moves the polypeptide into the lumen. The pathway point survives because the route is right, and the Full-credit card says it correctly (\"enters the ER lumen\").",
+  "evidence": "Flagged by GPT as a lost point; I rate it B because the question asks for the pathway and organelles.",
+  "replacement": "the growing polypeptide enters the ER lumen, where it folds"
+ },
+ {
+  "severity": "B",
+  "topic": "2.3",
+  "fields": [
+   "common_point_loss"
+  ],
+  "quotes": {
+   "common_point_loss": "It skips step 1: it never says which regions are polar or nonpolar, so it cannot predict orientation."
+  },
+  "problem": "Wrong reason. The question supplies the polar and nonpolar regions, so not repeating them costs nothing. The points are lost for not placing each region and not explaining why.",
+  "evidence": "The question asks to predict the orientation and explain it. Raised by GPT; agreed.",
+  "replacement": "It skips steps 2 and 3: it never says the nonpolar middle sits among the tails and the polar ends face water, or why."
+ },
+ {
+  "severity": "B",
+  "topic": "3.1",
+  "fields": [
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "point_attaining_answer": "binds; enzyme-substrate complex forms"
+  },
+  "problem": "The worked answer stops at binding. It never says the bound sucrose has its activation energy lowered or is broken down, which is step 3 and is on the Full-credit card. The link from fit to catalysis is left to the reader.",
+  "evidence": "CED 3.1.A.1 and 3.1.A.2. GPT passed it (2 of 2).",
+  "replacement": "binds; enzyme-substrate complex forms, lowering the activation energy, so sucrose is broken down"
+ },
+ {
+  "severity": "B",
+  "topic": "3.5",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "so glycolysis keeps producing its smaller amount of ATP",
+   "point_attaining_answer": "so glycolysis keeps producing its smaller amount of ATP"
+  },
+  "problem": "The question asks what happens to ATP production. The answer never says it falls, or that the large share made with the proton gradient and ATP synthase is lost; \"smaller\" has no comparison.",
+  "evidence": "CED 3.5.A.3 and 3.5.B.5. GPT gave full credit although its rubric line reads \"ATP production decreases\", so this is a judgment call.",
+  "replacement": "Total ATP output falls sharply, because without electron flow there is no proton gradient to drive ATP synthase; fermentation ... regenerating NAD⁺, so glycolysis keeps making a small amount of ATP."
+ },
+ {
+  "severity": "B",
+  "topic": "6.1",
+  "fields": [
+   "common_point_loss",
+   "weak_answer"
+  ],
+  "quotes": {
+   "common_point_loss": "It skips step 3: it never says how base order stores the information or how pairing lets it be copied.",
+   "weak_answer": "DNA is the hereditary material because it stores genetic information."
+  },
+  "problem": "The weak answer does not attempt the question, and the reason misses its first loss: no percentages are calculated. The question also never asks how base order stores information.",
+  "evidence": "The question is Calculate T, G and C, then explain copying. Raised by GPT; agreed.",
+  "replacement": "Weak: “T is 30%, so G and C are 30% each too. DNA is copied accurately because it stores genetic information.” It breaks step 2 (G + C must be 40%, so 20% each) and skips step 3: it never says each strand is a template."
+ },
+ {
+  "severity": "B",
+  "topic": "6.2",
+  "fields": [
+   "common_point_loss",
+   "weak_answer"
+  ],
+  "quotes": {
+   "common_point_loss": "It skips step 1: it never says each old strand is a template for a complementary new strand.",
+   "weak_answer": "DNA unzips and copies itself."
+  },
+  "problem": "The weak answer does not attempt the question. The points are lost for writing no strand and making no ligase prediction, not for leaving out a template statement.",
+  "evidence": "The question is write the strand with ends, then predict the ligase effect. Raised by GPT; agreed.",
+  "replacement": "Weak: “The new strand is ATGCCT, and without ligase replication stops.” It breaks step 2 (no 5′ and 3′ ends) and step 3: fragments are still made, but they stay unjoined."
+ },
+ {
+  "severity": "B",
+  "topic": "8.3",
+  "fields": [
+   "common_point_loss",
+   "weak_answer"
+  ],
+  "quotes": {
+   "common_point_loss": "one increase cannot show whether growth per interval rises with N, and nothing checks for limiting factors",
+   "weak_answer": "The population went from 500 to 550, so it is growing exponentially."
+  },
+  "problem": "Wrong reason. The question already states that daily increases rise and resources are unlimited, so \"exponential\" is correct here. The points are lost because neither rate is stated and there is no prediction for N = 1,000.",
+  "evidence": "The question is calculate dN/dt and the per capita rate, then predict. Raised by GPT; agreed.",
+  "replacement": "Weak: “dN/dt is 50 per day at N = 500, so it is still 50 per day at N = 1,000.” It breaks step 3: the per capita rate (0.1 per day) stays constant, so dN/dt doubles to 100 per day."
+ },
+ {
+  "severity": "B",
+  "topic": "8.6",
+  "fields": [
+   "how_this_becomes_points"
+  ],
+  "quotes": {
+   "how_this_becomes_points": "Explain the mechanism: how more or less diversity changes the response to the change."
+  },
+  "problem": "Step 2 does not match card (2). The step asks how diversity changes the response to a change; the card explains why diversity fell. The card is what the question asks for.",
+  "evidence": "Found in both gradings. No point lost.",
+  "replacement": "2. Explain the mechanism: why the change raised or lowered diversity."
+ },
+ {
+  "severity": "B",
+  "topic": "4.2",
+  "fields": [
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "point_attaining_answer": "| Receptor | inside the cytoplasm or nucleus | G-protein-coupled receptor on the cell surface |"
+  },
+  "problem": "Format, across topics. The worked answers for 1.7, 2.3, 2.4 and 4.2 are a table and nothing else. In 1.5, 2.10, 3.1, 3.2, 4.1, 4.4, 4.5 and 4.6 key reasoning sits only in table cells. A student copying that form risks credit.",
+  "evidence": "CED free-response directions (Section II sample questions, after p. 209): answers must be in paragraph form, and outlines, bulleted lists or diagrams alone are not scored. Tables are not named, so this is a risk, not a proven loss. Not raised by GPT. Your decision.",
+  "replacement": "Keep the tables and add one line, such as “On the exam, write this in sentences.”, or put the reasoning in one sentence below each table."
+ },
+ {
+  "severity": "C",
+  "topic": "1.2",
+  "fields": [
+   "common_point_loss"
+  ],
+  "quotes": {
+   "common_point_loss": "it names one class and misses phospholipids"
+  },
+  "problem": "DNA is a molecule, not a class.",
+  "evidence": "GPT flag, downgraded.",
+  "replacement": "it names only DNA and misses phospholipids"
+ },
+ {
+  "severity": "C",
+  "topic": "2.4",
+  "fields": [
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "point_attaining_answer": "(carrier or channel)"
+  },
+  "problem": "Glucose is moved by carriers; the point is earned either way.",
+  "evidence": "GPT flag, kept as C.",
+  "replacement": "(a carrier)"
+ },
+ {
+  "severity": "C",
+  "topic": "6.8",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "so the data support that the sample came from suspect 1",
+   "point_attaining_answer": "so the data support that the sample came from suspect 1"
+  },
+  "problem": "Step 3 says \"support rather than proof\"; the answer implies the limit but does not say it.",
+  "evidence": "Mine.",
+  "replacement": "... support, but do not prove, that the sample came from suspect 1"
+ },
+ {
+  "severity": "C",
+  "topic": "7.10",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "the sides face different selection and drift",
+   "point_attaining_answer": "the two sides face different selection and drift"
+  },
+  "problem": "Step 2 also lists mutation.",
+  "evidence": "GPT flag, kept as C.",
+  "replacement": "different selection, drift and mutations"
+ },
+ {
+  "severity": "C",
+  "topic": "7.12",
+  "fields": [
+   "answer_move",
+   "point_attaining_answer"
+  ],
+  "quotes": {
+   "answer_move": "before genetically encoded proteins were catalysts",
+   "point_attaining_answer": "before genetically encoded proteins were catalysts"
+  },
+  "problem": "Leaves open what did the catalysis. The CED does not require it.",
+  "evidence": "Mine. CED 7.12.A.2.",
+  "replacement": "Optional: add \"some RNAs can also catalyze reactions\""
+ },
+ {
+  "severity": "C",
+  "topic": "8.2",
+  "fields": [
+   "weak_answer"
+  ],
+  "quotes": {
+   "weak_answer": "When the foxes die, decomposers return their energy to the soil, so the grass can use that energy again."
+  },
+  "problem": "The error named is real, but the weak answer makes no prediction about the drought, and the card does not say so.",
+  "evidence": "Mine.",
+  "replacement": "Add: \"It also makes no prediction for rabbits or foxes.\""
+ },
+ {
+  "severity": "C",
+  "topic": "8.4",
+  "fields": [
+   "common_point_loss",
+   "weak_answer"
+  ],
+  "quotes": {
+   "common_point_loss": "A hard frost killed many mice",
+   "weak_answer": "A hard frost killed many mice"
+  },
+  "problem": "The question is about deer.",
+  "evidence": "Mine.",
+  "replacement": "A hard frost killed many deer"
+ }
+]

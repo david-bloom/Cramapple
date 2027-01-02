@@ -1,0 +1,74 @@
+{
+  "topics": [
+    {
+      "topic": "5.2",
+      "claims_examined": 19,
+      "findings": [
+        {
+          "field": "point_attaining_answer",
+          "quote": "They have the same angular speed, but not the same tangential speed.",
+          "counterexample": "A disk oscillating about its axle momentarily stops at a turning point. At that instant, marks at R and 2R have the same angular speed, zero, and the same tangential speed, zero. The claim would incorrectly say their tangential speeds differ.",
+          "missing_condition": "The common angular speed must be nonzero for different radii to imply different tangential speeds.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "They share angular speed; their tangential speeds satisfy v_outer = 2v_inner and differ when omega is nonzero."
+        }
+      ]
+    },
+    {
+      "topic": "5.3",
+      "claims_examined": 19,
+      "findings": []
+    },
+    {
+      "topic": "5.4",
+      "claims_examined": 18,
+      "findings": []
+    },
+    {
+      "topic": "5.5",
+      "claims_examined": 20,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "Rotational equilibrium: Στ = 0 about the axis, so ω is constant (an object that is not rotating stays not rotating).",
+          "counterexample": "A student spins on a low-friction stool and pulls two handheld masses inward. External torque about the vertical axle is negligible, but the student's angular speed increases. The stated inference from zero torque would predict constant angular speed.",
+          "missing_condition": "Constant rotational inertia is required to infer constant angular velocity from zero external torque.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "For constant rotational inertia about a fixed axis, Στ = 0 implies constant ω; more generally, zero net external torque conserves angular momentum."
+        },
+        {
+          "field": "core_idea",
+          "quote": "Unbalanced torques mean ω must be changing.",
+          "counterexample": "A horizontal uniform rod is released from rest and falls freely without rotating. About a fixed point in the room initially beside its left end, gravity exerts a nonzero torque, yet the rod's angular velocity remains zero. The torque changes angular momentum associated with the center of mass moving about that point, not the rod's spin.",
+          "missing_condition": "The torque must be taken about the center of mass or an appropriate fixed rotation axis, rather than an arbitrary reference point.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "For a rigid body, nonzero net torque about its center of mass or a fixed rotation axis produces angular acceleration."
+        },
+        {
+          "field": "what_students_need_to_understand",
+          "quote": "| not 0 | 0 | Center of mass accelerates; ω constant |",
+          "counterexample": "At release, a horizontal uniform rod has its center of mass directly above a fixed reference point on the floor. Gravity acts through that point's vertical line, so net torque about the point is zero and net force is downward. If the rod is released with an initial angular velocity, it continues rotating while falling; after it turns, the gravitational torque about that same reference point generally becomes nonzero even though its spin rate remains constant. Thus this row cannot be used with an unrestricted choice of axis to infer the rotational motion from torque balance.",
+          "missing_condition": "The torque column needs a specified, dynamically appropriate axis, and the constant-ω conclusion assumes constant rotational inertia.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "| not 0 | 0 about the center of mass | Center of mass accelerates; ω constant for a rigid body |"
+        },
+        {
+          "field": "how_this_becomes_points",
+          "quote": "Choose an axis; a force acting at that axis exerts zero torque about it.",
+          "counterexample": "A uniform rod falls freely without rotating. A student chooses a fixed reference axis through a point initially beside one end. Gravity has a nonzero lever arm about that axis. Following this unrestricted axis-choice step and then interpreting the torque as Iα would wrongly predict that the falling rod starts spinning.",
+          "missing_condition": "Choosing an axis for calculating torque is unrestricted, but using that torque to infer spin acceleration requires an appropriate axis.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "Choose an axis through the center of mass or a fixed pivot when using net torque to infer angular acceleration; a force acting at that axis exerts zero torque about it."
+        },
+        {
+          "field": "how_this_becomes_points",
+          "quote": "Write ΣF = 0 on a separate line only if translational equilibrium is also asked.",
+          "counterexample": "A ladder rests against a frictionless wall on a rough floor. The question asks how far a student can climb before the ladder loses equilibrium. Torque balance alone does not determine the limiting position: horizontal and vertical force balance are needed to relate the wall force, floor friction, and floor normal force. The instruction would discourage equations necessary to solve the problem merely because translational equilibrium was not separately requested.",
+          "missing_condition": "Force balance may be needed as an intermediate equation whenever the object is in translational equilibrium, whether or not that condition is separately asked about.",
+          "severity": "A false in a case students meet",
+          "replacement": "Use ΣF = 0 separately whenever translational equilibrium holds and force balance is needed."
+        }
+      ]
+    }
+  ]
+}

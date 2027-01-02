@@ -1,0 +1,59 @@
+{
+  "topics": [
+    {
+      "topic": "5.6",
+      "claims_examined": 18,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "α = Στ/I, with the net torque and I about the same axis.",
+          "counterexample": "A uniform rod of mass m and length L is hinged to an elevator wall. The elevator accelerates upward at g, and the rod is released from horizontal. About the hinge, gravity supplies torque mgL/2 and I = mL²/3, so the stated rule predicts clockwise α = 3g/(2L). Accounting for the hinge's acceleration gives clockwise α = 3g/L.",
+          "missing_condition": "Using the same axis is not sufficient: the simple equation applies about a fixed inertial axis or the center of mass, but not generally about an accelerating pivot.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "α = Στ/I about a fixed inertial axis or the center of mass, with torque and I about that same axis."
+        },
+        {
+          "field": "what_students_need_to_understand",
+          "quote": "| Link, e.g. a string that does not slip on a pulley | a_T = rα | A constraint between the two |",
+          "counterexample": "A movable pulley rises with acceleration a while a nonslipping rope passes around it. One vertical end of the rope is fixed to the ceiling; the other is pulled upward with acceleration 2a. The pulley has angular-acceleration magnitude a/r, although the rope on the fixed side has zero acceleration. Applying a_T = rα to that rope's ground-frame acceleration would incorrectly predict α = 0.",
+          "missing_condition": "For a translating pulley, the rope's tangential acceleration must be measured relative to the pulley center, or the center's acceleration must be included.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "For a fixed-axis pulley with no slipping, a_string = rα; for a translating pulley, include the center's acceleration."
+        }
+      ]
+    },
+    {
+      "topic": "6.1",
+      "claims_examined": 18,
+      "findings": []
+    },
+    {
+      "topic": "6.2",
+      "claims_examined": 20,
+      "findings": [
+        {
+          "field": "what_students_need_to_understand",
+          "quote": "| τ in the same sense as Δθ | W > 0: energy into the system |",
+          "counterexample": "A solid cylinder rolls without slipping down a stationary incline. Static friction points uphill and exerts a torque in the same sense as the cylinder's rotation, so τΔθ is positive. Nevertheless, static friction does zero actual work on the cylinder because its instantaneous contact point is stationary. Interpreting the row as energy transferred into the cylinder by friction would incorrectly predict positive energy transfer.",
+          "missing_condition": "For a translating and rotating body, torque times angular displacement about the center of mass is the rotational contribution to work, not necessarily the force's total work.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "Torque in the same sense as Δθ gives a positive rotational-work contribution; for fixed-axis rotation, this is the work transferred by that torque."
+        }
+      ]
+    },
+    {
+      "topic": "6.3",
+      "claims_examined": 23,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "- Object about a point: L = rmv sin θ, θ between r and v.",
+          "counterexample": "A uniform disk-shaped puck of radius R moves rightward at speed v along a line 2R below P while spinning counterclockwise at angular speed v/R. At closest approach, the formula gives counterclockwise angular momentum 2mRv. Its spin adds I_cmω = mRv/2, so its total angular momentum about P is actually 5mRv/2.",
+          "missing_condition": "The formula gives a particle's angular momentum, or an extended object's orbital contribution using its center of mass; an extended spinning object also has spin angular momentum.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "For a particle, L = rmv sin θ. For an extended object, add its spin angular momentum to the orbital angular momentum of its center of mass, using consistent signs."
+        }
+      ]
+    }
+  ]
+}
