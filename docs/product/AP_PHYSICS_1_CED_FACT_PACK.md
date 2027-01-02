@@ -8,7 +8,7 @@ Source document: College Board, AP Physics 1: Algebra-Based Course and Exam Desc
 
 Edition: "Effective Fall 2024," copyright 2026 College Board. David-supplied primary-source PDF, extracted and verified directly (not a web-search summary).
 
-No local copy of the source PDF exists in this repo's `docs/teaching/` directory as of 2026-08-03 — unlike the Statistics/Precalculus/Calculus/Chemistry fact packs, this one cannot cite a local file path or SHA-256. If the PDF is added to `docs/teaching/`, update this section with its path and hash.
+Local copy: `docs/teaching/ap-physics-1-course-and-exam-description.pdf` (220 pages; printed page = PDF page - 7; SHA-256 `c994fc72062e113832e098965f27902fec03bcdc20b0d516ee2a884ab76eeb65`) (corrected 2027-01-02).
 
 **2026-08-08 deep-tier update, Units 4-8 (this session, continuing the same-day Units 1-3 pass):**
 David supplied the same primary-source set already used for Units 1-3 — the full
@@ -25,8 +25,9 @@ booklet). **All 8 units of AP Physics 1 are now deep tier** — this is the
 full assessed scope of the course. The one confirmed gap: Unit 8 (Fluids) has
 zero FRQ-level misconception/scoring data in any of the four sources reviewed
 this session (see Unit 8 detail below) — the CED content for that unit is
-solid, but there is no released-exam evidence yet to ground question-writing
-guidance beyond the CED itself.
+solid, and the CED's own sample Question 3 is a Fluids item with scoring
+guidelines (CED pp. 190-192, 201-202), but there is no student-performance
+evidence yet (corrected 2027-01-02).
 
 Drive fact-pack source (superseded/authoritative history):
 - **v3 (current, this document):** "AP Physics 1 2026-27 — CED Fact Pack (v3, primary source Fall 2024, use this one)", file ID `1WTHwHrJujEuBzAXsL92zQdnHXlE-cvgsArE_FOVdR1g`, created 2026-07-24.
@@ -38,6 +39,7 @@ This replaces the earlier fact pack (Fall 2021 edition), which is now significan
 
 - 3 hours, hybrid digital exam (Bluebook + handwritten FRQ booklets).
 - Algebra-based (no calculus).
+- Section I: 42 multiple-choice, 85 min, 50%. Section II: 4 free-response, 95 min, 50%: Mathematical Routines 10 points, Translation Between Representations 12, Experimental Design and Analysis 10, Qualitative/Quantitative Translation 8. Calculator allowed in both (corrected 2027-01-02).
 - FRQ types (now match the same 4 archetypes used across the whole Physics C/1 family): Mathematical Routines, Translation Between Representations, Experimental Design and Analysis, Qualitative/Quantitative Translation.
 
 ## 2. Units and MC exam weighting (verified, primary source, current edition)
@@ -53,7 +55,7 @@ This replaces the earlier fact pack (Fall 2021 edition), which is now significan
 | 7 | Oscillations | 5-8% |
 | 8 | Fluids | 10-15% |
 
-**8 units total.** No more "Circular Motion and Gravitation" as its own unit (old Unit 3) — circular motion content is folded into Unit 2 (Force and Translational Dynamics, topic 2.9), and orbital/gravitation content lives in Unit 6 (topic 6.6, "Motion of Orbiting Satellites") — **exactly mirroring the Physics C: Mechanics structure already documented in that fact pack.** Rotation is likewise split across two units (5 and 6), matching Physics C: Mechanics.
+**8 units total.** No more "Circular Motion and Gravitation" as its own unit (old Unit 3) — circular motion content is folded into Unit 2 (Force and Translational Dynamics, topic 2.9), and gravitation content is split by topic across Units 2, 3 and 6 (see Section 4). Rotation is split across two units (5 and 6). Units 1-7 share titles with Physics C: Mechanics, but topic numbers differ (see Section 4) (corrected 2027-01-02).
 
 ## 3. Topic map (verified from primary source, current edition)
 
@@ -67,7 +69,7 @@ Unit 4 (Linear Momentum): 4.1 Linear Momentum, 4.2 Change in Momentum and Impuls
 
 Unit 5 (Torque and Rotational Dynamics): 5.1 Rotational Kinematics, 5.2 Connecting Linear and Rotational Motion, 5.3 Torque, 5.4 Rotational Inertia, 5.5 Rotational Equilibrium and Newton's First Law in Rotational Form, 5.6 Newton's Second Law in Rotational Form
 
-Unit 6 (Energy and Momentum of Rotating Systems): 6.1 Rotational Kinetic Energy, 6.2 Torque and Work, 6.3 Angular Momentum and Angular Impulse, 6.4 Conservation of Angular Momentum, 6.5 Rolling, 6.6 Motion of Orbiting Satellites (gravitation/orbital content lives here, not a standalone unit)
+Unit 6 (Energy and Momentum of Rotating Systems): 6.1 Rotational Kinetic Energy, 6.2 Torque and Work, 6.3 Angular Momentum and Angular Impulse, 6.4 Conservation of Angular Momentum, 6.5 Rolling, 6.6 Motion of Orbiting Satellites (energy and angular momentum of satellites, and escape velocity; other gravitation content is in 2.6, 2.9 and 3.3, see Section 4) (corrected 2027-01-02)
 
 Unit 7 (Oscillations): 7.1 Defining Simple Harmonic Motion (SHM), 7.2 Frequency and Period of SHM, 7.3 Representing and Analyzing SHM, 7.4 Energy of Simple Harmonic Oscillators
 
@@ -75,11 +77,11 @@ Unit 8 (Fluids): 8.1 Internal Structure and Density, 8.2 Pressure, 8.3 Fluids an
 
 ## 4. Authoring/review guidance
 
-- Do not author or approve any Physics 1 content under a standalone "Circular Motion and Gravitation" unit label — it doesn't exist anymore. Circular motion belongs under Unit 2 (topic 2.9); orbital/gravitation belongs under Unit 6 (topic 6.6).
+- Do not author or approve any Physics 1 content under a standalone "Circular Motion and Gravitation" unit label — it doesn't exist anymore. Circular motion belongs under Unit 2 (topic 2.9). Gravitation is split by topic: force, field and weight are 2.6; Kepler's third law for circular orbits is 2.9; gravitational potential energy is 3.3; energy and angular momentum of satellites and escape velocity are 6.6. Tag each item to the topic it tests (corrected 2027-01-02).
 - Any existing `apphy1-*` content referencing the old 7-unit structure (esp. old Unit 3 "Circular Motion and Gravitation," old Unit 6 "Simple Harmonic Motion," old Unit 7 "Torque and Rotational Motion") needs to be re-mapped to the current 8-unit/topic numbering.
 - **New authoring scope: Physics 1 now covers Fluids (Unit 8).** If Cramapple has zero `apphy1-*` fluids content today, that's a real content gap now that Fluids lives here instead of (or in addition to) Physics 2.
 - Algebra-based only — no calculus notation.
-- This course's unit structure, topic numbering, and FRQ archetypes are now essentially parallel to Physics C: Mechanics (algebra-based version of the same skeleton) — cross-reference that fact pack when in doubt about topic placement, since the two courses are now structured the same way.
+- Units 1-7 share titles with Physics C: Mechanics, but topic numbers differ: Circular Motion is 2.9 here and 2.10 there, Mechanics adds 2.9 Resistive Forces and 7.5 Simple and Physical Pendulums, and only Physics 1 has Unit 8. Do not take topic numbers from that pack (corrected 2027-01-02). The FRQ archetypes are the same four.
 
 ## 5. Units 1-3 deep-tier detail (2026-08-08)
 
@@ -92,8 +94,16 @@ signal from the 2024 Scoring Guidelines, Chief Reader Report, and Q1/Q2 Sample
 Student Responses booklets. Units 4-8 were deepened to the same tier in a
 same-day follow-up pass — see Section 6.
 
+**The 2024 exam used the earlier format.** Use its evidence for misconceptions,
+not for question type, length or point totals. It predates Fluids in this
+course, so its silence on Fluids means nothing (corrected 2027-01-02).
+
 ### General exam-wide conventions (apply to every FRQ, not just Units 1-3)
-- Positive work is defined as work done **on** a system.
+- Work is energy transferred into or out of a system by a force; it can be
+  positive, negative or zero (energy transferred in is positive). Exam
+  conventions unless stated otherwise: inertial frame; air resistance
+  negligible; springs and strings ideal; fluids ideal and pipes completely
+  filled (corrected 2027-01-02).
 - Free-body-diagram convention: each force is a distinct straight arrow
   **starting on, and pointing away from,** the dot representing the object/
   system's center of mass; forces in the same direction are drawn side by
@@ -101,8 +111,9 @@ same-day follow-up pass — see Section 6.
 - Accepted force labels are specific: gravity accepts $F_G, F_g, F_{grav}, W,
   mg$ — **"G" or "g" alone is explicitly NOT acceptable.** Normal force
   accepts $F_n, F_N, N$; tension accepts $F_T, F_s$ (spring), etc.
-- $g = 10\ m/s^2$ is used for all numeric problems; students are **not**
-  penalized for using $9.8$ or $9.81\ m/s^2$ instead.
+- The CED says $g \approx 10\ m/s^2$ will be used and that $9.8$ and $9.81$ are
+  **not** penalized (p. 31). The exam's Table of Information lists
+  $g = 9.8\ m/s^2$ (p. 211). Accept all three (corrected 2027-01-02).
 - Credit is part-specific and often carries follow-through/error-carried-
   forward credit — a wrong earlier substitution does not zero out a later,
   internally-consistent part (verified directly in a real 5/7-scored Q1
@@ -134,10 +145,12 @@ under an acceleration-time graph.
 quantitatively analyze nonuniform acceleration. However, students will be
 expected to be able to qualitatively analyze, sketch appropriate graphs of,
 and discuss situations in which acceleration is nonuniform." — i.e. the three
-kinematic equations above apply to constant-acceleration cases only; a
-nonuniform-acceleration item may only be graphical/qualitative.
+kinematic equations above apply to constant acceleration only; nonuniform
+acceleration itself is analyzed with graphs and words. This does not bar
+numbers or derivations by energy, momentum, Newton's second law at an
+instant, or the SHM equations (corrected 2027-01-02).
 **Boundary statement #2 (verbatim):** "For all situations in which a
-numerical quantity is required for g, the value g = 10 m/s² will be used.
+numerical quantity is required for g, the value g ≈ 10 m/s² will be used.
 However, students will not be penalized for correctly using the more precise
 commonly accepted values of g = 9.81 m/s² or g = 9.8 m/s²."
 
@@ -202,9 +215,11 @@ unbalanced in another. Zero explicit exclusion statements.
 **2.6 Gravitational Force.** $|\vec{F}_g| = Gm_1m_2/r^2$ (always attractive,
 acts along the center-of-mass line); gravitational field
 $|\vec{g}| = |\vec{F}_g|/m = GM/r^2$; weight $=F_g=mg$; near Earth's surface
-$g=10\ N/kg$. Apparent weight = normal force magnitude, which is $\ne
-F_g$ under acceleration; "weightless" = zero net force or gravity-only net
-force. Equivalence principle: an observer in a noninertial frame can't
+$g\approx10\ N/kg$. Apparent weight = normal force magnitude, which is $\ne
+F_g$ under acceleration; "weightless" = no forces exerted on the system, or
+gravity is the only force exerted on it (zero net force alone is not
+weightlessness) (corrected 2027-01-02). Equivalence principle: an
+observer in a noninertial frame can't
 distinguish apparent weight from a gravitational field. Zero explicit
 exclusion statements in this topic.
 
@@ -213,8 +228,9 @@ $|\vec{F}_{f,k}| = |\mu_k\vec{F}_n|$ — independent of contact-surface area.
 Static friction is an **inequality**: $|\vec{F}_{f,s}| \le |\mu_s\vec{F}_n|$,
 with the slipping threshold as a separate derived equation
 $F_{f,s,max} = \mu_sF_n$. $\mu_s$ is "typically" (not universally) greater
-than $\mu_k$. Zero explicit exclusion statements on this topic (the only
-friction-scope cap is under 2.9, banked curves).
+than $\mu_k$. Zero explicit exclusion statements on this topic
+(friction-scope caps are under 2.9, banked curves, and 6.5, rolling friction
+and rolling while slipping) (corrected 2027-01-02).
 
 **2.8 Spring Forces.** Ideal spring (massless): Hooke's law
 $\vec{F}_s = -k\Delta\vec{x}$, directed toward the spring-system equilibrium
@@ -263,7 +279,11 @@ vs. displacement." Work-energy theorem: $\Delta K=\Sigma_iW_i=\Sigma_iF_{\parall
 Conservative-force work is path-independent, depends only on initial/final
 configuration, and is exactly zero over a closed loop; potential energy
 exists *only* for conservative forces; nonconservative-force work is
-path-dependent (friction, air resistance named as the examples).
+path-dependent (friction, air resistance named as the examples). For a
+system, the displacement is that of the force's point of application; the
+system may be modeled as an object only if that point and the center of mass
+move the same distance. Energy dissipated by friction is typically friction
+force × path length (corrected 2027-01-02).
 **Boundary statement (verbatim):** "AP Physics 1 only expects students to
 analyze the transfer of mechanical energy... although students should be
 aware that mechanical energy may be dissipated in the form of thermal energy
@@ -286,9 +306,11 @@ students to know that mechanical energy can be dissipated as thermal energy
 or sound by nonconservative forces."
 
 **3.5 Power.** $P_{avg}=\Delta E/\Delta t = W/\Delta t$. Instantaneous power
-for a **constant** force parallel component: $P_{inst}=F_\parallel v =
-Fv\cos\theta$ (explicitly labeled a *derived* equation) — no treatment given
-for instantaneous power under a time-varying force/velocity. Zero explicit
+delivered by the component of a **constant force** parallel to the velocity:
+$P_{inst}=F_\parallel v = Fv\cos\theta$ (explicitly labeled a *derived*
+equation). The velocity may be changing in size or direction, so use $v$,
+$\theta$ and $F_\parallel$ at that instant (corrected 2027-01-02). The CED
+neither describes nor explicitly excludes a time-varying force. Zero explicit
 exclusion statements.
 
 **Documented misconceptions/scoring patterns (2024 Q1 energy-bar-chart FRQ,
@@ -329,9 +351,12 @@ Guidelines, 2024 Q1/Q2 Sample Response booklets, and both the 2024 and 2026
 released FRQ booklets were grepped in full for "fluid," "buoyant,"
 "Bernoulli," "density," and "pressure." None of the four sources contain a
 Fluids FRQ. Unit 8's CED content (equations, boundary statement) below is
-solid and primary-source-verified, but there is currently **no released-exam
-misconception or scoring-pattern evidence** to ground Fluids question-writing
-the way the Chief Reader Report grounds Units 4-7 — flagged explicitly, the
+solid and primary-source-verified. The CED's own sample Question 3
+(Experimental Design and Analysis) is a Fluids item with scoring guidelines
+(CED pp. 190-192, 201-202); use it as the scoring model for Unit 8. There is
+currently **no student-performance evidence** to ground Fluids
+question-writing the way the Chief Reader Report grounds Units 4, 5 and 7
+(corrected 2027-01-02) — flagged explicitly, the
 same way the Calculus fact pack flags its Unit 7 Differential Equations
 coverage as lower-confidence.
 
@@ -388,7 +413,7 @@ stick together and move with the same final velocity. Zero explicit
 exclusion statements on this topic.
 
 **Documented misconceptions (2024 Q5 Short Answer, Collisions, mean
-2.96/7 — tied for the lowest FRQ mean of 2024; and 2024 Q2 Experimental
+2.96/7 — about 42%, level with Q3 (corrected 2027-01-02); and 2024 Q2 Experimental
 Design, mean 7.34/12):**
 - Only **~35%** of Q5 responses correctly calculated both objects' post-
   collision speeds *and* represented the resulting slopes correctly on a
@@ -476,9 +501,11 @@ of the same mass and radius."
 system may exhibit rotational equilibrium (constant angular velocity)
 *without* being in translational equilibrium, and vice versa. $\Sigma\tau_i=0$
 defines rotational equilibrium. Rotational analog of Newton's first law:
-constant angular velocity iff net torque is zero. Rotational corollary to
-Newton's second law: unbalanced torques mean angular velocity must be
-changing. **Boundary statement (verbatim):** "AP Physics 1 does not expect
+a system has constant angular velocity only if the net torque on it is zero.
+Rotational corollary to Newton's second law: for a *rigid* system, unbalanced
+torques mean the angular velocity must be changing (a nonrigid system can
+change $\omega$ with zero net torque, see 6.4) (corrected 2027-01-02).
+**Boundary statement (verbatim):** "AP Physics 1 does not expect
 students to simultaneously analyze rotation in multiple planes."
 
 **5.6 Newton's Second Law in Rotational Form.**
@@ -487,8 +514,8 @@ rotating rigid system, linear and rotational analyses may need to be
 performed independently. Zero explicit exclusion statements on this topic.
 
 **Documented misconceptions (2024 Question 3, Qualitative/Quantitative
-Translation, "Equilibrium," mean 5.04/12 — one of the two lowest FRQ means of
-2024, alongside Q4):**
+Translation, "Equilibrium," mean 5.04/12 — one of the two lowest 2024 means by
+percentage, alongside Q5 (corrected 2027-01-02)):**
 - **~70%** of responses correctly drew both the gravitational and tension
   force directions on a beam free-body diagram, and **~70%** correctly showed
   the beam in *translational* equilibrium — but the forces resulted in
@@ -609,16 +636,16 @@ $v_{esc}=\sqrt{2GM/r}$. Zero explicit exclusion statements on this topic
 itself (the CED's Kepler's-first/second-law exclusion is filed under 2.9 in
 Section 5 above, not repeated here).
 
-**Coverage note:** unlike Units 4, 5, and 7, no 2024 or 2026 FRQ item
-reviewed this session maps cleanly onto Unit 6 topics 6.1-6.5 (rotational
-KE, torque-and-work, angular momentum/impulse, rolling) in isolation — the
-closest 2024 item (Q4, "Oscillations, Gravitation") touches 6.6-adjacent
+**Coverage note:** unlike Units 4, 5, and 7, no 2024 item isolates Unit 6
+topics 6.1-6.5 (rotational KE, torque-and-work, angular momentum/impulse,
+rolling); 2026 Question 4 combines Units 5 and 6. The CED's sample Question 1
+(rolling disk, pp. 186-187, scoring pp. 196-197) is a scoring model
+(corrected 2027-01-02). The closest 2024 item (Q4, "Oscillations, Gravitation") touches 6.6-adjacent
 orbital/gravitational content only glancingly via the pendulum-on-another-
 planet scenario, which is graded primarily against Unit 7/Unit 2 content, not
 Unit 6. Flag Unit 6 topics 6.1-6.5 as CED-verified but **without
-FRQ-level misconception evidence** in the sources reviewed this session —
-lower confidence than Units 4, 5, 7, and 8, similar in kind to the Unit 8
-Fluids gap but affecting the non-satellite topics of Unit 6 specifically.
+student-performance evidence** in the sources reviewed this session.
+Confidence is lower than for Units 4, 5 and 7, and similar to Unit 8.
 
 ### Unit 7 — Oscillations (5-8%)
 
@@ -657,7 +684,7 @@ stated scope caps at all.
 
 **Documented misconceptions (2024 Question 2, Experimental Design,
 "Dynamics," mean 7.34/12; and Question 4, Paragraph, "Oscillations,
-Gravitation," mean 3.72/7 — the lowest FRQ mean of the entire 2024 exam):**
+Gravitation," mean 3.72/7 (corrected 2027-01-02)):**
 - **~75%** of Q2 responses designed a valid oscillating-mass experiment with
   the limited kit provided, but a notable share instead reached for a static
   Hooke's-law measurement despite the prompt restricting equipment to "only"
@@ -676,7 +703,7 @@ Gravitation," mean 3.72/7 — the lowest FRQ mean of the entire 2024 exam):**
   time graph — the harder-earned skill is graph-integration reasoning, not
   the momentum concept itself (see also the Unit 4 $p=Ft$ misconception
   above, drawn from the same question).
-- **Q4 had the single lowest mean of any 2024 Physics 1 FRQ (3.72/7).** Most
+- **Q4 mean was 3.72/7 (53%) (corrected 2027-01-02).** Most
   responses correctly reasoned that gravitational force is weaker on a
   larger-radius planet and correctly cited $T=2\pi\sqrt{\ell/g}$, but a
   significant share described "gravity" imprecisely instead of distinguishing
@@ -742,8 +769,10 @@ session (Chief Reader Report, Scoring Guidelines, Q1/Q2 Sample Responses,
 both released FRQ booklets) contain a Fluids item — grepped explicitly for
 "fluid," "buoyant," "Bernoulli," "density," and "pressure" with zero hits
 outside the CED. Unit 8's CED content above is fully primary-source-verified
-and safe to author against directly; its Chief-Reader-style misconception
-callout simply does not yet exist as a primary source. This is expected
+and safe to author against directly. The CED's own sample Question 3
+(Experimental Design and Analysis) is a Fluids item with scoring guidelines
+(CED pp. 190-192, 201-202); use it as the scoring model for Unit 8. No
+student-performance data exist (corrected 2027-01-02). This is expected
 given Fluids is the newest unit in the course (added 2024-25, migrated from
 Physics 2 — see Source control above) and had not yet appeared on a released
 free-response section as of the 2026 exam. Re-check this gap once a Fluids

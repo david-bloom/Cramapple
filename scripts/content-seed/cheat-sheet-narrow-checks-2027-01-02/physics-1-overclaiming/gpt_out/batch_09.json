@@ -1,0 +1,42 @@
+{
+  "topics": [
+    {
+      "topic": "7.2",
+      "claims_examined": 22,
+      "findings": []
+    },
+    {
+      "topic": "7.3",
+      "claims_examined": 23,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "x = A cos(2πft) or x = A sin(2πft).",
+          "counterexample": "A position–time graph starts at t = 0 with x = A/2 and the object moving toward +A. The cosine expression predicts x = A initially, and the sine expression predicts x = 0. Neither represents this motion with the graph's specified time origin.",
+          "missing_condition": "These particular expressions require a suitable choice of time origin; general initial conditions require a phase constant.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "x = A cos(2πft + φ), where φ sets the initial state; suitable time origins give the unshifted cosine or sine forms."
+        }
+      ]
+    },
+    {
+      "topic": "7.4",
+      "claims_examined": 24,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "Spring-object system: E = ½kA².",
+          "counterexample": "A 1 kg object oscillates vertically on a spring with k = 100 N/m and amplitude 0.05 m; take g = 10 m/s². A problem defines spring potential energy as zero at the spring's natural length and gravitational potential energy as zero at the object's equilibrium height. The equilibrium extension is 0.10 m, so the minimum combined potential energy is 0.50 J. Total mechanical energy is therefore 0.625 J, whereas the stated equation gives 0.125 J. The latter is the energy above the minimum, not the total with the specified potential-energy references.",
+          "missing_condition": "Potential energy must be measured from its minimum at the oscillator's equilibrium position.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "Spring-object system: E − U_min = ½kA²; choosing U_min = 0 gives E = ½kA²."
+        }
+      ]
+    },
+    {
+      "topic": "8.1",
+      "claims_examined": 21,
+      "findings": []
+    }
+  ]
+}

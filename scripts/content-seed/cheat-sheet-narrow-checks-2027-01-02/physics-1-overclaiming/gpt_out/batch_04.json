@@ -1,0 +1,42 @@
+{
+  "topics": [
+    {
+      "topic": "3.3",
+      "claims_examined": 18,
+      "findings": []
+    },
+    {
+      "topic": "3.4",
+      "claims_examined": 17,
+      "findings": [
+        {
+          "field": "what_students_need_to_understand",
+          "quote": "Block on a frictionless ramp (the normal force does no work), two valid system choices:",
+          "counterexample": "A 1 kg block slides on a frictionless 30° ramp that an elevator carries upward at a constant 1 m/s. Using g = 10 m/s², the normal force is mg cos 30°. The block's velocity relative to the ramp is tangent to it, but the ramp's upward motion contributes positive normal-force power: N(1 m/s) cos 30° = 7.5 W. Thus the normal force does work, and the block–Earth system gains mechanical energy rather than satisfying ΔK + ΔU_g = 0.",
+          "missing_condition": "The ramp is stationary in the reference frame used for the energy calculation.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "Block on a stationary frictionless ramp (the normal force does no work), two valid system choices:"
+        }
+      ]
+    },
+    {
+      "topic": "3.5",
+      "claims_examined": 18,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "The course gives no treatment of instantaneous power when force or velocity changes with time.",
+          "counterexample": "A motor lifts a 50 kg crate with constant upward acceleration 2 m/s². At the instant its upward speed is 3 m/s, the lifting force is 50(10 + 2) = 600 N and its instantaneous power is 600 × 3 = 1800 W. This is an algebra-based Newton's-second-law and power problem even though velocity changes with time; the claim incorrectly excludes it.",
+          "missing_condition": "Changing velocity does not prevent using P = Fv cos θ at a specified instant.",
+          "severity": "A false in a case students meet",
+          "replacement": "Instantaneous power is P = Fv cos θ, using the force and velocity at the specified instant."
+        }
+      ]
+    },
+    {
+      "topic": "4.1",
+      "claims_examined": 14,
+      "findings": []
+    }
+  ]
+}

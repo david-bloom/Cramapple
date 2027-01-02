@@ -94,7 +94,8 @@ unit of instruction.
 
 ## 4. Topic map (authoritative at topic level)
 
-**A topic not listed here is out of scope for this course.**
+**A topic title not listed here is not a topic in this course; check section 10
+before calling its content out of scope.** *(corrected 2027-01-02)*
 
 ### Unit 1 — Chemistry of Life (8–11%)
 - 1.1 Structure of Water and Hydrogen Bonding
@@ -167,7 +168,7 @@ unit of instruction.
 - 8.1 Responses to the Environment
 - 8.2 Energy Flow Through Ecosystems
 - 8.3 Population Ecology
-- 8.4 Effect of Density of Populations
+- 8.4 Effect of Density on Populations *(corrected 2027-01-02)*
 - 8.5 Community Ecology
 - 8.6 Biodiversity
 - 8.7 Disruptions in Ecosystems
@@ -226,7 +227,7 @@ methods.
 - 6.B Support a claim with evidence from biological principles, concepts,
   processes, and data.
 - 6.C Provide reasoning to justify a claim by connecting evidence to biological
-  concepts, processes, or theories.
+  theories. *(corrected 2027-01-02)*
 - 6.D Explain the relationship between experimental results and larger biological
   concepts, processes, or theories.
 - 6.E Predict the causes or effects of a change in, or disruption to, one or more
@@ -262,7 +263,8 @@ program.
 > against current College Board exam-administration guidance before relying on it.
 
 If it holds, Cramapple's hand-drawn-graph capture (HDG) work is exam-aligned for
-Biology — note that FRQ 2 Part B is worth 4 of 9 points for constructing a graph,
+Biology — note that FRQ 2 Part B is worth 4 of 9 points and centers on constructing
+a graph (in the CED sample, 3 graph points plus 1 data-analysis point) (corrected 2027-01-02),
 so graph-construction fidelity matters more here than in most subjects.
 
 ## 9. Corrections applied 2026-08-04
@@ -275,10 +277,10 @@ affected.
 
 | Removed topic (old numbering) | Status |
 |---|---|
-| 3.7 Fitness | Not in CED |
-| 4.4 Changes in Signal Transduction Pathways | Not in CED |
-| 5.6 Chromosomal Inheritance | Not in CED |
-| 7.11 Extinction | Not in CED |
+| 3.7 Fitness | Not a topic title; content is in 7.1.B.1 (corrected 2027-01-02) |
+| 4.4 Changes in Signal Transduction Pathways | Not a topic title; content is in 4.3.B.1 (corrected 2027-01-02) |
+| 5.6 Chromosomal Inheritance | Not a topic title; content is in 5.2.A.1 and 6.7.B.2 (corrected 2027-01-02) |
+| 7.11 Extinction | Not a topic title; content is in 7.11.A.1 and 8.7.C.1 (corrected 2027-01-02) |
 
 **Structural corrections:**
 
@@ -397,8 +399,9 @@ Cross-check: every unit's stated AP exam weighting % and class-period count
     (detox, lipid synthesis). *Exclusion: specific smooth-ER functions in
     specialized cells beyond scope.*
   - EK 2.1.A.4 — Golgi: flattened sacs that fold/modify/package proteins for
-    trafficking. *Exclusion: specific Golgi roles in lysosome/peroxisome/
-    secretory-vesicle enzyme synthesis beyond scope.*
+    trafficking. *Exclusion: the Golgi's role in the synthesis of specific
+    phospholipids, and in packaging specific enzymes for lysosomes,
+    peroxisomes and secretory vesicles, is beyond scope. (corrected 2027-01-02)*
   - EK 2.1.A.5 — Mitochondria: double membrane compartmentalizes aerobic
     respiration; convoluted inner membrane for efficient ATP synthesis.
   - EK 2.1.A.6 — Lysosomes: hydrolytic-enzyme sacs; digest material, drive
@@ -409,8 +412,11 @@ Cross-check: every unit's stated AP exam weighting % and class-period count
   - *Source: CED V.1 (© 2025), printed pp. 49-51; confirmed by the Product Owner on
     2026-10-01 as the latest edition.*
   - *Not in the CED (2026-10-01 check of printed pp. 49-51 and a full-text search):*
-    *signal sequence / signal peptide, signal recognition particle (SRP),
-    co-translational ER targeting, and sorting of proteins to specific organelles. The CED
+    *signal sequence / signal peptide, signal recognition particle (SRP), and
+    co-translational ER targeting. Protein targeting is mentioned: an illustrative example
+    (p. 49) says Golgi modification helps determine a protein's function or targeting, and
+    2.1.A.4.ii requires packaging proteins for trafficking. Only the sorting mechanism is
+    absent. (corrected 2027-01-02) On the ER, the CED
     states only that rough ER has membrane-bound ribosomes and helps carry out protein
     synthesis (2.1.A.3.i), and that the endomembrane system works together to modify, package
     and transport proteins (2.1.A.2). Items must not depend on those mechanisms. The Golgi
@@ -536,8 +542,9 @@ All topics roll up to Big Idea 2 (Energetics).
     processes that require energy. (iii) Significant loss of order or energy
     flow results in death. *Exclusion: students need the concept of energy,
     but the Gibbs free energy equation is beyond the scope of the exam.*
-    *(Sub-points i-iii restored verbatim from CED p. 63 on 2026-10-06; the
-    earlier paraphrase dropped (ii) energy coupling. TASK-0065.)*
+    *(Sub-points i-iii restored verbatim from CED p. 71 on 2026-10-06; the
+    earlier paraphrase dropped (ii) energy coupling. TASK-0065. Page number
+    corrected 2027-01-02.)*
   - EK 3.3.A.3 — Metabolic pathways are sequential; a product is typically the
     next step's reactant.
 - **LO 3.3.B** Explain how conserved processes support common ancestry.
@@ -557,8 +564,10 @@ enzyme names beyond ATP synthase are out of scope.)*
 - **LO 3.4.B** Explain how cells capture and transfer light energy.
   - EK 3.4.B.1 — ETC reactions occur in chloroplasts/mitochondria/prokaryotic
     membranes; electrons cross the thylakoid membrane, reducing NADP⁺ at
-    photosystem I. *Exclusion: specific electron-carrier names/intermediates
-    out of scope.*
+    photosystem I. *Exclusion: the full names of the specific electron
+    carriers in the ETC, and the specific steps, enzyme names and
+    intermediates of these pathways, are out of scope. NADPH/NADP⁺, NADH/NAD⁺
+    and FADH₂/FAD are required by abbreviation and role. (corrected 2027-01-02)*
   - EK 3.4.B.2 — Chlorophylls absorb light, boosting electrons in
     photosystems I/II; water splits to replace electrons lost at PS II.
   - EK 3.4.B.3 — PS I and II connected via ETC in the thylakoid membrane.
@@ -569,8 +578,10 @@ enzyme names beyond ATP synthase are out of scope.)*
 
 **3.5 Cellular Respiration**
 - **LO 3.5.A** Describe processes/structures allowing energy use from
-  macromolecules. *Exclusion: specific electron carrier names, intermediates/
-  enzyme names out of scope.*
+  macromolecules. *Exclusion: the full names of the specific electron
+  carriers in the ETC, and the specific steps, enzyme names and intermediates
+  of these pathways, are out of scope. NADPH/NADP⁺, NADH/NAD⁺ and FADH₂/FAD
+  are required by abbreviation and role. (corrected 2027-01-02)*
   - EK 3.5.A.1 — Respiration/fermentation synthesize ATP from macromolecules;
     occur in all life forms.
   - EK 3.5.A.2 — Aerobic respiration involves coordinated enzyme-catalyzed
@@ -587,7 +598,9 @@ enzyme names beyond ATP synthase are out of scope.)*
   - EK 3.5.B.1 — Glycolysis: glucose → ATP, NADH, pyruvate.
   - EK 3.5.B.2 — Pyruvate → mitochondrion; Krebs cycle reduces NAD⁺/FAD,
     releases CO₂.
-  - EK 3.5.B.3 — Krebs cycle occurs in the matrix.
+  - EK 3.5.B.3 — Krebs cycle occurs in the matrix; it releases CO₂,
+    synthesizes ATP from ADP and inorganic phosphate, and transfers electrons
+    to NAD⁺ and FAD. *(corrected 2027-01-02)*
   - EK 3.5.B.4 — NADH/FADH₂ carry electrons from glycolysis/Krebs to the ETC.
   - EK 3.5.B.5 — ETC builds the proton gradient (matrix pH higher than
     intermembrane space).
@@ -786,8 +799,9 @@ All topics roll up to Big Idea 3 (Information Storage and Transmission).
     *Exclusion: specific disorder knowledge beyond scope.*
 - **LO 6.7.C** Explain how DNA-sequence changes feed natural selection.
   - EK 6.7.C.1 — Horizontal gene transfer (transformation, transduction,
-    conjugation, transposition) and viral recombination increase variation;
-    these processes are evolutionarily conserved.
+    conjugation, transposition) and viral recombination increase variation.
+    Separately, reproductive processes that increase genetic variation are
+    evolutionarily conserved and shared by various organisms. *(corrected 2027-01-02)*
 
 **6.8 Biotechnology**
 - **LO 6.8.A** Explain genetic-engineering techniques for analyzing/
@@ -930,7 +944,9 @@ Idea 4 (Systems Interactions).
     indicate dominance, food, territory, reproductive success. *Exclusion:
     specific mechanisms beyond scope.*
   - EK 8.1.B.2 — Communication response is vital to selection/evolution;
-    innate/learned behavior and cooperation raise fitness.
+    innate/learned behavior and cooperation raise fitness. *Exclusion: the
+    details of the various communication and community behavioral systems are
+    beyond scope. (corrected 2027-01-02)*
 
 **8.2 Energy Flow Through Ecosystems** — Big Idea 2
 - **LO 8.2.A** Describe strategies for acquiring/using energy.
@@ -960,7 +976,8 @@ Idea 4 (Systems Interactions).
     primary–quaternary consumers, decomposers); producer biomass changes
     ripple upward.
 - **LO 8.2.D** Explain how autotrophs/heterotrophs enable energy flow.
-  - EK 8.2.D.1 — Autotrophs: photosynthesis or chemosynthesis (anaerobic).
+  - EK 8.2.D.1 — Autotrophs: photosynthesis, or chemosynthesis (energy
+    from small inorganic molecules; can occur without oxygen). *(corrected 2027-01-02)*
   - EK 8.2.D.2 — Heterotrophs (carnivores, herbivores, omnivores, decomposers,
     scavengers) metabolize consumed organic matter.
 

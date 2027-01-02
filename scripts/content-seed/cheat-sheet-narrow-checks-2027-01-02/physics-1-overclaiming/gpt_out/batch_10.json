@@ -1,0 +1,45 @@
+{
+  "topics": [
+    {
+      "topic": "8.2",
+      "claims_examined": 18,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "gauge P = ρgh.",
+          "counterexample": "Water in a sealed tank has a surface pressure 20 kPa above atmospheric pressure. At depth h, its gauge pressure is 20 kPa + ρgh, not ρgh. The stated rule would omit the tank's additional surface pressure.",
+          "missing_condition": "The pressure at the reference level must equal atmospheric pressure for ρgh to be the gauge pressure.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "Gauge P = (P₀ − P_atm) + ρgh; this reduces to ρgh when P₀ = P_atm."
+        }
+      ]
+    },
+    {
+      "topic": "8.3",
+      "claims_examined": 18,
+      "findings": []
+    },
+    {
+      "topic": "8.4",
+      "claims_examined": 22,
+      "findings": [
+        {
+          "field": "core_idea",
+          "quote": "A pressure difference makes a fluid flow",
+          "counterexample": "Water rests in a vertical, completely filled pipe. The pressure at the bottom exceeds the pressure at the top by ρgΔy, but no water flows: the pressure forces balance the water's weight. The claim would predict flow from this pressure difference.",
+          "missing_condition": "A pressure difference need not produce flow when its force is balanced by gravity or other forces.",
+          "severity": "A false in a case students meet",
+          "replacement": "A pressure difference contributes a force on fluid; flow need not result if that force is balanced, for example by gravity."
+        },
+        {
+          "field": "core_idea",
+          "quote": "Bernoulli: P₁ + ρgy₁ + ½ρv₁² = P₂ + ρgy₂ + ½ρv₂².",
+          "counterexample": "A pump operates in a horizontal, constant-area pipe carrying steady ideal-fluid flow. Immediately before and after the pump, the speeds and heights are equal, but the downstream pressure is greater because the pump adds energy. Applying the displayed equation between those points would incorrectly predict equal pressures.",
+          "missing_condition": "The displayed form requires steady flow along a streamline, with no mechanical energy added or removed between the points. Ideal fluid and a completely filled pipe do not exclude a pump.",
+          "severity": "B needs an unstated condition a student could get wrong",
+          "replacement": "For steady ideal-fluid flow along a streamline, with no mechanical energy added or removed between the points: P₁ + ρgy₁ + ½ρv₁² = P₂ + ρgy₂ + ½ρv₂²."
+        }
+      ]
+    }
+  ]
+}

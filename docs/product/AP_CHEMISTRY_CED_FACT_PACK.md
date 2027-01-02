@@ -191,6 +191,9 @@ Practice 2 offers 2.A-2.F (six), Practice 4 offers 4.A-4.D (four), Practice 3 of
 Practice 1 offers 1.A-1.B (two). No Chemistry sub-skill is marked *not assessed*, so none are
 excluded — unlike AP Calculus, which excludes 1.A, 1.B and 3.A.
 
+6.6 exception: the Course at a Glance (p. 19) gives Practice 4, but the topic page (p. 118) lists
+skill 5.F, so 5.F is also a valid candidate. (corrected 2027-01-02)
+
 ### Practice distribution across the course
 
 Useful when sizing a labelling run, since a topic's candidate count is the size of its practice:
@@ -546,7 +549,9 @@ giving a bond angle (109.5°) without a geometry name.
   differential IMF strength (e.g. chromatography — paper, thin-layer,
   column — separates by differential interaction strength between mobile-
   and stationary-phase components; the resulting chromatogram infers
-  relative component polarity). Zero explicit exclusion statements.
+  relative component polarity). Distillation also separates
+  components, through the effect of intermolecular interaction strength on
+  their vapor pressures (3.9.A.1.ii) (corrected 2027-01-02). Zero explicit exclusion statements.
 - **3.10 Solubility.** EK: substances with similar IMFs tend to be miscible/
   soluble in one another ("like dissolves like," stated via IMF-similarity
   language rather than the mnemonic itself). Zero explicit exclusion
@@ -576,7 +581,7 @@ giving a bond angle (109.5°) without a geometry name.
 recurring across multiple questions this cycle):** the single most
 frequently-tested topic-3 concept in 2025. In Q1 Part B(ii) (ionic radius
 vs. Coulombic attraction strength), the dominant error (mean score only
-0.11/1.0, the lowest point on the entire exam) was treating "r" in
+0.11/1.0, one of the lowest on the exam (corrected 2027-01-02)) was treating "r" in
 Coulomb's law as the radius of one ion rather than the interparticle
 separation between ion and water — explicitly flagged by the Chief Reader
 as the single most important IMF-reasoning error observed in the whole
@@ -699,7 +704,10 @@ omitting electrons from the half-reaction entirely).
 - **5.7 Introduction to Reaction Mechanisms.** EK: a mechanism = sequence of
   elementary steps (reactants, intermediates, products, catalysts) that sum
   to the overall balanced equation; an intermediate is produced by some
-  steps and consumed by others, present only transiently. **Exclusion
+  steps and consumed by others, present only transiently;
+  experimental detection of an intermediate is evidence for one mechanism over
+  an alternative (5.7.A.4; required, only collecting the data is excluded)
+  (corrected 2027-01-02). **Exclusion
   Statement (verbatim):** "Collection of data pertaining to detection of a
   reaction intermediate will not be assessed on the AP Exam." (Source of the
   second clause of existing flat-list item 8; this identical exclusion
@@ -766,8 +774,8 @@ ion" reasoning.
   (system energy increases); freezing/condensing releases energy (system
   energy decreases); temperature is constant during a pure-substance phase
   change. The energy absorbed in one phase-change direction equals the
-  negative of the energy released in the complementary direction (e.g.
-  ΔH_condensation = −ΔH_vaporization). Zero explicit exclusion statements.
+  energy released in the complementary direction; the molar enthalpies have
+  opposite signs (e.g. ΔH_condensation = −ΔH_vaporization) (corrected 2027-01-02). Zero explicit exclusion statements.
 - **6.6 Introduction to Enthalpy of Reaction.** EK: reaction enthalpy change
   = heat released (negative) or absorbed (positive) at constant pressure;
   the enthalpy difference between reactants and products (from
@@ -882,12 +890,14 @@ overall equation.
 accessible (mean 0.59/1.0), but common errors included keeping a term for
 the solid (should be excluded), squaring/doubling the wrong species, using
 parentheses instead of square brackets, and omitting the required square
-on the doubly-charged-ion coefficient. The Q/Ksp *comparison-direction*
+on $[OH^-]$, whose coefficient is 2 (salt inferred from the Ksp value; confirm
+against the 2025 FRQ) (corrected 2027-01-02). The Q/Ksp *comparison-direction*
 point (Part E(iii)) was moderately accessible (0.45/1.0) but a documented
 specific error was inverting the magnitude comparison itself — misreading
-$2.07\times10^{-11}$ as *greater than* $5.61\times10^{-12}$ — separate from
+$2.07\times10^{-11}$ as *less than* $5.61\times10^{-12}$ (direction corrected
+by arithmetic; confirm wording against the Chief Reader Report) (corrected 2027-01-02) — separate from
 correctly stating the Q>Ksp→precipitates rule but then applying it
-backwards. The lowest-scoring point on the entire 2025 exam's Q1 (0.17/1.0,
+backwards. A low-scoring Q1 point (corrected 2027-01-02) (0.17/1.0,
 Part F, "common-ion effect in reverse" — removing rather than adding a
 common ion by adding acid that consumes OH⁻) shows this qualitative-shift
 reasoning is a genuine, not superficial, gap: the Chief Reader notes
@@ -1030,10 +1040,11 @@ up the equation correctly but never isolated the ratio.
   **EQN:** $\Delta G^{\circ}=\Delta H^{\circ}-T\Delta S^{\circ}$. Sign-table
   shortcut (no calculation needed for these two cases): $\Delta H^{\circ}<0,
   \Delta S^{\circ}>0$ → favored at all T; $\Delta H^{\circ}>0, \Delta
-  S^{\circ}<0$ → favored at no T. (The other two sign combinations —
-  both negative, or both positive — require the numeric $\Delta
-  H^{\circ}-T\Delta S^{\circ}$ calculation, favored at low T or high T
-  respectively.) Zero explicit exclusion statements.
+  S^{\circ}<0$ → favored at no T. (For the other two
+  combinations the signs still predict the temperature condition: both
+  positive, favored at high T; both negative, favored at low T. A numeric
+  $\Delta G^{\circ}$ calculation is needed only to decide at a specific
+  temperature.) (corrected 2027-01-02) Zero explicit exclusion statements.
 - **9.4 Thermodynamic and Kinetic Control.** EK: many thermodynamically
   favored processes occur at immeasurably slow rates ("kinetic control,"
   commonly from high activation energy); a process not proceeding at a
@@ -1080,10 +1091,14 @@ up the equation correctly but never isolated the ratio.
   farther from equilibrium, the larger the potential magnitude; the closer,
   the smaller, reaching zero exactly at equilibrium ($Q=K$). Le Châtelier's
   principle does *not* apply to electrochemical systems (they are not at
-  equilibrium). **EQN (qualitative use only — see exclusion):**
-  $E=E^{\circ}-(RT/nF)\ln Q$ (Nernst equation). **Exclusion Statement
-  (verbatim, distinct framing — not a hard prohibition on the Nernst
-  equation itself, but on algorithmic-only use):** "Algorithmic calculations
+  equilibrium). **EQN (qualitative use only — see EK 9.10.A.4):**
+  $E=E^{\circ}-(RT/nF)\ln Q$ (Nernst equation). $E^{\circ}$ corresponds to
+  $Q=1$; conditions farther from equilibrium than $Q=1$ raise the magnitude of
+  $E$ above $E^{\circ}$, and closer ones lower it. In concentration cells,
+  electron-flow direction follows from the direction needed to reach
+  equilibrium. **EK 9.10.A.4 (essential knowledge, not an exclusion statement;
+  not a hard prohibition on the Nernst equation itself, but on
+  algorithmic-only use) (corrected 2027-01-02):** "Algorithmic calculations
   using the Nernst equation are insufficient to demonstrate an
   understanding of electrochemical cells under nonstandard conditions.
   However, students should qualitatively understand the effects of
